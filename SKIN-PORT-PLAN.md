@@ -166,12 +166,47 @@ packages but were not audited in detail yet - that is phase 1 work, one hour eac
    contains a working x64 fix, take it instead of reproducing it.
 5. The rest by demand, in the order of the forum activity column in the list.
 
-## 11. Open decisions
+## 11. Decisions (14 December 2026, by the user)
 
-- **Do we port plugin windows inside a skin at all?** Xtreme carries 1,037 distinct
-  window IDs, many for plugins that are themselves blocked (My Films, mvCentral,
-  My Anime 3). Porting them would mean maintaining skins for dead plugins.
-- **Do we keep 720p variants?** aMPed keeps `tree-720/`; every further skin doubles
-  the test surface if we do the same.
-- **PureVisionHD**: the author is active. Forking his 12.6 is the wrong move; a
-  patch or a pull request is.
+- **Plugin windows inside skins: yes, keep them.** A skin's plugin surface stays
+  part of the port, even where the plugin itself is blocked; the window files are
+  cheap to carry and the skin looks complete if the plugin ever returns.
+- **720p variants: keep.** Every port therefore ships (or keeps in the
+  repository) both the 720p tree and the 1080p tree - `tree-720/` and `tree/`
+  in aMPed. The test matrix doubles; that cost is accepted.
+- **PureVisionHD 1080: patch or pull request, never a fork.** catavolt maintains
+  12.6 himself.
+
+### Resulting first case: Titan Extended (phase 1 complete)
+
+Measured as the delta against the bundled Titan 1.39 skin:
+
+| Metric | Titan 1.39 | Titan + Titan Extended | Delta |
+|---|---|---|---|
+| XML files | 528 | 585 | **+57** |
+| Images | 1,331 | 1,451 | **+120** |
+| Palette PNGs | 216 | 219 | +3 |
+| Window IDs | 546 | 747 | +201 (plugin windows - kept by decision) |
+| Images over 1920 px | 0 | 0 | 0 |
+| Parse errors | 0 | 0 | 0 |
+| Unresolved textures | 118 | 120 | +2 real (+15 plugin-provided names) |
+
+Work list, complete:
+
+1. **Fonts (5):** `font8`, `font9`, `font16`, `font24` and `mediastream10tc` are
+   referenced (`PandoraMusicBox.xml`, `MyFilms*`, `PowerControl.xml`, themes) but
+   not defined in Titan's `fonts.xml` - alias to the nearest defined size in the
+   add-on's own `fonts.xml`. `#label.font` is a skin property, not a font - no action.
+2. **Imports (2):** `BasicHomeEditor.xml` and `BasicHomeEditorDefines.xml` are
+   imported by `Themes\DWHD Home\settings_GUI_Skin.xml` and
+   `Themes\DWHD Home\BasicHome.xml` but exist neither in Titan 1.39 nor in the
+   add-on. Either drop the two `<import>` lines or ship the editor files - the
+   theme only needs them for its skin-settings page.
+3. **Textures:** the 15 new unresolved names are plugin-provided
+   (`MyFilms*`, `Pandora`, `PowerControl`) - no artwork to add.
+4. **Themes:** three theme versions to align with `references.xml` (1.4.0.0),
+   otherwise MediaPortal silently falls back to "Skin default".
+
+Effort stays **S** (0.5-1 day including both client runs), and it establishes the
+add-on workflow: intake on top of the parent skin, delta report, font/import
+fixes, package, two runtime proofs.
