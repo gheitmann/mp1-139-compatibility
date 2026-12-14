@@ -4,6 +4,9 @@ Status: **14 December 2026**. Maintained by the MediaPortal 1.39 port work
 (GitHub: [gheitmann](https://github.com/gheitmann)). Corrections and additions
 welcome — this list is meant to be community-maintained.
 
+**Wiki version of this page (community-editable):**
+https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility
+
 ## How to read this list
 
 | Symbol | Meaning |

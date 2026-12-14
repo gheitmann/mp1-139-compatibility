@@ -1,0 +1,214 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>MediaPortal 1.39 compatibility</title><style>
+body{font:15px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;max-width:1100px;margin:2rem auto;
+padding:0 1.2rem;color:#1b1b1b;background:#fff}
+h1{font-size:1.9rem;border-bottom:2px solid #2b6cb0;padding-bottom:.4rem}
+h2{margin-top:2.2rem;font-size:1.35rem;color:#1a365d;border-bottom:1px solid #e2e8f0;padding-bottom:.25rem}
+h3{margin-top:1.5rem;font-size:1.1rem;color:#2d3748}
+table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.93rem}
+th{background:#ebf4ff;text-align:left}
+th,td{border:1px solid #cbd5e0;padding:.45rem .6rem;vertical-align:top}
+tr:nth-child(even) td{background:#f7fafc}
+code{background:#edf2f7;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+li{margin:.25rem 0}
+hr{border:0;border-top:1px solid #e2e8f0;margin:2rem 0}
+blockquote{border-left:4px solid #cbd5e0;margin:1rem 0;padding:.2rem 1rem;color:#4a5568}
+</style></head><body><h1>MediaPortal 1.39 — plugin &amp; skin compatibility overview</h1>
+<p>Status: <strong>14 December 2026</strong>. Maintained by the MediaPortal 1.39 port work (GitHub: <a href="https://github.com/gheitmann">gheitmann</a>). Corrections and additions welcome — this list is meant to be community-maintained.</p>
+<h2>How to read this list</h2>
+<table>
+<thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><strong>1.39 ✔</strong></td><td>built against the MediaPortal 1.39 assemblies, loaded in the 1.39 x86 <strong>and</strong> x64 client, package published</td></tr>
+<tr><td><strong>1.39 (b)</strong></td><td>builds against 1.39 without changes, runtime test still open</td></tr>
+<tr><td><strong>core</strong></td><td>functionality is part of MediaPortal 1.39 itself — nothing to port</td></tr>
+<tr><td><strong>S</strong></td><td>portable, small effort: ≤ 2 person-days (references, retarget, package)</td></tr>
+<tr><td><strong>M</strong></td><td>portable, medium effort: 3–10 person-days (real code changes)</td></tr>
+<tr><td><strong>L</strong></td><td>not economic: &gt; 10 person-days or a rewrite is needed</td></tr>
+<tr><td><strong>dead</strong></td><td>no source code, or the external service the plugin depends on no longer exists</td></tr>
+</tbody>
+</table>
+<p>MP 1.39 is the first MediaPortal release with an official <strong>x64</strong> client. A plugin therefore has to exist as AnyCPU (or both x86 and x64) to run in both clients. Most legacy plugins fail on one of three things: a 32-bit native library loaded into the MediaPortal process, a reference to an assembly that no longer exists (<code>WindowPlugins.dll</code>, <code>Microsoft.DirectX*</code>), or a web service that went away.</p>
+<hr>
+<h2>1. Skins (42 entries in the extension repository)</h2>
+<table>
+<thead><tr><th>Skin</th><th>Status</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td><strong>TITANIUS</strong></td><td><strong>1.39 ✔</strong> 1.8.0.x</td><td>port by this project, repo <code>gheitmann/Titanius</code>, x86 + x64 verified, 0 type errors in the tested windows</td></tr>
+<tr><td><strong>aMPed</strong></td><td><strong>1.39 ✔</strong> 4.0.5</td><td>port by this project, repo <code>gheitmann/aMPed</code>, six menu plugins rebuilt for x86/x64, install/uninstall verified</td></tr>
+<tr><td><strong>MayaHD</strong></td><td><strong>1.39 ✔</strong> 1.8.0.0</td><td>port by this project, repo <code>gheitmann/MayaHD</code>; Basic Home stays empty without its plugin dependencies</td></tr>
+<tr><td><strong>Apollo</strong></td><td><strong>1.39 ✔</strong> 1.2.0</td><td>port by this project, repo <code>gheitmann/Apollo</code>, single-file installer + MPEI</td></tr>
+<tr><td><strong>Backdrop</strong></td><td><strong>1.39 ✔</strong> 1.39.0.33</td><td>port by this project, repo <code>gheitmann/Backdrop</code>, AnyCPU menu editor</td></tr>
+<tr><td><strong>DefaultWide HD</strong></td><td><strong>core</strong></td><td>ships with 1.39, the reference skin for both architectures</td></tr>
+<tr><td><strong>Titan</strong></td><td><strong>core</strong></td><td>ships with 1.39, reference for legacy window layouts</td></tr>
+<tr><td><strong>PureVisionHD 1080</strong></td><td>active upstream</td><td>catavolt maintains it in the forum; 1.39 status tracked there, not by this project</td></tr>
+<tr><td>Titan Extended</td><td>dead</td><td>add-on pack for Titan, superseded by the 1.39 Titan</td></tr>
+<tr><td>StreamedMP, StreamedMP MOD, StreamedMP HD Theme</td><td>dead</td><td>last release 2013, no source, no maintainer</td></tr>
+<tr><td>Mustayaluca</td><td>dead</td><td>2013, no source</td></tr>
+<tr><td>LCARS</td><td>dead</td><td>2013, no source</td></tr>
+<tr><td>Athena</td><td>dead</td><td>no source</td></tr>
+<tr><td>Avallanche</td><td>dead</td><td>no source</td></tr>
+<tr><td>Avalon Skin, Maya Skin, Reflex Skin, Frames, Fidelity Skin</td><td>dead</td><td>no source</td></tr>
+<tr><td>Black Glass, Black Glass Nova, Black Glass Nova HD, Black Glass HD</td><td>dead</td><td>no source</td></tr>
+<tr><td>Xtreme, Xtreme eXtension Pack, X-Factor, Xface Skin, CLR, Four2Three</td><td>dead</td><td>no source</td></tr>
+<tr><td>PureVision, PureVisionHD Blue, PureVisionHD Horizon, PureVisionHD Metro, PureVisionHD Xmas Edition</td><td>dead</td><td>older branches of the PureVision family</td></tr>
+<tr><td>Black &amp; White 1080, BleazleWide 8.1.1.0, Weather Backdrops for BleazleWide V8.1</td><td>dead</td><td>no source</td></tr>
+<tr><td>Xmas AddOn for Default wide skin, Xmas AddOn for Defaut (4x3) skin, Original Weather Logo(s)Pack</td><td>dead</td><td>decorative add-ons, no source</td></tr>
+<tr><td>Ares (skin)</td><td>dead</td><td>only the Ares *plugin* is still maintained</td></tr>
+</tbody>
+</table>
+<p><strong>Reading the skin list:</strong> only five skins have been brought to 1.39 by this project, two ship with MediaPortal, one is maintained upstream. The remaining 34 entries are 10–13 years old, have no source code and no maintainer; reviving them means a rewrite, not a port. Skins are also the cheapest category to revive - they are XML and images, no native code - so any of them can be ported if someone takes ownership.</p>
+<hr>
+<h2>2. Plugins already running on 1.39 (verified, published)</h2>
+<table>
+<thead><tr><th>Plugin</th><th>Status</th><th>Package / source</th></tr></thead>
+<tbody>
+<tr><td>My Lyrics</td><td><strong>1.39 ✔</strong> 2.2.2.311</td><td><code>gheitmann/MyLyrics</code></td></tr>
+<tr><td>IMDb+</td><td><strong>1.39 ✔</strong> 2.1.0.581</td><td><code>gheitmann/IMDbPlus</code> (needs Moving Pictures for the scraper)</td></tr>
+<tr><td>Trailers</td><td><strong>1.39 ✔</strong> 1.3.5.126</td><td><code>gheitmann/Trailers</code> (needs OnlineVideos)</td></tr>
+<tr><td>Fanart Handler</td><td><strong>1.39 ✔</strong> 4.0.5.999</td><td><code>gheitmann/FanartHandler</code></td></tr>
+<tr><td>Latest Media Handler</td><td><strong>1.39 ✔</strong> 2.5.0.2026</td><td><code>gheitmann/LatestMediaHandler</code></td></tr>
+<tr><td>WifiRemote</td><td><strong>1.39 ✔</strong> 0.8.5.2026</td><td><code>gheitmann/WifiRemote</code></td></tr>
+<tr><td>MyShares</td><td><strong>1.39 ✔</strong> 0.1.1.0</td><td><code>gheitmann/MyShares</code></td></tr>
+<tr><td>MyMenu</td><td><strong>1.39 ✔</strong> 1.5.0.0</td><td><code>gheitmann/MyMenu</code></td></tr>
+<tr><td>MySleepTimer</td><td><strong>1.39 ✔</strong> 2.0.3.0</td><td><code>gheitmann/MySleepTimer</code></td></tr>
+<tr><td>Audio Switcher</td><td><strong>1.39 ✔</strong> 1.1.3.5</td><td><code>gheitmann/AudioSwitcher</code></td></tr>
+<tr><td>Video Background Auto Switcher</td><td><strong>1.39 ✔</strong> 1.0.5.1</td><td><code>gheitmann/VideoBackgroundAutoSwitcher</code></td></tr>
+<tr><td>OnlineVideos</td><td><strong>1.39 ✔</strong> 2.9.2</td><td>upstream repo, builds against <code>MediaPortalInstallPath</code>; required by Trailers</td></tr>
+<tr><td>World Clock</td><td><strong>1.39 ✔</strong> 2.0.0</td><td><code>gheitmann/WorldClock</code> (clean-room rebuild)</td></tr>
+<tr><td>World News</td><td><strong>1.39 ✔</strong> 2.1.0</td><td><code>gheitmann/WorldNews</code></td></tr>
+<tr><td>World Places</td><td><strong>1.39 ✔</strong> 2.1.5</td><td><code>gheitmann/WorldPlaces</code>; its webcam source is dead, replacement source still open</td></tr>
+<tr><td>Volume Control</td><td><strong>1.39 ✔</strong> 1.0.1</td><td><code>gheitmann/VolumeControl</code></td></tr>
+<tr><td>VoiceMemo</td><td><strong>1.39 ✔</strong> 1.0.1</td><td><code>gheitmann/VoiceMemo</code></td></tr>
+<tr><td>HTPCInfo</td><td><strong>1.39 ✔</strong> 2.0.7</td><td><code>gheitmann/HTPCInfo</code></td></tr>
+<tr><td>Bing Image</td><td><strong>1.39 ✔</strong></td><td><code>gheitmann/BingImage</code></td></tr>
+<tr><td>MailTip / MediaTip</td><td><strong>1.39 ✔</strong></td><td><code>gheitmann/MailTip</code>, <code>gheitmann/MediaTip</code></td></tr>
+<tr><td>Power Control / Screen Control / Sleep Control</td><td><strong>1.39 ✔</strong></td><td><code>gheitmann/PowerControl</code>, <code>ScreenControl</code>, <code>SleepControl</code></td></tr>
+<tr><td>ShowTimes</td><td><strong>1.39 ✔</strong></td><td><code>gheitmann/ShowTimes</code></td></tr>
+<tr><td>APOD (Astronomy Picture of the Day)</td><td><strong>1.39 ✔</strong></td><td><code>gheitmann/APODPlugin</code></td></tr>
+<tr><td>GUIWikipedia</td><td><strong>1.39 ✔</strong></td><td><code>gheitmann/GUIWikipedia</code></td></tr>
+<tr><td>Extensions (MPEI)</td><td><strong>1.39 ✔</strong> 1.6.0.7</td><td><code>gheitmann/MPEIPlugin</code></td></tr>
+<tr><td>LogoManager</td><td><strong>1.39 ✔</strong></td><td><code>gheitmann/MediaPortal-LogoManager</code></td></tr>
+</tbody>
+</table>
+<p><strong>26 plugins</strong> run on 1.39 today, 22 of them with a published release.</p>
+<hr>
+<h2>3. Builds against 1.39, runtime test still open</h2>
+<table>
+<thead><tr><th>Plugin</th><th>Result</th><th>What is left</th></tr></thead>
+<tbody>
+<tr><td>Ares (plugin)</td><td>builds, 0 errors</td><td>runtime check in both clients</td></tr>
+<tr><td>TVServerKodi</td><td>builds, 0 errors</td><td>needs a TV server for a real test</td></tr>
+<tr><td>Schedules Direct</td><td>builds, 0 errors</td><td>needs a TV server</td></tr>
+<tr><td>TV-Movie EPG Import++ (VB)</td><td>builds, 0 errors</td><td>runtime check</td></tr>
+<tr><td>Global Music Search</td><td>builds, 0 errors</td><td>runtime check</td></tr>
+<tr><td>MultiShortcut</td><td>builds, 0 errors</td><td>needs one config section per instance</td></tr>
+<tr><td>InfoService</td><td>builds after excluding one debug file</td><td>runtime check</td></tr>
+<tr><td>SubCentral + SubtitleDownloader</td><td>builds after NuGet restore</td><td>runtime check</td></tr>
+<tr><td>MP-MediaInfo</td><td>library, needs net472 retarget</td><td>used by several plugins</td></tr>
+</tbody>
+</table>
+<p>These are packaging and verification work, not code work.</p>
+<hr>
+<h2>4. No port needed</h2>
+<table>
+<thead><tr><th>Plugin</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>PowerScheduler++</td><td>part of the MediaPortal core since 1.5; 1.39 ships <code>PowerSchedulerClientPlugin.dll</code></td></tr>
+<tr><td>World Weather Lite</td><td>1.39 x64 setup already ships <code>plugins\Windows\WorldWeatherLite.dll</code> (AnyCPU); only the x86 setup lacks it</td></tr>
+<tr><td>HTPCInfo Gauge Image Creator</td><td>standalone WinForms EXE, no MediaPortal binding</td></tr>
+<tr><td>MPTagThat 2</td><td>standalone tag editor for .NET 10, not an MP plugin</td></tr>
+<tr><td>HTPCInfo TVServer Monitor</td><td>standalone tray tool; its job is already done by HTPCInfo 2.x</td></tr>
+</tbody>
+</table>
+<hr>
+<h2>5. Portable with small effort (S, ≤ 2 person-days)</h2>
+<table>
+<thead><tr><th>Plugin</th><th>Effort</th><th>What has to be done</th></tr></thead>
+<tbody>
+<tr><td>MovPicNFO</td><td>S–M</td><td>managed SQLite, check the Moving Pictures 1.39 database schema</td></tr>
+<tr><td>EPG Cleaner &amp; Schedule Repair</td><td>S–M</td><td>public hook <code>ITvServerEvent</code> / <code>ImportEpgPrograms</code>, retarget only</td></tr>
+<tr><td>ComSkip Monitored</td><td>S</td><td>no source — rebuild: queue plus <code>Process.Start(&quot;comskip.exe&quot;)</code>; Comskip itself is alive</td></tr>
+<tr><td>SkinInfo</td><td>S</td><td>no source — rebuild, shows date/time tags</td></tr>
+<tr><td>NetworkDriveReconnector</td><td>S</td><td>no source — rebuild with <code>WNetAddConnection2</code>, a few hours</td></tr>
+<tr><td>Update Control</td><td>S</td><td><code>WUApiLib</code>, needs admin rights, low value</td></tr>
+<tr><td>MyPrograms</td><td>S–M</td><td>base class <code>WindowPlugins.WindowPluginBase</code> → <code>Common.GUIPlugins.WindowPluginBase</code>, DirectX textures → <code>GUITextureManager</code></td></tr>
+<tr><td>Intelligent Frame Correction</td><td>S–M</td><td>black-bar scanner against the 1.39 player</td></tr>
+<tr><td>World Weather (reduced)</td><td>S–M</td><td>keep a couple of providers, replace the dead ones</td></tr>
+<tr><td>mpNZB</td><td>S–M</td><td>SABnzbd API works, bundled Newznab feeds are dead</td></tr>
+</tbody>
+</table>
+<hr>
+<h2>6. Portable with medium effort (M, 3–10 person-days)</h2>
+<table>
+<thead><tr><th>Plugin</th><th>Effort</th><th>What has to be done</th></tr></thead>
+<tbody>
+<tr><td>TVWishList</td><td>M</td><td>best candidate: no external service, only EPG and database</td></tr>
+<tr><td>TsBufferExtractor</td><td>M</td><td>cast on <code>TvService.TVController</code> and remoting port 9998 against the x64 TV service</td></tr>
+<tr><td>MPCleaner</td><td>M</td><td>SQLite interop x86 → MediaPortal&#x27;s own SQLite or an x64 build</td></tr>
+<tr><td>World Weather (full)</td><td>M–L</td><td>10 providers, 5 of them dead; needs a new provider layer</td></tr>
+<tr><td>RadioTime</td><td>M</td><td>source is from 2009; <code>radiotime.com</code> is dead, the TuneIn OPDL endpoint still works</td></tr>
+<tr><td>My Films</td><td>L</td><td>thumbnailer chain (MTN, ffmpeg 55) is 32-bit <strong>inside</strong> the MediaPortal process</td></tr>
+</tbody>
+</table>
+<hr>
+<h2>7. Not rescuable — separate list</h2>
+<h3>7.1 No source code exists (rewrite only)</h3>
+<table>
+<thead><tr><th>Plugin</th><th>Situation</th></tr></thead>
+<tbody>
+<tr><td>World Weather (original)</td><td>only a binary package; 7 assemblies all x86 + <code>32BITREQUIRED</code>; no repository anywhere</td></tr>
+<tr><td>TVAnytime</td><td>no source; x86 <code>System.Data.SQLite</code> plus IMDb scraping</td></tr>
+<tr><td>WTV Organizer</td><td>no source; <code>C3.DirectShow</code>/<code>C3.Win32</code> x86</td></tr>
+<tr><td>Media Slayer</td><td>no source; would need encoder orchestration and metadata rebuilt from scratch</td></tr>
+<tr><td>ComSkip Monitored</td><td>no source, but trivial — see section 5</td></tr>
+<tr><td>SkinInfo</td><td>no source, but trivial — see section 5</td></tr>
+<tr><td>NetworkDriveReconnector</td><td>no source, but trivial — see section 5</td></tr>
+<tr><td>Update Control</td><td>no source</td></tr>
+<tr><td>HTPCInfo TVServer Monitor</td><td>no source, superseded by HTPCInfo 2.x</td></tr>
+</tbody>
+</table>
+<h3>7.2 The external service is gone</h3>
+<table>
+<thead><tr><th>Plugin</th><th>Dead dependency</th><th>Outlook</th></tr></thead>
+<tbody>
+<tr><td>MyVideoRedo</td><td>VideoReDo as a product was discontinued</td><td>no business case left</td></tr>
+<tr><td>WTV Organizer</td><td>TheTVDB <strong>v1</strong> API shut down</td><td>would need a v4 rewrite on top of the missing source</td></tr>
+<tr><td>RadioTime</td><td><code>radiotime.com</code> gone</td><td>TuneIn OPDL still answers, so a port is possible</td></tr>
+<tr><td>World Weather / World Weather Lite</td><td>Yahoo, MSN, Weather Underground, Weather2, PreviMeteo all dead</td><td>needs new providers</td></tr>
+<tr><td>World Places</td><td>Micropolis webcam API gone</td><td>replacement source needed</td></tr>
+<tr><td>My Anime 3</td><td>Shoko API, repository archived, TheTVDB v1</td><td>rewrite against Shoko v5 + TVDB v4</td></tr>
+<tr><td>BrowseTheWeb</td><td>GeckoFX 45 / XULRunner is 32-bit only</td><td>rewrite on WebView2</td></tr>
+<tr><td>Clickfinder ProgramGuide</td><td>Clickfinder itself is alive, but the data is read through <strong>Jet OLEDB 4.0</strong>, which exists only as 32-bit</td><td>needs a new MDB reader (ACE or a managed one)</td></tr>
+</tbody>
+</table>
+<h3>7.3 Blocked by 32-bit native code inside the MediaPortal process</h3>
+<table>
+<thead><tr><th>Plugin</th><th>Native blocker</th><th>Can it be solved?</th></tr></thead>
+<tbody>
+<tr><td>My Films</td><td>MediaInfo x86, MTN/ffmpeg 55 x86, 12 projects</td><td>only as a rewrite, not economic</td></tr>
+<tr><td>Burner</td><td><code>madlldlib.dll</code>, <code>MediaInfo.dll</code> in-process, 12 Cygwin DLLs</td><td>no — would need all natives rebuilt</td></tr>
+<tr><td>mvCentral</td><td>shipped <code>MediaInfo.dll</code> x86</td><td>replace with MediaPortal&#x27;s own x64 MediaInfo, then M</td></tr>
+<tr><td>CECRemote</td><td><code>libcec.dll</code> + <code>LibCecSharp</code> x86; no official x64 binaries</td><td>possible but needs a C++/CLI build of libcec plus hardware</td></tr>
+<tr><td>AtmoLight</td><td>SlimDX 4.0.13.43 x86 for fullscreen capture</td><td>port to SharpDX, then M</td></tr>
+</tbody>
+</table>
+<hr>
+<h2>8. Summary</h2>
+<table>
+<thead><tr><th>Category</th><th>Count</th></tr></thead>
+<tbody>
+<tr><td>Skins running on 1.39</td><td>7 (5 ported here, 2 shipped with MediaPortal)</td></tr>
+<tr><td>Skins dead / no source</td><td>34</td></tr>
+<tr><td>Plugins running on 1.39</td><td>26 (22 with published release)</td></tr>
+<tr><td>Plugins building, runtime test open</td><td>9</td></tr>
+<tr><td>Plugins needing no port</td><td>5</td></tr>
+<tr><td>Plugins portable with S</td><td>10</td></tr>
+<tr><td>Plugins portable with M</td><td>6</td></tr>
+<tr><td>Plugins blocked (no source / dead service / 32-bit native)</td><td>15</td></tr>
+</tbody>
+</table>
+<p>Realistic target: <strong>56 plugins and 7 skins</strong> on 1.39 x86 + x64 with the work outlined above. Everything in section 7 needs a decision — rebuild or retire — rather than a port.</p>
+<hr>
+<h2>9. How the status was verified</h2>
+<p>* Every listed plugin was built with MSBuild against the MediaPortal <strong>1.39</strong>   reference assemblies (<code>Core.dll</code>, <code>Utils.dll</code>, <code>Databases.dll</code>,   <code>Common.Utils.dll</code>, <code>Dialogs.dll</code>, TV server assemblies), target framework   4.7.2, <code>Platform=AnyCPU</code>. * Runtime proof: two portable 1.39 clients (x86 and x64) were assembled from the   official setups, each plugin installed, loaded and checked in   <code>MediaPortal.log</code> (<code>PluginManager</code> lines, window routes, type errors). * Packages were validated structurally (<code>Sections</code>, <code>UniqueFileList</code>,   <code>PlatformCompatibility</code>) and installed headless through MpeCore before release. * Skins were checked with a static auditor (window IDs, fonts, imports,   textures) and started in both clients. * Native dependencies were identified from the PE headers of the shipped   libraries (<code>Machine</code>, <code>ILONLY</code>, <code>32BITREQUIRED</code>), not from documentation.</p>
+<p>Questions, corrections, requests: open an issue in any of the repositories linked above.</p></body></html>
