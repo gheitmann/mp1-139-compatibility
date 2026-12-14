@@ -32,7 +32,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | StreamedMP HD Theme | - | 24 March 2013 | m3rcury | [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support | - | not tested |
 | Xtreme | 1.9.0.0 | 7 July 2025 | marduk65 | [thread](https://forum.team-mediaportal.com/threads/themes-mods-addons-for-skin-xtreme.112445) | 2025-07-07 Skin Xtreme (Widescreen 16:9) **** 07/07/... | - | not tested |
 | Xtreme eXtension Pack | 1.3.0.0 | 10 April 2018 | marduk65 | [forum](https://forum.team-mediaportal.com/forums/xtreme.687/) | 2025-07-07 Skin Xtreme (Widescreen 16:9) **** 07/07/... | - | not tested |
-| aMPed | 3.6.3 | 3 January 2015 | CyberSimian | [forum](https://forum.team-mediaportal.com/forums/amped.495/) | 2025-04-06 Fixes for Amped | [github.com/gheitmann/aMPed](https://github.com/gheitmann/aMPed) | 1.39 (c) 4.0.5 |
+| aMPed | 3.6.3 | 3 January 2015 | CyberSimian | [forum](https://forum.team-mediaportal.com/forums/amped.495/) | 2025-04-06 Fixes for Amped | [github.com/gheitmann/aMPed](https://github.com/gheitmann/aMPed) | 1.39 (c) 4.1.0 (1080p) |
 | MayaHD | - | 9 October 2014 | dlarge500 | [thread](https://forum.team-mediaportal.com/threads/mayahd-1-2-0-0-final-17-07-2012-for-mp-1-2-x.109472/#post-883456) | 2024-11-14 MayaHD 1.6.0.0 stable ***09.10.2014*** fo... | [github.com/gheitmann/MayaHD](https://github.com/gheitmann/MayaHD) | 1.39 (c) 1.8.0.0 |
 | Maya Skin | 1.0 | 30 October 2010 | dlarge500 | [forum](https://forum.team-mediaportal.com/forums/maya.520/) | 2024-11-14 MayaHD 1.6.0.0 stable ***09.10.2014*** fo... | - | not tested |
 | Avallanche | 1.6.0.9 | 2 November 2014 | sweborn | [thread](https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852) | 2023-01-01 AvallancheAddict (an Avallanche Theme) - ... | - | not tested |
@@ -180,7 +180,7 @@ Before a skin is ported again, its forum category has to be checked - the reposi
 
 | Skin | What the forum has | Recommendation |
 |---|---|---|
-| aMPed | [aMPed HD (1920x1080)](https://forum.team-mediaportal.com/threads/amped-hd-1920-x-1080-based-on-amped-v3-6-3-2060.132480/) - a 1080p variant on the same 3.6.3.2060 base, thread active until February 2018; [Fixes for Amped](https://forum.team-mediaportal.com/threads/fixes-for-amped.138246/) updated April 2025 | diff the HD variant's assets against our ESRGAN upscale and take the fixes into 4.x; do not build a second skin line |
+| aMPed | [aMPed HD (1920x1080)](https://forum.team-mediaportal.com/threads/amped-hd-1920-x-1080-based-on-amped-v3-6-3-2060.132480/) - a 1080p variant on the same 3.6.3.2060 base, thread active until February 2018; [Fixes for Amped](https://forum.team-mediaportal.com/threads/fixes-for-amped.138246/) updated April 2025 | **done in 4.1.0**: the HD layout is merged value by value (11,193 geometry values, 0 deviations), artwork stays ours; open: read the April 2025 fixes |
 | StreamedMP | active thread *StreamedMP MP x64 support* (October 2025) | read it before any work - it may already contain the x64 findings we would reproduce |
 | MayaHD | thread activity November 2024 on 1.6.0.0 | check whether the 2024 posts contain patches newer than 1.7.0.0 before re-porting |
 | PureVisionHD | 12.6 released 28 November 2026, the most recently updated skin in the repository | if we support it, start from 12.6, never from the 2012 branch entries |
