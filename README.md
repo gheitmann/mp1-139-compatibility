@@ -93,7 +93,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | ShowTimes | [github.com/gheitmann/ShowTimes](https://github.com/gheitmann/ShowTimes) | - | - | own port |
 | APOD | [github.com/gheitmann/APODPlugin](https://github.com/gheitmann/APODPlugin) | [thread](https://forum.team-mediaportal.com/threads/apod-astronomy-picture-of-the-day-plugin.117456) | - | own port |
 | GUIWikipedia | [github.com/gheitmann/GUIWikipedia](https://github.com/gheitmann/GUIWikipedia) | - | - | own port |
-| Extensions | [github.com/Mediaportal-Plugin-Team/mpei-plugin](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | - | MPEI 1.6.0.7 |
+| Extensions | [github.com/Mediaportal-Plugin-Team/mpei-plugin](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | - | MPEI 1.6.0.8 |
 | LogoManager | [github.com/gheitmann/logomanager-php](https://github.com/gheitmann/logomanager-php) | [thread](https://forum.team-mediaportal.com/threads/logomanager-0-0-0-4-23-12-2013.119376) | - | own port |
 
 ## 3. Builds against 1.39, runtime test still open
@@ -192,9 +192,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 5 |
-| Skins shipped with MediaPortal 1.39 | 2 |
-| Other skins in the repository | 35 |
+| Skins ported by this project | 4 |
+| Skins shipped with MediaPortal 1.39 | 1 |
+| Other skins in the repository | 37 |
 | Plugins running on 1.39 | 29 |
 | Plugins building, test open | 9 |
 | Plugins needing no port | 5 |
