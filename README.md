@@ -36,7 +36,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | aMPed | 3.6.3 | 3 January 2015 | CyberSimian | [forum](https://forum.team-mediaportal.com/forums/amped.495/) | 2025-04-06 Fixes for Amped | [github.com/gheitmann/aMPed](https://github.com/gheitmann/aMPed) | 1.39 (c) 4.1.0 (1080p) |
 | MayaHD | - | 9 October 2014 | dlarge500 | [thread](https://forum.team-mediaportal.com/threads/mayahd-1-2-0-0-final-17-07-2012-for-mp-1-2-x.109472/#post-883456) | 2024-11-14 MayaHD 1.6.0.0 stable ***09.10.2014*** fo... | [github.com/gheitmann/MayaHD](https://github.com/gheitmann/MayaHD) | 1.39 (c) 1.8.0.0 |
 | Maya Skin | 1.0 | 30 October 2010 | dlarge500 | [forum](https://forum.team-mediaportal.com/forums/maya.520/) | 2024-11-14 MayaHD 1.6.0.0 stable ***09.10.2014*** fo... | - | not tested |
-| Avallanche | 1.6.0.9 | 2 November 2014 | sweborn | [thread](https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852) | 2023-01-01 AvallancheAddict (an Avallanche Theme) - ... | - | not tested |
+| Avallanche | 1.6.0.9 | 2 November 2014 | sweborn | [thread](https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852) | 2023-01-01 AvallancheAddict (an Avallanche Theme) - ... | [github.com/gheitmann/Avallanche](https://github.com/gheitmann/Avallanche) | 1.39 (c) 1.6.1.0 |
 | Apollo | 1.1.0.0 | 15 March 2016 | wizard123 | [thread](https://forum.team-mediaportal.com/threads/apollo-for-mediaportal-1.130802) | 2022-11-30 Mods | [github.com/gheitmann/Apollo](https://github.com/gheitmann/Apollo) | 1.39 (c) 1.2.0 |
 | Mustayaluca | 0.6.2.0 | 12 January 2014 | dlarge500 | [forum](https://forum.team-mediaportal.com/forums/mustayaluca.665/) | 2021-08-24 Mustayaluca 0.6.2.0 Final (12/01/2014 MP ... | - | not tested |
 | Frames | 1.4.2 | 17 November 2013 | Lbr_Lion | [forum](https://forum.team-mediaportal.com/forums/frames.640/) | 2021-03-05 Frames for MediaPortal 1.4.0 and higher | - | not tested |
@@ -199,9 +199,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 8 |
+| Skins ported by this project | 9 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 33 |
+| Other skins in the repository | 32 |
 | Plugins running on 1.39 | 34 |
 | Plugins building, test open | 7 |
 | Plugins needing no port | 5 |
