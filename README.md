@@ -175,6 +175,8 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | CECRemote | [github.com/tuomas-k/CECRemote](https://github.com/tuomas-k/CECRemote) | [thread](https://forum.team-mediaportal.com/threads/cecremote-control-mediaportal-using-your-tvs-remote.114029) | libcec and LibCecSharp x86 |
 | AtmoLight | [github.com/ambilight-4-mediaportal/AtmoLight](https://github.com/ambilight-4-mediaportal/AtmoLight) | - | SlimDX x86, needs SharpDX |
 
+**Playbook for the next skins:** [SKIN-PORT-PLAN.md](SKIN-PORT-PLAN.md) - phases, tooling, measured per-skin effort.
+
 ## 8. Recommendations for skin updates
 
 Before a skin is ported again, its forum category has to be checked - the repository entry is often older than what the community uses. Findings from this pass:
