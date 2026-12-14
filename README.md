@@ -2,7 +2,8 @@
 
 Status: **14 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
 
-**Wiki version (community-editable):** https://www.team-mediaportal.com/wiki/pages/viewpage.action?pageId=1079115779
+**Wiki version (community-editable):** https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility
+(short link: https://www.team-mediaportal.com/wiki/x/AwBSQ)
 
 ## Where the data comes from
 
