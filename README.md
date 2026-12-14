@@ -52,15 +52,15 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Black &amp; White 1080 | 1.6 | 30 October 2010 | aj1405 | [forum](https://forum.team-mediaportal.com/forums/black-white-1080p.286/) | 2013-08-13 Black &amp; White 1080 v1.6 | - | not tested |
 | Fidelity Skin | 1.4.0.0 | 6 October 2011 | Harley | [forum](https://forum.team-mediaportal.com/forums/fidelity.527/) | 2013-04-03 Fidelity version 1.5 (Unofficial) | - | not tested |
 | Xface Skin | 1.9 | 30 October 2010 | Harley | [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready for download 27.7... | - | not tested |
-| Titan Extended | 5.0.1.5 | 26 March 2024 | ncoH | - | - | [github.com/Mediaportal-Plugin-Team/Titan](https://github.com/Mediaportal-Plugin-Team/Titan) | not tested |
+| Titan Extended | 5.0.1.5 | 26 March 2024 | ncoH | [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - | [github.com/Mediaportal-Plugin-Team/Titan](https://github.com/Mediaportal-Plugin-Team/Titan) | not tested |
 | LCARS | 11.5 | 18 November 2023 | catavolt | [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - | - | not tested |
-| Ares | 1.0.11.0 | 16 May 2023 | wizard123 | - | - | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | not tested |
-| CLR | 1.1 | 25 October 2010 | cul8er | - | - | - | not tested |
+| Ares | 1.0.11.0 | 16 May 2023 | wizard123 | [forum](https://forum.team-mediaportal.com/forums/ares-skin-feedback.716/) | - | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | not tested |
+| CLR | 1.1 | 25 October 2010 | cul8er | [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - | - | not tested |
 | Reflex Skin | 0.0.0.161 | 17 June 2012 | pilehave | [thread](https://forum.team-mediaportal.com/threads/skin-preview-reflex.107951) | - | - | not tested |
 | DefaultWide HD | 1.4 | 18 May 2015 | catavolt | [thread](https://forum.team-mediaportal.com/threads/defaultwide-hd.128001) | - | [github.com/Mediaportal-Plugin-Team/DefaultWideHD](https://github.com/Mediaportal-Plugin-Team/DefaultWideHD) | core (ships with 1.39) |
-| Xmas AddOn for Default wide skin | 2011 | 22 December 2011 | ysmp | - | - | - | not tested |
-| Xmas AddOn for Defaut (4x3) skin | 2011 | 13 December 2011 | ysmp | - | - | - | not tested |
-| Original Weather Logo(s)Pack | 1.0.0.0 | - | RicDigital | - | - | - | not tested |
+| Xmas AddOn for Default wide skin | 2011 | 22 December 2011 | ysmp | [forum](https://forum.team-mediaportal.com/forums/default-skins-feedback.541/) | - | - | not tested |
+| Xmas AddOn for Defaut (4x3) skin | 2011 | 13 December 2011 | ysmp | [forum](https://forum.team-mediaportal.com/forums/default-skins-feedback.541/) | - | - | not tested |
+| Original Weather Logo(s)Pack | 1.0.0.0 | - | RicDigital | [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - | - | not tested |
 | Four2Three | 1.0 | - | catavolt | [thread](https://forum.team-mediaportal.com/threads/support-thread-for-four2three.132766/#post-1161491) | - | - | not tested |
 ## 2. Plugins running on MediaPortal 1.39
 
@@ -180,7 +180,7 @@ Before a skin is ported again, its forum category has to be checked - the reposi
 
 | Skin | What the forum has | Recommendation |
 |---|---|---|
-| aMPed | [aMPed HD (1920x1080)](https://forum.team-mediaportal.com/threads/amped-hd-1920-x-1080-based-on-amped-v3-6-3-2060.132480/) - a 1080p variant on the same 3.6.3.2060 base (2015), plus a *Fixes for Amped* thread updated in April 2025 | diff the HD variant's assets against our ESRGAN upscale and take the fixes into 4.x; do not build a second skin line |
+| aMPed | [aMPed HD (1920x1080)](https://forum.team-mediaportal.com/threads/amped-hd-1920-x-1080-based-on-amped-v3-6-3-2060.132480/) - a 1080p variant on the same 3.6.3.2060 base, thread active until February 2018; [Fixes for Amped](https://forum.team-mediaportal.com/threads/fixes-for-amped.138246/) updated April 2025 | diff the HD variant's assets against our ESRGAN upscale and take the fixes into 4.x; do not build a second skin line |
 | StreamedMP | active thread *StreamedMP MP x64 support* (October 2025) | read it before any work - it may already contain the x64 findings we would reproduce |
 | MayaHD | thread activity November 2024 on 1.6.0.0 | check whether the 2024 posts contain patches newer than 1.7.0.0 before re-porting |
 | PureVisionHD | 12.6 released 28 November 2026, the most recently updated skin in the repository | if we support it, start from 12.6, never from the 2012 branch entries |
