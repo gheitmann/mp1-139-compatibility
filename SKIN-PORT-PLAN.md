@@ -140,8 +140,8 @@ All figures from the repository package, extracted and audited on 14 December 20
 
 | Skin | Version (date) | XML | Images | Palette PNGs | Unresolved textures | Unknown fonts | Missing imports | Parse errors | 1080 already? | Effort |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Titan Extended** | 5.0.1.5 (2024-03) | 59 | 145 | 4 | 128 (needs Titan) | 24 | 12 | 0 | yes | **S** 0.5–1 d |
-| **LCARS** | 11.5 (2023-11) | 508 | 6,285 | 564 | 105 | 12 | 3 | 1 | yes | **M** 2–3 d |
+| **Titan Extended** | 5.0.1.5 (2024-03) | 59 | 145 | 4 | 128 (needs Titan) | 24 | 12 | 0 | yes | **S** - done 5.0.1.6 |
+| **LCARS** | 11.5 (2023-11) | 508 | 6,285 | 564 | 105 | 12 | 3 | 1 | yes | **S** - done 11.5.1 |
 | **Xtreme** | 1.9 (2025-07) | 1,478 | 3,219 | 849 | 43 | 6 | 2 | 0 | yes | **M–L** 3–5 d |
 | Avalon | 1.5.2.0 (2015-01) | 500 | 1,537 | – | – | – | – | – | no | M 2–3 d |
 | Avallanche | 1.6.0.9 (2014-11) | 582 | 1,534 | – | – | – | – | – | no | M 2–3 d |

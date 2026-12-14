@@ -53,8 +53,8 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Black &amp; White 1080 | 1.6 | 30 October 2010 | aj1405 | [forum](https://forum.team-mediaportal.com/forums/black-white-1080p.286/) | 2013-08-13 Black &amp; White 1080 v1.6 | - | not tested |
 | Fidelity Skin | 1.4.0.0 | 6 October 2011 | Harley | [forum](https://forum.team-mediaportal.com/forums/fidelity.527/) | 2013-04-03 Fidelity version 1.5 (Unofficial) | - | not tested |
 | Xface Skin | 1.9 | 30 October 2010 | Harley | [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready for download 27.7... | - | not tested |
-| Titan Extended | 5.0.1.5 | 26 March 2024 | ncoH | [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - | [github.com/gheitmann/TitanExtended](https://github.com/gheitmann/TitanExtended) | not tested |
-| LCARS | 11.5 | 18 November 2023 | catavolt | [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - | - | not tested |
+| Titan Extended | 5.0.1.5 | 26 March 2024 | ncoH | [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - | [github.com/gheitmann/TitanExtended](https://github.com/gheitmann/TitanExtended) | 1.39 (c) 5.0.1.6 |
+| LCARS | 11.5 | 18 November 2023 | catavolt | [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - | [github.com/gheitmann/LCARS](https://github.com/gheitmann/LCARS) | 1.39 (c) 11.5.1 |
 | Ares | 1.0.11.0 | 16 May 2023 | wizard123 | [forum](https://forum.team-mediaportal.com/forums/ares-skin-feedback.716/) | - | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | not tested |
 | CLR | 1.1 | 25 October 2010 | cul8er | [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - | - | not tested |
 | Reflex Skin | 0.0.0.161 | 17 June 2012 | pilehave | [thread](https://forum.team-mediaportal.com/threads/skin-preview-reflex.107951) | - | - | not tested |
@@ -195,9 +195,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 4 |
+| Skins ported by this project | 6 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 37 |
+| Other skins in the repository | 35 |
 | Plugins running on 1.39 | 29 |
 | Plugins building, test open | 9 |
 | Plugins needing no port | 5 |
