@@ -28,9 +28,9 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | PureVisionHD Horizon | 5.2 | 18 March 2012 | catavolt | [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
 | PureVisionHD Metro | 5.1.1 | 25 January 2012 | catavolt | [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
 | PureVisionHD | 5.2 | 10 July 2012 | catavolt | [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
-| StreamedMP | 3.2.1.0 | 4 November 2017 | ltfearme | [forum](https://forum.team-mediaportal.com/forums/streamedmp.301/) | 2025-10-23 StreamedMP MP x64 support | - | in progress (intake done) |
-| StreamedMP MOD | 3.1.0.3495 | 29 February 2016 | m3rcury | [thread](https://forum.team-mediaportal.com/threads/mod-movingpictures-tvseries-layouts.86305) | 2025-10-23 StreamedMP MP x64 support | - | not tested |
-| StreamedMP HD Theme | - | 24 March 2013 | m3rcury | [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support | - | not tested |
+| StreamedMP | 3.2.1.0 | 4 November 2017 | ltfearme | [forum](https://forum.team-mediaportal.com/forums/streamedmp.301/) | 2025-10-23 StreamedMP MP x64 support | [github.com/gheitmann/StreamedMP](https://github.com/gheitmann/StreamedMP) | 1.39 (c) 3.2.3 |
+| StreamedMP MOD | 3.1.0.3495 | 29 February 2016 | m3rcury | [thread](https://forum.team-mediaportal.com/threads/mod-movingpictures-tvseries-layouts.86305) | 2025-10-23 StreamedMP MP x64 support | [github.com/gheitmann/StreamedMP](https://github.com/gheitmann/StreamedMP) | not tested |
+| StreamedMP HD Theme | - | 24 March 2013 | m3rcury | [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support | [github.com/gheitmann/StreamedMP](https://github.com/gheitmann/StreamedMP) | not tested |
 | Xtreme | 1.9.0.0 | 7 July 2025 | marduk65 | [thread](https://forum.team-mediaportal.com/threads/themes-mods-addons-for-skin-xtreme.112445) | 2025-07-07 Skin Xtreme (Widescreen 16:9) **** 07/07/... | [github.com/gheitmann/Xtreme](https://github.com/gheitmann/Xtreme) | 1.39 (c) 1.9.1 |
 | Xtreme eXtension Pack | 1.3.0.0 | 10 April 2018 | marduk65 | [forum](https://forum.team-mediaportal.com/forums/xtreme.687/) | 2025-07-07 Skin Xtreme (Widescreen 16:9) **** 07/07/... | [github.com/gheitmann/Xtreme](https://github.com/gheitmann/Xtreme) | not tested |
 | aMPed | 3.6.3 | 3 January 2015 | CyberSimian | [forum](https://forum.team-mediaportal.com/forums/amped.495/) | 2025-04-06 Fixes for Amped | [github.com/gheitmann/aMPed](https://github.com/gheitmann/aMPed) | 1.39 (c) 4.1.0 (1080p) |
@@ -195,9 +195,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 7 |
+| Skins ported by this project | 8 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 34 |
+| Other skins in the repository | 33 |
 | Plugins running on 1.39 | 29 |
 | Plugins building, test open | 9 |
 | Plugins needing no port | 5 |
