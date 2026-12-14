@@ -1,237 +1,193 @@
 # MediaPortal 1.39 — plugin & skin compatibility overview
 
-Status: **14 December 2026**. Maintained by the MediaPortal 1.39 port work
-(GitHub: [gheitmann](https://github.com/gheitmann)). Corrections and additions
-welcome — this list is meant to be community-maintained.
+Status: **14 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
 
-**Wiki version of this page (community-editable):**
-https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility
+**Wiki version (community-editable):** https://www.team-mediaportal.com/wiki/pages/viewpage.action?pageId=1079115779
 
-## How to read this list
+## Where the data comes from
+
+Every row was read from the MediaPortal extension repository on 14 December 2026: version, last update, author, support thread and download link come from the entry's own page. Repository links were matched against the GitHub organisation *Mediaportal-Plugin-Team* and the *gheitmann* account, so a link only appears where a repository really exists - a name hit from a text search is not enough. The 1.39 status in the last column is this project's own measurement: built against the 1.39 assemblies, started in the portable 1.39 x86 and x64 clients, checked in `MediaPortal.log`. Where nothing is claimed, nothing was tested.
 
 | Symbol | Meaning |
 |---|---|
-| **1.39 ✔** | built against the MediaPortal 1.39 assemblies, loaded in the 1.39 x86 **and** x64 client, package published |
-| **1.39 (b)** | builds against 1.39 without changes, runtime test still open |
-| **core** | functionality is part of MediaPortal 1.39 itself — nothing to port |
-| **S** | portable, small effort: ≤ 2 person-days (references, retarget, package) |
-| **M** | portable, medium effort: 3–10 person-days (real code changes) |
-| **L** | not economic: > 10 person-days or a rewrite is needed |
-| **dead** | no source code, or the external service the plugin depends on no longer exists |
+| **1.39 (c)** | built against 1.39, verified in the x86 and x64 client, package released |
+| **core** | part of MediaPortal 1.39 itself |
+| **builds** | compiles against 1.39, runtime test open |
+| **S / M / L** | effort in person-days: ≤2 / 3–10 / more, or a rewrite |
+| **blocked** | no source, dead service, or 32-bit native code inside the MP process |
 
-MP 1.39 is the first MediaPortal release with an official **x64** client. A plugin
-therefore has to exist as AnyCPU (or both x86 and x64) to run in both clients.
-Most legacy plugins fail on one of three things: a 32-bit native library loaded
-into the MediaPortal process, a reference to an assembly that no longer exists
-(`WindowPlugins.dll`, `Microsoft.DirectX*`), or a web service that went away.
+## 1. Skins — all 42 entries of the repository
 
----
+| Skin | Version | Last update | Author | Support thread | Repository | 1.39 status |
+|---|---|---|---|---|---|---|
+| MayaHD | - | 9 October 2014 | dlarge500 | [thread](https://forum.team-mediaportal.com/threads/mayahd-1-2-0-0-final-17-07-2012-for-mp-1-2-x.109472/#post-883456) | [github.com/gheitmann/MayaHD](https://github.com/gheitmann/MayaHD) | 1.39 (c) 1.8.0.0 |
+| Xtreme | 1.9.0.0 | 7 July 2025 | marduk65 | [thread](https://forum.team-mediaportal.com/threads/themes-mods-addons-for-skin-xtreme.112445) | - | not tested |
+| Fidelity Skin | 1.4.0.0 | 6 October 2011 | Harley | - | - | not tested |
+| StreamedMP | 3.2.1.0 | 4 November 2017 | ltfearme | - | - | not tested |
+| Maya Skin | 1.0 | 30 October 2010 | dlarge500 | - | - | not tested |
+| Xface Skin | 1.9 | 30 October 2010 | Harley | - | - | not tested |
+| Black &amp; White 1080 | 1.6 | 30 October 2010 | aj1405 | - | - | not tested |
+| BleazleWide 8.1.1.0 | 8.1.1.0 | 30 October 2010 | Bleazle | - | - | not tested |
+| Athena | 1.1.0.0 | 3 June 2014 | wizard123 | - | - | not tested |
+| aMPed | 3.6.3 | 3 January 2015 | CyberSimian | - | [github.com/gheitmann/aMPed](https://github.com/gheitmann/aMPed) | 1.39 (c) 4.0.5 |
+| StreamedMP MOD | 3.1.0.3495 | 29 February 2016 | m3rcury | [thread](https://forum.team-mediaportal.com/threads/mod-movingpictures-tvseries-layouts.86305) | - | not tested |
+| PureVisionHD 1080 | 12.6 | 28 November 2026 | catavolt | [thread](https://forum.team-mediaportal.com/threads/purevisionhd-16-9.28714) | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
+| PureVisionHD Xmas Edition | 12.6 | 28 November 2026 | catavolt | [thread](https://forum.team-mediaportal.com/threads/purevisionhd-1080.28714) | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
+| Titan Extended | 5.0.1.5 | 26 March 2024 | ncoH | - | [github.com/Mediaportal-Plugin-Team/Titan](https://github.com/Mediaportal-Plugin-Team/Titan) | not tested |
+| CLR | 1.1 | 25 October 2010 | cul8er | - | - | not tested |
+| PureVisionHD Metro | 5.1.1 | 25 January 2012 | catavolt | - | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
+| StreamedMP HD Theme | - | 24 March 2013 | m3rcury | [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | - | not tested |
+| PureVision | 5.1 | 24 January 2012 | catavolt | - | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
+| PureVisionHD Blue | 5.1 | 24 January 2012 | catavolt | - | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
+| Black Glass Nova | 1.5.0 | 23 December 2011 | Tgx | - | [github.com/Mediaportal-Plugin-Team/BlackGlass](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | not tested |
+| Xmas AddOn for Default wide skin | 2011 | 22 December 2011 | ysmp | - | - | not tested |
+| Avallanche | 1.6.0.9 | 2 November 2014 | sweborn | [thread](https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852) | - | not tested |
+| LCARS | 11.5 | 18 November 2023 | catavolt | [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - | not tested |
+| DefaultWide HD | 1.4 | 18 May 2015 | catavolt | [thread](https://forum.team-mediaportal.com/threads/defaultwide-hd.128001) | [github.com/Mediaportal-Plugin-Team/DefaultWideHD](https://github.com/Mediaportal-Plugin-Team/DefaultWideHD) | core (liegt 1.39 bei) |
+| PureVisionHD Horizon | 5.2 | 18 March 2012 | catavolt | - | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
+| TITANIUS | 1.7.0.0 | 18 July 2015 | powermarcel10 | - | [github.com/gheitmann/Titanius](https://github.com/gheitmann/Titanius) | 1.39 (c) 1.8.0.x |
+| Frames | 1.4.2 | 17 November 2013 | Lbr_Lion | - | - | not tested |
+| Reflex Skin | 0.0.0.161 | 17 June 2012 | pilehave | [thread](https://forum.team-mediaportal.com/threads/skin-preview-reflex.107951) | - | not tested |
+| Ares | 1.0.11.0 | 16 May 2023 | wizard123 | - | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | not tested |
+| Apollo | 1.1.0.0 | 15 March 2016 | wizard123 | [thread](https://forum.team-mediaportal.com/threads/apollo-for-mediaportal-1.130802) | [github.com/gheitmann/Apollo](https://github.com/gheitmann/Apollo) | 1.39 (c) 1.2.0 |
+| Xmas AddOn for Defaut (4x3) skin | 2011 | 13 December 2011 | ysmp | - | - | not tested |
+| Mustayaluca | 0.6.2.0 | 12 January 2014 | dlarge500 | - | - | not tested |
+| PureVisionHD | 5.2 | 10 July 2012 | catavolt | - | [github.com/Mediaportal-Plugin-Team/PureVisionHD](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | not tested |
+| Xtreme eXtension Pack | 1.3.0.0 | 10 April 2018 | marduk65 | - | - | not tested |
+| Weather Backdrops for BleazleWide V8.1 | 1 | 1 November 2010 | Bleazle | - | - | not tested |
+| Avalon Skin | 1.5.2.0 | 1 January 2015 | dlarge500 | - | - | not tested |
+| Black Glass | 2.8.1 | 1 January 2012 | Tgx | - | [github.com/Mediaportal-Plugin-Team/BlackGlass](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | not tested |
+| Black Glass HD | 2.8.1 | 1 January 2012 | Tgx | - | [github.com/Mediaportal-Plugin-Team/BlackGlass](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | not tested |
+| Black Glass Nova HD | 1.5.0 | - | Tgx | - | [github.com/Mediaportal-Plugin-Team/BlackGlass](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | not tested |
+| X-Factor | - | - | cul8er | - | - | not tested |
+| Original Weather Logo(s)Pack | 1.0.0.0 | - | RicDigital | - | - | not tested |
+| Four2Three | 1.0 | - | catavolt | [thread](https://forum.team-mediaportal.com/threads/support-thread-for-four2three.132766/#post-1161491) | - | not tested |
+## 2. Plugins running on MediaPortal 1.39
 
-## 1. Skins (42 entries in the extension repository)
-
-| Skin | Status | Notes |
-|---|---|---|
-| **TITANIUS** | **1.39 ✔** 1.8.0.x | port by this project, repo `gheitmann/Titanius`, x86 + x64 verified, 0 type errors in the tested windows |
-| **aMPed** | **1.39 ✔** 4.0.5 | port by this project, repo `gheitmann/aMPed`, six menu plugins rebuilt for x86/x64, install/uninstall verified |
-| **MayaHD** | **1.39 ✔** 1.8.0.0 | port by this project, repo `gheitmann/MayaHD`; Basic Home stays empty without its plugin dependencies |
-| **Apollo** | **1.39 ✔** 1.2.0 | port by this project, repo `gheitmann/Apollo`, single-file installer + MPEI |
-| **Backdrop** | **1.39 ✔** 1.39.0.33 | port by this project, repo `gheitmann/Backdrop`, AnyCPU menu editor |
-| **DefaultWide HD** | **core** | ships with 1.39, the reference skin for both architectures |
-| **Titan** | **core** | ships with 1.39, reference for legacy window layouts |
-| **PureVisionHD 1080** | active upstream | catavolt maintains it in the forum; 1.39 status tracked there, not by this project |
-| Titan Extended | dead | add-on pack for Titan, superseded by the 1.39 Titan |
-| StreamedMP, StreamedMP MOD, StreamedMP HD Theme | dead | last release 2013, no source, no maintainer |
-| Mustayaluca | dead | 2013, no source |
-| LCARS | dead | 2013, no source |
-| Athena | dead | no source |
-| Avallanche | dead | no source |
-| Avalon Skin, Maya Skin, Reflex Skin, Frames, Fidelity Skin | dead | no source |
-| Black Glass, Black Glass Nova, Black Glass Nova HD, Black Glass HD | dead | no source |
-| Xtreme, Xtreme eXtension Pack, X-Factor, Xface Skin, CLR, Four2Three | dead | no source |
-| PureVision, PureVisionHD Blue, PureVisionHD Horizon, PureVisionHD Metro, PureVisionHD Xmas Edition | dead | older branches of the PureVision family |
-| Black & White 1080, BleazleWide 8.1.1.0, Weather Backdrops for BleazleWide V8.1 | dead | no source |
-| Xmas AddOn for Default wide skin, Xmas AddOn for Defaut (4x3) skin, Original Weather Logo(s)Pack | dead | decorative add-ons, no source |
-| Ares (skin) | dead | only the Ares *plugin* is still maintained |
-
-**Reading the skin list:** only five skins have been brought to 1.39 by this
-project, two ship with MediaPortal, one is maintained upstream. The remaining 34
-entries are 10–13 years old, have no source code and no maintainer; reviving them
-means a rewrite, not a port. Skins are also the cheapest category to revive -
-they are XML and images, no native code - so any of them can be ported if someone
-takes ownership.
-
----
-
-## 2. Plugins already running on 1.39 (verified, published)
-
-| Plugin | Status | Package / source |
-|---|---|---|
-| My Lyrics | **1.39 ✔** 2.2.2.311 | `gheitmann/MyLyrics` |
-| IMDb+ | **1.39 ✔** 2.1.0.581 | `gheitmann/IMDbPlus` (needs Moving Pictures for the scraper) |
-| Trailers | **1.39 ✔** 1.3.5.126 | `gheitmann/Trailers` (needs OnlineVideos) |
-| Fanart Handler | **1.39 ✔** 4.0.5.999 | `gheitmann/FanartHandler` |
-| Latest Media Handler | **1.39 ✔** 2.5.0.2026 | `gheitmann/LatestMediaHandler` |
-| WifiRemote | **1.39 ✔** 0.8.5.2026 | `gheitmann/WifiRemote` |
-| MyShares | **1.39 ✔** 0.1.1.0 | `gheitmann/MyShares` |
-| MyMenu | **1.39 ✔** 1.5.0.0 | `gheitmann/MyMenu` |
-| MySleepTimer | **1.39 ✔** 2.0.3.0 | `gheitmann/MySleepTimer` |
-| Audio Switcher | **1.39 ✔** 1.1.3.5 | `gheitmann/AudioSwitcher` |
-| Video Background Auto Switcher | **1.39 ✔** 1.0.5.1 | `gheitmann/VideoBackgroundAutoSwitcher` |
-| OnlineVideos | **1.39 ✔** 2.9.2 | upstream repo, builds against `MediaPortalInstallPath`; required by Trailers |
-| World Clock | **1.39 ✔** 2.0.0 | `gheitmann/WorldClock` (clean-room rebuild) |
-| World News | **1.39 ✔** 2.1.0 | `gheitmann/WorldNews` |
-| World Places | **1.39 ✔** 2.1.5 | `gheitmann/WorldPlaces`; its webcam source is dead, replacement source still open |
-| Volume Control | **1.39 ✔** 1.0.1 | `gheitmann/VolumeControl` |
-| VoiceMemo | **1.39 ✔** 1.0.1 | `gheitmann/VoiceMemo` |
-| HTPCInfo | **1.39 ✔** 2.0.7 | `gheitmann/HTPCInfo` |
-| Bing Image | **1.39 ✔** | `gheitmann/BingImage` |
-| MailTip / MediaTip | **1.39 ✔** | `gheitmann/MailTip`, `gheitmann/MediaTip` |
-| Power Control / Screen Control / Sleep Control | **1.39 ✔** | `gheitmann/PowerControl`, `ScreenControl`, `SleepControl` |
-| ShowTimes | **1.39 ✔** | `gheitmann/ShowTimes` |
-| APOD (Astronomy Picture of the Day) | **1.39 ✔** | `gheitmann/APODPlugin` |
-| GUIWikipedia | **1.39 ✔** | `gheitmann/GUIWikipedia` |
-| Extensions (MPEI) | **1.39 ✔** 1.6.0.7 | `gheitmann/MPEIPlugin` |
-| LogoManager | **1.39 ✔** | `gheitmann/MediaPortal-LogoManager` |
-
-**26 plugins** run on 1.39 today, 22 of them with a published release.
-
----
+| Plugin | Repository | Support thread | Effort | Note |
+|---|---|---|---|---|
+| My Lyrics | [github.com/gheitmann/MyLyrics](https://github.com/gheitmann/MyLyrics) | - | - | 2.2.2.311, x86 + x64 |
+| IMDb+ | [github.com/gheitmann/IMDbPlus](https://github.com/gheitmann/IMDbPlus) | - | - | 2.1.0.581, braucht Moving Pictures |
+| Trailers | [github.com/gheitmann/Trailers](https://github.com/gheitmann/Trailers) | [thread](https://forum.team-mediaportal.com/threads/new-trailers-plugin.122644) | - | 1.3.5.126, braucht OnlineVideos |
+| Fanart Handler | [github.com/gheitmann/FanartHandler](https://github.com/gheitmann/FanartHandler) | - | - | 4.0.5.999 |
+| Latest Media Handler | [github.com/gheitmann/LatestMediaHandler](https://github.com/gheitmann/LatestMediaHandler) | - | - | 2.5.0.2026 |
+| WifiRemote | [github.com/gheitmann/WifiRemote](https://github.com/gheitmann/WifiRemote) | - | - | 0.8.5.2026 |
+| MyShares | [github.com/gheitmann/MyShares](https://github.com/gheitmann/MyShares) | - | - | 0.1.1.0 |
+| MyMenu | [github.com/gheitmann/MyMenu](https://github.com/gheitmann/MyMenu) | - | - | 1.5.0.0 |
+| MySleepTimer | [github.com/gheitmann/MySleepTimer](https://github.com/gheitmann/MySleepTimer) | [thread](https://forum.team-mediaportal.com/threads/mysleeptimer.47353) | - | 2.0.3.0 |
+| Audio Switcher | [github.com/gheitmann/AudioSwitcher](https://github.com/gheitmann/AudioSwitcher) | [thread](https://forum.team-mediaportal.com/threads/audio-switcher-easily-change-audio-device-via-context-menu-using-remote-key.134209) | - | 1.1.3.5 |
+| Video Background Auto Switcher | [github.com/gheitmann/VideoBackgroundAutoSwitcher](https://github.com/gheitmann/VideoBackgroundAutoSwitcher) | - | - | 1.0.5.1 |
+| OnlineVideos | [github.com/MediaPortal/mp-onlinevideos2](https://github.com/MediaPortal/mp-onlinevideos2) | - | - | 2.9.2, Abhaengigkeit von Trailers |
+| World Clock | [github.com/gheitmann/WorldClock](https://github.com/gheitmann/WorldClock) | - | - | 2.0.0, Neubau |
+| World News | [github.com/gheitmann/WorldNews](https://github.com/gheitmann/WorldNews) | [thread](https://forum.team-mediaportal.com/threads/worldnews-plugin-v0-9-0-for-mediaportal-1-6-0-and-higher.127765) | - | 2.1.0 |
+| World Places | [github.com/gheitmann/WorldPlaces](https://github.com/gheitmann/WorldPlaces) | [thread](https://forum.team-mediaportal.com/threads/worldplaces-plugin-v0-5-0-for-mediaportal-1-6-0-and-higher.130597) | - | 2.1.5, Webcam-Quelle tot |
+| Volume Control | [github.com/gheitmann/VolumeControl](https://github.com/gheitmann/VolumeControl) | - | - | 1.0.1 |
+| VoiceMemo | [github.com/gheitmann/VoiceMemo](https://github.com/gheitmann/VoiceMemo) | [thread](https://forum.team-mediaportal.com/threads/voicememo-plugin-v1-0-0-for-mediaportal-1-2-0-and-higher.98560) | - | 1.0.1 |
+| HTPCInfo | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | - | - | 2.0.7 |
+| Bing Image | [github.com/gheitmann/BingImage](https://github.com/gheitmann/BingImage) | - | - | eigener Port |
+| MailTip | [github.com/gheitmann/MailTip](https://github.com/gheitmann/MailTip) | [thread](https://forum.team-mediaportal.com/threads/mailtip-plugin-v0-3-13-for-mediaportal-1-3-0-and-higher.123070) | - | eigener Port |
+| MediaTip | [github.com/gheitmann/MediaTip](https://github.com/gheitmann/MediaTip) | - | - | eigener Port |
+| Power Control | [github.com/gheitmann/PowerControl](https://github.com/gheitmann/PowerControl) | - | - | eigener Port |
+| Screen Control | [github.com/gheitmann/ScreenControl](https://github.com/gheitmann/ScreenControl) | - | - | eigener Port |
+| Sleep Control | [github.com/gheitmann/SleepControl](https://github.com/gheitmann/SleepControl) | - | - | eigener Port |
+| ShowTimes | [github.com/gheitmann/ShowTimes](https://github.com/gheitmann/ShowTimes) | - | - | eigener Port |
+| APOD | [github.com/gheitmann/APODPlugin](https://github.com/gheitmann/APODPlugin) | [thread](https://forum.team-mediaportal.com/threads/apod-astronomy-picture-of-the-day-plugin.117456) | - | eigener Port |
+| GUIWikipedia | [github.com/gheitmann/GUIWikipedia](https://github.com/gheitmann/GUIWikipedia) | - | - | eigener Port |
+| Extensions | [github.com/Mediaportal-Plugin-Team/mpei-plugin](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | - | MPEI 1.6.0.7 |
+| LogoManager | [github.com/gheitmann/logomanager-php](https://github.com/gheitmann/logomanager-php) | [thread](https://forum.team-mediaportal.com/threads/logomanager-0-0-0-4-23-12-2013.119376) | - | eigener Port |
 
 ## 3. Builds against 1.39, runtime test still open
 
-| Plugin | Result | What is left |
-|---|---|---|
-| Ares (plugin) | builds, 0 errors | runtime check in both clients |
-| TVServerKodi | builds, 0 errors | needs a TV server for a real test |
-| Schedules Direct | builds, 0 errors | needs a TV server |
-| TV-Movie EPG Import++ (VB) | builds, 0 errors | runtime check |
-| Global Music Search | builds, 0 errors | runtime check |
-| MultiShortcut | builds, 0 errors | needs one config section per instance |
-| InfoService | builds after excluding one debug file | runtime check |
-| SubCentral + SubtitleDownloader | builds after NuGet restore | runtime check |
-| MP-MediaInfo | library, needs net472 retarget | used by several plugins |
-
-These are packaging and verification work, not code work.
-
----
+| Plugin | Repository | Support thread | Effort | Note |
+|---|---|---|---|---|
+| Ares | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | - | - | baut 0 Fehler |
+| TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | baut 0 Fehler, braucht TV-Server |
+| Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | baut 0 Fehler, braucht TV-Server |
+| TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | baut 0 Fehler |
+| Global Music Search | [github.com/Mediaportal-Plugin-Team/global-music-search](https://github.com/Mediaportal-Plugin-Team/global-music-search) | - | - | baut 0 Fehler |
+| MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | baut, braucht Config-Section je Instanz |
+| InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | baut nach Ausschluss einer Debug-Datei |
+| SubCentral | [github.com/Mediaportal-Plugin-Team/subcentral](https://github.com/Mediaportal-Plugin-Team/subcentral) | - | - | baut nach NuGet-Restore |
+| Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | baut nach NuGet-Restore |
 
 ## 4. No port needed
 
-| Plugin | Why |
-|---|---|
-| PowerScheduler++ | part of the MediaPortal core since 1.5; 1.39 ships `PowerSchedulerClientPlugin.dll` |
-| World Weather Lite | 1.39 x64 setup already ships `plugins\Windows\WorldWeatherLite.dll` (AnyCPU); only the x86 setup lacks it |
-| HTPCInfo Gauge Image Creator | standalone WinForms EXE, no MediaPortal binding |
-| MPTagThat 2 | standalone tag editor for .NET 10, not an MP plugin |
-| HTPCInfo TVServer Monitor | standalone tray tool; its job is already done by HTPCInfo 2.x |
-
----
+| Plugin | Repository | Support thread | Effort | Note |
+|---|---|---|---|---|
+| PowerScheduler++ | [github.com/MediaPortal/MediaPortal-1](https://github.com/MediaPortal/MediaPortal-1) | - | 0 | seit MP 1.5 im Kern |
+| World Weather Lite | - | [thread](https://forum.team-mediaportal.com/threads/worldweather-lite.115486) | 0 | liegt 1.39-x64 bei (AnyCPU) |
+| HTPCInfo Gauge Image Creator | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | [thread](https://forum.team-mediaportal.com/threads/htpcinfo-plugin-v1-11-3-for-mediaportal-1-3-0-and-higher.68791) | 0 | Standalone-EXE ohne MP-Bezug |
+| MPTagThat | [github.com/MediaPortal/MPTagThat-2](https://github.com/MediaPortal/MPTagThat-2) | - | 0 | eigenstaendig, kein MP-Plugin |
+| HTPCInfo TVServer Monitor | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | - | 0 | Funktion in HTPCInfo 2.x |
 
 ## 5. Portable with small effort (S, ≤ 2 person-days)
 
-| Plugin | Effort | What has to be done |
-|---|---|---|
-| MovPicNFO | S–M | managed SQLite, check the Moving Pictures 1.39 database schema |
-| EPG Cleaner & Schedule Repair | S–M | public hook `ITvServerEvent` / `ImportEpgPrograms`, retarget only |
-| ComSkip Monitored | S | no source — rebuild: queue plus `Process.Start("comskip.exe")`; Comskip itself is alive |
-| SkinInfo | S | no source — rebuild, shows date/time tags |
-| NetworkDriveReconnector | S | no source — rebuild with `WNetAddConnection2`, a few hours |
-| Update Control | S | `WUApiLib`, needs admin rights, low value |
-| MyPrograms | S–M | base class `WindowPlugins.WindowPluginBase` → `Common.GUIPlugins.WindowPluginBase`, DirectX textures → `GUITextureManager` |
-| Intelligent Frame Correction | S–M | black-bar scanner against the 1.39 player |
-| World Weather (reduced) | S–M | keep a couple of providers, replace the dead ones |
-| mpNZB | S–M | SABnzbd API works, bundled Newznab feeds are dead |
-
----
+| Plugin | Repository | Support thread | Effort | Note |
+|---|---|---|---|---|
+| MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | S-M | SQLite managed, MP-Schema pruefen |
+| EPG Cleaner & Schedule Repair | - | - | S-M | oeffentlicher Hook ITvServerEvent |
+| ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | Neubau: Queue + Process.Start |
+| SkinInfo | - | - | S | Neubau, Datum/Zeit-Tags |
+| NetworkDriveReconnector | - | - | S | Neubau mit WNetAddConnection2 |
+| Update Control | - | - | S | WUApiLib, Adminrechte, geringer Nutzen |
+| MyPrograms | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPrograms/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPrograms/) | - | S-M | WindowPluginBase + Texture-Umbau |
+| Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | S-M | Blackbar-Scanner gegen 1.39 |
+| World Weather | - | - | S-M | reduziert: wenige Provider, tote ersetzen |
+| mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | S-M | SABnzbd-API lebt, Feeds tot |
 
 ## 6. Portable with medium effort (M, 3–10 person-days)
 
-| Plugin | Effort | What has to be done |
-|---|---|---|
-| TVWishList | M | best candidate: no external service, only EPG and database |
-| TsBufferExtractor | M | cast on `TvService.TVController` and remoting port 9998 against the x64 TV service |
-| MPCleaner | M | SQLite interop x86 → MediaPortal's own SQLite or an x64 build |
-| World Weather (full) | M–L | 10 providers, 5 of them dead; needs a new provider layer |
-| RadioTime | M | source is from 2009; `radiotime.com` is dead, the TuneIn OPDL endpoint still works |
-| My Films | L | thumbnailer chain (MTN, ffmpeg 55) is 32-bit **inside** the MediaPortal process |
-
----
+| Plugin | Repository | Support thread | Effort | Note |
+|---|---|---|---|---|
+| TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | kein externer Dienst, nur EPG/DB |
+| TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | TvController + Remoting 9998 gegen x64 |
+| MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | M | SQLite-Interop x86 -> MP-SQLite |
+| RadioTime | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/RadioTime/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/RadioTime/) | - | M | Quelle 2009, TuneIn-OPDL lebt |
+| My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | MTN/ffmpeg-x86 im Prozess |
 
 ## 7. Not rescuable — separate list
 
-### 7.1 No source code exists (rewrite only)
+### 7.1 No source code exists
 
-| Plugin | Situation |
-|---|---|
-| World Weather (original) | only a binary package; 7 assemblies all x86 + `32BITREQUIRED`; no repository anywhere |
-| TVAnytime | no source; x86 `System.Data.SQLite` plus IMDb scraping |
-| WTV Organizer | no source; `C3.DirectShow`/`C3.Win32` x86 |
-| Media Slayer | no source; would need encoder orchestration and metadata rebuilt from scratch |
-| ComSkip Monitored | no source, but trivial — see section 5 |
-| SkinInfo | no source, but trivial — see section 5 |
-| NetworkDriveReconnector | no source, but trivial — see section 5 |
-| Update Control | no source |
-| HTPCInfo TVServer Monitor | no source, superseded by HTPCInfo 2.x |
+| Plugin | Repository | Support thread | Note |
+|---|---|---|---|
+| TVAnytime | no repository | [thread](https://forum.team-mediaportal.com/threads/plugin-tvanytime.117439) | keine Quelle, x86-SQLite + IMDb |
+| WTV Organizer | no repository | - | keine Quelle, TheTVDB v1 tot |
+| Media Slayer | no repository | - | keine Quelle, Encoder-Orchestrierung |
+| World Weather (original) | no repository | - | nur Binaerpaket |
 
 ### 7.2 The external service is gone
 
-| Plugin | Dead dependency | Outlook |
-|---|---|---|
-| MyVideoRedo | VideoReDo as a product was discontinued | no business case left |
-| WTV Organizer | TheTVDB **v1** API shut down | would need a v4 rewrite on top of the missing source |
-| RadioTime | `radiotime.com` gone | TuneIn OPDL still answers, so a port is possible |
-| World Weather / World Weather Lite | Yahoo, MSN, Weather Underground, Weather2, PreviMeteo all dead | needs new providers |
-| World Places | Micropolis webcam API gone | replacement source needed |
-| My Anime 3 | Shoko API, repository archived, TheTVDB v1 | rewrite against Shoko v5 + TVDB v4 |
-| BrowseTheWeb | GeckoFX 45 / XULRunner is 32-bit only | rewrite on WebView2 |
-| Clickfinder ProgramGuide | Clickfinder itself is alive, but the data is read through **Jet OLEDB 4.0**, which exists only as 32-bit | needs a new MDB reader (ACE or a managed one) |
+| Plugin | Repository | Support thread | Note |
+|---|---|---|---|
+| BrowseTheWeb | [github.com/Mediaportal-Plugin-Team/BrowseTheWeb](https://github.com/Mediaportal-Plugin-Team/BrowseTheWeb) | - | GeckoFX 45 nur 32-Bit |
+| MyVideoRedo | [github.com/bpohvoodoo/MPVideoRedo5](https://github.com/bpohvoodoo/MPVideoRedo5) | - | VideoReDo eingestellt |
+| My Anime 3 | [github.com/ShokoAnime/MyAnime3](https://github.com/ShokoAnime/MyAnime3) | [thread](https://forum.team-mediaportal.com/threads/my-anime-3.107475) | Repo archiviert, Shoko/TVDB v1 |
+| Clickfinder ProgramGuide | [github.com/Scrounger/clickfinder-programguide](https://github.com/Scrounger/clickfinder-programguide) | [thread](https://forum.team-mediaportal.com/threads/clickfinder-programguide-1-0-0-0-beta.108586/#post-872542) | Jet-OLEDB nur 32-Bit |
 
-### 7.3 Blocked by 32-bit native code inside the MediaPortal process
+### 7.3 Blocked by 32-bit native code
 
-| Plugin | Native blocker | Can it be solved? |
-|---|---|---|
-| My Films | MediaInfo x86, MTN/ffmpeg 55 x86, 12 projects | only as a rewrite, not economic |
-| Burner | `madlldlib.dll`, `MediaInfo.dll` in-process, 12 Cygwin DLLs | no — would need all natives rebuilt |
-| mvCentral | shipped `MediaInfo.dll` x86 | replace with MediaPortal's own x64 MediaInfo, then M |
-| CECRemote | `libcec.dll` + `LibCecSharp` x86; no official x64 binaries | possible but needs a C++/CLI build of libcec plus hardware |
-| AtmoLight | SlimDX 4.0.13.43 x86 for fullscreen capture | port to SharpDX, then M |
-
----
+| Plugin | Repository | Support thread | Note |
+|---|---|---|---|
+| Burner | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Burner/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Burner/) | - | madlldlib/MediaInfo/Cygwin im Prozess |
+| mvCentral | [github.com/trevornicholls/mvcentral](https://github.com/trevornicholls/mvcentral) | - | MediaInfo x86 mitgeliefert |
+| CECRemote | [github.com/tuomas-k/CECRemote](https://github.com/tuomas-k/CECRemote) | [thread](https://forum.team-mediaportal.com/threads/cecremote-control-mediaportal-using-your-tvs-remote.114029) | libcec/LibCecSharp x86 |
+| AtmoLight | [github.com/ambilight-4-mediaportal/AtmoLight](https://github.com/ambilight-4-mediaportal/AtmoLight) | - | SlimDX x86 -> SharpDX |
 
 ## 8. Summary
 
 | Category | Count |
 |---|---|
-| Skins running on 1.39 | 7 (5 ported here, 2 shipped with MediaPortal) |
-| Skins dead / no source | 34 |
-| Plugins running on 1.39 | 26 (22 with published release) |
-| Plugins building, runtime test open | 9 |
+| Skins ported by this project | 5 |
+| Skins shipped with MediaPortal 1.39 | 2 |
+| Other skins in the repository | 35 |
+| Plugins running on 1.39 | 29 |
+| Plugins building, test open | 9 |
 | Plugins needing no port | 5 |
-| Plugins portable with S | 10 |
-| Plugins portable with M | 6 |
-| Plugins blocked (no source / dead service / 32-bit native) | 15 |
+| Portable, S | 10 |
+| Portable, M | 5 |
+| Blocked (no source / dead service / native) | 12 |
 
-Realistic target: **56 plugins and 7 skins** on 1.39 x86 + x64 with the work
-outlined above. Everything in section 7 needs a decision — rebuild or retire —
-rather than a port.
+## 9. Skill and tooling
 
----
-
-## 9. How the status was verified
-
-* Every listed plugin was built with MSBuild against the MediaPortal **1.39**
-  reference assemblies (`Core.dll`, `Utils.dll`, `Databases.dll`,
-  `Common.Utils.dll`, `Dialogs.dll`, TV server assemblies), target framework
-  4.7.2, `Platform=AnyCPU`.
-* Runtime proof: two portable 1.39 clients (x86 and x64) were assembled from the
-  official setups, each plugin installed, loaded and checked in
-  `MediaPortal.log` (`PluginManager` lines, window routes, type errors).
-* Packages were validated structurally (`Sections`, `UniqueFileList`,
-  `PlatformCompatibility`) and installed headless through MpeCore before release.
-* Skins were checked with a static auditor (window IDs, fonts, imports,
-  textures) and started in both clients.
-* Native dependencies were identified from the PE headers of the shipped
-  libraries (`Machine`, `ILONLY`, `32BITREQUIRED`), not from documentation.
-
-Questions, corrections, requests: open an issue in any of the repositories linked
-above.
+The list is generated from `entries.csv` (one row per repository entry with version, last update, author, thread and download link) plus the curated assessment in `gen_page.py`. Both live next to this file, so the page can be regenerated whenever the repository changes.

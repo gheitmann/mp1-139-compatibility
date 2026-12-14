@@ -14,6 +14,7 @@ hr{border:0;border-top:1px solid #e2e8f0;margin:2rem 0}
 blockquote{border-left:4px solid #cbd5e0;margin:1rem 0;padding:.2rem 1rem;color:#4a5568}
 </style></head><body><h1>MediaPortal 1.39 — plugin &amp; skin compatibility overview</h1>
 <p>Status: <strong>14 December 2026</strong>. Maintained by the MediaPortal 1.39 port work (GitHub: <a href="https://github.com/gheitmann">gheitmann</a>). Corrections and additions welcome — this list is meant to be community-maintained.</p>
+<p><strong>Wiki version of this page (community-editable):</strong> https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility</p>
 <h2>How to read this list</h2>
 <table>
 <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
@@ -210,5 +211,24 @@ blockquote{border-left:4px solid #cbd5e0;margin:1rem 0;padding:.2rem 1rem;color:
 <p>Realistic target: <strong>56 plugins and 7 skins</strong> on 1.39 x86 + x64 with the work outlined above. Everything in section 7 needs a decision — rebuild or retire — rather than a port.</p>
 <hr>
 <h2>9. How the status was verified</h2>
-<p>* Every listed plugin was built with MSBuild against the MediaPortal <strong>1.39</strong>   reference assemblies (<code>Core.dll</code>, <code>Utils.dll</code>, <code>Databases.dll</code>,   <code>Common.Utils.dll</code>, <code>Dialogs.dll</code>, TV server assemblies), target framework   4.7.2, <code>Platform=AnyCPU</code>. * Runtime proof: two portable 1.39 clients (x86 and x64) were assembled from the   official setups, each plugin installed, loaded and checked in   <code>MediaPortal.log</code> (<code>PluginManager</code> lines, window routes, type errors). * Packages were validated structurally (<code>Sections</code>, <code>UniqueFileList</code>,   <code>PlatformCompatibility</code>) and installed headless through MpeCore before release. * Skins were checked with a static auditor (window IDs, fonts, imports,   textures) and started in both clients. * Native dependencies were identified from the PE headers of the shipped   libraries (<code>Machine</code>, <code>ILONLY</code>, <code>32BITREQUIRED</code>), not from documentation.</p>
+<ul>
+<li>Every listed plugin was built with MSBuild against the MediaPortal <strong>1.39</strong></li>
+</ul>
+<p>  reference assemblies (<code>Core.dll</code>, <code>Utils.dll</code>, <code>Databases.dll</code>,   <code>Common.Utils.dll</code>, <code>Dialogs.dll</code>, TV server assemblies), target framework   4.7.2, <code>Platform=AnyCPU</code>.</p>
+<ul>
+<li>Runtime proof: two portable 1.39 clients (x86 and x64) were assembled from the</li>
+</ul>
+<p>  official setups, each plugin installed, loaded and checked in   <code>MediaPortal.log</code> (<code>PluginManager</code> lines, window routes, type errors).</p>
+<ul>
+<li>Packages were validated structurally (<code>Sections</code>, <code>UniqueFileList</code>,</li>
+</ul>
+<p>  <code>PlatformCompatibility</code>) and installed headless through MpeCore before release.</p>
+<ul>
+<li>Skins were checked with a static auditor (window IDs, fonts, imports,</li>
+</ul>
+<p>  textures) and started in both clients.</p>
+<ul>
+<li>Native dependencies were identified from the PE headers of the shipped</li>
+</ul>
+<p>  libraries (<code>Machine</code>, <code>ILONLY</code>, <code>32BITREQUIRED</code>), not from documentation.</p>
 <p>Questions, corrections, requests: open an issue in any of the repositories linked above.</p></body></html>
