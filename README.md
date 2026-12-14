@@ -54,7 +54,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Fidelity Skin | 1.4.0.0 | 6 October 2011 | Harley | [forum](https://forum.team-mediaportal.com/forums/fidelity.527/) | 2013-04-03 Fidelity version 1.5 (Unofficial) | - | not tested |
 | Xface Skin | 1.9 | 30 October 2010 | Harley | [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready for download 27.7... | - | not tested |
 | Titan Extended | 5.0.1.5 | 26 March 2024 | ncoH | [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - | [github.com/gheitmann/TitanExtended](https://github.com/gheitmann/TitanExtended) | 1.39 (c) 5.0.1.6 |
-| LCARS | 11.5 | 18 November 2023 | catavolt | [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - | - | 1.39 (c) 11.5.1 |
+| LCARS | 11.5 | 18 November 2023 | catavolt | [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - | - | author maintains it - use his release |
 | Ares | 1.0.11.0 | 16 May 2023 | wizard123 | [forum](https://forum.team-mediaportal.com/forums/ares-skin-feedback.716/) | - | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | not tested |
 | CLR | 1.1 | 25 October 2010 | cul8er | [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - | - | not tested |
 | Reflex Skin | 0.0.0.161 | 17 June 2012 | pilehave | [thread](https://forum.team-mediaportal.com/threads/skin-preview-reflex.107951) | - | - | not tested |
@@ -186,6 +186,7 @@ Before a skin is ported again, its forum category has to be checked - the reposi
 | aMPed | [aMPed HD (1920x1080)](https://forum.team-mediaportal.com/threads/amped-hd-1920-x-1080-based-on-amped-v3-6-3-2060.132480/) - a 1080p variant on the same 3.6.3.2060 base, thread active until February 2018; [Fixes for Amped](https://forum.team-mediaportal.com/threads/fixes-for-amped.138246/) updated April 2025 | **done in 4.1.0**: the HD layout is merged value by value (11,193 geometry values, 0 deviations), artwork stays ours; open: read the April 2025 fixes |
 | StreamedMP | active thread *StreamedMP MP x64 support* (October 2025): the standalone EXE installer refuses MP x64, manual copy works but the mediastream font must be copied to %Fonts%; source is github.com/damienhaynes/streamedmp (master 2026-05-17, release 3.2.2.0 2020), the repository entry is 3.2.1.0 from 2017 | **done in 3.2.3**: upstream master (2026-05-17) ported; four undefined fonts and missing core textures repaired, one oversized fanart scaled; old plugin DLLs dropped (skin runs without any plugin, verified with all third-party plugins disabled); worksheet: STREAMEDMP-WORKSHEET.md |
 | MayaHD | thread activity November 2024 on 1.6.0.0 | check whether the 2024 posts contain patches newer than 1.7.0.0 before re-porting |
+| LCARS | author asked that his skins are not forked (December 2026); his 11.5 from November 2023 is already 1920x1080 and loads on 1.39 | use catavolt's own release; the withdrawn port is not linked or distributed here |
 | PureVisionHD | 12.6 released 28 November 2026, the most recently updated skin in the repository | if we support it, start from 12.6, never from the 2012 branch entries |
 | Xtreme | 1.9.0.0 from July 2025 in repository and thread | current, a candidate for the next port |
 
@@ -195,9 +196,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 8 |
+| Skins ported by this project | 7 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 33 |
+| Other skins in the repository | 34 |
 | Plugins running on 1.39 | 29 |
 | Plugins building, test open | 9 |
 | Plugins needing no port | 5 |
