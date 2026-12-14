@@ -69,6 +69,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 |---|---|---|---|---|
 | My Lyrics | [github.com/gheitmann/MyLyrics](https://github.com/gheitmann/MyLyrics) | - | - | 2.2.2.311, x86 and x64 verified |
 | IMDb+ | [github.com/gheitmann/IMDbPlus](https://github.com/gheitmann/IMDbPlus) | - | - | 2.1.0.581, needs Moving Pictures |
+| MP-TVSeries | [github.com/Mediaportal-Plugin-Team/mptvseries](https://github.com/Mediaportal-Plugin-Team/mptvseries) | - | - | 4.5.1.742 (official CI build), loads in x86 and x64 |
 | Trailers | [github.com/gheitmann/Trailers](https://github.com/gheitmann/Trailers) | [thread](https://forum.team-mediaportal.com/threads/new-trailers-plugin.122644) | - | 1.3.5.126, needs OnlineVideos |
 | Fanart Handler | [github.com/gheitmann/FanartHandler](https://github.com/gheitmann/FanartHandler) | - | - | 4.0.5.999 |
 | Latest Media Handler | [github.com/gheitmann/LatestMediaHandler](https://github.com/gheitmann/LatestMediaHandler) | - | - | 2.5.0.2026 |
@@ -199,7 +200,7 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 7 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 34 |
-| Plugins running on 1.39 | 30 |
+| Plugins running on 1.39 | 31 |
 | Plugins building, test open | 8 |
 | Plugins needing no port | 5 |
 | Portable, S | 10 |
