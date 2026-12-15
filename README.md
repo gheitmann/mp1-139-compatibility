@@ -78,15 +78,15 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MP-TVSeries | 1.39 (c) | 4.3.6.0 → 4.5.1.999 | 2026-12-15 | 2020-01-24 | [yes](https://github.com/gheitmann/MP-TVSeries) | - | port of master 4.5.1.764, x86 and x64 verified |
 | MyPrograms | 1.39 (c) | 1.0.1.0 → 1.0.1.999 | 2026-12-15 | - | [yes](https://github.com/gheitmann/MyPrograms) | - | port of 1.0.1.0; Common.GUIPlugins, SharpDX, x86 and x64 verified |
 | NetworkDriveReconnector | 1.39 (c) | 0.5 → 0.5.999 | 2026-12-15 | 2012-01-07 | [yes](https://github.com/gheitmann/NetworkDriveReconnector) | - | clean-room rebuild (WNetAddConnection2, setup dialog), x86 and x64 verified |
-| RadioTime | 1.39 (c) | 1.2.5.82 → 0.7.0.999 | 2026-12-15 | 2014-09-04 | [yes](https://github.com/gheitmann/RadioTime) | - | port of 0.7.0.0, CompatibleVersion, BASS ns, x86 and x64 verified |
+| RadioTime | 1.39 (c) | 1.2.5.82 → 0.7.0.999 | 2026-12-15 | 2014-09-04 | [yes](https://github.com/gheitmann/RadioTime) | - | port of 0.7.0.0 (CompatibleVersion, BASS ns), x86 and x64 verified; upstream source andrewjswan/mediaportal-tunein |
 | SubCentral | 1.39 (c) | 1.2.7.999 | 2026-12-15 | 2023-06-24 | [yes](https://github.com/gheitmann/SubCentral) | - | SubtitleDownloader 3.1.4, NLog merge, x86 and x64 verified |
 | Subtitle Downloader | 1.39 (c) | 3.2.0 → 3.2.0.999 | 2026-12-15 | 2025-07-04 | [yes](https://github.com/gheitmann/SubtitleDownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | net40 AnyCPU merged DLL, upstream extension id: x64+x86 runtime test - factory lists 5 providers, TvSubtitles episode search + SaveSubtitle downloads .srt 21 KB; Subdl/OpenSubtitles 403, Podnapisi DNS dead, MovieSubtitles site error (external); MPE1 |
 | Update Control | 1.39 (c) | 1.9.1 → 1.9.1.999 | 2026-12-15 | 2016-02-20 | [yes](https://github.com/gheitmann/UpdateControl) | - | clean-room rebuild (Windows Update Agent query, skin properties), x86 and x64 verified |
 | World Weather | 1.39 (c) | 1.9.1 → 1.3.1.999 | 2026-12-15 | 2016-02-20 | [yes](https://github.com/gheitmann/WorldWeather) | - | clean-room successor World Weather (SharpDX) 1.3.1.999 (Open-Meteo default, optional OpenWeatherMap with own API key; window 7977; forecast incl. hourly trend icons, images, feeds, astronomy, calendar, 5-year history incl. hourly pressure/humidity, charts dark/light, en/de); x86/x64 verified |
 | Audio Switcher | 1.39 (c) | 1.1.3.5 | 2026-12-14 | 2016-10-29 | [yes](https://github.com/gheitmann/AudioSwitcher) | [thread](https://forum.team-mediaportal.com/threads/audio-switcher-easily-change-audio-device-via-context-menu-using-remote-key.134209) | ships its two AudioApi assemblies |
-| Fanart Handler | 1.39 (c) | 4.0.2.260 → 4.0.5.999 | 2026-12-14 | 2018-02-24 | [yes](https://github.com/gheitmann/FanartHandler) | - | - |
+| Fanart Handler | 1.39 (c) | 4.0.2.260 → 4.0.5.999 | 2026-12-14 | 2018-02-24 | [yes](https://github.com/gheitmann/FanartHandler) | - | upstream source andrewjswan/mediaportal-fanart-handler |
 | IMDb+ | 1.39 (c) | 2.1.0.291 → 2.1.0.581 | 2026-12-14 | 2020-01-21 | [yes](https://github.com/gheitmann/IMDbPlus) | - | needs Moving Pictures |
-| Latest Media Handler | 1.39 (c) | 2.3.0.65 → 2.5.0.2026 | 2026-12-14 | 2018-02-28 | [yes](https://github.com/gheitmann/LatestMediaHandler) | - | - |
+| Latest Media Handler | 1.39 (c) | 2.3.0.65 → 2.5.0.2026 | 2026-12-14 | 2018-02-28 | [yes](https://github.com/gheitmann/LatestMediaHandler) | - | upstream source andrewjswan/mediaportal-latest-media-handler |
 | Moving Pictures | 1.39 (c) | 1.8.4.1 → 1.9.0.1 | 2026-12-14 | 2020-01-25 | [yes](https://github.com/gheitmann/MovingPictures) | - | upstream master, loads in x86 and x64 |
 | My Lyrics | 1.39 (c) | 1.8.0 → 2.2.2.311 | 2026-12-14 | 2024-10-27 | [yes](https://github.com/gheitmann/MyLyrics) | - | x86 and x64 verified |
 | MyMenu | 1.39 (c) | 1.5.0 → 1.5.0.0 | 2026-12-14 | 2013-12-27 | [yes](https://github.com/gheitmann/MyMenu) | - | - |
@@ -95,7 +95,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Trailers | 1.39 (c) | 1.3.0.1 → 1.3.5.126 | 2026-12-14 | 2020-02-23 | [yes](https://github.com/gheitmann/Trailers) | [thread](https://forum.team-mediaportal.com/threads/new-trailers-plugin.122644) | needs OnlineVideos |
 | Trakt | 1.39 (c) | 6.0.3.0 → 6.0.7.999 | 2026-12-14 | 2020-01-04 | [yes](https://github.com/gheitmann/Trakt) | - | based on 6.0.7.466, loads in x86 and x64 |
 | Video Background Auto Switcher | 1.39 (c) | 1.0.5.1 | 2026-12-14 | - | [yes](https://github.com/gheitmann/VideoBackgroundAutoSwitcher) | - | - |
-| WifiRemote | 1.39 (c) | 0.8.5.1 → 0.8.5.2026 | 2026-12-14 | 2024-01-30 | [yes](https://github.com/gheitmann/WifiRemote) | - | - |
+| WifiRemote | 1.39 (c) | 0.8.5.1 → 0.8.5.2026 | 2026-12-14 | 2024-01-30 | [yes](https://github.com/gheitmann/WifiRemote) | - | upstream source andrewjswan/WifiRemote |
 | GUIWikipedia | 1.39 (c) | 1.39.0.6 | 2026-12-10 | - | [yes](https://github.com/gheitmann/GUIWikipedia) | - | own port |
 | MailTip | 1.39 (c) | 1.4.1 → 2.1.0 | 2026-12-10 | 2016-02-20 | [yes](https://github.com/gheitmann/MailTip) | [thread](https://forum.team-mediaportal.com/threads/mailtip-plugin-v0-3-13-for-mediaportal-1-3-0-and-higher.123070) | own port |
 | MediaTip | 1.39 (c) | 1.9.1 → 2.1.0 | 2026-12-10 | 2016-02-20 | [yes](https://github.com/gheitmann/MediaTip) | - | own port |
@@ -279,7 +279,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Pandora MusicBox | blocked (L) | 1.3.3 | 2012-07-20 | - | [yes](https://code.google.com/archive/p/pandora-musicbox/) | - | Google Code source archived; unofficial Pandora API is region/account-bound and broken; no official API (L). |
 | HeadWeb | blocked (L) | 0.0.1.155 | 2012-06-17 | - | [yes](https://github.com/pilehave/headweb-mp) | - | Source exists (GitHub and Google Code), but Nordic rental store HeadWeb is closed; service and API gone (L). |
 | MyPlexMedia | blocked (L) | 1.5.0 | 2012-05-19 | - | no | - | No source found; browsed legacy Plex Media Server library XML; old flow retired; new Plex client needed (L). |
-| Youtube.Fm | blocked (L) | 0.8.3.305 | 2012-02-10 | - | [yes](https://code.google.com/archive/p/youtube-fm-for-mediaportal/) | - | Google Code archive and GitHub mirrors exist; YouTube Data API v2 retired; current API needs a new plugin (L). |
+| Youtube.Fm | blocked (L) | 0.8.3.305 | 2012-02-10 | - | [yes](https://github.com/andrewjswan/youtube-fm-for-mediaportal) | - | Source mirror andrewjswan/youtube-fm-for-mediaportal (447 files, 2015); YouTube Data API v2 retired; current API needs a new plugin/API v3 rewrite (L). |
 | BBC Weather | blocked (L) | 0.4.1.47 | 2011-11-24 | - | no | - | No source found; public BBC weather feeds retired; rewrite needs alternative forecast provider and parser (M-L). |
 | Opera Mobile Launcher (Web Browser) | blocked (L) | 0.3 | 2011-10-28 | - | no | - | No source found; launched discontinued Opera Mobile Emulator; replace with plain external-browser launcher (S-M). |
 | My Netflix | blocked (L) | 1.4.1 | 2011-10-07 | - | no | - | No source found; Netflix instant-view/queue API and DRM playback retired; no viable plugin path (L). |
