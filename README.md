@@ -111,7 +111,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | MyPrograms | [github.com/gheitmann/MyPrograms](https://github.com/gheitmann/MyPrograms) | - | - | 1.0.1.999 (port of 1.0.1.0; Common.GUIPlugins, SharpDX), x86 and x64 verified |
 | Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | - | 2.0.4.999 (DirectX-using entfernt, AnyCPU), x86 and x64 verified |
 | mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | - | 1.5.5.999 (AnyCPU build, destinations fixed), x86 and x64 verified; bundled sites are from 2013 |
-| TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.5.999: client plugin 1.4.5.0 loads in x86 and x64; TV Server DLL compiles against 1.39 (no TV Server test) |
+| TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.5.999: client 1.4.5.0 loads in x86/x64; TV Server DLL Start/Stop verified in TvServerHost (writes settings to cloned test DB) |
 | MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | - | 1.1.1 (port of 1.1.0.16, SQLite 1.0.117 refs), x86 and x64 verified |
 | RadioTime | [github.com/gheitmann/RadioTime](https://github.com/gheitmann/RadioTime) | - | - | 0.7.0.999 (port of 0.7.0.0, CompatibleVersion, BASS ns), x86 and x64 verified |
 | My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | 6.1.2.999 (NLog 1.0, MediaInfoWrapper, WScript.Shell late binding), x86 and x64 verified |
@@ -120,11 +120,11 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | official v1.25.0.143 (x86/x64) instantiates against 1.39 TV Server libs (probe); no TV Server run |
-| Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 (x86/x64) instantiates against 1.39 TV Server libs (probe); no TV Server run |
-| TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | official v1.7.0.84 (x86/x64, Aug 2025) instantiates against 1.39 TV Server libs (probe); no TV Server run |
+| TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | official v1.25.0.143 (x86/x64): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
+| Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 (x86/x64): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
+| TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | official v1.7.0.84 (x86/x64, Aug 2025): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
 | Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | compiles after NuGet restore |
-| TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: 0 errors, plugin instantiates against 1.39 TV Server assemblies (probe); no TV Server run |
+| TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: Start/Stop verified in TvServerHost (HTTP channel port 9998 opened); no TV Server service run |
 
 ## 4. No port needed
 
