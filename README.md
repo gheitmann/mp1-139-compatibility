@@ -140,9 +140,8 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| EPG Cleaner & Schedule Repair | - | - | S-M | public ITvServerEvent hook |
-| ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | rebuild: queue plus Process.Start |
-| World Weather | - | - | S-M | reduced scope: replace the dead providers |
+| EPG Cleaner & Schedule Repair | - | - | S-M | TV Server plugin, no source; clean-room rebuild would only be probe-verifiable (no TV Server test run available) |
+| ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | TV Server plugin, no source; clean-room rebuild would only be probe-verifiable (no TV Server test run available) |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
 
@@ -155,6 +154,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Note |
 |---|---|---|---|
+| World Weather | no repository | - | no public source found; 1.39 ships World Weather Lite (Micropolis) as bundled replacement |
 | TVAnytime | no repository | [thread](https://forum.team-mediaportal.com/threads/plugin-tvanytime.117439) | no source, x86 SQLite plus IMDb scraping |
 | WTV Organizer | no repository | - | no source, TheTVDB v1 gone |
 | Media Slayer | no repository | - | no source, encoder orchestration |
@@ -205,9 +205,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Plugins running on 1.39 | 48 |
 | Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
-| Portable, S | 3 |
+| Portable, S | 2 |
 | Portable, M | 0 |
-| Blocked (no source, dead service, native code) | 12 |
+| Blocked (no source, dead service, native code) | 13 |
 
 ## 10. How this page is produced
 
