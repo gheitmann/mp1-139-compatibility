@@ -56,6 +56,9 @@ cd /c/OpenCode/runtime-tv-server/bin
 | TvMovie++ 1.7.0.84 | Start/Stop fehlerfrei |
 | SchedulesDirectPluginTVE3 1.13.0.41 | Start/Stop fehlerfrei |
 | TVServerKodi 1.25.0.143 | Start/Stop fehlerfrei |
+| EpgCleaner 1.0.2.999 (Neubau) | Start/Stop + Event ImportEpgPrograms: 805 alte EPG-Zeilen + 1 verwaister Schedule geloescht, Zukunftstermin bleibt |
+| ComSkipMonitored 1.0.0.999 (Neubau) | RecordingEnded-Event + Timer: Test-Double fakeskip.exe genau einmal mit Parametern gestartet, Queue leer, 2. Lauf uebersprungen (.txt) |
+
 
 ## Grenzen / Nebenwirkungen
 
