@@ -87,7 +87,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | World Places | [github.com/gheitmann/WorldPlaces](https://github.com/gheitmann/WorldPlaces) | [thread](https://forum.team-mediaportal.com/threads/worldplaces-plugin-v0-5-0-for-mediaportal-1-6-0-and-higher.130597) | - | 2.1.5, webcam source is dead |
 | Volume Control | [github.com/gheitmann/VolumeControl](https://github.com/gheitmann/VolumeControl) | - | - | 1.0.1 |
 | VoiceMemo | [github.com/gheitmann/VoiceMemo](https://github.com/gheitmann/VoiceMemo) | [thread](https://forum.team-mediaportal.com/threads/voicememo-plugin-v1-0-0-for-mediaportal-1-2-0-and-higher.98560) | - | 1.0.1 |
-| HTPCInfo | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | - | - | 2.0.8 (12 languages from the 1.x translation templates: MediaPortal gui/language selection, English fallback; x64 verified en/de/fr) |
+| HTPCInfo | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | - | - | 2.0.9 (all 64 strings in 12 languages: 1.x templates plus completed/missing translations incl. rewritten Greek, MediaPortal gui/language selection; x64 verified en/de/fr/el) |
 | Bing Image | [github.com/gheitmann/BingImage](https://github.com/gheitmann/BingImage) | - | - | own port |
 | MailTip | [github.com/gheitmann/MailTip](https://github.com/gheitmann/MailTip) | [thread](https://forum.team-mediaportal.com/threads/mailtip-plugin-v0-3-13-for-mediaportal-1-3-0-and-higher.123070) | - | own port |
 | MediaTip | [github.com/gheitmann/MediaTip](https://github.com/gheitmann/MediaTip) | - | - | own port |
