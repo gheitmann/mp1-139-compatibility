@@ -152,8 +152,10 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | WiFiManager | build open | 1.1.0 | 2013-09-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | SVN WiFiManager; builds x64; runtime test and MPE1 open |
 | Hebrew Subtitle Downloader | build open | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
 | NotificationBar | build open | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
+| MyPipes | build open | 0.1.0.0 | 2010-10-31 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | 0.1.0.2: builds x64 AnyCPU after removing legacy Microsoft.DirectX usings; assembly loads in x64; skin media files missing in source, window/runtime test and MPE1 open |
 | Connect 4 | build open | 0.4.1 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Connect4/) | - | SVN Connect4; builds x64 after legacy API fixes; window 22031969 init fails in UpdateButtonStates (legacy skin control binding); runtime test and MPE1 open |
 | Yahtzee | build open | 0.3 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Yahtzee/) | - | SVN Yahtzee; builds x64; runtime test and MPE1 open |
+| MyAlarm | build open | 2.9.3.3668 | 2010-10-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | 3.0.0.0: builds x64 AnyCPU after PowerScheduler.Interfaces/VolumeHandler singleton and CompatibleVersion fixes; loads in x64 (MyAlarm: Settings.Load); window/runtime test and MPE1 open |
 | Frustration | build open | 0 | 2010-10-26 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN Frustration; builds x64; runtime test and MPE1 open |
 | Hexxagon | build open | 0.4.1 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; builds x64; runtime test and MPE1 open |
 
@@ -182,16 +184,14 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 |---|---|---|---|---|---|---|---|
 | DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Upstream AnyCPU v1.0.5.108 (2024); build/package/test open |
 | Axis Cameras | portable S | 1.1.3.0 | 2015-02-08 | - | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | Google Code archive; project has x86-only configurations; AnyCPU retarget open |
-| MusicInfoHandler | portable S | 3.0 | 2014-09-26 | - | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; build blocked on old Allmusic scraper API |
-| YAC Listener Caller-ID | portable S | 1.1.4.2 | 2014-01-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN CallerId; build blocked on Microsoft.Office interop reference |
+| MusicInfoHandler | portable S | 3.0 | 2014-09-26 | - | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; builds except AllmusicSiteScraper.GetArtistHtml/GetAlbumHtml removed in 1.39 (2 calls); scraper port open |
+| YAC Listener Caller-ID | portable S | 1.1.4.2 | 2014-01-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN CallerId; builds except missing Microsoft.Office.Interop.Outlook PIA; late-binding or PIA reference open |
 | Message Plugin | portable S | 1.0.1.1 | 2013-06-29 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/) | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | SVN source; old messaging plugin; retarget + MPE1 open |
-| W7 Caller ID | portable S | 3.0.1.0 | 2013-03-12 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; build blocked on Microsoft.Office interop reference |
+| W7 Caller ID | portable S | 3.0.1.0 | 2013-03-12 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; builds except missing Microsoft.Office.Interop.Outlook PIA; late-binding or PIA reference open |
 | MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | SVN checkout contains only MpeRelease metadata; source missing |
 | ListeningTo | portable S | 0.5 | 2011-04-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source; checkout missing ListeningTo.Core/Panels/TemplatePanel.cs; build blocked |
-| MyPipes | portable S | 0.1.0.0 | 2010-10-31 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | SVN source; build blocked on legacy Microsoft.DirectX reference |
-| MyAlarm | portable S | 2.9.3.3668 | 2010-10-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | SVN source; compile blocked on TvEngine/PowerScheduler.Interfaces reference |
 | My Emulators | portable S | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; GUIFacadeControl View/ViewMode API rework needed before build |
-| My MPlayer | portable S | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | SVN source; project reference metadata needs repair before build |
+| My MPlayer | portable S | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | SVN source; ExternalOSDLibrary builds against 1.39 after reference and GUICheckButton fixes; main GUI blocked on legacy GUIFacadeControl View/ViewMode API |
 | MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | SVN Sport folder empty; source missing |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
@@ -322,9 +322,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
 | Plugins running on 1.39 | 70 |
-| Plugins building, test open | 11 |
+| Plugins building, test open | 13 |
 | Plugins needing no port | 14 |
-| Portable, S | 13 |
+| Portable, S | 11 |
 | Portable, M | 13 |
 | Blocked (no source, dead service, native code) | 68 |
 
