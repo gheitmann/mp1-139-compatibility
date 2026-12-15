@@ -135,11 +135,14 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MultiShortcut | 1.39 (c) | 2.7.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | ISetupForm cast fix, x86 and x64 verified |
 | Music Rating Updater | 1.39 (c) | 1.0.1 → 1.0.1.0 | - | 2011-09-21 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicRatingUpdater/) | - | SVN MusicRatingUpdater; process plugin loads and starts in x64 and x86; MPE1 open |
 | MusicBrainzRating | 1.39 (c) | 1.1 → 1.2.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicBrainzRating/) | - | SVN MusicBrainzRating; process plugin loads and starts in x64 and x86; real artwork and MPE1 open |
+| MusicInfoHandler | 1.39 (c) | 3.0 → 2.0.0.3 | - | 2014-09-26 | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; builds x64 AnyCPU after local HTML fetch for removed AllmusicSiteScraper methods, System ref and CompatibleVersion fix; process plugin loads and starts in x64 (empty music DB); x86/MPE1 open |
 | my TvNiveauChecker | 1.39 (c) | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code archive; VB process plugin loads and starts in x64 and x86; MPE1 open |
 | One Button Music | 1.39 (c) | 2.0.2 → 2.0.2.0 | - | 2011-11-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | SVN OneButtonMusic; process plugin loads and starts in x64 and x86; MPE1 open |
 | SkinInfo | 1.39 (c) | 1.0.0 | - | 2023-11-23 | no | - | official release by PBK, AnyCPU, loads in x86 and x64 |
 | TV-Movie EPG Import++ | 1.39 (c) | - | - | 2012-11-13 | [yes](https://github.com/gheitmann/TV-Movie-EPG-Import-PP) | - | official v1.7.0.84 (x86/x64, Aug 2025): verified in the real TV Server 1.39 x64: loads, starts (started all; enrichEPG 1.6.4.1), clean stop |
+| W7 Caller ID | 1.39 (c) | 3.0.1.0 → 1.3.0.0 | - | 2013-03-12 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; builds x64 AnyCPU with Outlook PIA reference; process plugins YAC Caller-ID and ISDN Caller-ID load and start in x64 (ISDN reports no card); x86/MPE1 open |
 | World Weather Lite (SharpDX) | 1.39 (c) | 1.3.4 | - | 2024-01-28 | no | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | x64, SharpDX: loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
+| YAC Listener Caller-ID | 1.39 (c) | 1.1.4.2 → 1.3.0.0 | - | 2014-01-30 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN CallerId; builds x64 AnyCPU with Outlook PIA reference; process plugins YAC Caller-ID and ISDN Caller-ID load and start in x64 (ISDN reports no card); x86/MPE1 open |
 
 ## 3. Builds against 1.39, runtime test still open
 
@@ -158,6 +161,8 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MyAlarm | build open | 2.9.3.3668 | 2010-10-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | 3.0.0.0: builds x64 AnyCPU after PowerScheduler.Interfaces/VolumeHandler singleton and CompatibleVersion fixes; loads in x64 (MyAlarm: Settings.Load); window/runtime test and MPE1 open |
 | Frustration | build open | 0 | 2010-10-26 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN Frustration; builds x64; runtime test and MPE1 open |
 | Hexxagon | build open | 0.4.1 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; builds x64; runtime test and MPE1 open |
+| My Emulators | build open | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; builds x64 AnyCPU after migrating GUIFacadeControl View/ViewMode to CurrentLayout/Layout; window runtime test and MPE1 open |
+| My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | SVN source; builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes and migrating GUIFacadeControl View/ViewMode to CurrentLayout, Share.DefaultLayout and string Pincode; window runtime test and MPE1 open |
 
 ## 4. No port needed
 
@@ -184,14 +189,9 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 |---|---|---|---|---|---|---|---|
 | DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Upstream AnyCPU v1.0.5.108 (2024); build/package/test open |
 | Axis Cameras | portable S | 1.1.3.0 | 2015-02-08 | - | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | Google Code archive; project has x86-only configurations; AnyCPU retarget open |
-| MusicInfoHandler | portable S | 3.0 | 2014-09-26 | - | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; builds except AllmusicSiteScraper.GetArtistHtml/GetAlbumHtml removed in 1.39 (2 calls); scraper port open |
-| YAC Listener Caller-ID | portable S | 1.1.4.2 | 2014-01-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN CallerId; builds except missing Microsoft.Office.Interop.Outlook PIA; late-binding or PIA reference open |
 | Message Plugin | portable S | 1.0.1.1 | 2013-06-29 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/) | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | SVN source; old messaging plugin; retarget + MPE1 open |
-| W7 Caller ID | portable S | 3.0.1.0 | 2013-03-12 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; builds except missing Microsoft.Office.Interop.Outlook PIA; late-binding or PIA reference open |
 | MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | SVN checkout contains only MpeRelease metadata; source missing |
 | ListeningTo | portable S | 0.5 | 2011-04-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source; checkout missing ListeningTo.Core/Panels/TemplatePanel.cs; build blocked |
-| My Emulators | portable S | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; GUIFacadeControl View/ViewMode API rework needed before build |
-| My MPlayer | portable S | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | SVN source; ExternalOSDLibrary builds against 1.39 after reference and GUICheckButton fixes; main GUI blocked on legacy GUIFacadeControl View/ViewMode API |
 | MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | SVN Sport folder empty; source missing |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
@@ -321,10 +321,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 70 |
-| Plugins building, test open | 13 |
+| Plugins running on 1.39 | 73 |
+| Plugins building, test open | 15 |
 | Plugins needing no port | 14 |
-| Portable, S | 11 |
+| Portable, S | 6 |
 | Portable, M | 13 |
 | Blocked (no source, dead service, native code) | 68 |
 
