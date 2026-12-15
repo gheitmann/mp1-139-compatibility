@@ -124,6 +124,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 (x86/x64): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
 | TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | official v1.7.0.84 (x86/x64, Aug 2025): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
 | Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | compiles after NuGet restore |
+| EPG Cleaner & Schedule Repair | [github.com/gheitmann/EpgCleaner](https://github.com/gheitmann/EpgCleaner) | - | S-M | 1.0.2.999 clean-room rebuild (orphan schedule/EPG repair, old-EPG cleanup on ImportEpgPrograms); verified in TvServerHost against cloned TV DB |
 | TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: Start/Stop verified in TvServerHost (HTTP channel port 9998 opened); no TV Server service run |
 
 ## 4. No port needed
@@ -140,7 +141,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| EPG Cleaner & Schedule Repair | - | - | S-M | TV Server plugin, no source; clean-room rebuild would only be probe-verifiable (no TV Server test run available) |
 | ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | TV Server plugin, no source; clean-room rebuild would only be probe-verifiable (no TV Server test run available) |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
@@ -203,9 +203,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
 | Plugins running on 1.39 | 48 |
-| Plugins building, test open | 5 |
+| Plugins building, test open | 6 |
 | Plugins needing no port | 5 |
-| Portable, S | 2 |
+| Portable, S | 1 |
 | Portable, M | 0 |
 | Blocked (no source, dead service, native code) | 13 |
 
