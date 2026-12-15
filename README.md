@@ -147,7 +147,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | MTN and ffmpeg 55 x86 inside the MP process |
+| My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | 6.1.2.999: builds with 0 errors, MyFilms.dll loads in x86 and x64 (language files needed); package/release pending |
 
 ## 7. Not rescuable — separate list
 
