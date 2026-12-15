@@ -104,6 +104,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
 | SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
+| World Weather Lite (SharpDX) | - | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | 0 | 1.3.4 (x64, SharpDX): loads in the 1.39 x64 client (WorldWeatherLite.dll file version 1.3.4.0, 1213 ms); ships its own libs incl. NLog 1.0.0.505 and Newtonsoft.Json 13; installs HtmlAgilityPack 1.11.46 into %Base% |
 | MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
 | SkinInfo | - | - | - | 1.0.0 (official release by PBK, AnyCPU), loads in x86 and x64 |
 | NetworkDriveReconnector | [github.com/gheitmann/NetworkDriveReconnector](https://github.com/gheitmann/NetworkDriveReconnector) | - | - | 0.5.999 clean-room rebuild (WNetAddConnection2, setup dialog), x86 and x64 verified |
@@ -154,7 +155,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Note |
 |---|---|---|---|
-| World Weather | no repository | - | no public source found; 1.39 ships World Weather Lite (Micropolis) as bundled replacement |
+| World Weather | no repository | - | no public source; closed-source thread v1.10.0 (forum .../threads/worldweather-plugin-v1-10-0-for-mediaportal-1-3-0-and-higher.102775) is newer than the repository 1.9.1; 1.39 ships World Weather Lite (Micropolis) |
 | TVAnytime | no repository | [thread](https://forum.team-mediaportal.com/threads/plugin-tvanytime.117439) | no source, x86 SQLite plus IMDb scraping |
 | WTV Organizer | no repository | - | no source, TheTVDB v1 gone |
 | Media Slayer | no repository | - | no source, encoder orchestration |
@@ -202,7 +203,7 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 48 |
+| Plugins running on 1.39 | 49 |
 | Plugins building, test open | 7 |
 | Plugins needing no port | 5 |
 | Portable, S | 0 |
