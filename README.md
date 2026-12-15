@@ -114,7 +114,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | OnlineVideos | 1.39 (c) | 2.9.2.0 → 2.9.2 | 2026-11-25 | 2026-09-21 | [yes](https://github.com/MediaPortal/mp-onlinevideos2) | - | required by Trailers |
 | LogoManager | 1.39 (c) | 1.0.0.3 → - | 2026-10-16 | 2022-11-27 | [yes](https://github.com/gheitmann/logomanager-php) | [thread](https://forum.team-mediaportal.com/threads/logomanager-0-0-0-4-23-12-2013.119376) | own port |
 | Extensions | 1.39 (c) | 1.2.2.199 → 1.5.0.43 | 2026-07-16 | 2014-04-28 | [yes](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | MPEI 1.6.0.8 |
-| TV-Movie EPG Import++ | 1.39 (c) | 1.7.0.84 | 2025-08-08 | 2012-11-13 | [yes](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | official v1.7.0.84 (x86/x64, Aug 2025): verified in the real TV Server 1.39 x64: loads, starts (started all; enrichEPG 1.6.4.1), clean stop |
 | Global Music Search | 1.39 (c) | 2.0.0.74 → 2.1.0.12 | 2025-05-02 | 2014-02-19 | [yes](https://github.com/Mediaportal-Plugin-Team/global-music-search) | [thread](https://forum.team-mediaportal.com/threads/global-music-search-v1-8-0-2013-05-12.24057) | official release, loads in x86 and x64 |
 | TVServerKodi | 1.39 (c) | 1.25.0.143 | 2025-04-30 | - | [yes](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | official v1.25.0.143 (x86/x64): verified in the real TV Server 1.39 x64: loads, starts (Start listening on port 9596), clean stop |
 | InfoService | 1.39 (c) | 1.8.5 → 1.9.0.81 | 2025-03-20 | 2023-05-16 | [yes](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | official release, loads in x86 and x64 |
@@ -130,6 +129,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | TVWishList | 1.39 (c) | 1.4.5.0 → 1.4.6.999 | 2016-02-03 | - | [yes](https://github.com/huha001/TvWishList) | - | client loads in x86/x64; TV Server DLL verified in the real TV Server 1.39 x64; fixed stop hang (pipe Connect(500), AnyCPU) |
 | Intelligent Frame Correction | 1.39 (c) | 2.0.4 → 2.0.4.999 | 2015-03-26 | 2013-12-14 | [yes](https://github.com/Marvman/intelligent-frame-correction) | - | DirectX-using entfernt, AnyCPU, x86 and x64 verified |
 | mp-transmission | 1.39 (c) | 0.2.2 → 1.0.0.0 | 2015-03-16 | 2013-06-20 | [yes](https://github.com/bushbrother/mp-transmission) | [thread](https://forum.team-mediaportal.com/threads/release-mp-transmission-a-transmission-torrent-plugin.103772) | AnyCPU build; window 56345 opens in x64; old skin shows literal #header.label; no Transmission daemon configured; x86/MPE1 open |
+| WatchedSynchronizer | 1.39 (c) | 0.5.4.3 → 0.5.4.4 | 2015-02-07 | 2015-01-28 | [yes](https://github.com/antihero05/WatchedSynchronizer) | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | builds AnyCPU after Configuration.exe/MP-TVSeries reference fixes; null-config startup fix; process loads and starts in x64 and x86; sync target database and MPE1 open |
 | mpNZB | 1.39 (c) | 1.5.5 → 1.5.5.999 | 2013-07-08 | - | [yes](https://github.com/Shukuyen/mpNZB) | - | AnyCPU build, destinations fixed, x86 and x64 verified; bundled sites are from 2013 |
 | Android Remote | 1.39 (c) | 0.2.4 → 0.2.4.0 | - | 2011-02-04 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AndroidRemote/) | - | SVN AndroidRemote; process plugin AndroidServer loads and starts in x64 and x86; MPE1 open |
 | MultiShortcut | 1.39 (c) | 2.7.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | ISetupForm cast fix, x86 and x64 verified |
@@ -138,6 +138,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | my TvNiveauChecker | 1.39 (c) | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code archive; VB process plugin loads and starts in x64 and x86; MPE1 open |
 | One Button Music | 1.39 (c) | 2.0.2 → 2.0.2.0 | - | 2011-11-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | SVN OneButtonMusic; process plugin loads and starts in x64 and x86; MPE1 open |
 | SkinInfo | 1.39 (c) | 1.0.0 | - | 2023-11-23 | no | - | official release by PBK, AnyCPU, loads in x86 and x64 |
+| TV-Movie EPG Import++ | 1.39 (c) | - | - | 2012-11-13 | [yes](https://github.com/gheitmann/TV-Movie-EPG-Import-PP) | - | official v1.7.0.84 (x86/x64, Aug 2025): verified in the real TV Server 1.39 x64: loads, starts (started all; enrichEPG 1.6.4.1), clean stop |
 | World Weather Lite (SharpDX) | 1.39 (c) | 1.3.4 | - | 2024-01-28 | no | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | x64, SharpDX: loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
 
 ## 3. Builds against 1.39, runtime test still open
@@ -181,7 +182,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 |---|---|---|---|---|---|---|---|
 | DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Upstream AnyCPU v1.0.5.108 (2024); build/package/test open |
 | Axis Cameras | portable S | 1.1.3.0 | 2015-02-08 | - | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | Google Code archive; project has x86-only configurations; AnyCPU retarget open |
-| WatchedSynchronizer | portable S | 0.5.4.3 | 2015-01-28 | - | [yes](https://github.com/antihero05/WatchedSynchronizer) | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | GitHub antihero05/WatchedSynchronizer; needs MP-TVSeries/WindowPlugins API adaptation |
 | MusicInfoHandler | portable S | 3.0 | 2014-09-26 | - | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; build blocked on old Allmusic scraper API |
 | YAC Listener Caller-ID | portable S | 1.1.4.2 | 2014-01-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN CallerId; build blocked on Microsoft.Office interop reference |
 | Message Plugin | portable S | 1.0.1.1 | 2013-06-29 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/) | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | SVN source; old messaging plugin; retarget + MPE1 open |
@@ -321,10 +321,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 69 |
+| Plugins running on 1.39 | 70 |
 | Plugins building, test open | 11 |
 | Plugins needing no port | 14 |
-| Portable, S | 14 |
+| Portable, S | 13 |
 | Portable, M | 13 |
 | Blocked (no source, dead service, native code) | 68 |
 
