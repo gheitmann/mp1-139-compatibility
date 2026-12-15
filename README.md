@@ -102,6 +102,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Global Music Search | [github.com/Mediaportal-Plugin-Team/global-music-search](https://github.com/Mediaportal-Plugin-Team/global-music-search) | - | - | 2.1.0.12 (official release), loads in x86 and x64 |
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
+| SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
 
 ## 3. Builds against 1.39, runtime test still open
 
@@ -111,7 +112,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | compiles, needs a TV server to test |
 | Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | compiles, needs a TV server to test |
 | TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | compiles with 0 errors |
-| SubCentral | [github.com/Mediaportal-Plugin-Team/subcentral](https://github.com/Mediaportal-Plugin-Team/subcentral) | - | - | compiles after NuGet restore |
 | Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | compiles after NuGet restore |
 
 ## 4. No port needed
@@ -202,8 +202,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 35 |
-| Plugins building, test open | 6 |
+| Plugins running on 1.39 | 36 |
+| Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
 | Portable, S | 10 |
 | Portable, M | 5 |
