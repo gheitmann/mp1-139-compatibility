@@ -87,7 +87,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | World Places | [github.com/gheitmann/WorldPlaces](https://github.com/gheitmann/WorldPlaces) | [thread](https://forum.team-mediaportal.com/threads/worldplaces-plugin-v0-5-0-for-mediaportal-1-6-0-and-higher.130597) | - | 2.1.5, webcam source is dead |
 | Volume Control | [github.com/gheitmann/VolumeControl](https://github.com/gheitmann/VolumeControl) | - | - | 1.0.1 |
 | VoiceMemo | [github.com/gheitmann/VoiceMemo](https://github.com/gheitmann/VoiceMemo) | [thread](https://forum.team-mediaportal.com/threads/voicememo-plugin-v1-0-0-for-mediaportal-1-2-0-and-higher.98560) | - | 1.0.1 |
-| HTPCInfo | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | - | - | 2.0.7 |
+| HTPCInfo | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | - | - | 2.0.8 (12 languages from the 1.x translation templates: MediaPortal gui/language selection, English fallback; x64 verified en/de/fr) |
 | Bing Image | [github.com/gheitmann/BingImage](https://github.com/gheitmann/BingImage) | - | - | own port |
 | MailTip | [github.com/gheitmann/MailTip](https://github.com/gheitmann/MailTip) | [thread](https://forum.team-mediaportal.com/threads/mailtip-plugin-v0-3-13-for-mediaportal-1-3-0-and-higher.123070) | - | own port |
 | MediaTip | [github.com/gheitmann/MediaTip](https://github.com/gheitmann/MediaTip) | - | - | own port |
@@ -107,6 +107,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
 | SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
+| Subtitle Downloader | [github.com/gheitmann/SubtitleDownloader](https://github.com/gheitmann/SubtitleDownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | 3.2.0.999 (net40 AnyCPU merged DLL, upstream extension id): x64+x86 runtime test - factory lists 5 providers, TvSubtitles episode search + SaveSubtitle downloads .srt 21 KB; Subdl/OpenSubtitles 403, Podnapisi DNS dead, MovieSubtitles site error (external); MPE1 |
 | World Weather Lite (SharpDX) | - | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | 0 | 1.3.4 (x64, SharpDX): loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
 | MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
 | EPG Cleaner & Schedule Repair | [github.com/gheitmann/EpgCleaner](https://github.com/gheitmann/EpgCleaner) | - | S-M | 1.0.3.999 clean-room rebuild (CompatibleVersion attribute added); verified in the real TV Server 1.39 x64: loads, starts (event hook), clean stop |
@@ -116,7 +117,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Update Control | [github.com/gheitmann/UpdateControl](https://github.com/gheitmann/UpdateControl) | - | - | 1.9.1.999 clean-room rebuild (Windows Update Agent query, skin properties), x86 and x64 verified |
 | MyPrograms | [github.com/gheitmann/MyPrograms](https://github.com/gheitmann/MyPrograms) | - | - | 1.0.1.999 (port of 1.0.1.0; Common.GUIPlugins, SharpDX), x86 and x64 verified |
 | Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | - | 2.0.4.999 (DirectX-using entfernt, AnyCPU), x86 and x64 verified |
-| World Weather | [github.com/gheitmann/WorldWeather](https://github.com/gheitmann/WorldWeather) | - | S-M | clean-room successor World Weather (SharpDX) 1.3.0.999 (Open-Meteo default, optional OpenWeatherMap with own API key; window 7977; forecast, images, feeds, astronomy, calendar, 5-year history incl. hourly pressure/humidity, charts dark/light, en/de); x86/x64 verified |
+| World Weather | [github.com/gheitmann/WorldWeather](https://github.com/gheitmann/WorldWeather) | - | S-M | clean-room successor World Weather (SharpDX) 1.3.1.999 (Open-Meteo default, optional OpenWeatherMap with own API key; window 7977; forecast incl. hourly trend icons, images, feeds, astronomy, calendar, 5-year history incl. hourly pressure/humidity, charts dark/light, en/de); x86/x64 verified |
 | mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | - | 1.5.5.999 (AnyCPU build, destinations fixed), x86 and x64 verified; bundled sites are from 2013 |
 | TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.6.999: client loads in x86/x64; TV Server DLL verified in the real TV Server 1.39 x64; fixed stop hang (pipe Connect(500), AnyCPU) |
 | TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: verified in the real TV Server 1.39 x64: loads, starts, HTTP channel port 9998 open, clean stop |
@@ -128,7 +129,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | compiles after NuGet restore |
 
 ## 4. No port needed
 
@@ -203,8 +203,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 56 |
-| Plugins building, test open | 1 |
+| Plugins running on 1.39 | 57 |
+| Plugins building, test open | 0 |
 | Plugins needing no port | 5 |
 | Portable, S | 0 |
 | Portable, M | 0 |
