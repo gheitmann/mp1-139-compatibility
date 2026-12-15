@@ -18,7 +18,23 @@
 4. Fehlende NuGet-Pakete nach `C:\OpenCode\MyFilms\packages\` geholt: HtmlAgilityPack 1.4.9, NLog 4.2.3, RestSharp 105.2.3, TMDbLib 0.7.7 (nuget.org), **MediaInfo 0.7.72** (nicht auf nuget.org -> MyGet-Feed `mediaportal`: `https://www.myget.org/F/mediaportal/api/v3/flatcontainer/mediainfo/0.7.72/mediainfo.0.7.72.nupkg`).
 5. `Grabber` (ProjectReference) baut jetzt (DLLs in `Grabber\bin\Release`), d. h. `build_plugin.py ... x64 AnyCPU` kommt bis zum Projekt MyFilms.
 
-## Aktueller Blocker
+## Geloeste Blocker (weiter)
+
+- `COMReference IWshRuntimeLibrary` (AxImp.exe) entfernt; `CreateShortcut` in `MyFilmsSetup.cs` auf Late-Binding `WScript.Shell` (`Type.GetTypeFromProgID`) umgeschrieben.
+- `CS0246 MediaInfoWrapper` -> Referenz auf 1.39 `MediaInfo.Wrapper.dll`, Aufrufe auf `global::MediaInfo.MediaInfoWrapper` (Property `VideoDuration` -> 1.39 `Duration`), Alias `MediaInfo = Grabber.Util.MediaInfo` in `GrabberMediaInfo` umbenannt.
+- `CS0122 Load_Config` -> `public static`; `loadParams.MovieId` -> `MovieID`.
+- NLog: MyFilms+Grabber gegen die 1.39-`NLog.dll` (1.0.0.505) gebaut; 27 NLog-4-Aufrufe `Logger.X(ex, ...)` auf NLog-1-API umgeschrieben (`mp-tools/myfilms_nlog*.py`).
+- `CompatibleVersion("1.39.0.0", "1.5.100.0")`.
+- Build x64/x86: 0 Fehler (46 Warnungen), `MyFilms.dll` AnyCPU 1.843.712 B; **Client x64 und x86: laedt** (`file version: 6.1.2.999`, `End loading` 85 ms x64 / 100 ms x86), Sprachdateien `data\language\MyFilms\*` aus `Installer\Language\MyFilms` noetig; MyFilms.log schreibt Version/Build.
+- Hinweis: im x64-Testclient war `NLog.dll` (Root) auf 3.1.0 verdreht -> auf die 1.39-Datei (1.0.0.505) zurueckgesetzt (MovingPictures erwartet 1.0.0.505).
+
+## Noch offen
+
+- Paket: `Installer/MyFilms-12.xmp2` als Vorlage, Ziele `%Plugins%\Windows` (MyFilms.dll, Grabber.dll, Abhaengigkeiten), `%Language%\MyFilms`, `%Config%` (Defaults), Skin-Dateien fuer 1.39; MpeIndex/package.py.
+- Client-Test des geoeffneten Fensters (Skin), optional Trailer-Unterstuetzung (loggt derzeit `InitializeQueuedTrailerDownloader ... NullReference`).
+- Repo/Release + Liste/Wiki.
+
+## Frueherer Blocker (historisch)
 
 `error MSB3091: "AxImp.exe" wurde nicht gefunden ... Microsoft Windows SDK nicht installiert` — die `COMReference Include="IWshRuntimeLibrary"` (COM-Wrapper, `tlbimp`/`AxImp`) braucht das Windows SDK. Kandidaten fuer die Loesung:
 - COMReference durch dynamisches COM (`Type.GetTypeFromProgID("WScript.Shell")`) oder `Interop.IWshRuntimeLibrary` ersetzen, falls der Gebrauch klein ist (nur Shell-Link-Erstellung),
