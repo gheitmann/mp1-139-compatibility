@@ -100,6 +100,9 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Extensions | [github.com/Mediaportal-Plugin-Team/mpei-plugin](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | - | MPEI 1.6.0.8 |
 | LogoManager | [github.com/gheitmann/logomanager-php](https://github.com/gheitmann/logomanager-php) | [thread](https://forum.team-mediaportal.com/threads/logomanager-0-0-0-4-23-12-2013.119376) | - | own port |
 | Ares | [github.com/gheitmann/Ares](https://github.com/gheitmann/Ares) | - | - | 1.4.0.999 skin+AresPlugin (fonts/textures/paths fixed), x86 and x64 verified |
+| TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | official v1.25.0.143 (x86/x64): verified in the real TV Server 1.39 x64: loads, starts (Start listening on port 9596), clean stop |
+| Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 / plugin 1.11.0.2: verified in the real TV Server 1.39 x64: loads, starts (creates its settings rows), clean stop; live guide download untested (no account) |
+| TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | official v1.7.0.84 (x86/x64, Aug 2025): verified in the real TV Server 1.39 x64: loads, starts (started all; enrichEPG 1.6.4.1), clean stop |
 | Global Music Search | [github.com/Mediaportal-Plugin-Team/global-music-search](https://github.com/Mediaportal-Plugin-Team/global-music-search) | - | - | 2.1.0.12 (official release), loads in x86 and x64 |
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
@@ -116,6 +119,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | World Weather | [github.com/gheitmann/WorldWeather](https://github.com/gheitmann/WorldWeather) | - | S-M | clean-room successor World Weather (SharpDX) 1.3.0.999 (Open-Meteo default, optional OpenWeatherMap with own API key; window 7977; forecast, images, feeds, astronomy, calendar, 5-year history incl. hourly pressure/humidity, charts dark/light, en/de); x86/x64 verified |
 | mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | - | 1.5.5.999 (AnyCPU build, destinations fixed), x86 and x64 verified; bundled sites are from 2013 |
 | TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.6.999: client loads in x86/x64; TV Server DLL verified in the real TV Server 1.39 x64; fixed stop hang (pipe Connect(500), AnyCPU) |
+| TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: verified in the real TV Server 1.39 x64: loads, starts, HTTP channel port 9998 open, clean stop |
 | MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | - | 1.1.1 (port of 1.1.0.16, SQLite 1.0.117 refs), x86 and x64 verified |
 | RadioTime | [github.com/gheitmann/RadioTime](https://github.com/gheitmann/RadioTime) | - | - | 0.7.0.999 (port of 0.7.0.0, CompatibleVersion, BASS ns), x86 and x64 verified |
 | My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | 6.1.2.999 (NLog 1.0, MediaInfoWrapper, WScript.Shell late binding), x86 and x64 verified |
@@ -124,11 +128,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | official v1.25.0.143 (x86/x64): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
-| Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 (x86/x64): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
-| TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | official v1.7.0.84 (x86/x64, Aug 2025): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
 | Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | compiles after NuGet restore |
-| TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: Start/Stop verified in TvServerHost (HTTP channel port 9998 opened); no TV Server service run |
 
 ## 4. No port needed
 
@@ -203,8 +203,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 52 |
-| Plugins building, test open | 5 |
+| Plugins running on 1.39 | 56 |
+| Plugins building, test open | 1 |
 | Plugins needing no port | 5 |
 | Portable, S | 0 |
 | Portable, M | 0 |

@@ -49,3 +49,10 @@ After the test: service stopped, the 10 added DLLs removed, original 9 plugin fi
 MpTvDb restored from the dump (sql restore rc 0; 89 setting rows, 0 plugin flags true, 4200 program
 rows), `comskip/queue.txt` emptied. TVService started again with only the original built-ins and shows
 `TV Service: Started`. Backups remain in `mp-tools/tvsp/prod-backup-20261215/`.
+
+## List update (15 December 2026, later)
+
+After the real-service run the four entries that were still in section 3 ("builds against 1.39, runtime
+test still open") were moved to "plugins running on 1.39": TVServerKodi, Schedules Direct, TV-Movie EPG
+Import++ and TsBufferExtractor. Summary: 56 plugins running, 1 building/test open (Subtitle Downloader,
+which so far only compiles after NuGet restore and has no runtime test or package yet). Wiki version 61.
