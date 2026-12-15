@@ -106,6 +106,8 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
 | World Weather Lite (SharpDX) | - | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | 0 | 1.3.4 (x64, SharpDX): loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
 | MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
+| EPG Cleaner & Schedule Repair | [github.com/gheitmann/EpgCleaner](https://github.com/gheitmann/EpgCleaner) | - | S-M | 1.0.3.999 clean-room rebuild (CompatibleVersion attribute added); verified in the real TV Server 1.39 x64: loads, starts (event hook), clean stop |
+| ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | 1.0.2.999 clean-room rebuild (baseline skips old recordings, missing-exe log throttled, CompatibleVersion); verified in the real TV Server 1.39 x64: loads, starts, clean stop |
 | SkinInfo | - | - | - | 1.0.0 (official release by PBK, AnyCPU), loads in x86 and x64 |
 | NetworkDriveReconnector | [github.com/gheitmann/NetworkDriveReconnector](https://github.com/gheitmann/NetworkDriveReconnector) | - | - | 0.5.999 clean-room rebuild (WNetAddConnection2, setup dialog), x86 and x64 verified |
 | Update Control | [github.com/gheitmann/UpdateControl](https://github.com/gheitmann/UpdateControl) | - | - | 1.9.1.999 clean-room rebuild (Windows Update Agent query, skin properties), x86 and x64 verified |
@@ -113,7 +115,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | - | 2.0.4.999 (DirectX-using entfernt, AnyCPU), x86 and x64 verified |
 | World Weather | [github.com/gheitmann/WorldWeather](https://github.com/gheitmann/WorldWeather) | - | S-M | clean-room successor World Weather (SharpDX) 1.2.0.999 (Open-Meteo; window 7977; forecast, images, feeds, astronomy, calendar, 5-year history incl. hourly pressure/humidity, charts dark/light, en/de); x86/x64 verified |
 | mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | - | 1.5.5.999 (AnyCPU build, destinations fixed), x86 and x64 verified; bundled sites are from 2013 |
-| TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.5.999: client 1.4.5.0 loads in x86/x64; TV Server DLL Start/Stop verified in TvServerHost (writes settings to cloned test DB) |
+| TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.6.999: client loads in x86/x64; TV Server DLL verified in the real TV Server 1.39 x64; fixed stop hang (pipe Connect(500), AnyCPU) |
 | MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | - | 1.1.1 (port of 1.1.0.16, SQLite 1.0.117 refs), x86 and x64 verified |
 | RadioTime | [github.com/gheitmann/RadioTime](https://github.com/gheitmann/RadioTime) | - | - | 0.7.0.999 (port of 0.7.0.0, CompatibleVersion, BASS ns), x86 and x64 verified |
 | My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | 6.1.2.999 (NLog 1.0, MediaInfoWrapper, WScript.Shell late binding), x86 and x64 verified |
@@ -126,8 +128,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 (x86/x64): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
 | TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | official v1.7.0.84 (x86/x64, Aug 2025): Start/Stop verified in TvServerHost against 1.39 TV Server libs + cloned test DB; no TV Server service run |
 | Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | compiles after NuGet restore |
-| EPG Cleaner & Schedule Repair | [github.com/gheitmann/EpgCleaner](https://github.com/gheitmann/EpgCleaner) | - | S-M | 1.0.2.999 clean-room rebuild (orphan schedule/EPG repair, old-EPG cleanup on ImportEpgPrograms); verified in TvServerHost against cloned TV DB |
-| ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | 1.0.0.999 clean-room rebuild (RecordingEnded queue + timer, comskip.exe Process.Start); verified in TvServerHost against cloned TV DB with a comskip test double |
 | TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: Start/Stop verified in TvServerHost (HTTP channel port 9998 opened); no TV Server service run |
 
 ## 4. No port needed
@@ -203,8 +203,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 50 |
-| Plugins building, test open | 7 |
+| Plugins running on 1.39 | 52 |
+| Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
 | Portable, S | 0 |
 | Portable, M | 0 |
