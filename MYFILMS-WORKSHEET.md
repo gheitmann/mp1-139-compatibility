@@ -51,3 +51,11 @@
 
 - Bauversuch-Kommando: `python build_plugin.py "C:/OpenCode/MyFilms" "MyFilms/MyFilmsPlugin.csproj" x64 AnyCPU` (Log `%TEMP%\myfilms_build7.log`, letzte Meldung MSB3091 AxImp.exe).
 - Helfer: `mp-tools/myfilms_prep.py` (NuGet/PreBuild/VersionInfo).
+
+## Paket (erledigt)
+
+`_other\` mit `%Plugins%\Windows` (MyFilms.dll, Grabber.dll, RestSharp.dll, TaskScheduler.dll, MyFilms.dll.config, Grabber.dll.config)
+und `%Language%\MyFilms` (8 XMLs); `tools/build_template.py` (aus MPCleaner-Vorlage), MpeIndex `installable=14`,
+`tools/package.py` -> 14 Dateien, 1.030.129 B, SHA-256
+`c37bffe66c499d7735ec8d4def32b1727700b389d2b3c9457f93ca32d3f61ffe`.
+`mpei_install.py` x64: 28 Dateien geschrieben, danach geladen (`End loading` 447,8 ms).

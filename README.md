@@ -113,6 +113,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.5.999: client plugin 1.4.5.0 loads in x86 and x64; TV Server DLL compiles against 1.39 (no TV Server test) |
 | MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | - | 1.1.1 (port of 1.1.0.16, SQLite 1.0.117 refs), x86 and x64 verified |
 | RadioTime | [github.com/gheitmann/RadioTime](https://github.com/gheitmann/RadioTime) | - | - | 0.7.0.999 (port of 0.7.0.0, CompatibleVersion, BASS ns), x86 and x64 verified |
+| My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | 6.1.2.999 (NLog 1.0, MediaInfoWrapper, WScript.Shell late binding), x86 and x64 verified |
 
 ## 3. Builds against 1.39, runtime test still open
 
@@ -147,7 +148,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | 6.1.2.999: builds with 0 errors, MyFilms.dll loads in x86 and x64 (language files needed); package/release pending |
 
 ## 7. Not rescuable — separate list
 
@@ -202,11 +202,11 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 46 |
+| Plugins running on 1.39 | 47 |
 | Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
 | Portable, S | 4 |
-| Portable, M | 1 |
+| Portable, M | 0 |
 | Blocked (no source, dead service, native code) | 12 |
 
 ## 10. How this page is produced
