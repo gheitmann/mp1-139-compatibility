@@ -38,7 +38,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Maya Skin | 1.0 | 30 October 2010 | dlarge500 | [forum](https://forum.team-mediaportal.com/forums/maya.520/) | 2024-11-14 MayaHD 1.6.0.0 stable ***09.10.2014*** fo... | - | not tested |
 | Avallanche | 1.6.0.9 | 2 November 2014 | sweborn | [thread](https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852) | 2023-01-01 AvallancheAddict (an Avallanche Theme) - ... | [github.com/gheitmann/Avallanche](https://github.com/gheitmann/Avallanche) | 1.39 (c) 1.6.1.0 |
 | Apollo | 1.1.0.0 | 15 March 2016 | wizard123 | [thread](https://forum.team-mediaportal.com/threads/apollo-for-mediaportal-1.130802) | 2022-11-30 Mods | [github.com/gheitmann/Apollo](https://github.com/gheitmann/Apollo) | 1.39 (c) 1.2.0 |
-| Mustayaluca | 0.6.2.0 | 12 January 2014 | dlarge500 | [forum](https://forum.team-mediaportal.com/forums/mustayaluca.665/) | 2021-08-24 Mustayaluca 0.6.2.0 Final (12/01/2014 MP ... | - | not tested |
+| Mustayaluca | 0.6.2.0 | 12 January 2014 | dlarge500 | [forum](https://forum.team-mediaportal.com/forums/mustayaluca.665/) | 2021-08-24 Mustayaluca 0.6.2.0 Final (12/01/2014 MP ... | [github.com/gheitmann/Mustayaluca](https://github.com/gheitmann/Mustayaluca) | 1.39 (c) 0.6.3.0 |
 | Frames | 1.4.2 | 17 November 2013 | Lbr_Lion | [forum](https://forum.team-mediaportal.com/forums/frames.640/) | 2021-03-05 Frames for MediaPortal 1.4.0 and higher | - | not tested |
 | Avalon Skin | 1.5.2.0 | 1 January 2015 | dlarge500 | [forum](https://forum.team-mediaportal.com/forums/avalon.553/) | 2019-01-28 Avalon 1.5.2.0 ***01-01-15*** for MP 1.10.0 | [github.com/gheitmann/Avalon](https://github.com/gheitmann/Avalon) | 1.39 (c) 1.5.3.0 |
 | TITANIUS | 1.7.0.0 | 18 July 2015 | powermarcel10 | [forum](https://forum.team-mediaportal.com/forums/titanius.674/) | 2018-04-07 Homescreen tile labels are offset | [github.com/gheitmann/Titanius](https://github.com/gheitmann/Titanius) | 1.39 (c) 1.8.0.x |
@@ -199,9 +199,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 9 |
+| Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 32 |
+| Other skins in the repository | 31 |
 | Plugins running on 1.39 | 34 |
 | Plugins building, test open | 7 |
 | Plugins needing no port | 5 |
