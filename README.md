@@ -104,7 +104,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
 | SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
-| World Weather Lite (SharpDX) | - | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | 0 | 1.3.4 (x64, SharpDX): loads in the 1.39 x64 client (WorldWeatherLite.dll file version 1.3.4.0, 1213 ms); ships its own libs incl. NLog 1.0.0.505 and Newtonsoft.Json 13; installs HtmlAgilityPack 1.11.46 into %Base% |
+| World Weather Lite (SharpDX) | - | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | 0 | 1.3.4 (x64, SharpDX): loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
 | MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
 | SkinInfo | - | - | - | 1.0.0 (official release by PBK, AnyCPU), loads in x86 and x64 |
 | NetworkDriveReconnector | [github.com/gheitmann/NetworkDriveReconnector](https://github.com/gheitmann/NetworkDriveReconnector) | - | - | 0.5.999 clean-room rebuild (WNetAddConnection2, setup dialog), x86 and x64 verified |
@@ -155,7 +155,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Note |
 |---|---|---|---|
-| World Weather | no repository | - | no public source; closed-source thread v1.10.0 (forum .../threads/worldweather-plugin-v1-10-0-for-mediaportal-1-3-0-and-higher.102775) is newer than the repository 1.9.1; 1.39 ships World Weather Lite (Micropolis) |
+| World Weather | no repository | - | no public source; closed-source v1.10.0 thread (.../102775, abandoned 2023, MP staff confirm no source); binaries obfuscated; 1.39 ships World Weather Lite (Micropolis) |
 | TVAnytime | no repository | [thread](https://forum.team-mediaportal.com/threads/plugin-tvanytime.117439) | no source, x86 SQLite plus IMDb scraping |
 | WTV Organizer | no repository | - | no source, TheTVDB v1 gone |
 | Media Slayer | no repository | - | no source, encoder orchestration |
