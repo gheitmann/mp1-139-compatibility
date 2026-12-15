@@ -111,6 +111,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Update Control | [github.com/gheitmann/UpdateControl](https://github.com/gheitmann/UpdateControl) | - | - | 1.9.1.999 clean-room rebuild (Windows Update Agent query, skin properties), x86 and x64 verified |
 | MyPrograms | [github.com/gheitmann/MyPrograms](https://github.com/gheitmann/MyPrograms) | - | - | 1.0.1.999 (port of 1.0.1.0; Common.GUIPlugins, SharpDX), x86 and x64 verified |
 | Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | - | 2.0.4.999 (DirectX-using entfernt, AnyCPU), x86 and x64 verified |
+| World Weather | [github.com/gheitmann/WorldWeather](https://github.com/gheitmann/WorldWeather) | - | S-M | clean-room successor World Weather (SharpDX) 1.0.0.999 (phase 1: Open-Meteo, window 7977, core #WorldWeather.* properties); loads in x86/x64, shows 7°C + icon in Ares BasicHome; maps/charts/feeds/astronomy pending |
 | mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | - | 1.5.5.999 (AnyCPU build, destinations fixed), x86 and x64 verified; bundled sites are from 2013 |
 | TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | 1.4.5.999: client 1.4.5.0 loads in x86/x64; TV Server DLL Start/Stop verified in TvServerHost (writes settings to cloned test DB) |
 | MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | - | 1.1.1 (port of 1.1.0.16, SQLite 1.0.117 refs), x86 and x64 verified |
@@ -155,7 +156,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Note |
 |---|---|---|---|
-| World Weather | no repository | - | no public source; closed-source v1.10.0 thread (.../102775, abandoned 2023, MP staff confirm no source); binaries obfuscated; 1.39 ships World Weather Lite (Micropolis) |
 | TVAnytime | no repository | [thread](https://forum.team-mediaportal.com/threads/plugin-tvanytime.117439) | no source, x86 SQLite plus IMDb scraping |
 | WTV Organizer | no repository | - | no source, TheTVDB v1 gone |
 | Media Slayer | no repository | - | no source, encoder orchestration |
@@ -203,12 +203,12 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 49 |
+| Plugins running on 1.39 | 50 |
 | Plugins building, test open | 7 |
 | Plugins needing no port | 5 |
 | Portable, S | 0 |
 | Portable, M | 0 |
-| Blocked (no source, dead service, native code) | 13 |
+| Blocked (no source, dead service, native code) | 12 |
 
 ## 10. How this page is produced
 
