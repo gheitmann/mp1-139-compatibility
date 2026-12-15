@@ -103,6 +103,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
 | SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
+| MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
 
 ## 3. Builds against 1.39, runtime test still open
 
@@ -128,7 +129,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | S-M | managed SQLite, check the Moving Pictures 1.39 schema |
 | EPG Cleaner & Schedule Repair | - | - | S-M | public ITvServerEvent hook |
 | ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | rebuild: queue plus Process.Start |
 | SkinInfo | - | - | S | rebuild, date and time tags only |
@@ -202,10 +202,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 36 |
+| Plugins running on 1.39 | 37 |
 | Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
-| Portable, S | 10 |
+| Portable, S | 9 |
 | Portable, M | 5 |
 | Blocked (no source, dead service, native code) | 12 |
 
