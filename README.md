@@ -69,7 +69,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 |---|---|---|---|---|
 | My Lyrics | [github.com/gheitmann/MyLyrics](https://github.com/gheitmann/MyLyrics) | - | - | 2.2.2.311, x86 and x64 verified |
 | IMDb+ | [github.com/gheitmann/IMDbPlus](https://github.com/gheitmann/IMDbPlus) | - | - | 2.1.0.581, needs Moving Pictures |
-| MP-TVSeries | [github.com/Mediaportal-Plugin-Team/mptvseries](https://github.com/Mediaportal-Plugin-Team/mptvseries) | - | - | 4.5.1.742 (official CI build), loads in x86 and x64 |
+| MP-TVSeries | [github.com/gheitmann/MP-TVSeries](https://github.com/gheitmann/MP-TVSeries) | - | - | 4.5.1.999 (port of master 4.5.1.764), x86 and x64 verified |
 | Trakt | [github.com/gheitmann/Trakt](https://github.com/gheitmann/Trakt) | - | S | 6.0.7.999 (based on 6.0.7.466), loads in x86 and x64 |
 | Moving Pictures | [github.com/gheitmann/MovingPictures](https://github.com/gheitmann/MovingPictures) | - | S | 1.9.0.1 (upstream master), loads in x86 and x64 |
 | Trailers | [github.com/gheitmann/Trailers](https://github.com/gheitmann/Trailers) | [thread](https://forum.team-mediaportal.com/threads/new-trailers-plugin.122644) | - | 1.3.5.126, needs OnlineVideos |
