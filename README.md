@@ -106,6 +106,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
 | Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | - | 2.0.4.999 (DirectX-using entfernt, AnyCPU), x86 and x64 verified |
 | mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | - | 1.5.5.999 (AnyCPU build, destinations fixed), x86 and x64 verified; bundled sites are from 2013 |
+| MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | - | 1.1.1 (port of 1.1.0.16, SQLite 1.0.117 refs), x86 and x64 verified |
 
 ## 3. Builds against 1.39, runtime test still open
 
@@ -145,7 +146,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 |---|---|---|---|---|
 | TVWishList | [github.com/huha001/TvWishList](https://github.com/huha001/TvWishList) | - | M | no external service, EPG and database only |
 | TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | TvController plus remoting 9998 against x64 |
-| MPCleaner | [github.com/m3rcury/MPCleaner](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | M | SQLite interop x86 to the MediaPortal SQLite |
 | RadioTime | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/RadioTime/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/RadioTime/) | - | M | source from 2009, TuneIn OPDL still answers |
 | My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | MTN and ffmpeg 55 x86 inside the MP process |
 
@@ -202,11 +202,11 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 39 |
+| Plugins running on 1.39 | 40 |
 | Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
 | Portable, S | 7 |
-| Portable, M | 5 |
+| Portable, M | 4 |
 | Blocked (no source, dead service, native code) | 12 |
 
 ## 10. How this page is produced
