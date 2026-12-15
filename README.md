@@ -104,6 +104,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
 | SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
 | MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
+| Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | - | 2.0.4.999 (DirectX-using entfernt, AnyCPU), x86 and x64 verified |
 | mpNZB | [github.com/Shukuyen/mpNZB](https://github.com/Shukuyen/mpNZB) | - | - | 1.5.5.999 (AnyCPU build, destinations fixed), x86 and x64 verified; bundled sites are from 2013 |
 
 ## 3. Builds against 1.39, runtime test still open
@@ -136,7 +137,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | NetworkDriveReconnector | - | - | S | rebuild with WNetAddConnection2 |
 | Update Control | - | - | S | WUApiLib, needs admin rights, low value |
 | MyPrograms | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPrograms/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPrograms/) | - | S-M | WindowPluginBase and texture rewrite |
-| Intelligent Frame Correction | [github.com/Marvman/intelligent-frame-correction](https://github.com/Marvman/intelligent-frame-correction) | - | S-M | black-bar scanner against the 1.39 player |
 | World Weather | - | - | S-M | reduced scope: replace the dead providers |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
@@ -202,10 +202,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 38 |
+| Plugins running on 1.39 | 39 |
 | Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
-| Portable, S | 8 |
+| Portable, S | 7 |
 | Portable, M | 5 |
 | Blocked (no source, dead service, native code) | 12 |
 
