@@ -132,6 +132,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | WatchedSynchronizer | 1.39 (c) | 0.5.4.3 → 0.5.4.4 | 2015-02-07 | 2015-01-28 | [yes](https://github.com/antihero05/WatchedSynchronizer) | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | builds AnyCPU after Configuration.exe/MP-TVSeries reference fixes; null-config startup fix; process loads and starts in x64 and x86; sync target database and MPE1 open |
 | mpNZB | 1.39 (c) | 1.5.5 → 1.5.5.999 | 2013-07-08 | - | [yes](https://github.com/Shukuyen/mpNZB) | - | AnyCPU build, destinations fixed, x86 and x64 verified; bundled sites are from 2013 |
 | Android Remote | 1.39 (c) | 0.2.4 → 0.2.4.0 | - | 2011-02-04 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AndroidRemote/) | - | SVN AndroidRemote; process plugin AndroidServer loads and starts in x64 and x86; MPE1 open |
+| ListeningTo | 1.39 (c) | 0.5 → 0.5.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source completed (resx/Messenger/Network/References), builds x64 AnyCPU after TagLibSharp ref, build-event and CompatibleVersion fixes; process plugin loads and starts (Settings.Load) in x64; x86/MPE1 open |
 | MultiShortcut | 1.39 (c) | 2.7.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | ISetupForm cast fix, x86 and x64 verified |
 | Music Rating Updater | 1.39 (c) | 1.0.1 → 1.0.1.0 | - | 2011-09-21 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicRatingUpdater/) | - | SVN MusicRatingUpdater; process plugin loads and starts in x64 and x86; MPE1 open |
 | MusicBrainzRating | 1.39 (c) | 1.1 → 1.2.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicBrainzRating/) | - | SVN MusicBrainzRating; process plugin loads and starts in x64 and x86; real artwork and MPE1 open |
@@ -148,6 +149,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
+| Axis Cameras | build open | 1.1.3.0 | 2015-02-08 | - | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | 1.1.3.0: Google Code archive; builds x64 AnyCPU after removing net40 attribute polyfill, duplicate Common.Utils ref, x86 PlatformTarget and updating MP refs; assembly loads and logs Axis Cameras Init in x64; window/runtime test and MPE1 open |
 | ShortCut'er | build open | 2.1.3 | 2015-02-01 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN ShortCuter&SkinEditor; builds x64 (CompatibleVersion/Utils fixes); runtime test and MPE1 open |
 | BackupSettings | build open | 1.2.2.13 | 2014-10-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BackupSettings) | - | upstream AnyCPU 1.3.0.29 builds; assembly loads in x64; window/setup runtime test and MPE1 open |
 | MicasaVerde Vera Controller | build open | 1.2.0.1 | 2014-08-18 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/VeraControl/) | - | SVN VeraControl; builds x64; loads as window plugin in x64; window/skin runtime test and MPE1 open |
@@ -161,8 +163,8 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MyAlarm | build open | 2.9.3.3668 | 2010-10-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | 3.0.0.0: builds x64 AnyCPU after PowerScheduler.Interfaces/VolumeHandler singleton and CompatibleVersion fixes; loads in x64 (MyAlarm: Settings.Load); window/runtime test and MPE1 open |
 | Frustration | build open | 0 | 2010-10-26 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN Frustration; builds x64; runtime test and MPE1 open |
 | Hexxagon | build open | 0.4.1 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; builds x64; runtime test and MPE1 open |
-| My Emulators | build open | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; builds x64 AnyCPU after migrating GUIFacadeControl View/ViewMode to CurrentLayout/Layout; window runtime test and MPE1 open |
-| My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | SVN source; builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes and migrating GUIFacadeControl View/ViewMode to CurrentLayout, Share.DefaultLayout and string Pincode; window runtime test and MPE1 open |
+| My Emulators | build open | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | 0.2.0.0: SVN source; builds x64 AnyCPU after migrating GUIFacadeControl View/ViewMode to CurrentLayout/Layout; loads and logs My Emulators Init in x64; window runtime test and MPE1 open |
+| My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | 1.0.1.0: builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes, GUIFacadeControl CurrentLayout and Share.DefaultLayout/Pincode; assembly loads and Init succeeds in x64 with language/config files; window runtime test and MPE1 open |
 
 ## 4. No port needed
 
@@ -188,10 +190,8 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
 | DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Upstream AnyCPU v1.0.5.108 (2024); build/package/test open |
-| Axis Cameras | portable S | 1.1.3.0 | 2015-02-08 | - | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | Google Code archive; project has x86-only configurations; AnyCPU retarget open |
 | Message Plugin | portable S | 1.0.1.1 | 2013-06-29 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/) | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | SVN source; old messaging plugin; retarget + MPE1 open |
 | MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | SVN checkout contains only MpeRelease metadata; source missing |
-| ListeningTo | portable S | 0.5 | 2011-04-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source; checkout missing ListeningTo.Core/Panels/TemplatePanel.cs; build blocked |
 | MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | SVN Sport folder empty; source missing |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
@@ -321,10 +321,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 73 |
-| Plugins building, test open | 15 |
+| Plugins running on 1.39 | 74 |
+| Plugins building, test open | 16 |
 | Plugins needing no port | 14 |
-| Portable, S | 6 |
+| Portable, S | 4 |
 | Portable, M | 13 |
 | Blocked (no source, dead service, native code) | 68 |
 
