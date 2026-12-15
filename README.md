@@ -1,13 +1,13 @@
 # MediaPortal 1.39 — plugin & skin compatibility overview
 
-Status: **14 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
+Status: **15 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
 
 **Wiki version (community-editable):** https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility
 (short link: https://www.team-mediaportal.com/wiki/x/AwBSQ)
 
 ## Where the data comes from
 
-Every row is based on the MediaPortal extension repository, read on 14 December 2026: version, last update, author, support thread and download link come from the entry's own page. The support column falls back to the entry's forum category when no single main thread exists. The *newest in forum* column comes from the RSS feed of that category, so a skin whose repository entry is old but whose thread is active is visible as such. Repository links were matched against the GitHub organisation *Mediaportal-Plugin-Team* and the *gheitmann* account; a name hit from a plain text search is not enough, and every external source in the list was checked with an HTTP request. The 1.39 column is this project's own measurement: built against the 1.39 assemblies, started in the portable x86 and x64 clients, checked in `MediaPortal.log`. Where nothing is claimed, nothing was tested.
+Every row is based on the MediaPortal extension repository, re-read on 15 December 2026 (all 314 listings: 184 plugins, 42 skins, 88 logos/HTPC tools/MP2 entries outside this page): version, last update, author, support thread and download link come from the entry's own page. The support column falls back to the entry's forum category when no single main thread exists. The *newest in forum* column comes from the RSS feed of that category, so a skin whose repository entry is old but whose thread is active is visible as such. Repository links were matched against the GitHub organisation *Mediaportal-Plugin-Team* and the *gheitmann* account; a name hit from a plain text search is not enough, and every external source in the list was checked with an HTTP request. The 1.39 column is this project's own measurement: built against the 1.39 assemblies, started in the portable x86 and x64 clients, checked in `MediaPortal.log`. Where nothing is claimed, nothing was tested.
 
 | Symbol | Meaning |
 |---|---|
@@ -88,13 +88,13 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Volume Control | [github.com/gheitmann/VolumeControl](https://github.com/gheitmann/VolumeControl) | - | - | 1.0.1 |
 | VoiceMemo | [github.com/gheitmann/VoiceMemo](https://github.com/gheitmann/VoiceMemo) | [thread](https://forum.team-mediaportal.com/threads/voicememo-plugin-v1-0-0-for-mediaportal-1-2-0-and-higher.98560) | - | 1.0.1 |
 | HTPCInfo | [github.com/gheitmann/HTPCInfo](https://github.com/gheitmann/HTPCInfo) | - | - | 2.0.9 (all 64 strings in 12 languages: 1.x templates plus completed/missing translations incl. rewritten Greek, MediaPortal gui/language selection; x64 verified en/de/fr/el) |
-| Bing Image | [github.com/gheitmann/BingImage](https://github.com/gheitmann/BingImage) | - | - | own port |
+| Bing Image | [github.com/gheitmann/BingImage](https://github.com/gheitmann/BingImage) | [thread](https://forum.team-mediaportal.com/threads/bing-image-plugin-v0-1-6-for-mediaportal-1-6-0-and-higher.126227) | - | own port |
 | MailTip | [github.com/gheitmann/MailTip](https://github.com/gheitmann/MailTip) | [thread](https://forum.team-mediaportal.com/threads/mailtip-plugin-v0-3-13-for-mediaportal-1-3-0-and-higher.123070) | - | own port |
 | MediaTip | [github.com/gheitmann/MediaTip](https://github.com/gheitmann/MediaTip) | - | - | own port |
 | Power Control | [github.com/gheitmann/PowerControl](https://github.com/gheitmann/PowerControl) | - | - | own port |
 | Screen Control | [github.com/gheitmann/ScreenControl](https://github.com/gheitmann/ScreenControl) | - | - | own port |
 | Sleep Control | [github.com/gheitmann/SleepControl](https://github.com/gheitmann/SleepControl) | - | - | own port |
-| ShowTimes | [github.com/gheitmann/ShowTimes](https://github.com/gheitmann/ShowTimes) | - | - | own port |
+| ShowTimes | [github.com/gheitmann/ShowTimes](https://github.com/gheitmann/ShowTimes) | [thread](https://forum.team-mediaportal.com/threads/showtimes-plugin-suite-v3-4-3-2017-01-09.85266) | - | own port |
 | APOD | [github.com/gheitmann/APODPlugin](https://github.com/gheitmann/APODPlugin) | [thread](https://forum.team-mediaportal.com/threads/apod-astronomy-picture-of-the-day-plugin.117456) | - | own port |
 | GUIWikipedia | [github.com/gheitmann/GUIWikipedia](https://github.com/gheitmann/GUIWikipedia) | - | - | own port |
 | Extensions | [github.com/Mediaportal-Plugin-Team/mpei-plugin](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | - | MPEI 1.6.0.8 |
@@ -103,14 +103,14 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | official v1.25.0.143 (x86/x64): verified in the real TV Server 1.39 x64: loads, starts (Start listening on port 9596), clean stop |
 | Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 / plugin 1.11.0.2: verified in the real TV Server 1.39 x64: loads, starts (creates its settings rows), clean stop; live guide download untested (no account) |
 | TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | official v1.7.0.84 (x86/x64, Aug 2025): verified in the real TV Server 1.39 x64: loads, starts (started all; enrichEPG 1.6.4.1), clean stop |
-| Global Music Search | [github.com/Mediaportal-Plugin-Team/global-music-search](https://github.com/Mediaportal-Plugin-Team/global-music-search) | - | - | 2.1.0.12 (official release), loads in x86 and x64 |
+| Global Music Search | [github.com/Mediaportal-Plugin-Team/global-music-search](https://github.com/Mediaportal-Plugin-Team/global-music-search) | [thread](https://forum.team-mediaportal.com/threads/global-music-search-v1-8-0-2013-05-12.24057) | - | 2.1.0.12 (official release), loads in x86 and x64 |
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
 | SubCentral | [github.com/gheitmann/SubCentral](https://github.com/gheitmann/SubCentral) | - | - | 1.2.7.999 (SubtitleDownloader 3.1.4, NLog merge), x86 and x64 verified |
 | Subtitle Downloader | [github.com/gheitmann/SubtitleDownloader](https://github.com/gheitmann/SubtitleDownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | 3.2.0.999 (net40 AnyCPU merged DLL, upstream extension id): x64+x86 runtime test - factory lists 5 providers, TvSubtitles episode search + SaveSubtitle downloads .srt 21 KB; Subdl/OpenSubtitles 403, Podnapisi DNS dead, MovieSubtitles site error (external); MPE1 |
 | World Weather Lite (SharpDX) | - | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | 0 | 1.3.4 (x64, SharpDX): loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
 | MovPicNFO | [github.com/Scrounger/movpicnfo](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | - | 1.6.0.999 (x86, standalone tool, needs admin), build and start verified on 1.39 |
-| EPG Cleaner & Schedule Repair | [github.com/gheitmann/EpgCleaner](https://github.com/gheitmann/EpgCleaner) | - | S-M | 1.0.3.999 clean-room rebuild (CompatibleVersion attribute added); verified in the real TV Server 1.39 x64: loads, starts (event hook), clean stop |
+| EPG Cleaner & Schedule Repair | [github.com/gheitmann/EpgCleaner](https://github.com/gheitmann/EpgCleaner) | [thread](https://forum.team-mediaportal.com/threads/plugin-epg-cleaner-schedule-repair.133416) | S-M | 1.0.3.999 clean-room rebuild (CompatibleVersion attribute added); verified in the real TV Server 1.39 x64: loads, starts (event hook), clean stop |
 | ComSkip Monitored | [github.com/erikkaashoek/Comskip](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | S | 1.0.2.999 clean-room rebuild (baseline skips old recordings, missing-exe log throttled, CompatibleVersion); verified in the real TV Server 1.39 x64: loads, starts, clean stop |
 | SkinInfo | - | - | - | 1.0.0 (official release by PBK, AnyCPU), loads in x86 and x64 |
 | NetworkDriveReconnector | [github.com/gheitmann/NetworkDriveReconnector](https://github.com/gheitmann/NetworkDriveReconnector) | - | - | 0.5.999 clean-room rebuild (WNetAddConnection2, setup dialog), x86 and x64 verified |
@@ -125,7 +125,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | RadioTime | [github.com/gheitmann/RadioTime](https://github.com/gheitmann/RadioTime) | - | - | 0.7.0.999 (port of 0.7.0.0, CompatibleVersion, BASS ns), x86 and x64 verified |
 | My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | 6.1.2.999 (NLog 1.0, MediaInfoWrapper, WScript.Shell late binding), x86 and x64 verified |
 | Clickfinder ProgramGuide | [github.com/gheitmann/ClickfinderProgramGuide](https://github.com/gheitmann/ClickfinderProgramGuide) | [thread](https://forum.team-mediaportal.com/threads/clickfinder-programguide-1-0-0-0-beta.108586/#post-872542) | - | 1.6.4.999 (AnyCPU VB port of 1.6.4.0; old Jet code was dead upstream, no native 32-bit dependency; x64/x86 client load verified; needs TV Movie EPG Import++ data (TvMovieProgram table) for guide entries; MPE1, optional legacy skins) |
-| AtmoLight | [github.com/gheitmann/AtmoLight](https://github.com/gheitmann/AtmoLight) | - | - | 1.18.6.999 AnyCPU + Core 3.0.1.0: SharpDX.Direct3D9 frame capture replaces Managed DirectX/SlimDX and native AtmoDXUtil.dll; x64+x86 client loads and starts (AtmoLight 1.18.6.999, Core 3.0.1.0, API receiver started); capture path needs playback/LED target; MPE1 |
+| AtmoLight | [github.com/gheitmann/AtmoLight](https://github.com/gheitmann/AtmoLight) | [thread](https://forum.team-mediaportal.com/threads/atmolight-1-15-1-0-2015-01-12.125633) | - | 1.18.6.999 AnyCPU + Core 3.0.1.0: SharpDX.Direct3D9 frame capture replaces Managed DirectX/SlimDX and native AtmoDXUtil.dll; x64+x86 client loads and starts (AtmoLight 1.18.6.999, Core 3.0.1.0, API receiver started); capture path needs playback/LED target; MPE1 |
 
 ## 3. Builds against 1.39, runtime test still open
 
@@ -152,6 +152,128 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
 
+## 6b. Repository plugins not yet assessed — not tested
+
+Repository entries that have no row in the status tables above (and are not aliases of a listed plugin). Their 1.39 status is **not tested**; repository version and last-update date are copied from the catalog.
+
+| Plugin | Source | Support | Repository entry | Note |
+|---|---|---|---|---|
+| AirPlayer | - | [thread](https://forum.team-mediaportal.com/threads/airplayer-airport-express-speaker-emulator.124789) | v0.5.0.0, 11 October 2014 | not tested |
+| aMPdroid | - | - | v1.1.0, 29 November 2012 | not tested |
+| Android Remote | - | - | v0.2.4, 4 February 2011 | not tested |
+| ARC - Audio Renderer Changer | - | - | v0.9.3, 10 July 2014 | not tested |
+| Asterisk Caller ID Lookup | - | [thread](https://forum.team-mediaportal.com/threads/new-plugin-asterisk-caller-id-notify-acid-notify.109939) | v0.4, 22 June 2013 | not tested |
+| Axis Cameras | - | - | v1.1.3.0, 8 February 2015 | not tested |
+| BackupSettings | [github.com/Mediaportal-Plugin-Team/BackupSettings](https://github.com/Mediaportal-Plugin-Team/BackupSettings) | - | v1.2.2.13, 12 October 2014 | not tested |
+| BBC Weather | - | - | v0.4.1.47, 24 November 2011 | not tested |
+| Bluray Handler 0.9.7 | - | - | v0.9.7.30, 25 October 2011 | not tested |
+| Canadian Weather Using Environment Canada Content | - | - | v0.9.9.5, 18 January 2012 | not tested |
+| CentralizedDatabase | - | [thread](https://forum.team-mediaportal.com/threads/centralizeddatabase.129630) | v0.6.0.4, 14 February 2015 | not tested |
+| Connect 4 | - | - | v0.4.1, 30 October 2010 | not tested |
+| DirecTV SHEF IP Control | - | - | v1.2, - | not tested |
+| Download central | - | - | v1.05.101, 3 January 2011 | not tested |
+| DVDArt Plugin | [github.com/Mediaportal-Plugin-Team/DVDArt](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | v1.0.4.6, 12 April 2023 | not tested |
+| EasyMote | - | [thread](https://forum.team-mediaportal.com/threads/easymote-plug-in.107102) | v1.9.0.0, 12 September 2015 | not tested |
+| EmailScheduler | - | - | v1.0.6.0, - | not tested |
+| EndlessCheez | - | - | v1.0.1, 16 July 2011 | not tested |
+| Essential | - | - | v0.9.5.2, 24 November 2014 | not tested |
+| Essential Widescreen | - | - | v0.9.5.2, 24 November 2014 | not tested |
+| EventGhostPlus | - | [thread](https://forum.team-mediaportal.com/threads/eventghostplus.113463) | v1.1.3.5, 3 November 2014 | not tested |
+| eventTrigger | - | - | v1.4, 8 September 2011 | not tested |
+| File Explorer | - | [thread](https://forum.team-mediaportal.com/threads/file-explorer.72076) | v1.6.2.0, 17 August 2023 | not tested |
+| Flash Games | - | [thread](https://forum.team-mediaportal.com/threads/new-plugin-flash-games-1-0-0-3.125115) | v1.0.0.8, 7 February 2015 | not tested |
+| FRITZ!Box Manager | - | [thread](https://forum.team-mediaportal.com/threads/fritz-box-manager-deutsches-forum.103178) | v1.0.0.4786, 21 April 2014 | not tested |
+| Frustration | - | - | v0, 26 October 2010 | not tested |
+| Google Calendars | - | - | v1.0.12.0, 3 January 2014 | not tested |
+| GuiControlsDemo | - | - | v02, 14 November 2010 | not tested |
+| HeadWeb | - | - | v0.0.1.155, 17 June 2012 | not tested |
+| Hebrew Subtitle Downloader | - | - | v2.2.3.144, 2 September 2013 | not tested |
+| HECo - Home Entertainment Control | - | [thread](https://forum.team-mediaportal.com/threads/heco-home-entertainment-control-app.126818) | v1.0.0, - | not tested |
+| Hexxagon | - | - | v0.4.1, - | not tested |
+| HNBTecaj | - | - | v1.1.1, 29 September 2011 | not tested |
+| iPiMP | - | - | v5.1.0, - | not tested |
+| MediaPortal IPTV filter and url source splitter | - | [thread](https://forum.team-mediaportal.com/threads/merging-mediaportal-url-source-splitter-iptv-filter.121165) | v2.2.32.9788, 28 November 2026 | not tested |
+| iSpy | - | - | v1.1.7.0, 29 July 2013 | not tested |
+| ListeningTo | - | - | v0.5, 22 April 2011 | not tested |
+| Mein Kinoprgramm | - | - | v1.5.1, - | not tested |
+| Message Plugin | - | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | v1.0.1.1, 29 June 2013 | not tested |
+| meteo.hr | - | - | v1.1.1, 21 July 2013 | not tested |
+| MicasaVerde Vera Controller | - | - | v1.2.0.1, 18 August 2014 | not tested |
+| MP3D | - | [thread](https://forum.team-mediaportal.com/threads/beta-update-2011-10-15-mp3d-render-3d-videos-via-mediaportal.85727) | v1.4, 9 August 2013 | not tested |
+| MPCoreChanger | - | - | v1.5.0.0, 24 February 2014 | not tested |
+| MPDisplay++ - Avallanche Skin (WideScreen) | - | - | v1.0.0.0, 25 October 2015 | not tested |
+| MPDisplay++ - Avallanche Skin | - | - | v1.0.0.0, 4 November 2017 | not tested |
+| MPDisplay++ - Avalon Skin (Widescreen) | - | - | v1.1.0.0, - | not tested |
+| MPDisplay++ - Avalon Skin | - | - | v1.1.0.0, 12 January 2016 | not tested |
+| MPDisplay++ - Extended Display/Touchscreen Plugin | - | [thread](https://forum.team-mediaportal.com/threads/mpdisplay-v0-9-5-0.123027) | v1.2.0.0, 18 July 2017 | not tested |
+| MPDisplay++ - Streamed Skin (Widescreen) | - | - | v1.0.0.0, 25 October 2015 | not tested |
+| MPDisplay++ - StreamedMP Skin | - | - | v1.0.0.0, 25 October 2015 | not tested |
+| MPDomoticz | - | [thread](https://forum.team-mediaportal.com/threads/mpdomoticz-a-plugin-for-domoticz.126633) | v0.0.0.2, - | not tested |
+| MP ONLINE MIXES | - | [thread](https://forum.team-mediaportal.com/threads/new-plugin-mp-online-mixes.108988) | v1.0.0.2, 29 June 2012 | not tested |
+| MP Photo Slideshow | - | [thread](https://forum.team-mediaportal.com/threads/plugin-alpha-mp-photo-slideshow.121708) | v1.0.0.4, 16 October 2013 | not tested |
+| MPSeries mover | - | [thread](https://forum.team-mediaportal.com/threads/mpseries-mover.137484) | v1.0.0.2, - | not tested |
+| MPStreamRipper | - | - | v0.0.1.2, 20 November 2011 | not tested |
+| MPSync | [github.com/Mediaportal-Plugin-Team/MPSync](https://github.com/Mediaportal-Plugin-Team/MPSync) | [thread](https://forum.team-mediaportal.com/threads/plugin-mpsync-mediaportal-synchronization.117417/#post-975411) | v1.0.0.24, 17 April 2024 | not tested |
+| mp-transmission | - | [thread](https://forum.team-mediaportal.com/threads/release-mp-transmission-a-transmission-torrent-plugin.103772) | v0.2.2, 20 June 2013 | not tested |
+| MPTvScheduler for Android | - | [thread](https://forum.team-mediaportal.com/threads/mpextended-mobil-access-for-mp2-only-for-tv-access.137797) | v1.5.17, 27 September 2018 | not tested |
+| MP Upnp Renderer | - | - | v2.2.0.5, 7 July 2012 | not tested |
+| museMote Server for iPad | - | - | v1.0.0.0, - | not tested |
+| MuSh-Stopper | - | - | v1.0.0.1, 7 January 2011 | not tested |
+| MusicBrainzRating | - | - | v1.1, 22 April 2011 | not tested |
+| MusicInfoHandler | - | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | v3.0, 26 September 2014 | not tested |
+| Music Rating Updater | - | - | v1.0.1, 21 September 2011 | not tested |
+| MyAlarm | - | - | v2.9.3.3668, 28 October 2010 | not tested |
+| My Anime 2 | - | - | v2.6.2.4, 7 August 2012 | not tested |
+| MyChitChat | - | - | v1.0.0, - | not tested |
+| My Emulators | - | - | v3.3, - | not tested |
+| My Emulators 2 | - | - | v0.3.3.0, 9 April 2021 | not tested |
+| My MPlayer | - | - | v1.1.0, - | not tested |
+| My Netflix | - | - | v1.4.1, 7 October 2011 | not tested |
+| MyPipes | - | - | v0.1.0.0, 31 October 2010 | not tested |
+| MyPlexMedia | - | - | v1.5.0, 19 May 2012 | not tested |
+| MyScoreCenter | - | - | v2.12.0.0, 4 May 2014 | not tested |
+| MySports | - | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | v1.0.0.0, - | not tested |
+| MyTorrents | - | [thread](https://forum.team-mediaportal.com/threads/mytorrents-0-70-stable-updated-13-10-2012.56482) | v0.70, - | not tested |
+| my TvNiveauChecker | - | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | v0.8.4.5, - | not tested |
+| MyVideo Importer | - | - | v1.0.1.9, 9 May 2020 | not tested |
+| MyVolume | - | - | v1.0.6, 8 September 2011 | not tested |
+| MyWebradio | - | [thread](https://forum.team-mediaportal.com/threads/webradio-plugin-ohne-tv-test-hilfe-gesucht.118441) | v1.4.4.0, 23 September 2013 | not tested |
+| NetflixAlpha | - | [thread](https://forum.team-mediaportal.com/threads/netflix-plugin-netflixalpha.119145) | v0.1.2.3, 28 May 2014 | not tested |
+| Netflix Wrapper | - | [thread](https://forum.team-mediaportal.com/threads/new-plugin-netflix-wrapper.125254) | v1.0.0.1, - | not tested |
+| NotificationBar | - | - | v0.8.3.0, 5 August 2012 | not tested |
+| OnDemand | - | - | v0.0.0.1, - | not tested |
+| One Button Music | - | - | v2.0.2, 28 November 2011 | not tested |
+| Online photos&friends | - | - | v0.4.3.0, 30 October 2010 | not tested |
+| Opera Mobile Launcher (Web Browser) | - | - | v0.3, 28 October 2011 | not tested |
+| Pandora MusicBox | - | - | v1.3.3, 20 July 2012 | not tested |
+| PureAudio Music Player | - | - | v0.2.4.0, 29 October 2011 | not tested |
+| RAW Picture Viewer | - | [thread](https://forum.team-mediaportal.com/threads/raw-viewer-plugin-for-mediaportal-1-2-0.106245) | v0.3.0.3, 15 June 2012 | not tested |
+| Recordings Copier and Deleter | - | - | v1.0.0.0, - | not tested |
+| Satellite Manager | - | - | v0.0.1, - | not tested |
+| ShortCut'er | - | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | v2.1.3, 1 February 2015 | not tested |
+| Shoutcast Directory | - | - | v0.9.5.0, - | not tested |
+| Smart Playlists | - | - | v1.1.4.7, 7 July 2013 | not tested |
+| Spectrum Analyzer | - | - | v2.0.0.10, - | not tested |
+| Stocks & Indices (deprecated) | - | - | v1.9.1, 17 May 2019 | not tested |
+| Streamradio | - | - | v0.6.5.1, 30 October 2010 | not tested |
+| TEMPer | - | - | v1.0.2, - | not tested |
+| Translator | - | - | v1.0, - | not tested |
+| TvPortal for AppleTV | - | [thread](https://forum.team-mediaportal.com/threads/tvportal-appletv-tv-frontend.134847) | v1.9, 1 June 2018 | not tested |
+| TvPortal for iOS | - | - | v1.9, 1 June 2018 | not tested |
+| TV Server Thumbnailer Script | - | [thread](https://forum.team-mediaportal.com/threads/tv-thumbnailer-custom-rec-tv-thumbs-better-h264-support.113415) | v2012.10.28, - | not tested |
+| MediaPortal Url Source Splitter | - | - | v1.0.0.3312, 7 August 2014 | not tested |
+| Videoload Plugin (German only) | - | - | v0.2, 28 October 2010 | not tested |
+| W7 Caller ID | - | - | v3.0.1.0, 12 March 2013 | not tested |
+| WatchedSynchronizer | - | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | v0.5.4.3, 28 January 2015 | not tested |
+| Web Radio Importer | - | - | v0.2.0.0, 10 May 2011 | not tested |
+| WiFiManager | - | - | v1.1.0, 22 September 2013 | not tested |
+| WOL-PowerManager | - | - | v0.5.0.4, 1 October 2012 | not tested |
+| xpTunes | - | - | v0.0.0.7, 8 September 2012 | not tested |
+| YAC Listener Caller-ID | - | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | v1.1.4.2, 30 January 2014 | not tested |
+| Yahtzee | - | - | v0.3, 30 October 2010 | not tested |
+| Youtube.Fm | - | - | v0.8.3.305, 10 February 2012 | not tested |
+| yrWeather | - | [thread](https://forum.team-mediaportal.com/threads/yrweather-plugin-1-0-2-0.85925) | v1.3.0.0, 23 July 2012 | not tested |
+
 ## 7. Not rescuable — separate list
 
 ### 7.1 No source code exists
@@ -167,7 +289,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Note |
 |---|---|---|---|
-| BrowseTheWeb | [github.com/Mediaportal-Plugin-Team/BrowseTheWeb](https://github.com/Mediaportal-Plugin-Team/BrowseTheWeb) | - | GeckoFX 45 is 32-bit only |
+| BrowseTheWeb | [github.com/Mediaportal-Plugin-Team/BrowseTheWeb](https://github.com/Mediaportal-Plugin-Team/BrowseTheWeb) | [thread](https://forum.team-mediaportal.com/threads/browse-the-web-webbrowser.107285) | GeckoFX 45 is 32-bit only |
 | MyVideoRedo | [github.com/bpohvoodoo/MPVideoRedo5](https://github.com/bpohvoodoo/MPVideoRedo5) | - | VideoReDo discontinued |
 | My Anime 3 | [github.com/ShokoAnime/MyAnime3](https://github.com/ShokoAnime/MyAnime3) | [thread](https://forum.team-mediaportal.com/threads/my-anime-3.107475) | repository archived, Shoko and TVDB v1 |
 
@@ -209,6 +331,7 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Portable, S | 0 |
 | Portable, M | 0 |
 | Blocked (no source, dead service, native code) | 10 |
+| Repository plugin entries not yet assessed (not tested) | 115 |
 
 ## 10. How this page is produced
 
