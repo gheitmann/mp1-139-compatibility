@@ -55,7 +55,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Xface Skin | 1.9 | 30 October 2010 | Harley | [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready for download 27.7... | - | not tested |
 | Titan Extended | 5.0.1.5 | 26 March 2024 | ncoH | [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - | [github.com/gheitmann/TitanExtended](https://github.com/gheitmann/TitanExtended) | 1.39 (c) 5.0.1.6 |
 | LCARS | 11.5 | 18 November 2023 | catavolt | [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - | - | author maintains it - use his release |
-| Ares | 1.0.11.0 | 16 May 2023 | wizard123 | [forum](https://forum.team-mediaportal.com/forums/ares-skin-feedback.716/) | - | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | not tested |
+| Ares | 1.0.11.0 | 16 May 2023 | wizard123 | [forum](https://forum.team-mediaportal.com/forums/ares-skin-feedback.716/) | - | [github.com/gheitmann/Ares](https://github.com/gheitmann/Ares) | not tested |
 | CLR | 1.1 | 25 October 2010 | cul8er | [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - | - | not tested |
 | Reflex Skin | 0.0.0.161 | 17 June 2012 | pilehave | [thread](https://forum.team-mediaportal.com/threads/skin-preview-reflex.107951) | - | - | not tested |
 | DefaultWide HD | 1.4 | 18 May 2015 | catavolt | [thread](https://forum.team-mediaportal.com/threads/defaultwide-hd.128001) | - | [github.com/Mediaportal-Plugin-Team/DefaultWideHD](https://github.com/Mediaportal-Plugin-Team/DefaultWideHD) | core (ships with 1.39) |
@@ -99,6 +99,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | GUIWikipedia | [github.com/gheitmann/GUIWikipedia](https://github.com/gheitmann/GUIWikipedia) | - | - | own port |
 | Extensions | [github.com/Mediaportal-Plugin-Team/mpei-plugin](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | - | MPEI 1.6.0.8 |
 | LogoManager | [github.com/gheitmann/logomanager-php](https://github.com/gheitmann/logomanager-php) | [thread](https://forum.team-mediaportal.com/threads/logomanager-0-0-0-4-23-12-2013.119376) | - | own port |
+| Ares | [github.com/gheitmann/Ares](https://github.com/gheitmann/Ares) | - | - | 1.4.0.999 skin+AresPlugin (fonts/textures/paths fixed), x86 and x64 verified |
 | Global Music Search | [github.com/Mediaportal-Plugin-Team/global-music-search](https://github.com/Mediaportal-Plugin-Team/global-music-search) | - | - | 2.1.0.12 (official release), loads in x86 and x64 |
 | MultiShortcut | [svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | - | 2.7.0.0 (ISetupForm cast fix), x86 and x64 verified |
 | InfoService | [github.com/Mediaportal-Plugin-Team/InfoService](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | - | 1.9.0.81 (official release), loads in x86 and x64 |
@@ -113,7 +114,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| Ares | [github.com/Mediaportal-Plugin-Team/Ares](https://github.com/Mediaportal-Plugin-Team/Ares) | - | - | compiles with 0 errors |
 | TVServerKodi | [github.com/Mediaportal-Plugin-Team/TVServerKodi](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | - | compiles, needs a TV server to test |
 | Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | compiles, needs a TV server to test |
 | TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | compiles with 0 errors |
@@ -202,8 +202,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 10 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
-| Plugins running on 1.39 | 41 |
-| Plugins building, test open | 5 |
+| Plugins running on 1.39 | 42 |
+| Plugins building, test open | 4 |
 | Plugins needing no port | 5 |
 | Portable, S | 6 |
 | Portable, M | 4 |
