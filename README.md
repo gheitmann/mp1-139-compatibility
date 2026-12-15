@@ -110,6 +110,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | VoiceMemo | 1.39 (c) | 1.9.1 → 1.0.1 | 2026-12-06 | 2016-02-20 | [yes](https://github.com/gheitmann/VoiceMemo) | [thread](https://forum.team-mediaportal.com/threads/voicememo-plugin-v1-0-0-for-mediaportal-1-2-0-and-higher.98560) | - |
 | Volume Control | 1.39 (c) | 1.9.1 → 1.0.1 | 2026-12-06 | 2016-02-20 | [yes](https://github.com/gheitmann/VolumeControl) | - | - |
 | World Clock | 1.39 (c) | 1.9.1 → 2.0.0 | 2026-12-06 | 2016-02-20 | [yes](https://github.com/gheitmann/WorldClock) | - | clean-room rebuild |
+| MyTorrents | 1.39 (c) | 0.70 → 1.1.0.0 | 2026-11-25 | - | [yes](https://github.com/Mediaportal-Plugin-Team/mp-mytorrents) | [thread](https://forum.team-mediaportal.com/threads/mytorrents-0-70-stable-updated-13-10-2012.56482) | builds with MP-TVSeries 4.5.1.999 reference; window 5678 opens and renders (not connected) in x64; configured torrent backend and MPE1 open |
 | OnlineVideos | 1.39 (c) | 2.9.2.0 → 2.9.2 | 2026-11-25 | 2026-09-21 | [yes](https://github.com/MediaPortal/mp-onlinevideos2) | - | required by Trailers |
 | LogoManager | 1.39 (c) | 1.0.0.3 → - | 2026-10-16 | 2022-11-27 | [yes](https://github.com/gheitmann/logomanager-php) | [thread](https://forum.team-mediaportal.com/threads/logomanager-0-0-0-4-23-12-2013.119376) | own port |
 | Extensions | 1.39 (c) | 1.2.2.199 → 1.5.0.43 | 2026-07-16 | 2014-04-28 | [yes](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | MPEI 1.6.0.8 |
@@ -119,14 +120,23 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | InfoService | 1.39 (c) | 1.8.5 → 1.9.0.81 | 2025-03-20 | 2023-05-16 | [yes](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | official release, loads in x86 and x64 |
 | Schedules Direct | 1.39 (c) | 1.11.0 → 1.13.0.41 | 2025-03-20 | 2015-04-05 | [yes](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | official v1.13.0.41 / plugin 1.11.0.2: verified in the real TV Server 1.39 x64: loads, starts (creates its settings rows), clean stop; live guide download untested (no account) |
 | ComSkip Monitored | 1.39 (c) | 1.0.2.999 | 2025-02-28 | 2013-08-19 | [yes](https://github.com/erikkaashoek/Comskip) | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | clean-room rebuild (baseline skips old recordings, missing-exe log throttled, CompatibleVersion); verified in the real TV Server 1.39 x64: loads, starts, clean stop |
+| MPSync | 1.39 (c) | 1.0.0.24 → 1.0.5.999 | 2024-12-20 | 2024-04-17 | [yes](https://github.com/Mediaportal-Plugin-Team/MPSync) | [thread](https://forum.team-mediaportal.com/threads/plugin-mpsync-mediaportal-synchronization.117417/#post-975411) | AnyCPU build; process loads and starts in 1.39 x64 and x86; forum reports MPSync works on x86/x64; MPE1 open |
+| MyVideo Importer | 1.39 (c) | 1.0.1.9 → 1.0.1.999 | 2024-03-19 | 2020-05-09 | [yes](https://github.com/andrewjswan/mediaportal-myvideo-importer) | - | AnyCPU build; window 99555 opens and renders in x64 (Titan skin); x86/MPE1 open |
+| Spectrum Analyzer | 1.39 (c) | 2.0.0.10 → 2.0.0.999 | 2024-03-19 | - | [yes](https://github.com/andrewjswan/mediaportal.spectrum.analyzer) | - | AnyCPU build; process plugin loads and starts in x64 and x86; MPE1 open |
 | MovPicNFO | 1.39 (c) | 1.6.0.0 → 1.6.0.999 | 2019-03-21 | 2013-12-31 | [yes](https://github.com/Scrounger/movpicnfo) | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | x86, standalone tool, needs admin, build and start verified on 1.39 |
 | My Films | 1.39 (c) | 6.1.2.999 | 2017-10-08 | 2015-10-25 | [yes](https://github.com/GuzziMP/my-films) | - | NLog 1.0, MediaInfoWrapper, WScript.Shell late binding, x86 and x64 verified |
 | TsBufferExtractor | 1.39 (c) | 0.6.2.0 → 0.6.2.999 | 2017-05-27 | - | [yes](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | verified in the real TV Server 1.39 x64: loads, starts, HTTP channel port 9998 open, clean stop |
 | MPCleaner | 1.39 (c) | 1.1.0.22 → 1.1.1 | 2016-09-14 | 2021-10-30 | [yes](https://github.com/m3rcury/MPCleaner) | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | port of 1.1.0.16, SQLite 1.0.117 refs, x86 and x64 verified |
 | TVWishList | 1.39 (c) | 1.4.5.0 → 1.4.6.999 | 2016-02-03 | - | [yes](https://github.com/huha001/TvWishList) | - | client loads in x86/x64; TV Server DLL verified in the real TV Server 1.39 x64; fixed stop hang (pipe Connect(500), AnyCPU) |
 | Intelligent Frame Correction | 1.39 (c) | 2.0.4 → 2.0.4.999 | 2015-03-26 | 2013-12-14 | [yes](https://github.com/Marvman/intelligent-frame-correction) | - | DirectX-using entfernt, AnyCPU, x86 and x64 verified |
+| mp-transmission | 1.39 (c) | 0.2.2 → 1.0.0.0 | 2015-03-16 | 2013-06-20 | [yes](https://github.com/bushbrother/mp-transmission) | [thread](https://forum.team-mediaportal.com/threads/release-mp-transmission-a-transmission-torrent-plugin.103772) | AnyCPU build; window 56345 opens in x64; old skin shows literal #header.label; no Transmission daemon configured; x86/MPE1 open |
 | mpNZB | 1.39 (c) | 1.5.5 → 1.5.5.999 | 2013-07-08 | - | [yes](https://github.com/Shukuyen/mpNZB) | - | AnyCPU build, destinations fixed, x86 and x64 verified; bundled sites are from 2013 |
+| Android Remote | 1.39 (c) | 0.2.4 → 0.2.4.0 | - | 2011-02-04 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AndroidRemote/) | - | SVN AndroidRemote; process plugin AndroidServer loads and starts in x64 and x86; MPE1 open |
 | MultiShortcut | 1.39 (c) | 2.7.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | ISetupForm cast fix, x86 and x64 verified |
+| Music Rating Updater | 1.39 (c) | 1.0.1 → 1.0.1.0 | - | 2011-09-21 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicRatingUpdater/) | - | SVN MusicRatingUpdater; process plugin loads and starts in x64 and x86; MPE1 open |
+| MusicBrainzRating | 1.39 (c) | 1.1 → 1.2.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicBrainzRating/) | - | SVN MusicBrainzRating; process plugin loads and starts in x64 and x86; real artwork and MPE1 open |
+| my TvNiveauChecker | 1.39 (c) | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code archive; VB process plugin loads and starts in x64 and x86; MPE1 open |
+| One Button Music | 1.39 (c) | 2.0.2 → 2.0.2.0 | - | 2011-11-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | SVN OneButtonMusic; process plugin loads and starts in x64 and x86; MPE1 open |
 | SkinInfo | 1.39 (c) | 1.0.0 | - | 2023-11-23 | no | - | official release by PBK, AnyCPU, loads in x86 and x64 |
 | World Weather Lite (SharpDX) | 1.39 (c) | 1.3.4 | - | 2024-01-28 | no | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | x64, SharpDX: loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
 
@@ -134,6 +144,17 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
+| ShortCut'er | build open | 2.1.3 | 2015-02-01 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN ShortCuter&SkinEditor; builds x64 (CompatibleVersion/Utils fixes); runtime test and MPE1 open |
+| BackupSettings | build open | 1.2.2.13 | 2014-10-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BackupSettings) | - | upstream AnyCPU 1.3.0.29 builds; assembly loads in x64; window/setup runtime test and MPE1 open |
+| MicasaVerde Vera Controller | build open | 1.2.0.1 | 2014-08-18 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/VeraControl/) | - | SVN VeraControl; builds x64; loads as window plugin in x64; window/skin runtime test and MPE1 open |
+| FRITZ!Box Manager | build open | 1.0.0.4786 | 2014-04-21 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/FritzBox/) | [thread](https://forum.team-mediaportal.com/threads/fritz-box-manager-deutsches-forum.103178) | SVN FritzBox; builds x64; runtime test and MPE1 open |
+| WiFiManager | build open | 1.1.0 | 2013-09-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | SVN WiFiManager; builds x64; runtime test and MPE1 open |
+| Hebrew Subtitle Downloader | build open | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
+| NotificationBar | build open | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
+| Connect 4 | build open | 0.4.1 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Connect4/) | - | SVN Connect4; builds x64 after legacy API fixes; window 22031969 init fails in UpdateButtonStates (legacy skin control binding); runtime test and MPE1 open |
+| Yahtzee | build open | 0.3 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Yahtzee/) | - | SVN Yahtzee; builds x64; runtime test and MPE1 open |
+| Frustration | build open | 0 | 2010-10-26 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN Frustration; builds x64; runtime test and MPE1 open |
+| Hexxagon | build open | 0.4.1 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; builds x64; runtime test and MPE1 open |
 
 ## 4. No port needed
 
@@ -158,49 +179,32 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| MPSync | portable S | 1.0.0.24 | 2024-04-17 | - | [yes](https://github.com/Mediaportal-Plugin-Team/MPSync) | [thread](https://forum.team-mediaportal.com/threads/plugin-mpsync-mediaportal-synchronization.117417/#post-975411) | Upstream AnyCPU v1.0.5.124 (2024); build/package/test open |
 | DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Upstream AnyCPU v1.0.5.108 (2024); build/package/test open |
-| MyVideo Importer | portable S | 1.0.1.9 | 2020-05-09 | - | [yes](https://github.com/andrewjswan/mediaportal-myvideo-importer) | - | Upstream AnyCPU v1.0.1.19 (2024); build/package/test open |
-| Axis Cameras | portable S | 1.1.3.0 | 2015-02-08 | - | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | Google Code source archive; camera stream viewer |
-| ShortCut'er | portable S | 2.1.3 | 2015-02-01 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN source; keyboard shortcuts + skin editor; retarget + MPE1 open |
-| WatchedSynchronizer | portable S | 0.5.4.3 | 2015-01-28 | - | [yes](https://github.com/antihero05/WatchedSynchronizer) | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | GitHub source; deprecated upstream; retarget + MPE1 open |
-| BackupSettings | portable S | 1.2.2.13 | 2014-10-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BackupSettings) | - | Upstream AnyCPU v1.3.0.29 (2025); build/package/test open |
-| MusicInfoHandler | portable S | 3.0 | 2014-09-26 | - | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code source archive; background metadata scraper |
-| MicasaVerde Vera Controller | portable S | 1.2.0.1 | 2014-08-18 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/VeraControl/) | - | SVN source; Vera HTTP scene control; retarget + MPE1 open |
-| FRITZ!Box Manager | portable S | 1.0.0.4786 | 2014-04-21 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/FritzBox/) | [thread](https://forum.team-mediaportal.com/threads/fritz-box-manager-deutsches-forum.103178) | SVN source; FRITZ!Box call/info integration; retarget + MPE1 open |
-| YAC Listener Caller-ID | portable S | 1.1.4.2 | 2014-01-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN source; YAC caller ID client; retarget + MPE1 open |
-| WiFiManager | portable S | 1.1.0 | 2013-09-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | SVN source; WLAN connect UI; retarget + MPE1 open |
-| Hebrew Subtitle Downloader | portable S | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; Subtitle Downloader provider; retarget + test open |
+| Axis Cameras | portable S | 1.1.3.0 | 2015-02-08 | - | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | Google Code archive; project has x86-only configurations; AnyCPU retarget open |
+| WatchedSynchronizer | portable S | 0.5.4.3 | 2015-01-28 | - | [yes](https://github.com/antihero05/WatchedSynchronizer) | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | GitHub antihero05/WatchedSynchronizer; needs MP-TVSeries/WindowPlugins API adaptation |
+| MusicInfoHandler | portable S | 3.0 | 2014-09-26 | - | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; build blocked on old Allmusic scraper API |
+| YAC Listener Caller-ID | portable S | 1.1.4.2 | 2014-01-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN CallerId; build blocked on Microsoft.Office interop reference |
 | Message Plugin | portable S | 1.0.1.1 | 2013-06-29 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/) | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | SVN source; old messaging plugin; retarget + MPE1 open |
-| mp-transmission | portable S | 0.2.2 | 2013-06-20 | - | [yes](https://github.com/bushbrother/mp-transmission) | [thread](https://forum.team-mediaportal.com/threads/release-mp-transmission-a-transmission-torrent-plugin.103772) | GitHub source; Transmission RPC; retarget + MPE1 open |
-| W7 Caller ID | portable S | 3.0.1.0 | 2013-03-12 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN source; W7 Caller ID client; retarget + MPE1 open |
-| NotificationBar | portable S | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code source archive; global notification bar |
-| One Button Music | portable S | 2.0.2 | 2011-11-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | SVN source; play-key handling; retarget + MPE1 open |
-| Music Rating Updater | portable S | 1.0.1 | 2011-09-21 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicRatingUpdater/) | - | SVN source; writes ratings to file tags; retarget + MPE1 open |
-| MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | SVN source; per-channel volume values; retarget + MPE1 open |
-| ListeningTo | portable S | 0.5 | 2011-04-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source; listening-status integration; retarget + MPE1 open |
-| MusicBrainzRating | portable S | 1.1 | 2011-04-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicBrainzRating/) | - | SVN source; MusicBrainz rating submit; retarget + MPE1 open |
-| Android Remote | portable S | 0.2.4 | 2011-02-04 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AndroidRemote/) | - | SVN source; web-server remote; retarget + MPE1 open |
-| MyPipes | portable S | 0.1.0.0 | 2010-10-31 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | SVN source; puzzle game; retarget + MPE1 open |
-| Connect 4 | portable S | 0.4.1 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Connect4/) | - | SVN source; simple board game; retarget + MPE1 open |
-| Yahtzee | portable S | 0.3 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Yahtzee/) | - | SVN source; dice game; retarget + MPE1 open |
-| MyAlarm | portable S | 2.9.3.3668 | 2010-10-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | SVN source; local alarm/reminder; retarget + MPE1 open |
-| Frustration | portable S | 0 | 2010-10-26 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN source; simple board game; retarget + MPE1 open |
-| Hexxagon | portable S | 0.4.1 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN source; simple board game; retarget + MPE1 open |
-| My Emulators | portable S | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; external emulator launcher; retarget + MPE1 open |
-| My MPlayer | portable S | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | SVN source; external MPlayer window; retarget + MPE1 open |
-| my TvNiveauChecker | portable S | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code source archive; blocks configured TV programs |
-| MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | SVN source; TheSportsDB.com API; retarget + MPE1 open |
-| MyTorrents | portable S | 0.70 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/mp-mytorrents) | [thread](https://forum.team-mediaportal.com/threads/mytorrents-0-70-stable-updated-13-10-2012.56482) | Upstream repo updated for 1.39 x64; build/package/test open |
-| Spectrum Analyzer | portable S | 2.0.0.10 | - | - | [yes](https://github.com/andrewjswan/mediaportal.spectrum.analyzer) | - | Upstream AnyCPU v2.0.0.22 (2024); build/package/test open |
+| W7 Caller ID | portable S | 3.0.1.0 | 2013-03-12 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; build blocked on Microsoft.Office interop reference |
+| MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | SVN checkout contains only MpeRelease metadata; source missing |
+| ListeningTo | portable S | 0.5 | 2011-04-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source; checkout missing ListeningTo.Core/Panels/TemplatePanel.cs; build blocked |
+| MyPipes | portable S | 0.1.0.0 | 2010-10-31 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | SVN source; build blocked on legacy Microsoft.DirectX reference |
+| MyAlarm | portable S | 2.9.3.3668 | 2010-10-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | SVN source; compile blocked on TvEngine/PowerScheduler.Interfaces reference |
+| My Emulators | portable S | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; GUIFacadeControl View/ViewMode API rework needed before build |
+| My MPlayer | portable S | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | SVN source; project reference metadata needs repair before build |
+| MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | SVN Sport folder empty; source missing |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
+| MediaPortal IPTV filter and url source splitter | portable M | 2.2.32.9788 | 2026-11-28 | - | [yes](https://github.com/MediaPortal/MediaPortal-1/tree/MP1-4155-FEAT-Merge_of_IPTV_filter_and_MediaPortal_Url_Source_Splitter) | [thread](https://forum.team-mediaportal.com/threads/merging-mediaportal-url-source-splitter-iptv-filter.121165) | Forum 2026-12-15: source in MediaPortal/MediaPortal-1 branch MP1-4155-FEAT-Merge_of_IPTV_filter_and_MediaPortal_Url_Source_Splitter; DirectShow filter x64 build/test open |
+| mvCentral | portable M | 1.0.3.432 | 2023-05-25 | - | [yes](https://github.com/andrewjswan/mvcentral) | - | Forum 2026-12-15 reports working in 1.39; upstream fork andrewjswan/mvcentral; build/test open |
 | My Emulators 2 | portable M | 0.3.3.0 | 2021-04-09 | - | [yes](https://github.com/brownard/MyEmulators2) | - | SVN + GitHub source; larger rework; retarget + MPE1 open |
+| CECRemote | portable M | 0.9.7 | 2016-02-28 | - | [yes](https://github.com/andrewjswan/CECRemote) | [thread](https://forum.team-mediaportal.com/threads/cecremote-control-mediaportal-using-your-tvs-remote.114029) | Forum 2026-12-15 reports working in 1.39; upstream fork andrewjswan/CECRemote; libcec x64 to verify |
 | CentralizedDatabase | portable M | 0.6.0.4 | 2015-02-14 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CentralizedDatabase/) | [thread](https://forum.team-mediaportal.com/threads/centralizeddatabase.129630) | SVN source; multi-HTPC database/folder sync; retarget + MPE1 open |
 | AirPlayer | portable M | 0.5.0.0 | 2014-10-11 | - | [yes](https://github.com/brownard/ShairportSharp) | [thread](https://forum.team-mediaportal.com/threads/airplayer-airport-express-speaker-emulator.124789) | GitHub source; AirPlay server + MP plugin; retarget + MPE1 open |
+| MediaPortal Url Source Splitter | portable M | 1.0.0.3312 | 2014-08-07 | - | [yes](https://github.com/MediaPortal/MediaPortal-1/tree/MP1-4155-FEAT-Merge_of_IPTV_filter_and_MediaPortal_Url_Source_Splitter) | - | Forum 2026-12-15: source in MediaPortal/MediaPortal-1 branch MP1-4155-FEAT-Merge_of_IPTV_filter_and_MediaPortal_Url_Source_Splitter; DirectShow filter x64 build/test open |
 | MyScoreCenter | portable M | 2.12.0.0 | 2014-05-04 | - | [yes](https://code.google.com/archive/p/scorecenter/) | - | Google Code source archive; configurable web scraping |
 | Canadian Weather Using Environment Canada Content | portable M | 0.9.9.5 | 2012-01-18 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CanadianWeather/) | - | SVN source; Environment Canada feed URLs to check; retarget + MPE1 open |
 | PureAudio Music Player | portable M | 0.2.4.0 | 2011-10-29 | - | [yes](https://code.google.com/archive/p/pureaudio-mediaportal-plugin/) | - | Google Code source archive; external WASAPI player |
@@ -214,7 +218,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| MediaPortal IPTV filter and url source splitter | blocked (L) | 2.2.32.9788 | 2026-11-28 | - | [yes](https://github.com/Mediaportal-Plugin-Team/MPUrlSourceSplitter) | [thread](https://forum.team-mediaportal.com/threads/merging-mediaportal-url-source-splitter-iptv-filter.121165) | Same MPUrlSourceSplitter repo, README/LICENSE only; DirectShow filter/splitter; source unpublished, no x64 build (L). |
 | File Explorer | blocked (L) | 1.6.2.0 | 2023-08-17 | - | no | [thread](https://forum.team-mediaportal.com/threads/file-explorer.72076) | No source found; in-MP file manager (browse, copy, move, rename, delete); binary only; full 1.39 rewrite needed (L). |
 | WTV Organizer | blocked (L) | 1.0.14.0 | 2022-12-28 | - | no | - | No public source found; depends on retired TheTVDB v1; needs new v4 client and WTV metadata rewrite (L). |
 | MPDisplay++ - Avallanche Skin | blocked (L) | 1.0.0.0 | 2017-11-04 | - | no | - | MPDisplay++ Avallanche skin (4:3) for discontinued second-screen host; mpdisplay2.de dead; skin only, blocked (L). |
@@ -228,7 +231,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Essential Widescreen | blocked (L) | 0.9.5.2 | 2014-11-24 | - | no | - | MPDisplay++ skin (Essential Widescreen); host discontinued, mpdisplay2.de dead, no source; cannot run on 1.39 (L). |
 | Essential | blocked (L) | 0.9.5.2 | 2014-11-24 | - | no | - | Skin for discontinued MPDisplay++ second-screen host; vendor site mpdisplay2.de dead; host source missing; not portable (L). |
 | EventGhostPlus | blocked (L) | 1.1.3.5 | 2014-11-03 | - | no | [thread](https://forum.team-mediaportal.com/threads/eventghostplus.113463) | No public source found; sends and receives EventGhost events; binary only; rebuild around EventGhost event protocol (L). |
-| MediaPortal Url Source Splitter | blocked (L) | 1.0.0.3312 | 2014-08-07 | - | [yes](https://github.com/Mediaportal-Plugin-Team/MPUrlSourceSplitter) | - | Source repo Mediaportal-Plugin-Team/MPUrlSourceSplitter has README/LICENSE only; native DirectShow filter (L). |
 | ARC - Audio Renderer Changer | blocked (L) | 0.9.3 | 2014-07-10 | - | no | - | No source found; switches Windows audio endpoints via CoreAudio; binary only; new device-switch implementation needed (L). |
 | Media Slayer | blocked (L) | 1.7.3 | 2014-01-01 | - | no | - | No public source found; orchestrates external encoder tools; a new scheduling/conversion plugin would be needed (L). |
 | MP Photo Slideshow | blocked (L) | 1.0.0.4 | 2013-10-16 | - | no | [thread](https://forum.team-mediaportal.com/threads/plugin-alpha-mp-photo-slideshow.121708) | No source found; picture slideshow with templates; binary only; rebuild from scratch needed (L). |
@@ -293,8 +295,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| mvCentral | blocked (L) | 1.0.3.432 | 2023-05-25 | - | [yes](https://github.com/trevornicholls/mvcentral) | - | Source exists; ships x86 MediaInfo in-process; x64 needs new MediaInfo wrapper plus retarget and test (L). |
-| CECRemote | blocked (L) | 0.9.7 | 2016-02-28 | - | [yes](https://github.com/tuomas-k/CECRemote) | [thread](https://forum.team-mediaportal.com/threads/cecremote-control-mediaportal-using-your-tvs-remote.114029) | Source exists; uses libcec and LibCecSharp x86; needs x64 libcec build and interop rework (L). |
 | Burner | blocked (L) | 1.1.0.22 | 2011-09-17 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Burner/) | - | Source exists; burns via madlldlib, MediaInfo and Cygwin DLLs loaded in-process (x86); no x64 burning stack (L). |
 
 ## 8. Recommendations for skin updates
@@ -321,12 +321,12 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 59 |
-| Plugins building, test open | 0 |
+| Plugins running on 1.39 | 69 |
+| Plugins building, test open | 11 |
 | Plugins needing no port | 14 |
-| Portable, S | 35 |
-| Portable, M | 9 |
-| Blocked (no source, dead service, native code) | 72 |
+| Portable, S | 14 |
+| Portable, M | 13 |
+| Blocked (no source, dead service, native code) | 68 |
 
 ## 10. How this page is produced
 
