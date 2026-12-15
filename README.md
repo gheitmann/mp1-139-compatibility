@@ -121,6 +121,7 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 | Schedules Direct | [github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | compiles, needs a TV server to test |
 | TV-Movie EPG Import++ | [github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | - | compiles with 0 errors |
 | Subtitle Downloader | [github.com/Mediaportal-Plugin-Team/subtitledownloader](https://github.com/Mediaportal-Plugin-Team/subtitledownloader) | [thread](https://forum.team-mediaportal.com/threads/subtitledownloader.71651) | - | compiles after NuGet restore |
+| TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | 0.6.2.999: 0 errors, plugin instantiates against 1.39 TV Server assemblies (probe); no TV Server run |
 
 ## 4. No port needed
 
@@ -146,7 +147,6 @@ Every row is based on the MediaPortal extension repository, read on 14 December 
 
 | Plugin | Source | Support | Effort | Note |
 |---|---|---|---|---|
-| TsBufferExtractor | [github.com/regeszter/TsBufferExtractor](https://github.com/regeszter/TsBufferExtractor) | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | M | TvController plus remoting 9998 against x64 |
 | My Films | [github.com/GuzziMP/my-films](https://github.com/GuzziMP/my-films) | - | L | MTN and ffmpeg 55 x86 inside the MP process |
 
 ## 7. Not rescuable — separate list
@@ -203,10 +203,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 31 |
 | Plugins running on 1.39 | 45 |
-| Plugins building, test open | 4 |
+| Plugins building, test open | 5 |
 | Plugins needing no port | 5 |
 | Portable, S | 5 |
-| Portable, M | 2 |
+| Portable, M | 1 |
 | Blocked (no source, dead service, native code) | 12 |
 
 ## 10. How this page is produced
