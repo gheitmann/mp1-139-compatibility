@@ -136,6 +136,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Android Remote | 1.39 (c) | 0.2.4 → 0.2.4.0 | - | 2011-02-04 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AndroidRemote/) | - | SVN AndroidRemote; process plugin AndroidServer starts in x64 and x86; TCP listener verified on 127.0.0.1:8200; stale VLC manifest entries removed; release gheitmann/AndroidRemote v0.2.4.0 (MPE1 32,614 B + SHA256) passes preflight and client smoke |
 | Axis Cameras | 1.39 (c) | 1.1.3.0 | - | 2015-02-08 | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | Google Code archive; builds x64 after removing net40 polyfill, duplicate Common.Utils ref, x86 PlatformTarget and updating MP refs; guarded missing OK dialog lookup (window 2002) that threw NullReferenceException in OnPageLoad; clean MPE1 200,780 B with 7 plugin assemblies, Autofac, System.Windows.Interactivity and Titan skin; window 9548 opens and renders Titan layout with empty camera list (Cameras: 0) in x64 Titan client; release gheitmann/AxisCameras v1.1.3.0 passes preflight and client smoke |
 | Connect 4 | 1.39 (c) | 0.4.1 → 0.4.1.0 | - | 2010-10-30 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Connect4/) | - | SVN Connect4; 16 missing skin/media/sound assets recovered; duplicate skin control ids and togglebutton->checkbutton fixed (old UpdateButtonStates NRE gone); clean MPE1 with Titan skin assets; window 22031969 opens with 7x6 board and controls in x64 Titan client; release gheitmann/Connect4 v0.4.1.0 (MPE1 53,257 B + SHA256) passes preflight and client smoke |
+| FRITZ!Box Manager | 1.39 (c) | 1.0.0.4786 → 1.0.0.0 | - | 2014-04-21 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/FritzBox/) | [thread](https://forum.team-mediaportal.com/threads/fritz-box-manager-deutsches-forum.103178) | SVN FritzBox; rebuilt x64 (CompatibleVersion 1.39.0.0); recovered 9 Titan media files; clean MPE1 1,635,267 B (23 files) with Titan skin/language/media; removed bundled Dialogs.dll because MPEMaker hangs on that destination; window 464554871 opens and renders Titan layout in x64 client (no router configured; [missing label] placeholder); release gheitmann/FritzBox v1.0.0.0 passes preflight and smoke |
 | Frustration | 1.39 (c) | 0 → 0.3.0.0 | - | 2010-10-26 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN Frustration; 36 missing skin/media/sound assets recovered; duplicate skin control ids and togglebutton->checkbutton fixed; clean MPE1 with Titan skin assets; window 32647501 opens with Ludo board, dice and controls in x64 Titan client; release gheitmann/Frustration v0.3.0.0 (MPE1 139,386 B + SHA256) passes preflight and client smoke |
 | Hexxagon | 1.39 (c) | 0.4.1 → 0.4.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; 40 missing skin/media/sound files recovered from SVN; duplicate skin control ids fixed; togglebutton -> checkbutton; explicit button control binding; window 1234711 opens with honeycomb board and controls in x64 Titan client; release gheitmann/MyHexxagon v0.4.1.0 (MPE1 352,618 B + SHA256) passes preflight and client smoke |
 | ListeningTo | 1.39 (c) | 0.5 → 0.5.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source completed; builds x64 AnyCPU; Skype integration late-bound (no interop DLL); ListeningTo.Core packaged for plugin and repeater; release gheitmann/ListeningTo v0.5.0.0 (MPE1 65,821 B + SHA256) passes preflight and client smoke (x64 + x86) |
@@ -161,7 +162,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| FRITZ!Box Manager | build open | 1.0.0.4786 | 2014-04-21 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/FritzBox/) | [thread](https://forum.team-mediaportal.com/threads/fritz-box-manager-deutsches-forum.103178) | SVN FritzBox; builds x64; runtime test and MPE1 open |
 | Hebrew Subtitle Downloader | build open | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
 | NotificationBar | build open | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
 | My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | 1.0.1.0: builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes, GUIFacadeControl CurrentLayout and Share.DefaultLayout/Pincode; assembly loads and Init succeeds in x64 with language/config files; window runtime test and MPE1 open |
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 86 |
-| Plugins building, test open | 4 |
+| Plugins running on 1.39 | 87 |
+| Plugins building, test open | 3 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
