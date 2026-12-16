@@ -133,6 +133,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | WatchedSynchronizer | 1.39 (c) | 0.5.4.3 → 0.5.4.4 | 2015-02-07 | 2015-01-28 | [yes](https://github.com/antihero05/WatchedSynchronizer) | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | builds AnyCPU after Configuration.exe/MP-TVSeries reference fixes; null-config startup fix; process loads and starts in x64 and x86; release gheitmann/WatchedSynchronizer v0.5.4.4 (MPE1 + SHA256) passes preflight and client smoke; sync target database open |
 | mpNZB | 1.39 (c) | 1.5.5 → 1.5.5.999 | 2013-07-08 | - | [yes](https://github.com/Shukuyen/mpNZB) | - | AnyCPU build, destinations fixed, x86 and x64 verified; bundled sites are from 2013 |
 | Android Remote | 1.39 (c) | 0.2.4 → 0.2.4.0 | - | 2011-02-04 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AndroidRemote/) | - | SVN AndroidRemote; process plugin AndroidServer starts in x64 and x86; TCP listener verified on 127.0.0.1:8200; stale VLC manifest entries removed; release gheitmann/AndroidRemote v0.2.4.0 (MPE1 32,614 B + SHA256) passes preflight and client smoke |
+| Hexxagon | 1.39 (c) | 0.4.1 → 0.4.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; 40 missing skin/media/sound files recovered from SVN; duplicate skin control ids fixed; togglebutton -> checkbutton; explicit button control binding; window 1234711 opens with honeycomb board and controls in x64 Titan client; release gheitmann/MyHexxagon v0.4.1.0 (MPE1 352,618 B + SHA256) passes preflight and client smoke |
 | ListeningTo | 1.39 (c) | 0.5 → 0.5.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source completed; builds x64 AnyCPU; Skype integration late-bound (no interop DLL); ListeningTo.Core packaged for plugin and repeater; release gheitmann/ListeningTo v0.5.0.0 (MPE1 65,821 B + SHA256) passes preflight and client smoke (x64 + x86) |
 | MultiShortcut | 1.39 (c) | 2.7.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | ISetupForm cast fix, x86 and x64 verified |
 | Music Rating Updater | 1.39 (c) | 1.0.1 → 1.0.1.0 | - | 2011-09-21 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicRatingUpdater/) | - | SVN MusicRatingUpdater; process plugin loads and starts in x64 and x86; release gheitmann/MusicRatingUpdater v1.0.1.0 (MPE1 10,104 B + SHA256) passes preflight and client smoke |
@@ -162,7 +163,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Connect 4 | build open | 0.4.1 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Connect4/) | - | SVN Connect4; builds x64 after legacy API fixes; window 22031969 init fails in UpdateButtonStates (legacy skin control binding); runtime test and MPE1 open |
 | Yahtzee | build open | 0.3 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Yahtzee/) | - | SVN Yahtzee; builds x64; runtime test and MPE1 open |
 | Frustration | build open | 0 | 2010-10-26 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN Frustration; builds x64; runtime test and MPE1 open |
-| Hexxagon | build open | 0.4.1 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; builds x64; runtime test and MPE1 open |
 | My Emulators | build open | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | 0.2.0.0: SVN source; builds x64 AnyCPU after migrating GUIFacadeControl View/ViewMode to CurrentLayout/Layout; loads and logs My Emulators Init in x64; window runtime test and MPE1 open |
 | My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | 1.0.1.0: builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes, GUIFacadeControl CurrentLayout and Share.DefaultLayout/Pincode; assembly loads and Init succeeds in x64 with language/config files; window runtime test and MPE1 open |
 
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 75 |
-| Plugins building, test open | 15 |
+| Plugins running on 1.39 | 76 |
+| Plugins building, test open | 14 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
