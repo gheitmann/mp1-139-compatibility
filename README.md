@@ -144,6 +144,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Music Rating Updater | 1.39 (c) | 1.0.1 → 1.0.1.0 | - | 2011-09-21 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicRatingUpdater/) | - | SVN MusicRatingUpdater; process plugin loads and starts in x64 and x86; release gheitmann/MusicRatingUpdater v1.0.1.0 (MPE1 10,104 B + SHA256) passes preflight and client smoke |
 | MusicBrainzRating | 1.39 (c) | 1.1 → 1.2.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicBrainzRating/) | - | SVN MusicBrainzRating; process plugin loads and starts in x64 and x86; release gheitmann/MusicBrainzRating v1.2.0.0 (MPE1 13,701 B + SHA256) passes preflight and client smoke |
 | MusicInfoHandler | 1.39 (c) | 3.0 → 2.0.0.3 | - | 2014-09-26 | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; builds x64 AnyCPU; process plugin starts in x64 and x86; release gheitmann/MusicInfoHandler v2.0.0.3 (MPE1 7,631 B + SHA256) passes preflight and client smoke; GUI helper not built/tested yet |
+| My Emulators | 1.39 (c) | 3.3 → 0.2.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; migrated GUIFacadeControl View/ViewMode to CurrentLayout/Layout; window ID moved 5678 -> 50910 (conflict with MyTorrents); guarded missing OK dialog lookup (window 2002) that threw NullReferenceException in OnPageLoad; clean MPE1 24,400 B with Titan skin file; window 50910 opens and renders My Emulators layout (empty list) in x64 Titan client; release gheitmann/MyEmulators v0.2.0.0 passes preflight and smoke |
 | my TvNiveauChecker | 1.39 (c) | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code archive; VB process plugin starts in x64 and x86; clean package manifest built (plugin, language, Titan/DefaultWide/Default skin assets); release gheitmann/myTvNiveauChecker v0.8.4.5 (MPE1 102,057 B + SHA256) passes preflight and client smoke |
 | MyAlarm | 1.39 (c) | 2.9.3.3668 → 3.0.0.0 | - | 2010-10-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | builds x64 AnyCPU; window/detail IDs moved 5000/5001 -> 50900/50901 (1.39 reserves 5000 for WINDOW_PICTURE_EXIF); window opens in x64 test client (GUIAlarm init); release gheitmann/MyAlarm v3.0.0.0 (MPE1 48,085 B + SHA256) passes preflight and smoke |
 | MyPipes | 1.39 (c) | 0.1.0.0 → 0.1.0.2 | - | 2010-10-31 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | SVN MyPipes; 83 missing skin/texture/sound assets recovered; clean MPE1 with Titan skin assets (44 files); window 426144 opens and renders 3x2 pipe board, tiles, cursor and status panel in x64 Titan client; release gheitmann/MyPipes v0.1.0.2 (MPE1 732,457 B + SHA256) passes preflight and client smoke |
@@ -163,7 +164,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | WiFiManager | build open | 1.1.0 | 2013-09-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | 1.1.0.0: SVN WiFiManager; missing hover/Secure/WiFi PNGs fetched from SVN; duplicate skin id fixed; clean MPE1 61,971 B with Titan skin files passes preflight and client smoke; window 4855 opens in x64 Titan client but only background/header and an empty bar render (network list/buttons/custom controls missing; DefaultWide skin not Titan-compatible) -> not released, needs Titan skin port |
 | Hebrew Subtitle Downloader | build open | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
 | NotificationBar | build open | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
-| My Emulators | build open | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | 0.2.0.0: SVN source; builds x64 AnyCPU after migrating GUIFacadeControl View/ViewMode to CurrentLayout/Layout; loads and logs My Emulators Init in x64; window runtime test and MPE1 open |
 | My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | 1.0.1.0: builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes, GUIFacadeControl CurrentLayout and Share.DefaultLayout/Pincode; assembly loads and Init succeeds in x64 with language/config files; window runtime test and MPE1 open |
 
 ## 4. No port needed
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 84 |
-| Plugins building, test open | 6 |
+| Plugins running on 1.39 | 85 |
+| Plugins building, test open | 5 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
