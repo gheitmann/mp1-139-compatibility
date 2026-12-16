@@ -199,6 +199,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
 | MediaPortal IPTV filter and url source splitter | portable M | 2.2.32.9788 | 2026-11-28 | - | [yes](https://github.com/MediaPortal/MediaPortal-1/tree/MP1-4155-FEAT-Merge_of_IPTV_filter_and_MediaPortal_Url_Source_Splitter) | [thread](https://forum.team-mediaportal.com/threads/merging-mediaportal-url-source-splitter-iptv-filter.121165) | Forum 2026-12-15: source in MediaPortal/MediaPortal-1 branch MP1-4155-FEAT-Merge_of_IPTV_filter_and_MediaPortal_Url_Source_Splitter; DirectShow filter x64 build/test open |
+| File Explorer | portable M | 1.6.2.0 | 2023-08-17 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/File%20Explorer/) | [thread](https://forum.team-mediaportal.com/threads/file-explorer.72076) | SVN source (1.7.0.0); in-MP file manager (browse, copy, move, rename, delete); retarget + MPE1 open |
 | mvCentral | portable M | 1.0.3.432 | 2023-05-25 | - | [yes](https://github.com/andrewjswan/mvcentral) | - | Forum 2026-12-15 reports working in 1.39; upstream fork andrewjswan/mvcentral; build/test open |
 | My Emulators 2 | portable M | 0.3.3.0 | 2021-04-09 | - | [yes](https://github.com/brownard/MyEmulators2) | - | SVN + GitHub source; larger rework; retarget + MPE1 open |
 | CECRemote | portable M | 0.9.7 | 2016-02-28 | - | [yes](https://github.com/andrewjswan/CECRemote) | [thread](https://forum.team-mediaportal.com/threads/cecremote-control-mediaportal-using-your-tvs-remote.114029) | Forum 2026-12-15 reports working in 1.39; upstream fork andrewjswan/CECRemote; libcec x64 to verify |
@@ -218,7 +219,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| File Explorer | blocked (L) | 1.6.2.0 | 2023-08-17 | - | no | [thread](https://forum.team-mediaportal.com/threads/file-explorer.72076) | No source found; in-MP file manager (browse, copy, move, rename, delete); binary only; full 1.39 rewrite needed (L). |
 | WTV Organizer | blocked (L) | 1.0.14.0 | 2022-12-28 | - | no | - | No public source found; depends on retired TheTVDB v1; needs new v4 client and WTV metadata rewrite (L). |
 | MPDisplay++ - Avallanche Skin | blocked (L) | 1.0.0.0 | 2017-11-04 | - | no | - | MPDisplay++ Avallanche skin (4:3) for discontinued second-screen host; mpdisplay2.de dead; skin only, blocked (L). |
 | MPDisplay++ - Extended Display/Touchscreen Plugin | blocked (L) | 1.2.0.0 | 2017-07-18 | - | no | [thread](https://forum.team-mediaportal.com/threads/mpdisplay-v0-9-5-0.123027) | Second GUI/touchscreen host for external displays; mpdisplay2.de dead; no source repository found; complete host rewrite needed (L). |
@@ -325,8 +325,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Plugins building, test open | 2 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
-| Portable, M | 13 |
-| Blocked (no source, dead service, native code) | 68 |
+| Portable, M | 14 |
+| Blocked (no source, dead service, native code) | 67 |
 
 ## 10. How this page is produced
 
