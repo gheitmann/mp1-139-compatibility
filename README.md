@@ -146,6 +146,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | W7 Caller ID | 1.39 (c) | 3.0.1.0 → 1.3.0.0 | - | 2013-03-12 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; builds x64 AnyCPU; Outlook lookup late-bound (no Office PIA); CallerIdPlugin and ISDN Caller-ID start in x64 and x86 (ISDN reports no CAPI card); release gheitmann/CallerId v1.3.0.0 (MPE1 86,378 B + SHA256) passes preflight and client smoke (x64 + x86) |
 | World Weather Lite (SharpDX) | 1.39 (c) | 1.3.4 | - | 2024-01-28 | no | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | x64, SharpDX: loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
 | YAC Listener Caller-ID | 1.39 (c) | 1.1.4.2 → 1.3.0.0 | - | 2014-01-30 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | [thread](https://forum.team-mediaportal.com/threads/yac-listener-caller-id.124247) | SVN CallerId; builds x64 AnyCPU; Outlook lookup late-bound (no Office PIA); CallerIdPlugin and ISDN Caller-ID start in x64 and x86 (ISDN reports no CAPI card); release gheitmann/CallerId v1.3.0.0 (MPE1 86,378 B + SHA256) passes preflight and client smoke (x64 + x86) |
+| Yahtzee | 1.39 (c) | 0.3 → 0.3.0.2 | - | 2010-10-30 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Yahtzee/) | - | SVN Yahtzee; fixed LocalizeStrings duplicate culture-key crash; recovered missing skin/dice/sound assets; duplicate skin ids and togglebutton->checkbutton fixed; clean MPE1 with Titan skin assets; window 22031923 opens with dice, scorecard and controls in x64 Titan client; release gheitmann/Yahtzee v0.3.0.2 (MPE1 2,976,616 B + SHA256) passes preflight and client smoke |
 
 ## 3. Builds against 1.39, runtime test still open
 
@@ -161,7 +162,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | NotificationBar | build open | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
 | MyPipes | build open | 0.1.0.0 | 2010-10-31 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | 0.1.0.2: builds x64 AnyCPU; Blue3/Blue3Wide texture/sound assets recovered from SVN; MPE1 1,473,550 B builds and passes preflight + load smoke; window opens in Blue3wide but game board does not render (only New Game/status, unresolved #header.label) -> not released, needs control/skin fix |
 | Connect 4 | build open | 0.4.1 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Connect4/) | - | SVN Connect4; builds x64 after legacy API fixes; window 22031969 init fails in UpdateButtonStates (legacy skin control binding); runtime test and MPE1 open |
-| Yahtzee | build open | 0.3 | 2010-10-30 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Yahtzee/) | - | SVN Yahtzee; builds x64; runtime test and MPE1 open |
 | Frustration | build open | 0 | 2010-10-26 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Frustration/) | - | SVN Frustration; builds x64; runtime test and MPE1 open |
 | My Emulators | build open | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | 0.2.0.0: SVN source; builds x64 AnyCPU after migrating GUIFacadeControl View/ViewMode to CurrentLayout/Layout; loads and logs My Emulators Init in x64; window runtime test and MPE1 open |
 | My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | 1.0.1.0: builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes, GUIFacadeControl CurrentLayout and Share.DefaultLayout/Pincode; assembly loads and Init succeeds in x64 with language/config files; window runtime test and MPE1 open |
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 76 |
-| Plugins building, test open | 14 |
+| Plugins running on 1.39 | 77 |
+| Plugins building, test open | 13 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
