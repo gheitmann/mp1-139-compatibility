@@ -115,6 +115,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | LogoManager | 1.39 (c) | 1.0.0.3 → - | 2026-10-16 | 2022-11-27 | [yes](https://github.com/gheitmann/logomanager-php) | [thread](https://forum.team-mediaportal.com/threads/logomanager-0-0-0-4-23-12-2013.119376) | own port |
 | Extensions | 1.39 (c) | 1.2.2.199 → 1.5.0.43 | 2026-07-16 | 2014-04-28 | [yes](https://github.com/Mediaportal-Plugin-Team/mpei-plugin) | - | MPEI 1.6.0.8 |
 | TV-Movie EPG Import++ | 1.39 (c) | 1.7.0.84 | 2025-08-08 | 2012-11-13 | [yes](https://github.com/Mediaportal-Plugin-Team/TV-Movie-EPG-Import-PP) | - | official v1.7.0.84 (x86/x64, Aug 2025): verified in the real TV Server 1.39 x64: loads, starts (started all; enrichEPG 1.6.4.1), clean stop |
+| BackupSettings | 1.39 (c) | 1.2.2.13 → 1.3.0.999 | 2025-05-06 | 2014-10-12 | [yes](https://github.com/Mediaportal-Plugin-Team/BackupSettings) | - | rebuilt all four projects (MP plugin, MP exe, TV plugin, RestartSetupTV) for 1.39; CompatibleVersion 1.39.0.0; clean MPE1 1,134,278 B with MP/TV payloads and PDF docs; TV plugin loads in x64 probe (13 types, 0 errors); MP process plugin starts in x64 client; release gheitmann/BackupSettings v1.3.0.999 passes preflight and smoke |
 | Global Music Search | 1.39 (c) | 2.0.0.74 → 2.1.0.12 | 2025-05-02 | 2014-02-19 | [yes](https://github.com/Mediaportal-Plugin-Team/global-music-search) | [thread](https://forum.team-mediaportal.com/threads/global-music-search-v1-8-0-2013-05-12.24057) | official release, loads in x86 and x64 |
 | TVServerKodi | 1.39 (c) | 1.25.0.143 | 2025-04-30 | - | [yes](https://github.com/Mediaportal-Plugin-Team/TVServerKodi) | - | official v1.25.0.143 (x86/x64): verified in the real TV Server 1.39 x64: loads, starts (Start listening on port 9596), clean stop |
 | InfoService | 1.39 (c) | 1.8.5 → 1.9.0.81 | 2025-03-20 | 2023-05-16 | [yes](https://github.com/Mediaportal-Plugin-Team/InfoService) | - | official release, loads in x86 and x64 |
@@ -158,7 +159,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| BackupSettings | build open | 1.2.2.13 | 2014-10-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BackupSettings) | - | upstream AnyCPU 1.3.0.29 builds; assembly loads in x64; window/setup runtime test and MPE1 open |
 | FRITZ!Box Manager | build open | 1.0.0.4786 | 2014-04-21 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/FritzBox/) | [thread](https://forum.team-mediaportal.com/threads/fritz-box-manager-deutsches-forum.103178) | SVN FritzBox; builds x64; runtime test and MPE1 open |
 | WiFiManager | build open | 1.1.0 | 2013-09-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | 1.1.0.0: SVN WiFiManager; missing hover/Secure/WiFi PNGs fetched from SVN; duplicate skin id fixed; clean MPE1 61,971 B with Titan skin files passes preflight and client smoke; window 4855 opens in x64 Titan client but only background/header and an empty bar render (network list/buttons/custom controls missing; DefaultWide skin not Titan-compatible) -> not released, needs Titan skin port |
 | Hebrew Subtitle Downloader | build open | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 83 |
-| Plugins building, test open | 7 |
+| Plugins running on 1.39 | 84 |
+| Plugins building, test open | 6 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
