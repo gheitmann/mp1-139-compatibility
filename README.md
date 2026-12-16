@@ -143,6 +143,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MusicInfoHandler | 1.39 (c) | 3.0 → 2.0.0.3 | - | 2014-09-26 | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; builds x64 AnyCPU; process plugin starts in x64 and x86; release gheitmann/MusicInfoHandler v2.0.0.3 (MPE1 7,631 B + SHA256) passes preflight and client smoke; GUI helper not built/tested yet |
 | my TvNiveauChecker | 1.39 (c) | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code archive; VB process plugin starts in x64 and x86; clean package manifest built (plugin, language, Titan/DefaultWide/Default skin assets); release gheitmann/myTvNiveauChecker v0.8.4.5 (MPE1 102,057 B + SHA256) passes preflight and client smoke |
 | MyAlarm | 1.39 (c) | 2.9.3.3668 → 3.0.0.0 | - | 2010-10-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | builds x64 AnyCPU; window/detail IDs moved 5000/5001 -> 50900/50901 (1.39 reserves 5000 for WINDOW_PICTURE_EXIF); window opens in x64 test client (GUIAlarm init); release gheitmann/MyAlarm v3.0.0.0 (MPE1 48,085 B + SHA256) passes preflight and smoke |
+| MyPipes | 1.39 (c) | 0.1.0.0 → 0.1.0.2 | - | 2010-10-31 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | SVN MyPipes; 83 missing skin/texture/sound assets recovered; clean MPE1 with Titan skin assets (44 files); window 426144 opens and renders 3x2 pipe board, tiles, cursor and status panel in x64 Titan client; release gheitmann/MyPipes v0.1.0.2 (MPE1 732,457 B + SHA256) passes preflight and client smoke |
 | One Button Music | 1.39 (c) | 2.0.2 → 2.0.2.0 | - | 2011-11-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | SVN OneButtonMusic; process plugin loads and starts in x64 and x86; release gheitmann/OneButtonMusic v2.0.2.0 (MPE1 20,818 B + SHA256) passes preflight and client smoke |
 | SkinInfo | 1.39 (c) | 1.0.0 | - | 2023-11-23 | no | - | official release by PBK, AnyCPU, loads in x86 and x64 |
 | W7 Caller ID | 1.39 (c) | 3.0.1.0 → 1.3.0.0 | - | 2013-03-12 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; builds x64 AnyCPU; Outlook lookup late-bound (no Office PIA); CallerIdPlugin and ISDN Caller-ID start in x64 and x86 (ISDN reports no CAPI card); release gheitmann/CallerId v1.3.0.0 (MPE1 86,378 B + SHA256) passes preflight and client smoke (x64 + x86) |
@@ -162,7 +163,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | WiFiManager | build open | 1.1.0 | 2013-09-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | SVN WiFiManager; builds x64; runtime test and MPE1 open |
 | Hebrew Subtitle Downloader | build open | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
 | NotificationBar | build open | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
-| MyPipes | build open | 0.1.0.0 | 2010-10-31 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | 0.1.0.2: builds x64 AnyCPU; Blue3/Blue3Wide texture/sound assets recovered from SVN; MPE1 1,473,550 B builds and passes preflight + load smoke; window opens in Blue3wide but game board does not render (only New Game/status, unresolved #header.label) -> not released, needs control/skin fix |
 | My Emulators | build open | 3.3 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | 0.2.0.0: SVN source; builds x64 AnyCPU after migrating GUIFacadeControl View/ViewMode to CurrentLayout/Layout; loads and logs My Emulators Init in x64; window runtime test and MPE1 open |
 | My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | 1.0.1.0: builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes, GUIFacadeControl CurrentLayout and Share.DefaultLayout/Pincode; assembly loads and Init succeeds in x64 with language/config files; window runtime test and MPE1 open |
 
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 79 |
-| Plugins building, test open | 11 |
+| Plugins running on 1.39 | 80 |
+| Plugins building, test open | 10 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
