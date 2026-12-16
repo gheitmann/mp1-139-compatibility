@@ -141,6 +141,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Hebrew Subtitle Downloader | 1.39 (c) | 2.2.3.144 → 2.7.1.999 | - | 2013-09-02 | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; rebuilt HebrewSubtitleDownloader, Sratim, SubsCenterOrg and SratimUtils for 1.39 (x64+x86, 0 errors); CompatibleVersion 1.39.0.0; clean MPE1 366,174 B (6 files) with SubtitleDownloader.dll 3.0.14.0 dependency; preflight PASS; x64+x86 client smoke PASS; provider types load against SubtitleDownloader 3.0.14.0; release gheitmann/HebrewSubtitleDownloader v2.7.1.999; live provider downloads not tested |
 | Hexxagon | 1.39 (c) | 0.4.1 → 0.4.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyHexxagon/) | - | SVN MyHexxagon; 40 missing skin/media/sound files recovered from SVN; duplicate skin control ids fixed; togglebutton -> checkbutton; explicit button control binding; window 1234711 opens with honeycomb board and controls in x64 Titan client; release gheitmann/MyHexxagon v0.4.1.0 (MPE1 352,618 B + SHA256) passes preflight and client smoke |
 | ListeningTo | 1.39 (c) | 0.5 → 0.5.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ListeningTo/) | - | SVN source completed; builds x64 AnyCPU; Skype integration late-bound (no interop DLL); ListeningTo.Core packaged for plugin and repeater; release gheitmann/ListeningTo v0.5.0.0 (MPE1 65,821 B + SHA256) passes preflight and client smoke (x64 + x86) |
+| Message Plugin | 1.39 (c) | 1.0.1.1 → 1.0.5.0 | - | 2013-06-29 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/) | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | SVN MessagePlugin; rebuilt AnyCPU for 1.39 (x64+x86, 0 errors); CompatibleVersion 1.39.0.0; removed unused MediaPortal.Hardware using; clean MPE1 6,797 B (2 files: process DLL + MCE InputDeviceMappings XML); preflight PASS; x64+x86 client smoke PASS (process starts, default mappings); release gheitmann/MessagePlugin v1.0.5.0; external WM_APP dispatch not exercised |
 | MicasaVerde Vera Controller | 1.39 (c) | 1.2.0.1 → 1.1.0.0 | - | 2014-08-18 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/VeraControl/) | - | SVN VeraControl; 49 missing skin/media assets recovered; clean MPE1 with Titan skin XMLs and Media/Vera textures (54 files, 2,628,574 B); window 1972 opens and renders Vera Control layout, section selector, Scenes panel and status area in x64 Titan client (Unable to connect without a configured Vera controller); release gheitmann/VeraControl v1.1.0.0 passes preflight and client smoke |
 | MultiShortcut | 1.39 (c) | 2.7.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MultiShortcut/) | - | ISetupForm cast fix, x86 and x64 verified |
 | Music Rating Updater | 1.39 (c) | 1.0.1 → 1.0.1.0 | - | 2011-09-21 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicRatingUpdater/) | - | SVN MusicRatingUpdater; process plugin loads and starts in x64 and x86; release gheitmann/MusicRatingUpdater v1.0.1.0 (MPE1 10,104 B + SHA256) passes preflight and client smoke |
@@ -189,8 +190,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Upstream AnyCPU v1.0.5.108 (2024); build/package/test open |
-| Message Plugin | portable S | 1.0.1.1 | 2013-06-29 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/) | [thread](https://forum.team-mediaportal.com/threads/message-plugin.120102) | SVN source; old messaging plugin; retarget + MPE1 open |
+| DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Mediaportal-Plugin-Team/DVDArt; plugin and launcher rebuilt for 1.39 x64/x86 (0 errors; plugin 1.0.5.999, MPE1 9,740,967 B); preflight fails on missing MyFilms 6.1.0.3107 and tagnetlib 1.0.0.0 plugin dependencies in the clean 1.39 target; not released |
 | MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | No source: github.com/jgm509/MyVolume returns 404 (deleted/private); SVN has only 1.0.5/1.0.6 MPE1. Original 1.0.6 binary tested on 1.39 x64: preflight/smoke PASS, MyVolume.dll loads and process starts, but loadConfig reports StringToNumber format error on the old/empty config (needs setup Save and Close); not released |
 | MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | No source: github.com/edalex86/MySports contains only README (no commits with code). Original 1.0.0.0 binary tested on 1.39 x64: preflight/smoke PASS, plugin loads/starts and creates DB tables, but all_sports.php returns HTTP 400 (TheSportsDB v1 URL rejected) and the old DefaultWideHD skin leaves no content under Titan; not released |
 
@@ -321,10 +321,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 90 |
+| Plugins running on 1.39 | 91 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
-| Portable, S | 4 |
+| Portable, S | 3 |
 | Portable, M | 14 |
 | Blocked (no source, dead service, native code) | 67 |
 
