@@ -146,6 +146,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MusicBrainzRating | 1.39 (c) | 1.1 → 1.2.0.0 | - | 2011-04-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MusicBrainzRating/) | - | SVN MusicBrainzRating; process plugin loads and starts in x64 and x86; release gheitmann/MusicBrainzRating v1.2.0.0 (MPE1 13,701 B + SHA256) passes preflight and client smoke |
 | MusicInfoHandler | 1.39 (c) | 3.0 → 2.0.0.3 | - | 2014-09-26 | [yes](https://code.google.com/archive/p/musicinfohandler/) | [thread](https://forum.team-mediaportal.com/threads/musicinfo-handler.127760) | Google Code archive; builds x64 AnyCPU; process plugin starts in x64 and x86; release gheitmann/MusicInfoHandler v2.0.0.3 (MPE1 7,631 B + SHA256) passes preflight and client smoke; GUI helper not built/tested yet |
 | My Emulators | 1.39 (c) | 3.3 → 0.2.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyEmulators/) | - | SVN source; migrated GUIFacadeControl View/ViewMode to CurrentLayout/Layout; window ID moved 5678 -> 50910 (conflict with MyTorrents); guarded missing OK dialog lookup (window 2002) that threw NullReferenceException in OnPageLoad; clean MPE1 24,400 B with Titan skin file; window 50910 opens and renders My Emulators layout (empty list) in x64 Titan client; release gheitmann/MyEmulators v0.2.0.0 passes preflight and smoke |
+| My MPlayer | 1.39 (c) | 1.1.0 → 1.0.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | rebuilt ExternalOSDLibrary, MPlayer_GUIPlugin and MPlayer_ExtPlayer for 1.39; fixed ambiguous Action aliases and IPlayer.Dispose override; new Titan skin XML for window 9533 (buttons 2/3/5/6/7, facade 50); hand-built MPE1 89,606 B (10 files) because MPEMaker hangs on MPlayer_GUIPlugin.dll; window 9533 opens and renders share category list in x64 Titan client; release gheitmann/MyMPlayer v1.0.1.0 passes preflight and smoke; playback/MPlayer exe not tested |
 | my TvNiveauChecker | 1.39 (c) | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code archive; VB process plugin starts in x64 and x86; clean package manifest built (plugin, language, Titan/DefaultWide/Default skin assets); release gheitmann/myTvNiveauChecker v0.8.4.5 (MPE1 102,057 B + SHA256) passes preflight and client smoke |
 | MyAlarm | 1.39 (c) | 2.9.3.3668 → 3.0.0.0 | - | 2010-10-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | builds x64 AnyCPU; window/detail IDs moved 5000/5001 -> 50900/50901 (1.39 reserves 5000 for WINDOW_PICTURE_EXIF); window opens in x64 test client (GUIAlarm init); release gheitmann/MyAlarm v3.0.0.0 (MPE1 48,085 B + SHA256) passes preflight and smoke |
 | MyPipes | 1.39 (c) | 0.1.0.0 → 0.1.0.2 | - | 2010-10-31 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | SVN MyPipes; 83 missing skin/texture/sound assets recovered; clean MPE1 with Titan skin assets (44 files); window 426144 opens and renders 3x2 pipe board, tiles, cursor and status panel in x64 Titan client; release gheitmann/MyPipes v0.1.0.2 (MPE1 732,457 B + SHA256) passes preflight and client smoke |
@@ -164,7 +165,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 |---|---|---|---|---|---|---|---|
 | Hebrew Subtitle Downloader | build open | 2.2.3.144 | 2013-09-02 | - | [yes](https://code.google.com/archive/p/hebrewsubtitledownloader/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
 | NotificationBar | build open | 0.8.3.0 | 2012-08-05 | - | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | Google Code archive; builds x64; runtime test and MPE1 open |
-| My MPlayer | build open | 1.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | 1.0.1.0: builds x64 AnyCPU after ExternalOSDLibrary refs/GUI fixes, GUIFacadeControl CurrentLayout and Share.DefaultLayout/Pincode; assembly loads and Init succeeds in x64 with language/config files; window runtime test and MPE1 open |
 
 ## 4. No port needed
 
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 87 |
-| Plugins building, test open | 3 |
+| Plugins running on 1.39 | 88 |
+| Plugins building, test open | 2 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
