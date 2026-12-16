@@ -147,6 +147,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MyAlarm | 1.39 (c) | 2.9.3.3668 → 3.0.0.0 | - | 2010-10-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | builds x64 AnyCPU; window/detail IDs moved 5000/5001 -> 50900/50901 (1.39 reserves 5000 for WINDOW_PICTURE_EXIF); window opens in x64 test client (GUIAlarm init); release gheitmann/MyAlarm v3.0.0.0 (MPE1 48,085 B + SHA256) passes preflight and smoke |
 | MyPipes | 1.39 (c) | 0.1.0.0 → 0.1.0.2 | - | 2010-10-31 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | SVN MyPipes; 83 missing skin/texture/sound assets recovered; clean MPE1 with Titan skin assets (44 files); window 426144 opens and renders 3x2 pipe board, tiles, cursor and status panel in x64 Titan client; release gheitmann/MyPipes v0.1.0.2 (MPE1 732,457 B + SHA256) passes preflight and client smoke |
 | One Button Music | 1.39 (c) | 2.0.2 → 2.0.2.0 | - | 2011-11-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | SVN OneButtonMusic; process plugin loads and starts in x64 and x86; release gheitmann/OneButtonMusic v2.0.2.0 (MPE1 20,818 B + SHA256) passes preflight and client smoke |
+| ShortCut'er | 1.39 (c) | 2.1.3 → 2.1.3.0 | - | 2015-02-01 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN ShortCuter&SkinEditor; OutputType WinExe->Library, CompatibleVersion 1.39.0.0; 43 icons recovered from SVN; clean MPE1 726,245 B with Titan dialog skin and icons (45 files; built in &-free temp path because MPEMaker hangs on & in path); process plugin starts in x64 test client; release gheitmann/ShortCuter v2.1.3.0 passes preflight and client smoke |
 | SkinInfo | 1.39 (c) | 1.0.0 | - | 2023-11-23 | no | - | official release by PBK, AnyCPU, loads in x86 and x64 |
 | W7 Caller ID | 1.39 (c) | 3.0.1.0 → 1.3.0.0 | - | 2013-03-12 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | SVN CallerId; builds x64 AnyCPU; Outlook lookup late-bound (no Office PIA); CallerIdPlugin and ISDN Caller-ID start in x64 and x86 (ISDN reports no CAPI card); release gheitmann/CallerId v1.3.0.0 (MPE1 86,378 B + SHA256) passes preflight and client smoke (x64 + x86) |
 | World Weather Lite (SharpDX) | 1.39 (c) | 1.3.4 | - | 2024-01-28 | no | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | x64, SharpDX: loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
@@ -157,7 +158,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Support | Note |
 |---|---|---|---|---|---|---|---|
-| ShortCut'er | build open | 2.1.3 | 2015-02-01 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN ShortCuter&SkinEditor; builds x64 (CompatibleVersion/Utils fixes); runtime test and MPE1 open |
 | BackupSettings | build open | 1.2.2.13 | 2014-10-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BackupSettings) | - | upstream AnyCPU 1.3.0.29 builds; assembly loads in x64; window/setup runtime test and MPE1 open |
 | FRITZ!Box Manager | build open | 1.0.0.4786 | 2014-04-21 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/FritzBox/) | [thread](https://forum.team-mediaportal.com/threads/fritz-box-manager-deutsches-forum.103178) | SVN FritzBox; builds x64; runtime test and MPE1 open |
 | WiFiManager | build open | 1.1.0 | 2013-09-22 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | 1.1.0.0: SVN WiFiManager; missing hover/Secure/WiFi PNGs fetched from SVN; duplicate skin id fixed; clean MPE1 61,971 B with Titan skin files passes preflight and client smoke; window 4855 opens in x64 Titan client but only background/header and an empty bar render (network list/buttons/custom controls missing; DefaultWide skin not Titan-compatible) -> not released, needs Titan skin port |
@@ -321,8 +321,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 82 |
-| Plugins building, test open | 8 |
+| Plugins running on 1.39 | 83 |
+| Plugins building, test open | 7 |
 | Plugins needing no port | 14 |
 | Portable, S | 4 |
 | Portable, M | 13 |
