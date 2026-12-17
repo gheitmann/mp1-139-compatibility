@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 38 | 0 | 29 | 30 |
+| P2 | 40 | 0 | 27 | 30 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -60,7 +60,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | pending | pending |
-| MultiShortcut | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MultiShortcut | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | n/a | pending | pending |
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
@@ -71,7 +71,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyFilms | mpe1 | 0 | 4 | fail | pending | pending | pending | pending |
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
-| MyMenu | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyMenu | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
