@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 35 | 0 | 39 | 23 |
+| P2 | 36 | 0 | 37 | 24 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -54,7 +54,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
 | MovPicNFO | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
-| mp-transmission | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
+| mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pending | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | MPCleaner | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
@@ -81,7 +81,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | myTvNiveauChecker | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MyVideoImporter | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| NotificationBar | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| NotificationBar | mpe1 | 0 | 1 | pass | pass | n/a | pending | pending |
 | OneButtonMusic | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | PowerControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | RadioTime | mpe1 | 0 | 2 | pass | pass | pass | pending | pending |
