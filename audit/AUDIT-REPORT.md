@@ -6,8 +6,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
-| P1 | 39 | 0 | 57 | 1 |
-| P2 | 0 | 0 | 81 | 16 |
+| P1 | 67 | 0 | 26 | 4 |
+| P2 | 0 | 0 | 74 | 23 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -70,49 +70,49 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | pending | pending | pending | pending |
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| MyLyrics | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MyMenu | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MyMPlayer | mpe1 | 0 | 2 | pass | pending | pending | pending | pending |
-| MyPipes | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MyPrograms | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MyShares | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| MySleepTimer | mpe1 | 0 | 2 | pass | pending | pending | pending | pending |
+| MyLyrics | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyMenu | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyMPlayer | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
+| MyPipes | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyPrograms | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyShares | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| MySleepTimer | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
 | MyTorrents | mpe1 | 0 | 9 | fail | pending | pending | pending | pending |
-| myTvNiveauChecker | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| MyVideoImporter | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
+| myTvNiveauChecker | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| MyVideoImporter | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | NotificationBar | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| OneButtonMusic | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| PowerControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| RadioTime | mpe1 | 0 | 2 | pass | pending | pending | pending | pending |
-| ScreenControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| ShortCuter | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| OneButtonMusic | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| PowerControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| RadioTime | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
+| ScreenControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| ShortCuter | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | ShowTimes | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| SleepControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| SleepControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| StreamedMP | mpe1 | 0 | 0 | pass | pending | pending | pending | pending |
+| StreamedMP | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
 | SubCentral | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
-| SubtitleDownloader | mpe1 | 0 | 0 | pass | pending | pending | pending | pending |
-| TitanExtended | mpe1 | 0 | 0 | pass | pending | pending | pending | pending |
+| SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
+| TitanExtended | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
 | Trailers | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | Trakt | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | Translator | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | TsBufferExtractor | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
-| TVWishList | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| UpdateControl | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| VeraControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| VoiceMemo | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| VolumeControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| TVWishList | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| VeraControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| VoiceMemo | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| VolumeControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | WatchedSynchronizer | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
-| WiFiManager | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| WiFiManager | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | WifiRemote | mpe1 | 2 | 0 | fail | pending | pending | pending | pending |
-| WorldClock | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| WorldNews | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| WorldPlaces | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| WorldWeather | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| Xtreme | mpe1 | 2 | 1 | pass | pending | pending | pending | pending |
+| WorldClock | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| WorldNews | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| WorldPlaces | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| WorldWeather | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| Xtreme | mpe1 | 2 | 1 | pass | pass | n/a | pending | pending |
 | Yahtzee | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 
 ## Legend

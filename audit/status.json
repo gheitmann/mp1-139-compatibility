@@ -949,12 +949,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:39"
+  "last_audit": "2026-12-17T11:27:59"
  },
  "mymenu": {
   "repo": "MyMenu",
@@ -965,12 +965,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:40"
+  "last_audit": "2026-12-17T11:28:40"
  },
  "mymplayer": {
   "repo": "MyMPlayer",
@@ -983,12 +983,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:42"
+  "last_audit": "2026-12-17T11:29:53"
  },
  "mypipes": {
   "repo": "MyPipes",
@@ -1001,12 +1001,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:41"
+  "last_audit": "2026-12-17T11:30:34"
  },
  "myprograms": {
   "repo": "MyPrograms",
@@ -1017,12 +1017,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:44"
+  "last_audit": "2026-12-17T11:31:12"
  },
  "myshares": {
   "repo": "MyShares",
@@ -1033,12 +1033,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:45"
+  "last_audit": "2026-12-17T11:31:57"
  },
  "mysleeptimer": {
   "repo": "MySleepTimer",
@@ -1051,12 +1051,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:46"
+  "last_audit": "2026-12-17T11:32:37"
  },
  "mytorrents": {
   "repo": "MyTorrents",
@@ -1087,12 +1087,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:51"
+  "last_audit": "2026-12-17T11:33:21"
  },
  "myvideoimporter": {
   "repo": "MyVideoImporter",
@@ -1105,12 +1105,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:52"
+  "last_audit": "2026-12-17T11:34:04"
  },
  "networkdrivereconnector": {
   "repo": "NetworkDriveReconnector",
@@ -1121,12 +1121,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:53"
+  "last_audit": "2026-12-17T11:34:47"
  },
  "notificationbar": {
   "repo": "NotificationBar",
@@ -1155,12 +1155,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:59"
+  "last_audit": "2026-12-17T11:35:31"
  },
  "powercontrol": {
   "repo": "PowerControl",
@@ -1179,12 +1179,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:35:01"
+  "last_audit": "2026-12-17T11:36:11"
  },
  "radiotime": {
   "repo": "RadioTime",
@@ -1195,12 +1195,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:35:01"
+  "last_audit": "2026-12-17T11:36:52"
  },
  "screencontrol": {
   "repo": "ScreenControl",
@@ -1219,12 +1219,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:35:07"
+  "last_audit": "2026-12-17T11:37:32"
  },
  "shortcuter": {
   "repo": "ShortCuter",
@@ -1237,12 +1237,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:35:10"
+  "last_audit": "2026-12-17T11:38:13"
  },
  "showtimes": {
   "repo": "ShowTimes",
@@ -1284,12 +1284,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:35:11"
+  "last_audit": "2026-12-17T11:38:53"
  },
  "spectrumanalyzer": {
   "repo": "SpectrumAnalyzer",
@@ -1320,7 +1320,7 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "n/a",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
@@ -1355,7 +1355,7 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "n/a",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
@@ -1373,7 +1373,7 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "n/a",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
@@ -1474,12 +1474,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:42"
+  "last_audit": "2026-12-17T11:39:45"
  },
  "updatecontrol": {
   "repo": "UpdateControl",
@@ -1490,12 +1490,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:42"
+  "last_audit": "2026-12-17T11:40:31"
  },
  "veracontrol": {
   "repo": "VeraControl",
@@ -1508,12 +1508,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:46"
+  "last_audit": "2026-12-17T11:41:12"
  },
  "videobackgroundautoswitcher": {
   "repo": "VideoBackgroundAutoSwitcher",
@@ -1524,12 +1524,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:49"
+  "last_audit": "2026-12-17T11:41:53"
  },
  "voicememo": {
   "repo": "VoiceMemo",
@@ -1548,12 +1548,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:49"
+  "last_audit": "2026-12-17T11:42:33"
  },
  "volumecontrol": {
   "repo": "VolumeControl",
@@ -1572,12 +1572,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:53"
+  "last_audit": "2026-12-17T11:43:14"
  },
  "watchedsynchronizer": {
   "repo": "WatchedSynchronizer",
@@ -1606,12 +1606,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:55"
+  "last_audit": "2026-12-17T11:43:55"
  },
  "wifiremote": {
   "repo": "WifiRemote",
@@ -1646,12 +1646,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:37:00"
+  "last_audit": "2026-12-17T11:44:35"
  },
  "worldnews": {
   "repo": "WorldNews",
@@ -1670,12 +1670,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:37:02"
+  "last_audit": "2026-12-17T11:45:16"
  },
  "worldplaces": {
   "repo": "WorldPlaces",
@@ -1694,12 +1694,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:37:05"
+  "last_audit": "2026-12-17T11:45:56"
  },
  "worldweather": {
   "repo": "WorldWeather",
@@ -1710,12 +1710,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:37:08"
+  "last_audit": "2026-12-17T11:46:39"
  },
  "xtreme": {
   "repo": "Xtreme",
@@ -1728,12 +1728,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:38:19"
+  "last_audit": "2026-12-17T11:47:47"
  },
  "yahtzee": {
   "repo": "Yahtzee",
