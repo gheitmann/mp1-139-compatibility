@@ -1,4 +1,7 @@
-# P0 repair backlog (19 packages)
+# P0 repair backlog - CLOSED/DEFERRED (18 open cases after HTPCInfo/AudioSwitcher/CECRemote/TV Server fixes)
+
+Status: closed for this audit pass. These packages remain P0 FAIL on a clean single-package target because of optional plugin/library dependencies; skins and package features must not be stripped to force PASS. Follow-up requires dependency bundling/version alignment or upstream plugin updates.
+
 
 Generated from manifest evidence. Every entry remains P0 FAIL until a rebuilt/released package passes clean preflight.
 
