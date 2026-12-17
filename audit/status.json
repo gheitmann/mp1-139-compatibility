@@ -1648,10 +1648,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:34:44"
+  "last_audit": "2026-12-17T23:06:09"
  },
  "worldnews": {
   "repo": "WorldNews",

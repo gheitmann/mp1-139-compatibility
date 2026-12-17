@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 39 | 0 | 0 | 22 | 36 |
-| P3 | 15 | 0 | 0 | 82 | 0 |
-| P4 | 0 | 0 | 15 | 82 | 0 |
+| P3 | 16 | 0 | 0 | 81 | 0 |
+| P4 | 0 | 0 | 16 | 81 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -108,7 +108,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | WatchedSynchronizer | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | WiFiManager | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
 | WifiRemote | mpe1 | 2 | 0 | fail | blocked | blocked | blocked | blocked |
-| WorldClock | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WorldNews | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | WorldWeather | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |

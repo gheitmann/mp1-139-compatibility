@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 14 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 16 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -58,12 +58,20 @@ is functionally complete.
   fixture executed x64+x86, ENTER starts a level-1 3x2 pipe grid and a second
   ENTER rotates the selected pipe; data/MyPipes.xml (flushed on clean WM_CLOSE
   exit) stores level=1, status=1 (Running), moves=1 and the six pipe states;
-  screenshots show Level 1, Moves 1/5 and the 3x2 board),
-  82 blocked.
-- P4: 15 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  screenshots show Level 1, Moves 1/5 and the 3x2 board; WorldClock 2.0.2:
+  window key fixture executed x64+x86, no pre-seeded settings so Load() creates
+  default profiles Home (0) and World (1); RIGHT selects profile World
+  (activeProfile 1, saved via MPSettings) and ENTER toggles ShowSeconds on that
+  profile from true to false; data/MediaPortal.xml (flushed on clean WM_CLOSE
+  exit) has activeProfile=1 and the base64 profiles payload decodes to
+  `<Name>World</Name>` and `<ShowSeconds>false</ShowSeconds>`; screenshots
+  show the World profile with featured Berlin and six secondary clocks),
+  81 blocked.
+- P4: 16 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
-  CallerId and MyPipes: full integration client/skin matrix separate), 82 blocked.
+  CallerId, MyPipes and WorldClock: full integration client/skin matrix
+  separate), 81 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -200,6 +208,19 @@ is functionally complete.
   errors 0; x86 baseline FilterChecker/SQLiteClient only. Cosmetic observation:
   the package's Titan skin XML leaves `#header.label` unresolved (follow-up
   skin fix, not a functional blocker). P4 remains pending.
+- WorldClock 2.0.2: P3 fixture opens window 7978 with no pre-seeded settings;
+  WorldClockSettings.Load() creates the default profiles Home (0) and World
+  (1). Keys after the window token: RIGHT (ACTION_MOVE_RIGHT) switches to
+  profile World (activeProfile 1) and ENTER (ACTION_SELECT_ITEM) toggles
+  ShowSeconds on that profile from true to false; both call MPSettings.Save().
+  graceful_exit posts WM_CLOSE so MediaPortal Settings.SaveCache() flushes
+  `data/MediaPortal.xml`. Both clean 1.39 clients assert section WorldClock
+  activeProfile=1 and the base64 `profiles` payload decodes to
+  `<Name>World</Name>` and `<ShowSeconds>false</ShowSeconds>`; logs show
+  `Window: WorldClock.WorldClockWindow init` and `Main: Exiting`. Screenshots
+  x64+x86 show the World profile (featured Berlin, six secondary clocks).
+  x64 log errors 0; x86 baseline FilterChecker/SQLiteClient only. P4 remains
+  pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -233,9 +254,9 @@ per-package evidence.
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
-   MySleepTimer, UpdateControl, WorldNews, CallerId and MyPipes P3 fixtures
-   now pass x64+x86; NetworkDriveReconnector and Backdrop cover the negative
-   path only).
+   MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes and WorldClock P3
+   fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
+   negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
