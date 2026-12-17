@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 12 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 13 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -49,12 +49,14 @@ is functionally complete.
   plugin's own timer dialog worker logs one wrong-thread LoadSkin error),
   UpdateControl 1.9.1.999: Windows Update Agent search fixture executed
   x64+x86, logs `UpdateControl: 2 update(s) available (count=2)` in both
-  clean clients),
-  85 blocked by P0/P2.
-- P4: 12 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  clean clients; WorldNews 2.1.2: local HTTP RSS fixture executed x64+x86,
+  logs `WorldNews: loaded 3 item(s), 0 error(s), merge=True, activeFeed=-1`
+  and renders all three fixture headlines),
+  84 blocked by P0/P2.
+- P4: 13 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
-  MyEmulators, MPSync, Backdrop, MySleepTimer and UpdateControl: full integration
-  client/skin matrix separate), 85 blocked.
+  MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl and WorldNews:
+  full integration client/skin matrix separate), 84 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -164,6 +166,14 @@ is functionally complete.
   `UpdateControl: starting (MediaPortal 1.39 rebuild 1.9.1.999)` and
   `UpdateControl: 2 update(s) available (count=2)`. x64 log errors 0, x86
   baseline FilterChecker/SQLiteClient only. P4 remains pending.
+- WorldNews 2.1.2: P3 fixture serves `audit/fixtures/WorldNews/news.xml`
+  (RSS 2.0, 3 items) from a local `127.0.0.1:8765` HTTP server; MediaPortal.xml
+  section WorldNews sets `feeds=FixtureFeed|http://127.0.0.1:8765/news.xml`,
+  maxItems=50, showImages=no, mergeNews=yes, activeFeed=-1, refreshSeconds=0,
+  viewMode=List. Opening window 7979 loads the feed on a worker thread; both
+  clean 1.39 clients log `WorldNews: loaded 3 item(s), 0 error(s), merge=True,
+  activeFeed=-1` and the screenshot shows the three fixture headlines. x64 log
+  errors 0; x86 baseline FilterChecker/SQLiteClient only. P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked. The old pass armed
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -197,7 +207,7 @@ per-package evidence.
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
-   MySleepTimer and UpdateControl P3 fixtures now pass x64+x86;
+   MySleepTimer, UpdateControl and WorldNews P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
