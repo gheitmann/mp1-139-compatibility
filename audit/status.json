@@ -314,11 +314,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:51:44"
+  "last_audit": "2026-12-17T12:13:48"
  },
  "downloadcentral": {
   "repo": "DownloadCentral",
@@ -1747,11 +1747,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:52:26"
+  "last_audit": "2026-12-17T12:14:35"
  },
  "dvdart_plugin": {
   "repo": "DVDArt Plugin",

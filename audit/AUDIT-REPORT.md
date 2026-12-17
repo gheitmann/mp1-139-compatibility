@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 2 | 0 | 72 | 23 |
+| P2 | 4 | 0 | 70 | 23 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -34,7 +34,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | fail | pending | pending | pending | pending |
 | ComSkipMonitored | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
-| Connect4 | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | DownloadCentral | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | DVDArt Plugin | mpe1 | 5 | 0 | pass | pass | n/a | pending | pending |
 | EpgCleaner | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
@@ -113,7 +113,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | WorldWeather | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | Xtreme | mpe1 | 2 | 1 | pass | pass | n/a | pending | pending |
-| Yahtzee | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| Yahtzee | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 
 ## Legend
 - **P0 Paket**: MPE1 installierbar / Preflight auf sauberem 1.39-Ziel
