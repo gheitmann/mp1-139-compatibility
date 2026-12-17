@@ -16,12 +16,14 @@ is functionally complete.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
 - P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
   20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
-- P3: 2 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 3 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
-  launch fixture executed x64+x86, marker file written and content verified),
-  95 blocked by P0/P2.
-- P4: 2 pending (MPCleaner: no skin/GUI window; MultiShortcut: full integration
-  client/skin matrix separate), 95 blocked.
+  launch fixture executed x64+x86, marker file written and content verified;
+  MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
+  firing and routed to the snooze dialog — MyAlarm itself logs one wrong-thread
+  LoadSkin error from its background dialog worker), 94 blocked by P0/P2.
+- P4: 3 pending (MPCleaner: no skin/GUI window; MultiShortcut: full integration
+  client/skin matrix separate; MyAlarm: integration matrix separate), 94 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -37,6 +39,12 @@ is functionally complete.
   with directory/exefile/arguments (`cmd.exe /C echo multishortcut-ok>marker`);
   clean x64+x86 P0/P1/P2/P3 PASS in the isolated clients, marker assertion hit in
   both runs. P4 remains pending.
+- MyAlarm 3.0.0.0: P3 fixture (`audit/fixtures/MyAlarm/make_alarms.py`) writes
+  `data/Alarms.xml` with one enabled non-recurring alarm due about one minute
+  after launch. Opening window 50900 loads MyAlarm; both clean 1.39 clients log
+  `MyAlarm: FixtureAlarm fired at <timestamp>` and route to `GUIDialogMenu:2012`.
+  P4 remains pending. MyAlarm logs one wrong-thread LoadSkin error from its own
+  background dialog worker when the alarm fires.
 - audit-base-x86: added the missing native `x86\SQLite.Interop.dll` companion for
   its System.Data.SQLite 1.0.118 wrapper so SQLite-based x86 fixtures can run.
 
@@ -61,6 +69,6 @@ per-package evidence.
 1. Resolve the remaining 17 P0 dependency/version cases (bundle compatible
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
-   (MPCleaner P3 fixture now passes x64+x86).
+   (MPCleaner, MultiShortcut and MyAlarm P3 fixtures now pass x64+x86).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
