@@ -100,11 +100,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T14:55:29"
+  "last_audit": "2026-12-17T14:58:12"
  },
  "avallanche": {
   "repo": "Avallanche",
