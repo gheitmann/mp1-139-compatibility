@@ -5,9 +5,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 ## Status counts
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
-| P0 | 71 | 26 | 0 | 0 |
-| P1 | 67 | 0 | 0 | 4 |
-| P2 | 40 | 0 | 0 | 30 |
+| P0 | 75 | 22 | 0 | 0 |
+| P1 | 71 | 0 | 0 | 4 |
+| P2 | 40 | 0 | 0 | 34 |
 | P3 | 0 | 0 | 0 | 0 |
 | P4 | 0 | 0 | 0 | 0 |
 
@@ -33,11 +33,11 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | CECRemote | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | fail | blocked | blocked | blocked | blocked |
-| ComSkipMonitored | mpe1 | 0 | 0 | fail | blocked | blocked | blocked | blocked |
+| ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | DownloadCentral | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | DVDArt Plugin | mpe1 | 5 | 0 | pass | pass | n/a | blocked | blocked |
-| EpgCleaner | mpe1 | 0 | 0 | fail | blocked | blocked | blocked | blocked |
+| EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
 | FanartHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | FileExplorer | mpe1 | 0 | 3 | fail | blocked | blocked | blocked | blocked |
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
@@ -97,8 +97,8 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Trailers | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Trakt | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
-| TsBufferExtractor | mpe1 | 0 | 0 | fail | blocked | blocked | blocked | blocked |
-| TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | fail | blocked | blocked | blocked | blocked |
+| TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
+| TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | VeraControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
