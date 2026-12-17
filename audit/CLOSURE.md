@@ -14,8 +14,10 @@ is functionally complete.
   dependencies (version/architecture variants included). They are documented in
   `p0_repair_plan.md` and deferred to package/dependency work.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
-- P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
-  20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
+- P2: 40 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
+  21 blocked (17 P0-blocked + external/configuration or missing-skin cases;
+  includes WiFiManager, whose clean-client window init stops before rendering and
+  whose earlier token-only pass was withdrawn).
 - P3: 8 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
@@ -131,6 +133,8 @@ per-package evidence.
    x64+x86; NetworkDriveReconnector covers the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
-4. Re-capture P2 screenshots for axiscameras, mvcentral, mylyrics and
-   wifimanager: the archived PNGs are still 160x28 title stubs although P2 is
-   marked pass from the log token (myemulators was fixed with its P3 re-run).
+4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
+   re-ran on clean x64+x86 with full 1952x1148 screenshots (AxisCameras needs
+   ENTER to dismiss the empty-state dialog). wifimanager's token-only pass was
+   withdrawn: window init never renders, now P2 blocked (needs WLAN
+   interface/fixture or plugin fix).

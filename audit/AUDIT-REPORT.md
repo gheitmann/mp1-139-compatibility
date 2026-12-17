@@ -3,13 +3,13 @@
 Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.json`.
 
 ## Status counts
-| Stage | pass | fail | pending | n/a |
-|---|---:|---:|---:|---:|
-| P0 | 80 | 17 | 0 | 0 |
-| P1 | 76 | 0 | 0 | 4 |
-| P2 | 41 | 0 | 0 | 36 |
-| P3 | 8 | 0 | 0 | 0 |
-| P4 | 0 | 0 | 8 | 0 |
+| Stage | pass | fail | pending | blocked | n/a |
+|---|---:|---:|---:|---:|---:|
+| P0 | 80 | 17 | 0 | 0 | 0 |
+| P1 | 76 | 0 | 0 | 17 | 4 |
+| P2 | 40 | 0 | 0 | 21 | 36 |
+| P3 | 8 | 0 | 0 | 89 | 0 |
+| P4 | 0 | 0 | 8 | 89 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -106,7 +106,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | WatchedSynchronizer | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
-| WiFiManager | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| WiFiManager | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
 | WifiRemote | mpe1 | 2 | 0 | fail | blocked | blocked | blocked | blocked |
 | WorldClock | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | WorldNews | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |

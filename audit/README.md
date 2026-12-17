@@ -65,7 +65,13 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 - P1: 76 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
-- P2: 41 pass, 36 `n/a` (process/no-GUI packages), 20 blocked.
+- P2: 40 pass, 36 `n/a` (process/no-GUI packages), 21 blocked. Includes
+  WiFiManager: its clean-client window init stops before any rendered frame
+  (`Window: WiFiManager.GuiWifiManager init` is the last MPMain line, host has
+  no wireless interface), so the earlier token-only pass was withdrawn. The
+  axiscameras, mvcentral and mylyrics P2 passes were re-verified with full
+  1952x1148 screenshots on x64 and x86 (AxisCameras: ENTER dismisses the
+  empty-state No Cameras dialog).
 - P3/P4: 8 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
