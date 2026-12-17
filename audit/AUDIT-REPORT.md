@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 5 | 0 | 69 | 23 |
+| P2 | 21 | 0 | 53 | 23 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -25,10 +25,10 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | AudioSwitcher | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
 | Avallanche | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | Avalon | mpe1 | 3 | 0 | fail | pending | pending | pending | pending |
-| AxisCameras | mpe1 | 0 | 7 | pass | pass | pending | pending | pending |
+| AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | pending | pending |
 | Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pending | pending |
 | BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| BingImage | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| BingImage | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | CallerId | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | CECRemote | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
@@ -40,8 +40,8 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | EpgCleaner | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | FanartHandler | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | FileExplorer | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
-| FritzBox | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| Frustration | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| FritzBox | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
+| Frustration | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
 | HTPCInfo | layout_zip | 0 | 1 | fail | pending | pending | pending | pending |
@@ -58,7 +58,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | MPCleaner | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| mpNZB | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| mpNZB | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | pending | pending |
 | MultiShortcut | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
@@ -67,9 +67,9 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Mustayaluca | mpe1 | 2 | 1 | fail | pending | pending | pending | pending |
 | mvCentral | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
 | MyAlarm | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| MyEmulators | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | pending | pending | pending | pending |
-| MyHexxagon | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
@@ -83,12 +83,12 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | NotificationBar | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | OneButtonMusic | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| PowerControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| PowerControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | RadioTime | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
-| ScreenControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| ScreenControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | ShortCuter | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| ShowTimes | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| SleepControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
+| SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | StreamedMP | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
 | SubCentral | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
@@ -103,13 +103,13 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | VeraControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| VoiceMemo | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| VolumeControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
+| VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | WatchedSynchronizer | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
-| WiFiManager | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| WiFiManager | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | WifiRemote | mpe1 | 2 | 0 | fail | pending | pending | pending | pending |
-| WorldClock | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| WorldNews | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
+| WorldNews | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | WorldWeather | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | Xtreme | mpe1 | 2 | 1 | pass | pass | n/a | pending | pending |

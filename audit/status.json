@@ -154,11 +154,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:58:47"
+  "last_audit": "2026-12-17T12:23:55"
  },
  "backdrop": {
   "repo": "Backdrop",
@@ -212,11 +212,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:01:18"
+  "last_audit": "2026-12-17T12:24:42"
  },
  "callerid": {
   "repo": "CallerId",
@@ -402,11 +402,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:02:39"
+  "last_audit": "2026-12-17T12:25:28"
  },
  "frustration": {
   "repo": "Frustration",
@@ -420,11 +420,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:04:02"
+  "last_audit": "2026-12-17T12:26:12"
  },
  "guiwikipedia": {
   "repo": "GUIWikipedia",
@@ -742,11 +742,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:18:12"
+  "last_audit": "2026-12-17T12:26:57"
  },
  "mpsync": {
   "repo": "MPSync",
@@ -899,11 +899,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:24:22"
+  "last_audit": "2026-12-17T12:27:53"
  },
  "myfilms": {
   "repo": "MyFilms",
@@ -934,11 +934,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:25:02"
+  "last_audit": "2026-12-17T12:28:37"
  },
  "mylyrics": {
   "repo": "MyLyrics",
@@ -1180,11 +1180,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:36:11"
+  "last_audit": "2026-12-17T12:29:22"
  },
  "radiotime": {
   "repo": "RadioTime",
@@ -1220,11 +1220,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:37:32"
+  "last_audit": "2026-12-17T12:30:06"
  },
  "shortcuter": {
   "repo": "ShortCuter",
@@ -1261,11 +1261,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:53:07"
+  "last_audit": "2026-12-17T12:30:51"
  },
  "sleepcontrol": {
   "repo": "SleepControl",
@@ -1285,11 +1285,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:38:53"
+  "last_audit": "2026-12-17T12:31:36"
  },
  "spectrumanalyzer": {
   "repo": "SpectrumAnalyzer",
@@ -1549,11 +1549,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:42:33"
+  "last_audit": "2026-12-17T12:32:20"
  },
  "volumecontrol": {
   "repo": "VolumeControl",
@@ -1573,11 +1573,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:43:14"
+  "last_audit": "2026-12-17T12:33:03"
  },
  "watchedsynchronizer": {
   "repo": "WatchedSynchronizer",
@@ -1607,11 +1607,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:43:55"
+  "last_audit": "2026-12-17T12:33:59"
  },
  "wifiremote": {
   "repo": "WifiRemote",
@@ -1647,11 +1647,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:44:35"
+  "last_audit": "2026-12-17T12:34:44"
  },
  "worldnews": {
   "repo": "WorldNews",
@@ -1671,11 +1671,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:45:16"
+  "last_audit": "2026-12-17T12:35:28"
  },
  "worldplaces": {
   "repo": "WorldPlaces",
