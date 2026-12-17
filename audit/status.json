@@ -1003,10 +1003,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:11:37"
+  "last_audit": "2026-12-17T22:54:11"
  },
  "myprograms": {
   "repo": "MyPrograms",

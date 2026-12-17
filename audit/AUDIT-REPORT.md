@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 39 | 0 | 0 | 22 | 36 |
-| P3 | 14 | 0 | 0 | 83 | 0 |
-| P4 | 0 | 0 | 14 | 83 | 0 |
+| P3 | 15 | 0 | 0 | 82 | 0 |
+| P4 | 0 | 0 | 15 | 82 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -73,7 +73,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
-| MyPipes | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| MyPipes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyPrograms | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MySleepTimer | mpe1 | 0 | 2 | pass | pass | n/a | pass | pending |

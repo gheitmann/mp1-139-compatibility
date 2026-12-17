@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 13 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 14 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -54,12 +54,16 @@ is functionally complete.
   and renders all three fixture headlines; CallerId: local YAC TCP fixture
   executed x64+x86, listener receives `@CALLYAC FixtureCaller~(425) 555-1212`
   on port 10629 and logs the INCOMING CALL banner, `Name: YAC FixtureCaller
-  (wa)` (area-code table) and `Call from (425) 555-1212`),
-  83 blocked.
-- P4: 14 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  (wa)` (area-code table) and `Call from (425) 555-1212`; MyPipes: window key
+  fixture executed x64+x86, ENTER starts a level-1 3x2 pipe grid and a second
+  ENTER rotates the selected pipe; data/MyPipes.xml (flushed on clean WM_CLOSE
+  exit) stores level=1, status=1 (Running), moves=1 and the six pipe states;
+  screenshots show Level 1, Moves 1/5 and the 3x2 board),
+  82 blocked.
+- P4: 15 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
-  MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews and
-  CallerId: full integration client/skin matrix separate), 83 blocked.
+  MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
+  CallerId and MyPipes: full integration client/skin matrix separate), 82 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -184,6 +188,18 @@ is functionally complete.
   `Name: YAC FixtureCaller (wa)`, `Number: Call from (425) 555-1212 at HH:MM`
   and `Image: ` (no caller image). x64 log errors 0; x86 baseline
   FilterChecker/SQLiteClient only. P4 remains pending.
+- MyPipes: P3 fixture in window 426144 (Titan skin myPipes.xml installed by the
+  package). Default control 2 (New Game) receives ENTER, which starts level 1
+  on a 3x2 pipe grid; a second ENTER rotates the selected pipe (Moves 1/5).
+  The plugin stores state through cached MediaPortal.Profile.Settings, so
+  manifest `graceful_exit` posts WM_CLOSE and MediaPortal's
+  Settings.SaveCache() flushes `data/MyPipes.xml` on clean shutdown. Both clean
+  1.39 clients assert MyPipes.xml level=1, status=1 (Running), moves=1 and six
+  pipe states; logs show `Window: MyPipes.myPipes init` and `Main: Exiting`.
+  Screenshots x64+x86 show Level 1, Moves 1/5 and the 3x2 pipe board. x64 log
+  errors 0; x86 baseline FilterChecker/SQLiteClient only. Cosmetic observation:
+  the package's Titan skin XML leaves `#header.label` unresolved (follow-up
+  skin fix, not a functional blocker). P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -217,8 +233,9 @@ per-package evidence.
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
-   MySleepTimer, UpdateControl, WorldNews and CallerId P3 fixtures now pass
-   x64+x86; NetworkDriveReconnector and Backdrop cover the negative path only).
+   MySleepTimer, UpdateControl, WorldNews, CallerId and MyPipes P3 fixtures
+   now pass x64+x86; NetworkDriveReconnector and Backdrop cover the negative
+   path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
