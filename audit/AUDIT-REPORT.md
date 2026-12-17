@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 4 | 0 | 70 | 23 |
+| P2 | 5 | 0 | 69 | 23 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -18,7 +18,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Package | Kind | Process DLLs | Window DLLs | P0 | P1 | P2 | P3 | P4 |
 |---|---|---:|---:|---|---|---|---|---|
 | AndroidRemote | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| APODPlugin | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| APODPlugin | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | Apollo | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | Ares | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | pending | pending |
