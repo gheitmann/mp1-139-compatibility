@@ -101,9 +101,12 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   MySleepTimer timer fixture on x64 and x86, MediaPortal.xml AutoActivate set
   to the next minute logs `Shutdown Timer set to 1 minutes!`, then `Main:
   Exiting` for a clean shutdown, with one wrong-thread LoadSkin log error from
-  its own timer dialog worker), 86 blocked; P4 pending for MPCleaner,
+  its own timer dialog worker; UpdateControl Windows Update Agent fixture on
+  x64 and x86, Start() runs the asynchronous COM search and logs `2 update(s)
+  available (count=2)` in both clean clients), 85 blocked; P4 pending for
+  MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
-  MyVideoImporter, MyEmulators, MPSync, Backdrop and MySleepTimer (no skin/GUI
+  MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer and UpdateControl (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

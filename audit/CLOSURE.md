@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 11 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 12 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -47,11 +47,14 @@ is functionally complete.
   the configured minute and logs `Shutdown Timer set to 1 minutes!`, then the
   timer fires, logs `Main: Exiting` and MediaPortal shuts down cleanly — the
   plugin's own timer dialog worker logs one wrong-thread LoadSkin error),
-  86 blocked by P0/P2.
-- P4: 11 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  UpdateControl 1.9.1.999: Windows Update Agent search fixture executed
+  x64+x86, logs `UpdateControl: 2 update(s) available (count=2)` in both
+  clean clients),
+  85 blocked by P0/P2.
+- P4: 12 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
-  MyEmulators, MPSync, Backdrop and MySleepTimer: full integration
-  client/skin matrix separate), 86 blocked.
+  MyEmulators, MPSync, Backdrop, MySleepTimer and UpdateControl: full integration
+  client/skin matrix separate), 85 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -154,6 +157,13 @@ is functionally complete.
   line). `audit_runner.py` gained `{future:<seconds>:<strftime>}` mp_entries
   placeholders, optional manifest `post_wait` and `no_gui_window` (P2 n/a).
   P4 remains pending.
+- UpdateControl 1.9.1.999: P3 fixture uses default config (no
+  UpdateControl.xml, CheckOnStart=true); process plugin Start() runs the
+  Windows Update Agent COM search in a background thread. Runner `post_wait`
+  25 s lets the search finish: both clean 1.39 clients log
+  `UpdateControl: starting (MediaPortal 1.39 rebuild 1.9.1.999)` and
+  `UpdateControl: 2 update(s) available (count=2)`. x64 log errors 0, x86
+  baseline FilterChecker/SQLiteClient only. P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked. The old pass armed
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -186,9 +196,9 @@ per-package evidence.
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
-   OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop and
-   MySleepTimer P3 fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
-   negative path only).
+   OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
+   MySleepTimer and UpdateControl P3 fixtures now pass x64+x86;
+   NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
