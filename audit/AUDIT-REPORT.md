@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 27 | 0 | 47 | 23 |
+| P2 | 30 | 0 | 44 | 23 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -57,7 +57,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | MPCleaner | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
-| MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | pending | pending |
 | MultiShortcut | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
@@ -74,7 +74,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
-| MyPrograms | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MySleepTimer | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
 | MyTorrents | mpe1 | 0 | 9 | fail | pending | pending | pending | pending |
@@ -111,7 +111,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | WorldNews | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
-| WorldWeather | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| WorldWeather | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | Xtreme | mpe1 | 2 | 1 | pass | pass | n/a | pending | pending |
 | Yahtzee | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 
