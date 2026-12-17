@@ -51,19 +51,18 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 - 97 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999).
 - Collision scan: 76 destinations written by more than one package, **24
   cross-package content conflicts**, 46 identical duplicates.
-- P0: **71 pass / 26 fail** on clean x64+x86 baseline. Failure categories:
-  16 missing plugin dependency (provider mapped in `p0_dependencies.md`),
-  6 external/unresolved dependency, 4 TV-Server-only payloads. With all port
-  packages installed, 8 of the 26 install cleanly (conditional P0); 18 still fail
-  because of unresolved/optional or version-specific dependencies.
-- P1: for all 71 P0-pass packages completed: **67 pass on x64 and x86**, 4 `n/a`
-  (MovPicNFO standalone EXE; StreamedMP/SubtitleDownloader/TitanExtended
-  skin/resource packages). The 26 P0-fail packages are blocked at P0, not P1.
-- P2: 23 `n/a` (process/no-GUI packages), 74 `pending` — window IDs/screenshots
-  not yet defined in manifests.
-- P3/P4: 97 `pending` — functional fixtures, external mocks and the integration/
-  skin matrix are the next real work packages. Hardware/external services stay
-  explicitly marked instead of being counted as passed.
+- P0: **80 pass / 17 fail** on clean x64+x86 baseline. Failure categories:
+  optional plugin dependencies, external/unresolved dependencies, architecture
+  variants, and TV-Server-only payloads. MPCleaner left the failure list in 1.1.2.0
+  (P0+P1 pass x64+x86).
+- P1: 76 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
+  StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
+  at P0.
+- P2: 41 pass, 36 `n/a` (process/no-GUI packages), 20 blocked.
+- P3/P4: 1 pending (MPCleaner, no fixture authored yet) and 96 blocked; functional
+  fixtures, external mocks and the integration/skin matrix are the next real work
+  packages. Hardware/external services stay explicitly marked instead of being
+  counted as passed.
 
 ## Status meanings
 

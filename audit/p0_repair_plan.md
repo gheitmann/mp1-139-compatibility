@@ -1,6 +1,8 @@
-# P0 repair backlog - CLOSED/DEFERRED (18 open cases after HTPCInfo/AudioSwitcher/CECRemote/TV Server fixes)
+# P0 repair backlog - CLOSED/DEFERRED (17 open cases after MPCleaner/HTPCInfo/AudioSwitcher/CECRemote/TV Server fixes)
 
 Status: closed for this audit pass. These packages remain P0 FAIL on a clean single-package target because of optional plugin/library dependencies; skins and package features must not be stripped to force PASS. Follow-up requires dependency bundling/version alignment or upstream plugin updates.
+
+MPCleaner is no longer in this list: 1.1.2.0 removed the MyFilms assembly reference, aligned per-architecture System.Data.SQLite references, and passes P0+P1 on clean x64/x86 clients.
 
 
 Generated from manifest evidence. Every entry remains P0 FAIL until a rebuilt/released package passes clean preflight.
@@ -17,7 +19,6 @@ Generated from manifest evidence. Every entry remains P0 FAIL until a rebuilt/re
 | imdbplus | missing-dependency | MPEIPlugin, MovingPictures, mvCentral | - | ERROR: [mp_x64] IMDb+.dll (%Plugins%\Windows\IMDb+.dll) -> missing assembly MovingPictures 1.2.3.1317 |
 | latestmediahandler | missing-dependency | MovingPictures, mvCentral | ArgusTV.DataContracts | ERROR: [mp_x64] LatestMediaHandler.dll (%Base%\plugins\process\LatestMediaHandler.dll) -> missing assembly ArgusTV.DataContracts 2.3.0.0 |
 | mp_tvseries | missing-dependency | SubCentral, Trailers, Trakt | - | ERROR: [mp_x64] MP-TVSeries.dll (%Plugins%\Windows\MP-TVSeries.dll) -> missing assembly TraktAPI 1.0.0.5 |
-| mpcleaner | missing-dependency | MyFilms | - | ERROR: [mp_x64] MPCleaner.dll (%Plugins%\Process\MPCleaner.dll) -> missing assembly MyFilms 6.1.2.1469 |
 | mustayaluca | external-dependency | - | - | ERROR: [mp_x64] {c114fb7d-2c79-5510-85db-8e3d89f18d9b}-Interop.SHDocVw.dll: x86-only DLL installed into %Base%\Interop.SHDocVw.dll |
 | myfilms | missing-dependency | MyLyrics, Trakt | OnlineVideos | ERROR: [mp_x64] Grabber.dll (%Plugins%\Windows\Grabber.dll) -> missing assembly GoogleTranslateAPI 0.3.0.100 |
 | mytorrents | missing-dependency | Trakt | MP | ERROR: [mp_x64] MyTorrents.dll (%Plugins%\windows\MyTorrents.dll) -> missing assembly TraktAPI 1.0.0.5 |

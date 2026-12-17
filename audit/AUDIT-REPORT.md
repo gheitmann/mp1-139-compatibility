@@ -5,11 +5,11 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 ## Status counts
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
-| P0 | 79 | 18 | 0 | 0 |
-| P1 | 75 | 0 | 0 | 4 |
-| P2 | 41 | 0 | 0 | 35 |
-| P3 | 0 | 0 | 0 | 0 |
-| P4 | 0 | 0 | 0 | 0 |
+| P0 | 80 | 17 | 0 | 0 |
+| P1 | 76 | 0 | 0 | 4 |
+| P2 | 41 | 0 | 0 | 36 |
+| P3 | 0 | 0 | 1 | 0 |
+| P4 | 0 | 0 | 1 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -56,7 +56,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | blocked | blocked |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
-| MPCleaner | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
+| MPCleaner | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | blocked | blocked |

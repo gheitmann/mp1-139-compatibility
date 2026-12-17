@@ -17,7 +17,6 @@
 | IMDbPlus | missing-dependency | Cornerstone, MPEIPlugin, MovingPictures | MPEIPlugin, MovingPictures, mvCentral | - |
 | LatestMediaHandler | missing-dependency | ArgusTV.DataContracts, Cornerstone, MovingPictures | MovingPictures, mvCentral | ArgusTV.DataContracts |
 | MP-TVSeries | missing-dependency | SubCentral, Trailers, TraktAPI, TraktPlugin | SubCentral, Trailers, Trakt | - |
-| MPCleaner | missing-dependency | MyFilms | MyFilms | - |
 | Mustayaluca | external-dependency | n/a | - | - |
 | MyFilms | missing-dependency | GoogleTranslateAPI, OnlineVideos, TraktPlugin | MyLyrics, Trakt | OnlineVideos |
 | MyTorrents | missing-dependency | MP, TraktAPI | Trakt | MP |

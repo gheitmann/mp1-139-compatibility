@@ -1,25 +1,34 @@
-# MediaPortal 1.39 Port Audit - Final Closure
+# MediaPortal 1.39 Port Audit - Closure Status
 
 Date: 2026-12-17
 
 ## Verdict
 
-The evidence audit is closed with **no pending stage entries**. This is a status/evidence
-closure, not a claim that every plugin is functionally complete.
+The evidence audit records no packages left in an unclassified limbo state; every
+stage is decided as pass, fail, blocked, n/a or pending with the reason stored in
+the manifests. This is a status/evidence snapshot, not a claim that every plugin
+is functionally complete.
 
-- P0: 79 PASS, 18 FAIL. The 18 FAIL entries are packages that cannot be installed
-  standalone on the clean 1.39 x64/x86 baseline because of missing optional plugin
-  or library dependencies (version/architecture variants included). They are
-  documented in `p0_repair_plan.md` and are deferred to package/dependency work.
-- P1: 75 PASS (x64+x86), 4 n/a, 18 blocked by P0.
-- P2: 40 PASS (x64+x86, log token plus full 1952x1148 screenshot), 35 n/a,
-  22 blocked (18 P0-blocked + external/configuration or missing-skin cases).
-- P3: 97 blocked. No functional fixture/assertion has been executed; no P3 pass is
-  claimed.
-- P4: 97 blocked. Skin/integration matrix and collision resolutions have not been
-  visually/functionally verified as a whole; no P4 pass is claimed.
+- P0: 80 PASS, 17 FAIL. The 17 FAIL entries cannot be installed standalone on the
+  clean 1.39 x64/x86 baseline because of missing optional plugin or library
+  dependencies (version/architecture variants included). They are documented in
+  `p0_repair_plan.md` and deferred to package/dependency work.
+- P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
+- P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
+  20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
+- P3: 1 pending (MPCleaner: no functional fixture/assertion authored yet),
+  96 blocked by P0/P2.
+- P4: 1 pending (MPCleaner: integration client test separate), 96 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
+
+## Changes in this pass
+
+- MPCleaner 1.1.2.0 (release asset on `gheitmann/MPCleaner`): removed the MyFilms
+  assembly reference, aligned the System.Data.SQLite reference per architecture
+  (1.0.117 x64, 1.0.118 x86), set CompatibleVersion 1.39.0.0. Clean 1.39 x64+x86
+  preflight PASS; P1 PASS in both isolated clients; P2 n/a (process plugin).
+  P3/P4 remain pending (no fixture yet).
 
 ## Integrity rules applied
 
@@ -39,8 +48,9 @@ per-package evidence.
 
 ## Deferred work
 
-1. Resolve the 18 P0 dependency/version cases (bundle compatible dependencies or
-   update the package/reference).
-2. Execute P3 functional fixtures per package.
+1. Resolve the remaining 17 P0 dependency/version cases (bundle compatible
+   dependencies or update the package/reference).
+2. Execute P3 functional fixtures per package (MPCleaner is now unblocked for a
+   fixture).
 3. Execute P4 skin/integration matrix and resolve the recorded 24 cross-package
    conflicts without trimming skins.

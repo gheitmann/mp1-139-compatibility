@@ -700,19 +700,19 @@
  },
  "mpcleaner": {
   "repo": "MPCleaner",
-  "asset": "MPCleaner-1.1.1.0-MP139.mpe1",
+  "asset": "MPCleaner-1.1.2.0-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 1,
   "window_dlls": 0,
   "skin_roots": [],
   "status": {
-   "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P0": "pass",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:19"
+  "last_audit": "2026-12-17T16:12:03"
  },
  "mpeiplugin": {
   "repo": "MPEIPlugin",
