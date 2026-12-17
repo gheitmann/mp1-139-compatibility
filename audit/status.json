@@ -459,11 +459,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:05:24"
+  "last_audit": "2026-12-17T13:19:28"
  },
  "htpcinfo": {
   "repo": "HTPCInfo",
@@ -1196,11 +1196,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:36:52"
+  "last_audit": "2026-12-17T13:20:15"
  },
  "screencontrol": {
   "repo": "ScreenControl",
