@@ -279,12 +279,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:39"
+  "last_audit": "2026-12-17T12:51:46"
  },
  "comskipmonitored": {
   "repo": "ComSkipMonitored",
@@ -331,12 +331,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:40"
+  "last_audit": "2026-12-17T12:52:33"
  },
  "epgcleaner": {
   "repo": "EpgCleaner",
@@ -383,12 +383,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:43"
+  "last_audit": "2026-12-17T12:53:20"
  },
  "fritzbox": {
   "repo": "FritzBox",
@@ -581,11 +581,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:07:35"
+  "last_audit": "2026-12-17T12:54:11"
  },
  "mediatip": {
   "repo": "MediaTip",
@@ -605,11 +605,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:08:16"
+  "last_audit": "2026-12-17T12:54:57"
  },
  "messageplugin": {
   "repo": "MessagePlugin",
@@ -639,11 +639,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:09:41"
+  "last_audit": "2026-12-17T12:55:43"
  },
  "movpicnfo": {
   "repo": "MovPicNFO",
@@ -673,11 +673,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:11:39"
+  "last_audit": "2026-12-17T12:56:26"
  },
  "mp_tvseries": {
   "repo": "MP-TVSeries",
@@ -691,12 +691,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:16"
+  "last_audit": "2026-12-17T12:57:08"
  },
  "mpcleaner": {
   "repo": "MPCleaner",
@@ -881,11 +881,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:23:41"
+  "last_audit": "2026-12-17T12:57:49"
  },
  "myemulators": {
   "repo": "MyEmulators",
@@ -1067,12 +1067,12 @@
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:50"
+  "last_audit": "2026-12-17T12:58:40"
  },
  "mytvniveauchecker": {
   "repo": "myTvNiveauChecker",
@@ -1339,12 +1339,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:35:29"
+  "last_audit": "2026-12-17T12:59:26"
  },
  "subtitledownloader": {
   "repo": "SubtitleDownloader",
@@ -1407,12 +1407,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:23"
+  "last_audit": "2026-12-17T13:00:16"
  },
  "translator": {
   "repo": "Translator",
@@ -1695,11 +1695,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:45:56"
+  "last_audit": "2026-12-17T13:01:03"
  },
  "worldweather": {
   "repo": "WorldWeather",
