@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 36 | 0 | 37 | 24 |
+| P2 | 37 | 0 | 36 | 24 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -66,7 +66,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | Mustayaluca | mpe1 | 2 | 1 | fail | pending | pending | pending | pending |
 | mvCentral | mpe1 | 0 | 3 | pass | pass | pass | pending | pending |
-| MyAlarm | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyAlarm | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | pending | pending | pending | pending |
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
