@@ -639,11 +639,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:55:43"
+  "last_audit": "2026-12-17T13:39:11"
  },
  "movpicnfo": {
   "repo": "MovPicNFO",
