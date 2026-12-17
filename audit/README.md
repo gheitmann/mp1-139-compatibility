@@ -78,7 +78,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   the clean Titan baseline OnPageLoad/Render throw NullReferenceException
   because stock 1.39 skins ship no myprograms.xml and the port package ships
   no 1.39 skin files.
-- P3/P4: 18 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 19 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -128,11 +128,15 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   Open-Meteo` and `published FixtureCity (Open-Meteo): 8°C, Overcast, wind
   6 km/h, pressure 1014 hPa, humidity 85%, icon 26; hours=16 days=7`, and keys
   RIGHT/RIGHT/DOWN log `view -> Image`, `view -> Astronomy` and
-  `condition view -> Graphic`), 79 blocked; P4 pending for
+  `condition view -> Graphic`; Frustration window key fixture on x64 and x86,
+  DOWN x3 focuses Player 3, ENTER opens the player menu, DOWN/DOWN selects
+  Computer and ENTER saves it; `data/MediaPortal.xml` has Player1Type=1 and
+  Player3Type=2), 78 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
-  WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces and WorldWeather (no skin/GUI
+  WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather and
+  Frustration (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

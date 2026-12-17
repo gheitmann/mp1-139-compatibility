@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 18 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 19 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -80,13 +80,18 @@ is functionally complete.
   published FixtureCity (Open-Meteo): 8°C, Overcast, wind 6 km/h, pressure
   1014 hPa, humidity 85%, icon 26; hours=16 days=7`; keys RIGHT/RIGHT/DOWN
   log `WorldWeather: view -> Image`, `WorldWeather: view -> Astronomy` and
-  `WorldWeather: condition view -> Graphic`),
-  79 blocked.
-- P4: 18 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  `WorldWeather: condition view -> Graphic`; Frustration: window key fixture
+  executed x64+x86, DOWN x3 focuses Player 3, ENTER opens the player menu
+  (GUIDialogMenu 2012), DOWN/DOWN selects Computer and ENTER applies and saves
+  it; data/MediaPortal.xml after clean WM_CLOSE exit has Player1Type=1,
+  Player2Type=2 and Player3Type=2 (default 0); screenshots show 3:
+  Yellow/Computer highlighted),
+  78 blocked.
+- P4: 19 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
-  CallerId, MyPipes, WorldClock, WorldPlaces and WorldWeather: full
-  integration client/skin matrix separate), 79 blocked.
+  CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather and Frustration:
+  full integration client/skin matrix separate), 78 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -263,6 +268,20 @@ is functionally complete.
   x64+x86 show the Titan My Weather header with FixtureCity, DE (Titan content
   panels not evaluated here, P4 pending). x64 log errors 0; x86 baseline
   FilterChecker/SQLiteClient only. P4 remains pending.
+- Frustration: P3 fixture PASS x64+x86. Opening window 32647501 with the
+  package's Titan skin, keys DOWN x3 move from defaultcontrol 2 to the Player 3
+  button, ENTER opens the player menu (GUIDialogMenu 2012), DOWN x2 selects
+  Computer and ENTER applies it and calls SaveSettings (boolDiced=false skips
+  the Yes/No prompt). After graceful WM_CLOSE shutdown `data/MediaPortal.xml`
+  section MyFrustration has Player1Type=1, Player2Type=2, Player3Type=2 and
+  Player1Name=Player 1 (default Player3Type was 0). Logs show route/unroute
+  GUIDialogMenu:2012 and `Main: Exiting`; screenshots x64+x86 show the
+  3: Yellow/Computer row highlighted. Runner keys phase now parks the pointer
+  in the non-client title-bar area so a resting cursor cannot hover-focus
+  another control. x64 log errors 0; x86 log errors 2 baseline only
+  (FilterChecker TsReader, SQLiteClient MusicDatabase query). Cosmetic
+  observation: package Titan XML shows unresolved `#header.label` (follow-up
+  skin fix, not functional). P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -297,7 +316,7 @@ per-package evidence.
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
-   WorldPlaces and WorldWeather P3 fixtures now pass x64+x86;
+   WorldPlaces, WorldWeather and Frustration P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
