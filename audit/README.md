@@ -78,7 +78,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   the clean Titan baseline OnPageLoad/Render throw NullReferenceException
   because stock 1.39 skins ship no myprograms.xml and the port package ships
   no 1.39 skin files.
-- P3/P4: 16 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 17 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -117,12 +117,15 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   to profile World (activeProfile 1) and ENTER toggles ShowSeconds off;
   `data/MediaPortal.xml` (flushed on clean WM_CLOSE exit) has activeProfile=1
   and the base64 profiles payload decodes to `<Name>World</Name>` and
-  `<ShowSeconds>false</ShowSeconds>`, screenshots show the World profile),
-  81 blocked; P4 pending for
+  `<ShowSeconds>false</ShowSeconds>`, screenshots show the World profile;
+  WorldPlaces 2.1.7 fixture on x64 and x86, manual WorldPlaces `webcams` JSON
+  with two local fixture images logs `loaded 2 webcam(s), 0 error(s),
+  source=manual` and `facade items=2 layout=SmallIcons`, screenshots show both
+  fixture tiles and the selected preview), 80 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
-  WorldNews, CallerId, MyPipes and WorldClock (no skin/GUI
+  WorldNews, CallerId, MyPipes, WorldClock and WorldPlaces (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

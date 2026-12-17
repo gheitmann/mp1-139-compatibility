@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 16 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 17 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -65,13 +65,21 @@ is functionally complete.
   profile from true to false; data/MediaPortal.xml (flushed on clean WM_CLOSE
   exit) has activeProfile=1 and the base64 profiles payload decodes to
   `<Name>World</Name>` and `<ShowSeconds>false</ShowSeconds>`; screenshots
-  show the World profile with featured Berlin and six secondary clocks),
-  81 blocked.
-- P4: 16 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  show the World profile with featured Berlin and six secondary clocks;
+  WorldPlaces 2.1.7: webcam fixture executed x64+x86, MediaPortal.xml section
+  WorldPlaces carries the manual `webcams` JSON with two entries whose
+  ImageUrl are cwd-relative local fixture images (showMap=no, jsonEndpoint
+  empty, refreshSeconds=0); opening window 7981 logs `loaded 2 webcam(s),
+  0 error(s), source=manual`, `facade items=2 layout=SmallIcons` and `focus
+  moved to facade 50 after first load (2 items, SmallIcons)`; screenshots show
+  2 Webcams, both fixture tiles and the selected preview FIXTURE WEBCAM ONE
+  with Fixture One metadata),
+  80 blocked.
+- P4: 17 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
-  CallerId, MyPipes and WorldClock: full integration client/skin matrix
-  separate), 81 blocked.
+  CallerId, MyPipes, WorldClock and WorldPlaces: full integration client/skin
+  matrix separate), 80 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -221,6 +229,20 @@ is functionally complete.
   x64+x86 show the World profile (featured Berlin, six secondary clocks).
   x64 log errors 0; x86 baseline FilterChecker/SQLiteClient only. P4 remains
   pending.
+- WorldPlaces 2.1.7: P3 fixture copies two labeled 640x360 fixture images
+  (`audit/fixtures/WorldPlaces/webcam_one.png`, `webcam_two.jpg`) to work
+  `fixture_webcams`; MediaPortal.xml section WorldPlaces carries the manual
+  `webcams` JSON with two entries whose ImageUrl are cwd-relative
+  `fixture_webcams/webcam_one.png` and `webcam_two.jpg` (WorldPlacesLoader
+  returns File.Exists(url) directly), jsonEndpoint empty, showMap=no,
+  refreshSeconds=0, viewMode=Images, facadeLayout=SmallIcons. Opening window
+  7981 loads on a worker thread; both clean 1.39 clients log `WorldPlaces:
+  loaded 2 webcam(s), 0 error(s), source=manual`, `WorldPlaces: facade items=2
+  layout=SmallIcons` and `WorldPlaces: focus moved to facade 50 after first
+  load (2 items, SmallIcons)`. Screenshots x64+x86 show 2 Webcams, both
+  fixture tiles and the selected preview FIXTURE WEBCAM ONE with Fixture One
+  metadata. x64 log errors 0; x86 baseline FilterChecker/SQLiteClient only.
+  P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -254,9 +276,9 @@ per-package evidence.
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
-   MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes and WorldClock P3
-   fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
-   negative path only).
+   MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock and
+   WorldPlaces P3 fixtures now pass x64+x86; NetworkDriveReconnector and
+   Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
