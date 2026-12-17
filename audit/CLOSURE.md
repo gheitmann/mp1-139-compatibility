@@ -51,12 +51,15 @@ is functionally complete.
   x64+x86, logs `UpdateControl: 2 update(s) available (count=2)` in both
   clean clients; WorldNews 2.1.2: local HTTP RSS fixture executed x64+x86,
   logs `WorldNews: loaded 3 item(s), 0 error(s), merge=True, activeFeed=-1`
-  and renders all three fixture headlines),
-  84 blocked by P0/P2.
-- P4: 13 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  and renders all three fixture headlines; CallerId: local YAC TCP fixture
+  executed x64+x86, listener receives `@CALLYAC FixtureCaller~(425) 555-1212`
+  on port 10629 and logs the INCOMING CALL banner, `Name: YAC FixtureCaller
+  (wa)` (area-code table) and `Call from (425) 555-1212`),
+  83 blocked.
+- P4: 14 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
-  MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl and WorldNews:
-  full integration client/skin matrix separate), 84 blocked.
+  MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews and
+  CallerId: full integration client/skin matrix separate), 83 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -174,7 +177,14 @@ is functionally complete.
   clean 1.39 clients log `WorldNews: loaded 3 item(s), 0 error(s), merge=True,
   activeFeed=-1` and the screenshot shows the three fixture headlines. x64 log
   errors 0; x86 baseline FilterChecker/SQLiteClient only. P4 remains pending.
-- MyPrograms 1.0.1.999: P2 corrected from PASS to blocked. The old pass armed
+- CallerId: P3 fixture exercises the YAC listener on TCP 127.0.0.1:10629
+  (package installs data/yac-area-codes.xml, 425 -> WA). New manifest
+  `tcp_after` directive sends `@CALLYAC FixtureCaller~(425) 555-1212` after the
+  plugin start line; both clean 1.39 clients log the INCOMING CALL banner,
+  `Name: YAC FixtureCaller (wa)`, `Number: Call from (425) 555-1212 at HH:MM`
+  and `Image: ` (no caller image). x64 log errors 0; x86 baseline
+  FilterChecker/SQLiteClient only. P4 remains pending.
+- MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
   (GUIPrograms) logs its init line but OnPageLoad throws
@@ -207,8 +217,8 @@ per-package evidence.
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
-   MySleepTimer, UpdateControl and WorldNews P3 fixtures now pass x64+x86;
-   NetworkDriveReconnector and Backdrop cover the negative path only).
+   MySleepTimer, UpdateControl, WorldNews and CallerId P3 fixtures now pass
+   x64+x86; NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics

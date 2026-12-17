@@ -78,7 +78,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   the clean Titan baseline OnPageLoad/Render throw NullReferenceException
   because stock 1.39 skins ship no myprograms.xml and the port package ships
   no 1.39 skin files.
-- P3/P4: 13 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 14 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -106,10 +106,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   available (count=2)` in both clean clients; WorldNews local-HTTP RSS fixture
   on x64 and x86, serves `audit/fixtures/WorldNews/news.xml` (3 items) and logs
   `WorldNews: loaded 3 item(s), 0 error(s), merge=True, activeFeed=-1` with all
-  three headlines rendered), 84 blocked; P4 pending for
+  three headlines rendered; CallerId YAC listener fixture on x64 and x86, sends
+  `@CALLYAC FixtureCaller~(425) 555-1212` to 127.0.0.1:10629 and logs the
+  INCOMING CALL banner, `Name: YAC FixtureCaller (wa)` and
+  `Call from (425) 555-1212`), 83 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
-  MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl and WorldNews (no skin/GUI
+  MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
+  WorldNews and CallerId (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

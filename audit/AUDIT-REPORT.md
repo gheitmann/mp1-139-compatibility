@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 39 | 0 | 0 | 22 | 36 |
-| P3 | 13 | 0 | 0 | 84 | 0 |
-| P4 | 0 | 0 | 13 | 84 | 0 |
+| P3 | 14 | 0 | 0 | 83 | 0 |
+| P4 | 0 | 0 | 14 | 83 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -29,7 +29,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pass | pending |
 | BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | BingImage | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
-| CallerId | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
+| CallerId | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | CECRemote | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
