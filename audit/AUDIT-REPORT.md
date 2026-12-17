@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 38 | 0 | 35 | 24 |
+| P2 | 38 | 0 | 34 | 25 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -76,7 +76,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| MySleepTimer | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
+| MySleepTimer | mpe1 | 0 | 2 | pass | pass | n/a | pending | pending |
 | MyTorrents | mpe1 | 0 | 9 | fail | pending | pending | pending | pending |
 | myTvNiveauChecker | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MyVideoImporter | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
