@@ -278,13 +278,13 @@
    "titan"
   ],
   "status": {
-   "P0": "fail",
-   "P1": "pending",
-   "P2": "pending",
+   "P0": "pass",
+   "P1": "pass",
+   "P2": "fail",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:51:46"
+  "last_audit": "2026-12-17T14:13:13"
  },
  "comskipmonitored": {
   "repo": "ComSkipMonitored",
