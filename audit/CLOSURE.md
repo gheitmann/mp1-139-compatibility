@@ -16,10 +16,12 @@ is functionally complete.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
 - P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
   20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
-- P3: 1 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
-  thumb deleted, log counter 41 in both runs), 96 blocked by P0/P2.
-- P4: 1 pending (MPCleaner: no skin/GUI window; full integration client/skin
-  matrix separate), 96 blocked.
+- P3: 2 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+  thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
+  launch fixture executed x64+x86, marker file written and content verified),
+  95 blocked by P0/P2.
+- P4: 2 pending (MPCleaner: no skin/GUI window; MultiShortcut: full integration
+  client/skin matrix separate), 95 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -31,6 +33,10 @@ is functionally complete.
   preflight PASS; P1 PASS in both isolated clients; P2 n/a (process plugin).
   P3 PASS x64+x86 with a functional Pictures-cleanup fixture (MPCleaner.xml,
   PictureDatabase.db3, orphan thumb deleted, log counter 41); P4 pending.
+- MultiShortcut 2.7.0.0: P3 fixture extends `audit/fixtures/MultiShortcut.xml`
+  with directory/exefile/arguments (`cmd.exe /C echo multishortcut-ok>marker`);
+  clean x64+x86 P0/P1/P2/P3 PASS in the isolated clients, marker assertion hit in
+  both runs. P4 remains pending.
 - audit-base-x86: added the missing native `x86\SQLite.Interop.dll` companion for
   its System.Data.SQLite 1.0.118 wrapper so SQLite-based x86 fixtures can run.
 

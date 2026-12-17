@@ -66,12 +66,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
 - P2: 41 pass, 36 `n/a` (process/no-GUI packages), 20 blocked.
-- P3/P4: 1 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
-  thumb deleted, 41 thumbs removed, logs retained), 96 blocked; P4 pending for
-  MPCleaner (no skin/GUI window, integration matrix not run) and blocked for the
-  rest. Functional fixtures, external mocks and the integration/skin matrix are
-  the next real work packages. Hardware/external services stay explicitly marked
-  instead of being counted as passed.
+- P3/P4: 2 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+  thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
+  fixture on x64 and x86, marker file written and content verified), 95 blocked;
+  P4 pending for MPCleaner and MultiShortcut (no skin/GUI window or integration
+  matrix not run) and blocked for the rest. Functional fixtures, external mocks
+  and the integration/skin matrix are the next real work packages.
+  Hardware/external services stay explicitly marked instead of being counted as
+  passed.
 
 ## Status meanings
 

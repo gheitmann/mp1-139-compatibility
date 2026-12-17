@@ -775,10 +775,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "pending",
+   "P3": "pass",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T13:43:57"
+  "last_audit": "2026-12-17T17:01:04"
  },
  "musicbrainzrating": {
   "repo": "MusicBrainzRating",

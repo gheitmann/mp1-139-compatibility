@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 4 |
 | P2 | 41 | 0 | 0 | 36 |
-| P3 | 1 | 0 | 0 | 0 |
-| P4 | 0 | 0 | 1 | 0 |
+| P3 | 2 | 0 | 0 | 0 |
+| P4 | 0 | 0 | 2 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -60,7 +60,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | blocked | blocked |
-| MultiShortcut | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| MultiShortcut | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | n/a | blocked | blocked |
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
