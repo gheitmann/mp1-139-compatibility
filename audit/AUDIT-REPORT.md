@@ -6,8 +6,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
-| P1 | 28 | 0 | 68 | 1 |
-| P2 | 0 | 0 | 85 | 12 |
+| P1 | 39 | 0 | 57 | 1 |
+| P2 | 0 | 0 | 81 | 16 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -57,19 +57,19 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | MPCleaner | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
-| MPEIPlugin | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| mpNZB | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MPSync | mpe1 | 3 | 0 | pass | pending | pending | pending | pending |
-| MultiShortcut | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MusicBrainzRating | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| MusicInfoHandler | mpe1 | 1 | 1 | pass | pending | pending | pending | pending |
-| MusicRatingUpdater | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
+| MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| mpNZB | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MPSync | mpe1 | 3 | 0 | pass | pass | n/a | pending | pending |
+| MultiShortcut | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | n/a | pending | pending |
+| MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | Mustayaluca | mpe1 | 2 | 1 | fail | pending | pending | pending | pending |
-| mvCentral | mpe1 | 0 | 3 | pass | pending | pending | pending | pending |
-| MyAlarm | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MyEmulators | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| mvCentral | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
+| MyAlarm | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MyEmulators | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | pending | pending | pending | pending |
-| MyHexxagon | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| MyHexxagon | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MyLyrics | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | MyMenu | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pending | pending | pending | pending |

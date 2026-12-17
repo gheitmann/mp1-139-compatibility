@@ -723,12 +723,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:11:56"
+  "last_audit": "2026-12-17T11:17:09"
  },
  "mpnzb": {
   "repo": "mpNZB",
@@ -741,12 +741,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:21"
+  "last_audit": "2026-12-17T11:18:12"
  },
  "mpsync": {
   "repo": "MPSync",
@@ -757,12 +757,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:25"
+  "last_audit": "2026-12-17T11:18:59"
  },
  "multishortcut": {
   "repo": "MultiShortcut",
@@ -773,12 +773,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:26"
+  "last_audit": "2026-12-17T11:19:42"
  },
  "musicbrainzrating": {
   "repo": "MusicBrainzRating",
@@ -789,12 +789,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:26"
+  "last_audit": "2026-12-17T11:20:25"
  },
  "musicinfohandler": {
   "repo": "MusicInfoHandler",
@@ -807,12 +807,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:27"
+  "last_audit": "2026-12-17T11:21:31"
  },
  "musicratingupdater": {
   "repo": "MusicRatingUpdater",
@@ -823,12 +823,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:30"
+  "last_audit": "2026-12-17T11:22:18"
  },
  "mustayaluca": {
   "repo": "Mustayaluca",
@@ -862,12 +862,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:31"
+  "last_audit": "2026-12-17T11:23:01"
  },
  "myalarm": {
   "repo": "MyAlarm",
@@ -880,12 +880,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:31"
+  "last_audit": "2026-12-17T11:23:41"
  },
  "myemulators": {
   "repo": "MyEmulators",
@@ -898,12 +898,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:34"
+  "last_audit": "2026-12-17T11:24:22"
  },
  "myfilms": {
   "repo": "MyFilms",
@@ -933,12 +933,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:36"
+  "last_audit": "2026-12-17T11:25:02"
  },
  "mylyrics": {
   "repo": "MyLyrics",
