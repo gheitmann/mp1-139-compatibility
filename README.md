@@ -207,11 +207,8 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | My Emulators 2 | portable M | 0.3.3.0 | 2021-04-09 | - | [yes](https://github.com/brownard/MyEmulators2) | - | github.com/brownard/MyEmulators2 cloned; .NET 3.5 multi-project source incl. CommunityServerWindowsService; larger rework, not ported/released |
 | CentralizedDatabase | portable M | 0.6.0.4 | 2015-02-14 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CentralizedDatabase/) | [thread](https://forum.team-mediaportal.com/threads/centralizeddatabase.129630) | SVN trunk fetched; references Cornerstone/MovingPictures/MP-TVSeries, x86 target, shared DB sync across HTPCs; larger rework, not ported/released |
 | AirPlayer | portable M | 0.5.0.0 | 2014-10-11 | - | [yes](https://github.com/brownard/ShairportSharp) | [thread](https://forum.team-mediaportal.com/threads/airplayer-airport-express-speaker-emulator.124789) | source github.com/brownard/ShairportSharp exists (last push 2015; C# AirPlay server + MP plugin); not ported/released |
-| MyScoreCenter | portable M | 2.12.0.0 | 2014-05-04 | - | [yes](https://code.google.com/archive/p/scorecenter/) | - | Google Code archive; ScoreCenter and ScoreCenterLive built x64 0 errors (2.12.0.999), MPE1 601,604 B with Titan skin; preflight and x64 smoke PASS; x64 window shows header only because online settings URL sites.google.com/site/myscorecenter/MyScoreCenter2.Settings2.xml returns HTML (retired) and bundled settings has no score definitions; not released |
-| Canadian Weather Using Environment Canada Content | portable M | 0.9.9.5 | 2012-01-18 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CanadianWeather/) | - | SVN source fetched (8 files, no skin XML); Environment Canada feed URLs dd.weatheroffice.ec.gc.ca retired and replaced by a different API; not ported/released |
 | PureAudio Music Player | portable M | 0.2.4.0 | 2011-10-29 | - | [yes](https://code.google.com/archive/p/pureaudio-mediaportal-plugin/) | - | source github.com/Symphy/pureaudio-mediaportal-plugin (.NET 4.5 external WASAPI player, x86 + C++/CLI ASIO.Interop/WMPEffects.Interop v141); not ported/released |
 | Download central | portable M | 1.05.101 | 2011-01-03 | - | [yes](https://code.google.com/archive/p/dlcentral/) | - | Google Code source extracted (dlCentral); old External MP1.1/Cornerstone/MovingPictures/TVSeries/Newtonsoft refs, WinForms download-manager integration; retarget open, not ported/released |
-| Shoutcast Directory | portable M | 0.9.5.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShoutcastDirectory/) | - | SVN source fetched; yp.shoutcast.com/sbin/yp.xml returns HTTP 404 (directory API retired); not ported/released |
 
 ## 7. Not rescuable — separate list
 
@@ -272,6 +269,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Stocks & Indices (deprecated) | blocked (L) | 1.9.1 | 2019-05-17 | - | no | - | No source found; deprecated by author; finance feeds retired; rewrite needs a current finance API (M-L). |
 | Flash Games | blocked (L) | 1.0.0.8 | 2015-02-07 | - | [yes](https://code.google.com/archive/p/mp-flashgames/) | [thread](https://forum.team-mediaportal.com/threads/new-plugin-flash-games-1-0-0-3.125115) | Google Code source exists; Adobe Flash Player and Unity Web Player are discontinued; no runtime for the games (L). |
 | NetflixAlpha | blocked (L) | 0.1.2.3 | 2014-05-28 | - | no | [thread](https://forum.team-mediaportal.com/threads/netflix-plugin-netflixalpha.119145) | No source found; used retired Netflix API; project site gone; no viable plugin path on 1.39 (L). |
+| MyScoreCenter | blocked (L) | 2.12.0.0 | 2014-05-04 | - | [yes](https://code.google.com/archive/p/scorecenter/) | - | online settings URL sites.google.com/site/myscorecenter/MyScoreCenter2.Settings2.xml returns HTML (retired) and official package settings contain no score definitions; source built x64 (2.12.0.999, MPE1 601,604 B, preflight/smoke PASS) but window has no scores; not released |
 | Google Calendars | blocked (L) | 1.0.12.0 | 2014-01-03 | - | no | - | No source found; Google Calendar GData API retired; replacement needs OAuth and Calendar API v3 (M-L). |
 | MyVideoRedo | blocked (L) | 0.9.0.2 | 2013-08-17 | - | [yes](https://github.com/bpohvoodoo/MPVideoRedo5) | - | Source exists, but VideoReDo editor was discontinued; needs another editor integration or removal (L). |
 | My Anime 2 | blocked (L) | 2.6.2.4 | 2012-08-07 | - | no | - | No source found; superseded by My Anime 3, itself blocked on Shoko/TheTVDB v1; old code not worth porting (L). |
@@ -280,6 +278,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | HeadWeb | blocked (L) | 0.0.1.155 | 2012-06-17 | - | [yes](https://github.com/pilehave/headweb-mp) | - | Source exists (GitHub and Google Code), but Nordic rental store HeadWeb is closed; service and API gone (L). |
 | MyPlexMedia | blocked (L) | 1.5.0 | 2012-05-19 | - | no | - | No source found; browsed legacy Plex Media Server library XML; old flow retired; new Plex client needed (L). |
 | Youtube.Fm | blocked (L) | 0.8.3.305 | 2012-02-10 | - | [yes](https://github.com/andrewjswan/youtube-fm-for-mediaportal) | - | Source mirror andrewjswan/youtube-fm-for-mediaportal (447 files, 2015); YouTube Data API v2 retired; current API needs a new plugin/API v3 rewrite (L). |
+| Canadian Weather Using Environment Canada Content | blocked (L) | 0.9.9.5 | 2012-01-18 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CanadianWeather/) | - | Environment Canada feed URL dd.weatheroffice.ec.gc.ca retired and replaced by a different API; SVN source has no skin XML; not ported |
 | BBC Weather | blocked (L) | 0.4.1.47 | 2011-11-24 | - | no | - | No source found; public BBC weather feeds retired; rewrite needs alternative forecast provider and parser (M-L). |
 | Opera Mobile Launcher (Web Browser) | blocked (L) | 0.3 | 2011-10-28 | - | no | - | No source found; launched discontinued Opera Mobile Emulator; replace with plain external-browser launcher (S-M). |
 | My Netflix | blocked (L) | 1.4.1 | 2011-10-07 | - | no | - | No source found; Netflix instant-view/queue API and DRM playback retired; no viable plugin path (L). |
@@ -289,6 +288,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | museMote Server for iPad | blocked (L) | 1.0.0.0 | - | - | no | - | No source found; companion iPad app and vendor site gone; server protocol unavailable (L). |
 | Netflix Wrapper | blocked (L) | 1.0.0.1 | - | - | [yes](https://github.com/sytone/MediaPortalNetflixWrapper) | [thread](https://forum.team-mediaportal.com/threads/new-plugin-netflix-wrapper.125254) | GitHub source exists; wrapped Netflix website UI; DRM and player changes make the wrapper unusable (L). |
 | OnDemand | blocked (L) | 0.0.0.1 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OnDemand/) | - | SVN source exists; needs discontinued Silverlight and UK catch-up DRM streams; not portable without new web/DRM path (L). |
+| Shoutcast Directory | blocked (L) | 0.9.5.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShoutcastDirectory/) | - | yp.shoutcast.com directory API returns HTTP 404 (retired); SVN source only; not ported |
 | TV Server Thumbnailer Script | blocked (L) | 2012.10.28 | - | - | no | [thread](https://forum.team-mediaportal.com/threads/tv-thumbnailer-custom-rec-tv-thumbs-better-h264-support.113415) | No source found; helper script for TV Server thumbnails using retired TheTVDB v1 and fanart.tv; new script needed (S-M). |
 
 ### 7.3 Blocked by 32-bit native code
@@ -325,8 +325,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
 | Portable, S | 3 |
-| Portable, M | 8 |
-| Blocked (no source, dead service, native code) | 67 |
+| Portable, M | 5 |
+| Blocked (no source, dead service, native code) | 70 |
 
 ## 10. How this page is produced
 
