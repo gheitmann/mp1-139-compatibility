@@ -16,7 +16,7 @@ is functionally complete.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
 - P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
   20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
-- P3: 7 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 8 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -29,11 +29,13 @@ is functionally complete.
   autoplay folder fixture executed x64+x86, logs `AutoPlay on startup.` and
   `Added 2 songs from folder <path>` with the non-music file ignored;
   MyVideoImporter: movie-share scan fixture executed x64+x86, logs the folder
-  scan and queues FixtureMovie.mkv — IMDB lookup error noted, see below),
-  90 blocked by P0/P2.
-- P4: 7 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter: full integration
-  client/skin matrix separate), 90 blocked.
+  scan and queues FixtureMovie.mkv — IMDB lookup error noted, see below;
+  MyEmulators: SQLite emulator/ROM fixture executed x64+x86, window ENTER/DOWN/
+  ENTER launches the configured emulator with the fixture ROM path and writes
+  the marker file), 89 blocked by P0/P2.
+- P4: 8 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
+  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators: full
+  integration client/skin matrix separate), 89 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -91,6 +93,17 @@ is functionally complete.
   MovieInfo grabber scripts) and `No translation found for id 199555` from the
   plugin's skin. The local scan/queue path is verified; IMDB lookup did not
   complete because the grabber script is absent. P4 remains pending.
+- MyEmulators: P3 fixture (`audit/fixtures/MyEmulators/myEmulators.db3`, built by
+  `make_db.py` to match DB.cs; FixtureRom.bin in `roms/`) copied to
+  `data/database/myEmulators.db3` with one emulator (noarguments=False) pointing
+  at the fixture ROM directory and `cmd.exe /C echo emulator-ok>emulator_marker`.
+  `audit_runner.py` now supports manifest `keys` sequences (PostMessage
+  WM_KEYDOWN/UP after the window reaches >=800x600). Window 50910: ENTER opens
+  the ROM list, DOWN selects FixtureRom.bin, ENTER executes the emulator with
+  `%ROM%` replaced; both clean 1.39 clients log `Loading emulator: FixtureEmu`,
+  `Listing files in dir: ...`, `Executing: C:\Windows\System32\cmd.exe ...` and
+  write the marker containing `emulator-ok`. Re-run also replaced the previous
+  160x28 title-stub screenshots with 1952x1148 ones. P4 remains pending.
 
 ## Integrity rules applied
 
@@ -114,7 +127,10 @@ per-package evidence.
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
-   OneButtonMusic and MyVideoImporter P3 fixtures now pass x64+x86;
-   NetworkDriveReconnector covers the negative path only).
+   OneButtonMusic, MyVideoImporter and MyEmulators P3 fixtures now pass
+   x64+x86; NetworkDriveReconnector covers the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
+4. Re-capture P2 screenshots for axiscameras, mvcentral, mylyrics and
+   wifimanager: the archived PNGs are still 160x28 title stubs although P2 is
+   marked pass from the log token (myemulators was fixed with its P3 re-run).

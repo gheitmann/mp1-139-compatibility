@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 4 |
 | P2 | 41 | 0 | 0 | 36 |
-| P3 | 7 | 0 | 0 | 0 |
-| P4 | 0 | 0 | 7 | 0 |
+| P3 | 8 | 0 | 0 | 0 |
+| P4 | 0 | 0 | 8 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -67,7 +67,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Mustayaluca | mpe1 | 2 | 1 | fail | blocked | blocked | blocked | blocked |
 | mvCentral | mpe1 | 0 | 3 | pass | pass | pass | blocked | blocked |
 | MyAlarm | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | blocked | blocked | blocked | blocked |
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
