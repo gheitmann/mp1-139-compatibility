@@ -1,0 +1,1676 @@
+{
+ "androidremote": {
+  "repo": "AndroidRemote",
+  "asset": "AndroidRemote.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "apodplugin": {
+  "repo": "APODPlugin",
+  "asset": "APODPlugin-1.0.7.2.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "backdrop",
+   "default",
+   "defaultwide",
+   "defaultwidehd",
+   "purevisionhd 1080"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "apollo": {
+  "repo": "Apollo",
+  "asset": "Apollo-1.2.0.0-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [
+   "apollo"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "ares": {
+  "repo": "Ares",
+  "asset": "Ares-1.4.0.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [
+   "ares"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "atmolight": {
+  "repo": "AtmoLight",
+  "asset": "AtmoLight-1.18.6.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 3,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "audioswitcher": {
+  "repo": "AudioSwitcher",
+  "asset": "AudioSwitcher_1.1.3.5.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 3,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "avallanche": {
+  "repo": "Avallanche",
+  "asset": "Avallanche-1.6.1.0-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [
+   "avallanche"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "avalon": {
+  "repo": "Avalon",
+  "asset": "Avalon-1.5.3.0-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 3,
+  "window_dlls": 0,
+  "skin_roots": [
+   "avalon"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "axiscameras": {
+  "repo": "AxisCameras",
+  "asset": "AxisCameras.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 7,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "backdrop": {
+  "repo": "Backdrop",
+  "asset": "Backdrop-MP139-1.39.0.48.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 2,
+  "window_dlls": 0,
+  "skin_roots": [
+   "backdrop"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "backupsettings": {
+  "repo": "BackupSettings",
+  "asset": "BackupSettings.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "bingimage": {
+  "repo": "BingImage",
+  "asset": "BingImage-1.0.6.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "callerid": {
+  "repo": "CallerId",
+  "asset": "CallerID.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "cecremote": {
+  "repo": "CECRemote",
+  "asset": "CECRemote-1.0.0.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "centralizeddatabase": {
+  "repo": "CentralizedDatabase",
+  "asset": "CentralizedDatabase-0.6.0.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "clickfinderprogramguide": {
+  "repo": "ClickfinderProgramGuide",
+  "asset": "ClickfinderProgramGuide-1.6.4.1004-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 2,
+  "skin_roots": [
+   "defaultwide",
+   "streamedmp",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "comskipmonitored": {
+  "repo": "ComSkipMonitored",
+  "asset": "ComSkipMonitored-1.0.2.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "connect4": {
+  "repo": "Connect4",
+  "asset": "Connect4.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "downloadcentral": {
+  "repo": "DownloadCentral",
+  "asset": "dlCentral-1.0.5.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "epgcleaner": {
+  "repo": "EpgCleaner",
+  "asset": "EpgCleaner-1.0.3.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "fanarthandler": {
+  "repo": "FanartHandler",
+  "asset": "FanartHandler-4.0.5.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "fileexplorer": {
+  "repo": "FileExplorer",
+  "asset": "FileExplorer-1.7.0.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 3,
+  "skin_roots": [
+   "default",
+   "defaultwide",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "fritzbox": {
+  "repo": "FritzBox",
+  "asset": "FritzBox.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "frustration": {
+  "repo": "Frustration",
+  "asset": "Frustration.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "guiwikipedia": {
+  "repo": "GUIWikipedia",
+  "asset": "GUIWikipedia-1.39.0.6.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "mayahd",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "hebrewsubtitledownloader": {
+  "repo": "HebrewSubtitleDownloader",
+  "asset": "HebrewSubtitleDownloader_Titan.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 2,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "htpcinfo": {
+  "repo": "HTPCInfo",
+  "asset": "HTPCInfo-2.0.10-AnyCPU.zip",
+  "kind": "layout_zip",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "generic",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "imdbplus": {
+  "repo": "IMDbPlus",
+  "asset": "IMDBPlus-v2.1.0.581.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "default",
+   "defaultwide"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "intelligentframecorrection": {
+  "repo": "IntelligentFrameCorrection",
+  "asset": "IntelligentFrameCorrection-2.0.4.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 1,
+  "skin_roots": [
+   "blue3",
+   "blue3wide",
+   "default",
+   "defaultwide"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "latestmediahandler": {
+  "repo": "LatestMediaHandler",
+  "asset": "LatestMediaHandler-2.5.0.2026.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [
+   "generic"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "listeningto": {
+  "repo": "ListeningTo",
+  "asset": "ListeningTo.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 2,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mailtip": {
+  "repo": "MailTip",
+  "asset": "MailTip-2.1.0.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 9,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mediatip": {
+  "repo": "MediaTip",
+  "asset": "MediaTip-2.1.0.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "messageplugin": {
+  "repo": "MessagePlugin",
+  "asset": "MessagePlugin_Titan.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "movingpictures": {
+  "repo": "MovingPictures",
+  "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 3,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "movpicnfo": {
+  "repo": "MovPicNFO",
+  "asset": "MovPicNFO-1.6.0.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mp_transmission": {
+  "repo": "mp-transmission",
+  "asset": "mptransmission.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 3,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mp_tvseries": {
+  "repo": "MP-TVSeries",
+  "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "streamedmp",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mpcleaner": {
+  "repo": "MPCleaner",
+  "asset": "MPCleaner-1.1.1.0-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mpeiplugin": {
+  "repo": "MPEIPlugin",
+  "asset": "Extensions-1.6.0.14.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mpnzb": {
+  "repo": "mpNZB",
+  "asset": "mpNZB-1.5.5.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mpsync": {
+  "repo": "MPSync",
+  "asset": "MPSync.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 3,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "multishortcut": {
+  "repo": "MultiShortcut",
+  "asset": "MultiShortcut-2.7.0.0-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "musicbrainzrating": {
+  "repo": "MusicBrainzRating",
+  "asset": "MusicBrainzRating.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "musicinfohandler": {
+  "repo": "MusicInfoHandler",
+  "asset": "MusicInfoHandler.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "musicratingupdater": {
+  "repo": "MusicRatingUpdater",
+  "asset": "MusicRatingUpdater.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mustayaluca": {
+  "repo": "Mustayaluca",
+  "asset": "Mustayaluca-0.6.3.0-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 2,
+  "window_dlls": 1,
+  "skin_roots": [
+   "mustayaluca"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mvcentral": {
+  "repo": "mvCentral",
+  "asset": "mvCentral-1.0.8.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 3,
+  "skin_roots": [
+   "default",
+   "defaultwide",
+   "streamedmp",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "myalarm": {
+  "repo": "MyAlarm",
+  "asset": "MyAlarm.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "myemulators": {
+  "repo": "MyEmulators",
+  "asset": "MyEmulators.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "myfilms": {
+  "repo": "MyFilms",
+  "asset": "MyFilms-6.1.2.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 4,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "myhexxagon": {
+  "repo": "MyHexxagon",
+  "asset": "Hexxagon.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "blue3",
+   "blue3wide"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mylyrics": {
+  "repo": "MyLyrics",
+  "asset": "MyLyrics-v2.2.2.311.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mymenu": {
+  "repo": "MyMenu",
+  "asset": "MyMenu.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mymplayer": {
+  "repo": "MyMPlayer",
+  "asset": "MyMPlayer.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 2,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mypipes": {
+  "repo": "MyPipes",
+  "asset": "MyPipes.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "myprograms": {
+  "repo": "MyPrograms",
+  "asset": "MyPrograms-1.0.1.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "myshares": {
+  "repo": "MyShares",
+  "asset": "MyShares.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mysleeptimer": {
+  "repo": "MySleepTimer",
+  "asset": "MySleepTimer_2.0.3.0.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 2,
+  "skin_roots": [
+   "[default]"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mytorrents": {
+  "repo": "MyTorrents",
+  "asset": "MyTorrents.1.3.81.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 9,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "mytvniveauchecker": {
+  "repo": "myTvNiveauChecker",
+  "asset": "myTvNiveauChecker.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [
+   "default",
+   "defaultwide",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "myvideoimporter": {
+  "repo": "MyVideoImporter",
+  "asset": "MyVideoImporter-1.2.0.0.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "networkdrivereconnector": {
+  "repo": "NetworkDriveReconnector",
+  "asset": "NetworkDriveReconnector-0.5.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "notificationbar": {
+  "repo": "NotificationBar",
+  "asset": "NotificationBar_Titan.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "onebuttonmusic": {
+  "repo": "OneButtonMusic",
+  "asset": "OneButtonMusic.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "powercontrol": {
+  "repo": "PowerControl",
+  "asset": "PowerControl-1.0.1.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "radiotime": {
+  "repo": "RadioTime",
+  "asset": "RadioTime-0.7.0.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 2,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "screencontrol": {
+  "repo": "ScreenControl",
+  "asset": "ScreenControl-1.0.2.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "shortcuter": {
+  "repo": "ShortCuter",
+  "asset": "ShortCuter.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "showtimes": {
+  "repo": "ShowTimes",
+  "asset": "ShowTimes-1.5.7.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "sleepcontrol": {
+  "repo": "SleepControl",
+  "asset": "SleepControl-1.0.1.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "spectrumanalyzer": {
+  "repo": "SpectrumAnalyzer",
+  "asset": "SpectrumAnalyzer-2.0.0.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [
+   "generic"
+  ],
+  "status": {
+   "P0": "pass",
+   "P1": "pass",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  },
+  "last_audit": "2026-12-17T10:23:41"
+ },
+ "streamedmp": {
+  "repo": "StreamedMP",
+  "asset": "StreamedMP-3.2.3-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [
+   "streamedmp"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "subcentral": {
+  "repo": "SubCentral",
+  "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 3,
+  "skin_roots": [
+   "default",
+   "defaultwide"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "subtitledownloader": {
+  "repo": "SubtitleDownloader",
+  "asset": "SubtitleDownloader-3.2.0.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "titanextended": {
+  "repo": "TitanExtended",
+  "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "trailers": {
+  "repo": "Trailers",
+  "asset": "Trailers-v1.3.5.126.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "trakt": {
+  "repo": "Trakt",
+  "asset": "Trakt-6.0.7.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "translator": {
+  "repo": "Translator",
+  "asset": "Translator-1.0.0.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "defaultwide",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "tsbufferextractor": {
+  "repo": "TsBufferExtractor",
+  "asset": "TsBufferExtractor-0.6.2.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "tv_movie_epg_import_pp": {
+  "repo": "TV-Movie-EPG-Import-PP",
+  "asset": "TV.Movie.EPG.Import++-v1.7.0.90.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "tvwishlist": {
+  "repo": "TVWishList",
+  "asset": "TVWishList-1.4.6.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "updatecontrol": {
+  "repo": "UpdateControl",
+  "asset": "UpdateControl-1.9.1.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "veracontrol": {
+  "repo": "VeraControl",
+  "asset": "VeraControl.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "videobackgroundautoswitcher": {
+  "repo": "VideoBackgroundAutoSwitcher",
+  "asset": "VideoBackgroundAutoSwitcher-1.0.5.1.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "voicememo": {
+  "repo": "VoiceMemo",
+  "asset": "VoiceMemo-1.0.1.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "volumecontrol": {
+  "repo": "VolumeControl",
+  "asset": "VolumeControl-1.0.1.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "watchedsynchronizer": {
+  "repo": "WatchedSynchronizer",
+  "asset": "WatchedSynchronizer_0.5.4.4.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 1,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "wifimanager": {
+  "repo": "WiFiManager",
+  "asset": "WifiManager.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "wifiremote": {
+  "repo": "WifiRemote",
+  "asset": "WifiRemote-0.8.5.2026.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 2,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "worldclock": {
+  "repo": "WorldClock",
+  "asset": "WorldClock-2.0.2.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "worldnews": {
+  "repo": "WorldNews",
+  "asset": "WorldNews-2.1.2.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "worldplaces": {
+  "repo": "WorldPlaces",
+  "asset": "WorldPlaces-2.1.7.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "[default]",
+   "apollo",
+   "backdrop",
+   "defaultwidehd",
+   "purevisionhd 1080",
+   "purevisionhd 1080 xmas 2025",
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "worldweather": {
+  "repo": "WorldWeather",
+  "asset": "WorldWeather-1.3.1.999-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "xtreme": {
+  "repo": "Xtreme",
+  "asset": "Xtreme-1.9.1-MP139.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 2,
+  "window_dlls": 1,
+  "skin_roots": [
+   "xtreme"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "yahtzee": {
+  "repo": "Yahtzee",
+  "asset": "Yahtzee.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 1,
+  "skin_roots": [
+   "titan"
+  ],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ },
+ "dvdart_plugin": {
+  "repo": "DVDArt Plugin",
+  "asset": "DVDArt_Plugin-v1.0.5.999.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 5,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pending",
+   "P1": "pending",
+   "P2": "pending",
+   "P3": "pending",
+   "P4": "pending"
+  }
+ }
+}
