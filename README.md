@@ -134,6 +134,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Schedules Direct | ✅ 1.39 | 1.11.0 → 1.13.0.41 | 2025-03-20 | 2015-04-05 | [yes](https://github.com/Mediaportal-Plugin-Team/mediaportal-schedulesdirect) | - | - | official v1.13.0.41 / plugin 1.11.0.2: verified in the real TV Server 1.39 x64: loads, starts (creates its settings rows), clean stop; live guide download untested (no account) |
 | ComSkip Monitored | ✅ 1.39 | 1.0.2.999 | 2025-02-28 | 2013-08-19 | [yes](https://github.com/erikkaashoek/Comskip) | - | [thread](https://forum.team-mediaportal.com/threads/comskipmonitored-tvserver-plugin.107127) | clean-room rebuild (baseline skips old recordings, missing-exe log throttled, CompatibleVersion); verified in the real TV Server 1.39 x64: loads, starts, clean stop |
 | MPSync | ✅ 1.39 | 1.0.0.24 → 1.0.5.999 | 2024-12-20 | 2024-04-17 | [yes](https://github.com/Mediaportal-Plugin-Team/MPSync) | - | [thread](https://forum.team-mediaportal.com/threads/plugin-mpsync-mediaportal-synchronization.117417/#post-975411) | VB.NET process plugin rebuilt for 1.39; clean MPE1 2,128,726 B with MPSync.dll, System.Data.SQLite, MPSync_DirectoryEnumerator, x86/x64 SQLite.Interop and x64 launcher (6 files); process starts in x64 test client; release gheitmann/MPSync v1.0.5.999 passes preflight and client smoke; forum reports x86/x64 |
+| DVDArt Plugin | ✅ 1.39 | 1.0.4.6 → 1.0.5.999 | 2024-06-04 | 2023-04-12 | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | - | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Mediaportal-Plugin-Team/DVDArt rebuilt x64/x86 0 errors for 1.39; MyFilms compile-time reference removed and AntMovieCatalog.xsd embedded for direct catalog parsing; tagnetlib 1.0.0.0 bundled; clean MPE1 9,790,998 B (9 files, launcher x86/x64, SQLite.Interop x86/x64); preflight PASS against clean 1.39 target; x64 and x86 client smoke PASS; release gheitmann/DVDArt v1.0.5.999; live fanart.tv/themoviedb scraping and config dialogs not tested |
 | MyVideo Importer | ✅ 1.39 | 1.0.1.9 → 1.0.1.999 | 2024-03-19 | 2020-05-09 | [yes](https://github.com/andrewjswan/mediaportal-myvideo-importer) | - | - | DLL / 1.2.0.0 package: AnyCPU build; window 99555 opens and renders in x64 (Titan skin); release gheitmann/MyVideoImporter v1.2.0.0 (MPE1 809,145 B + SHA256) passes preflight and window-plugin smoke |
 | Spectrum Analyzer | ✅ 1.39 | 2.0.0.10 → 2.0.0.999 | 2024-03-19 | - | [yes](https://github.com/andrewjswan/mediaportal.spectrum.analyzer) | - | - | AnyCPU build; process plugin loads and starts in x64 and x86; release gheitmann/SpectrumAnalyzer v2.0.0.999 (MPE1 + SHA256) passes preflight and client smoke |
 | MovPicNFO | ✅ 1.39 | 1.6.0.0 → 1.6.0.999 | 2019-03-21 | 2013-12-31 | [yes](https://github.com/Scrounger/movpicnfo) | - | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | x86, standalone tool, needs admin, build and start verified on 1.39 |
@@ -209,7 +210,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
-| DVDArt Plugin | portable S | 1.0.4.6 | 2023-04-12 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DVDArt) | - | [thread](https://forum.team-mediaportal.com/threads/dvdart-plugin-that-scrapes-fanart-tv-for-dvd-cover-art-of-you-movie-collection-in-movingpictures.112847) | Mediaportal-Plugin-Team/DVDArt; plugin and launcher rebuilt for 1.39 x64/x86 (0 errors; plugin 1.0.5.999, MPE1 9,740,967 B); preflight fails on missing MyFilms 6.1.0.3107 and tagnetlib 1.0.0.0 plugin dependencies in the clean 1.39 target; not released |
 | MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | - | No source: github.com/jgm509/MyVolume returns 404 (deleted/private); SVN has only 1.0.5/1.0.6 MPE1. Original 1.0.6 binary tested on 1.39 x64: preflight/smoke PASS, MyVolume.dll loads and process starts, but loadConfig reports StringToNumber format error on the old/empty config (needs setup Save and Close); not released |
 | MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | - | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | No source: github.com/edalex86/MySports contains only README (no commits with code). Original 1.0.0.0 binary tested on 1.39 x64: preflight/smoke PASS, plugin loads/starts and creates DB tables, but all_sports.php returns HTTP 400 (TheSportsDB v1 URL rejected) and the old DefaultWideHD skin leaves no content under Titan; not released |
 
@@ -332,10 +332,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 11 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 30 |
-| Plugins running on 1.39 | 99 |
+| Plugins running on 1.39 | 100 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
-| Portable, S | 3 |
+| Portable, S | 2 |
 | Portable, M | 3 |
 | Blocked (no source, dead service, native code) | 70 |
 
