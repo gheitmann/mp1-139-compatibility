@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 4 |
 | P2 | 41 | 0 | 0 | 36 |
-| P3 | 3 | 0 | 0 | 0 |
-| P4 | 0 | 0 | 3 | 0 |
+| P3 | 4 | 0 | 0 | 0 |
+| P4 | 0 | 0 | 4 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -50,7 +50,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | LatestMediaHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | ListeningTo | mpe1 | 2 | 0 | pass | pass | n/a | blocked | blocked |
 | MailTip | mpe1 | 0 | 9 | pass | pass | pass | blocked | blocked |
-| MediaTip | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | blocked | blocked |
 | MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |

@@ -16,14 +16,16 @@ is functionally complete.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
 - P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
   20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
-- P3: 3 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 4 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
   firing and routed to the snooze dialog — MyAlarm itself logs one wrong-thread
-  LoadSkin error from its background dialog worker), 94 blocked by P0/P2.
-- P4: 3 pending (MPCleaner: no skin/GUI window; MultiShortcut: full integration
-  client/skin matrix separate; MyAlarm: integration matrix separate), 94 blocked.
+  LoadSkin error from its background dialog worker; MediaTip: library-scan
+  fixture executed x64+x86, exact counts logged `1 song(s), 1 video(s),
+  2 picture(s), 4110 bytes`), 93 blocked by P0/P2.
+- P4: 4 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip:
+  full integration client/skin matrix separate), 93 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -47,6 +49,11 @@ is functionally complete.
   background dialog worker when the alarm fires.
 - audit-base-x86: added the missing native `x86\SQLite.Interop.dll` companion for
   its System.Data.SQLite 1.0.118 wrapper so SQLite-based x86 fixtures can run.
+- MediaTip 2.1.0: P3 fixture (`audit/fixtures/MediaTip/media`: 1 mp3, 1 mkv,
+  2 pictures, 4110 bytes) copied to the work dir; `MediaPortal.xml` section
+  MediaTip sets roots/readTags/refreshSeconds via the runner's new `mp_entries`
+  manifest hook. Opening window 7980 runs the library scan and both clean 1.39
+  clients log the exact per-type counts and byte total. P4 remains pending.
 
 ## Integrity rules applied
 
