@@ -34,10 +34,12 @@ is functionally complete.
   scan and queues FixtureMovie.mkv — IMDB lookup error noted, see below;
   MyEmulators: SQLite emulator/ROM fixture executed x64+x86, window ENTER/DOWN/
   ENTER launches the configured emulator with the fixture ROM path and writes
-  the marker file), 89 blocked by P0/P2.
-- P4: 8 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators: full
-  integration client/skin matrix separate), 89 blocked.
+  the marker file; MPSync: folder-synchronization fixture executed x64+x86,
+  nested poster/cover propagate from fixture_sync_client to fixture_sync_server
+  with matching content), 88 blocked by P0/P2.
+- P4: 9 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
+  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators and
+  MPSync: full integration client/skin matrix separate), 88 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -106,6 +108,18 @@ is functionally complete.
   `Listing files in dir: ...`, `Executing: C:\Windows\System32\cmd.exe ...` and
   write the marker containing `emulator-ok`. Re-run also replaced the previous
   160x28 title-stub screenshots with 1952x1148 ones. P4 remains pending.
+- MPSync 1.0.5.999: P3 fixture (`audit/fixtures/MPSync`: MPSync.xml template,
+  `client/nested/poster.jpg`, `client/sub/cover.jpg`) copied to `data/MPSync.xml`
+  and the work dir; folders-only config (databases=no, thumbs=yes, direction 1
+  client-to-server, method 0) with an empty server target created by the
+  runner's new `mkdir` fixture option and `{work}` substitution in template
+  fixtures. Both clean 1.39 clients log the init/config lines and folder-sync
+  start/complete in MediaPortal.log, and the `[Process] THUMBS` cycle plus
+  `[copy_Objects]` entries in `data/log/mpsync.log`; both nested files arrive in
+  `fixture_sync_server` with matching content. Note: the plugin's original
+  `getobjectsDetails` derives the relative folder from the first path separator
+  after the root, so root-level files are skipped; the fixture uses nested files.
+  P4 remains pending.
 
 ## Integrity rules applied
 
@@ -129,7 +143,7 @@ per-package evidence.
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
-   OneButtonMusic, MyVideoImporter and MyEmulators P3 fixtures now pass
+   OneButtonMusic, MyVideoImporter, MyEmulators and MPSync P3 fixtures now pass
    x64+x86; NetworkDriveReconnector covers the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.

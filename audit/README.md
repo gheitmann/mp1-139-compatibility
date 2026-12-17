@@ -72,7 +72,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   axiscameras, mvcentral and mylyrics P2 passes were re-verified with full
   1952x1148 screenshots on x64 and x86 (AxisCameras: ENTER dismisses the
   empty-state No Cameras dialog).
-- P3/P4: 8 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 9 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -87,12 +87,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   watcher and queued `FixtureMovie.mkv`, with IMDB lookup erroring on a missing
   grabber script in the clean baseline; MyEmulators SQLite emulator/ROM fixture
   on x64 and x86, window key sequence ENTER/DOWN/ENTER launches the configured
-  emulator with the fixture ROM path and writes the marker file), 89 blocked;
+  emulator with the fixture ROM path and writes the marker file; MPSync
+  folder-synchronization fixture on x64 and x86, nested files propagate from
+  fixture_sync_client to fixture_sync_server with matching content), 88 blocked;
   P4 pending for MPCleaner, MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter and MyEmulators (no
-  skin/GUI window or integration matrix not run) and blocked for the rest.
-  Functional fixtures, external mocks and the integration/skin matrix are the
-  next real work packages.
+  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators and
+  MPSync (no skin/GUI window or integration matrix not run) and blocked for the
+  rest. Functional fixtures, external mocks and the integration/skin matrix are
+  the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as
   passed.
 
