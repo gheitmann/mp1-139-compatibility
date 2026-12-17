@@ -313,12 +313,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:40"
+  "last_audit": "2026-12-17T10:51:44"
  },
  "downloadcentral": {
   "repo": "DownloadCentral",
@@ -1139,12 +1139,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:58"
+  "last_audit": "2026-12-17T10:50:26"
  },
  "onebuttonmusic": {
   "repo": "OneButtonMusic",
@@ -1260,12 +1260,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:35:10"
+  "last_audit": "2026-12-17T10:53:07"
  },
  "sleepcontrol": {
   "repo": "SleepControl",
@@ -1426,12 +1426,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:36:22"
+  "last_audit": "2026-12-17T10:51:08"
  },
  "tsbufferextractor": {
   "repo": "TsBufferExtractor",
@@ -1746,12 +1746,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:37:14"
+  "last_audit": "2026-12-17T10:52:26"
  },
  "dvdart_plugin": {
   "repo": "DVDArt Plugin",
@@ -1762,11 +1762,11 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:41"
+  "last_audit": "2026-12-17T10:49:45"
  }
 }

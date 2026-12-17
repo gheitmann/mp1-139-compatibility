@@ -6,8 +6,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
-| P1 | 1 | 0 | 96 | 0 |
-| P2 | 0 | 0 | 96 | 1 |
+| P1 | 7 | 0 | 90 | 0 |
+| P2 | 0 | 0 | 95 | 2 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -34,9 +34,9 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | fail | pending | pending | pending | pending |
 | ComSkipMonitored | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
-| Connect4 | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| Connect4 | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | DownloadCentral | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
-| DVDArt Plugin | mpe1 | 5 | 0 | pass | pending | pending | pending | pending |
+| DVDArt Plugin | mpe1 | 5 | 0 | pass | pass | n/a | pending | pending |
 | EpgCleaner | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | FanartHandler | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | FileExplorer | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
@@ -81,13 +81,13 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | myTvNiveauChecker | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
 | MyVideoImporter | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| NotificationBar | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| NotificationBar | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | OneButtonMusic | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
 | PowerControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | RadioTime | mpe1 | 0 | 2 | pass | pending | pending | pending | pending |
 | ScreenControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | ShortCuter | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| ShowTimes | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| ShowTimes | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | SleepControl | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | StreamedMP | mpe1 | 0 | 0 | pass | pending | pending | pending | pending |
@@ -96,7 +96,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | TitanExtended | mpe1 | 0 | 0 | pass | pending | pending | pending | pending |
 | Trailers | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | Trakt | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
-| Translator | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| Translator | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | TsBufferExtractor | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | TVWishList | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
@@ -113,7 +113,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | WorldPlaces | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | WorldWeather | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | Xtreme | mpe1 | 2 | 1 | pass | pending | pending | pending | pending |
-| Yahtzee | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| Yahtzee | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 
 ## Legend
 - **P0 Paket**: MPE1 installierbar / Preflight auf sauberem 1.39-Ziel
