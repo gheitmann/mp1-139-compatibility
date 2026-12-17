@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 1 | 0 | 73 | 23 |
+| P2 | 0 | 0 | 74 | 23 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -96,7 +96,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | TitanExtended | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
 | Trailers | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | Trakt | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
-| Translator | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
+| Translator | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | TsBufferExtractor | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
