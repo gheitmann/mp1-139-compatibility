@@ -863,11 +863,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:23:01"
+  "last_audit": "2026-12-17T13:33:02"
  },
  "myalarm": {
   "repo": "MyAlarm",
@@ -950,11 +950,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "pending",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:27:59"
+  "last_audit": "2026-12-17T13:31:50"
  },
  "mymenu": {
   "repo": "MyMenu",
