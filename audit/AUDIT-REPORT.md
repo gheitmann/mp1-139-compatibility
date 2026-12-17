@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 24 | 0 | 50 | 23 |
+| P2 | 26 | 0 | 48 | 23 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -42,7 +42,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | FileExplorer | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
-| GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
 | HTPCInfo | layout_zip | 0 | 1 | fail | pending | pending | pending | pending |
 | IMDbPlus | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
@@ -101,7 +101,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| VeraControl | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| VeraControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
