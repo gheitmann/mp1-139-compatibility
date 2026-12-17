@@ -1,6 +1,6 @@
 # MediaPortal 1.39 Port Audit - Closure Status
 
-Date: 2026-12-17
+Date: 2026-12-18
 
 ## Verdict
 
@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 19 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 20 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -85,13 +85,19 @@ is functionally complete.
   (GUIDialogMenu 2012), DOWN/DOWN selects Computer and ENTER applies and saves
   it; data/MediaPortal.xml after clean WM_CLOSE exit has Player1Type=1,
   Player2Type=2 and Player3Type=2 (default 0); screenshots show 3:
-  Yellow/Computer highlighted),
-  78 blocked.
-- P4: 19 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  Yellow/Computer highlighted; Translator: window 4756 key fixture executed
+  x64+x86, DOWN x2 focuses source-language selectbutton, RIGHT switches
+  Englisch -> Deutsch (auto-confirm saves DictCC#SourceLang=Deutsch), DOWN
+  focuses target-language selectbutton, RIGHT switches Deutsch -> Englisch
+  (saves DictCC#TargetLang=Englisch); data/MediaPortal.xml flushed on clean
+  WM_CLOSE exit contains both entries, screenshots show from=Deutsch and
+  to=Englisch),
+  77 blocked.
+- P4: 20 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
-  CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather and Frustration:
-  full integration client/skin matrix separate), 78 blocked.
+  CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration and
+  Translator: full integration client/skin matrix separate), 77 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -282,6 +288,18 @@ is functionally complete.
   (FilterChecker TsReader, SQLiteClient MusicDatabase query). Cosmetic
   observation: package Titan XML shows unresolved `#header.label` (follow-up
   skin fix, not functional). P4 remains pending.
+- Translator 1.0.0.999: P3 fixture PASS x64+x86. Opening window 4756 with the
+  package's Titan skin (defaultcontrol 47561 Translate); DOWN x2 focuses the
+  source-language selectbutton (47563), RIGHT switches Englisch -> Deutsch and
+  the select-mode auto-confirm sends GUI_MSG_CLICKED, so the plugin calls
+  MPSettings.SetValue("myTranslator", "DictCC#SourceLang", "Deutsch"); DOWN
+  focuses the target-language selectbutton (47564), RIGHT switches Deutsch ->
+  Englisch and auto-confirms, saving "DictCC#TargetLang"="Englisch". After
+  graceful WM_CLOSE shutdown `data/MediaPortal.xml` section myTranslator has
+  provider=DictCC, DictCC#SourceLang=Deutsch and DictCC#TargetLang=Englisch;
+  screenshots x64+x86 show from=Deutsch and to=Englisch. x64 log errors 0;
+  x86 log errors 2 baseline only (FilterChecker TsReader, SQLiteClient
+  MusicDatabase query). P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -316,8 +334,8 @@ per-package evidence.
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
-   WorldPlaces, WorldWeather and Frustration P3 fixtures now pass x64+x86;
-   NetworkDriveReconnector and Backdrop cover the negative path only).
+   WorldPlaces, WorldWeather, Frustration and Translator P3 fixtures now pass
+   x64+x86; NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics

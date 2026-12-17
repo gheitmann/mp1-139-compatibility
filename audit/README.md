@@ -78,7 +78,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   the clean Titan baseline OnPageLoad/Render throw NullReferenceException
   because stock 1.39 skins ship no myprograms.xml and the port package ships
   no 1.39 skin files.
-- P3/P4: 19 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 20 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -131,12 +131,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   `condition view -> Graphic`; Frustration window key fixture on x64 and x86,
   DOWN x3 focuses Player 3, ENTER opens the player menu, DOWN/DOWN selects
   Computer and ENTER saves it; `data/MediaPortal.xml` has Player1Type=1 and
-  Player3Type=2), 78 blocked; P4 pending for
+  Player3Type=2; Translator window key fixture on x64 and x86, DOWN x2 focuses
+  the source-language selectbutton, RIGHT switches Englisch -> Deutsch and
+  auto-confirms (DictCC#SourceLang=Deutsch), DOWN focuses the target-language
+  selectbutton and RIGHT switches Deutsch -> Englisch (DictCC#TargetLang=
+  Englisch); `data/MediaPortal.xml` flushed on clean WM_CLOSE exit contains
+  both entries), 77 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
-  WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather and
-  Frustration (no skin/GUI
+  WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
+  Frustration and Translator (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

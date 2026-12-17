@@ -1428,10 +1428,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:09:05"
+  "last_audit": "2026-12-18T00:24:35"
  },
  "tsbufferextractor": {
   "repo": "TsBufferExtractor",

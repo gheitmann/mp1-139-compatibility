@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 39 | 0 | 0 | 22 | 36 |
-| P3 | 19 | 0 | 0 | 78 | 0 |
-| P4 | 0 | 0 | 19 | 78 | 0 |
+| P3 | 20 | 0 | 0 | 77 | 0 |
+| P4 | 0 | 0 | 20 | 77 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -96,7 +96,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
 | Trailers | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Trakt | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
-| Translator | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
