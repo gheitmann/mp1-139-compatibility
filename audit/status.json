@@ -8,12 +8,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:22"
+  "last_audit": "2026-12-17T10:54:58"
  },
  "apodplugin": {
   "repo": "APODPlugin",
@@ -31,12 +31,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:22"
+  "last_audit": "2026-12-17T10:55:30"
  },
  "apollo": {
   "repo": "Apollo",
@@ -49,12 +49,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:22"
+  "last_audit": "2026-12-17T10:56:23"
  },
  "ares": {
   "repo": "Ares",
@@ -67,12 +67,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:22"
+  "last_audit": "2026-12-17T10:57:17"
  },
  "atmolight": {
   "repo": "AtmoLight",
@@ -83,12 +83,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:27"
+  "last_audit": "2026-12-17T10:58:03"
  },
  "audioswitcher": {
   "repo": "AudioSwitcher",
@@ -153,12 +153,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:29"
+  "last_audit": "2026-12-17T10:58:47"
  },
  "backdrop": {
   "repo": "Backdrop",
@@ -171,12 +171,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:37"
+  "last_audit": "2026-12-17T10:59:54"
  },
  "backupsettings": {
   "repo": "BackupSettings",
@@ -187,12 +187,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:36"
+  "last_audit": "2026-12-17T11:00:45"
  },
  "bingimage": {
   "repo": "BingImage",
@@ -211,12 +211,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:34"
+  "last_audit": "2026-12-17T11:01:18"
  },
  "callerid": {
   "repo": "CallerId",
@@ -227,12 +227,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:34"
+  "last_audit": "2026-12-17T11:02:02"
  },
  "cecremote": {
   "repo": "CECRemote",
@@ -401,12 +401,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:43"
+  "last_audit": "2026-12-17T11:02:39"
  },
  "frustration": {
   "repo": "Frustration",
@@ -1319,7 +1319,7 @@
    "streamedmp"
   ],
   "status": {
-   "P0": "fail",
+   "P0": "pass",
    "P1": "pending",
    "P2": "pending",
    "P3": "pending",

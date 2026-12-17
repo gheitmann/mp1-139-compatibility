@@ -6,8 +6,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
-| P1 | 7 | 0 | 90 | 0 |
-| P2 | 0 | 0 | 95 | 2 |
+| P1 | 18 | 0 | 79 | 0 |
+| P2 | 0 | 0 | 88 | 9 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -17,19 +17,19 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 ## Package matrix
 | Package | Kind | Process DLLs | Window DLLs | P0 | P1 | P2 | P3 | P4 |
 |---|---|---:|---:|---|---|---|---|---|
-| AndroidRemote | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| APODPlugin | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| Apollo | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| Ares | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| AtmoLight | mpe1 | 3 | 0 | pass | pending | pending | pending | pending |
+| AndroidRemote | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| APODPlugin | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| Apollo | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| Ares | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | pending | pending |
 | AudioSwitcher | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
 | Avallanche | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | Avalon | mpe1 | 3 | 0 | fail | pending | pending | pending | pending |
-| AxisCameras | mpe1 | 0 | 7 | pass | pending | pending | pending | pending |
-| Backdrop | mpe1 | 2 | 0 | pass | pending | pending | pending | pending |
-| BackupSettings | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| BingImage | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| CallerId | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
+| AxisCameras | mpe1 | 0 | 7 | pass | pass | pending | pending | pending |
+| Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pending | pending |
+| BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| BingImage | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| CallerId | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | CECRemote | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | fail | pending | pending | pending | pending |
@@ -40,7 +40,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | EpgCleaner | mpe1 | 0 | 0 | fail | pending | pending | pending | pending |
 | FanartHandler | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | FileExplorer | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
-| FritzBox | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
+| FritzBox | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | Frustration | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pending | pending | pending | pending |
