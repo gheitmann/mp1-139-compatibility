@@ -77,8 +77,13 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   ...DialogFileInfo.xml`; the real main window is ID 3 (GUIPrograms) and on
   the clean Titan baseline OnPageLoad/Render throw NullReferenceException
   because stock 1.39 skins ship no myprograms.xml and the port package ships
-  no 1.39 skin files.
-- P3/P4: 20 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+  no 1.39 skin files. ShowTimes P2 was re-verified after its earlier Titan
+  screenshot turned out to be a `Missing or invalid file ...\skin\Titan\
+  ShowTimesGUI.xml` stub (the package ships skin files only for
+  [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
+  manifest `skin` override re-ran it on DefaultWideHD with a rendered window
+  screenshot.
+- P3/P4: 21 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -136,12 +141,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   auto-confirms (DictCC#SourceLang=Deutsch), DOWN focuses the target-language
   selectbutton and RIGHT switches Deutsch -> Englisch (DictCC#TargetLang=
   Englisch); `data/MediaPortal.xml` flushed on clean WM_CLOSE exit contains
-  both entries), 77 blocked; P4 pending for
+  both entries; ShowTimes 1.5.7 fixture on x64 and x86, seeded ScheduleStore
+  disk cache (fixture JSON, TEMP redirected to the work dir) and DefaultWideHD
+  skin log `using disk cache for Fixture - Fixture Cinema` and `2 entries,
+  error=`, screenshots show 2 Filmeinträge and details 2D: 14:00, 17:30;
+  the 6 DefaultWideHD videoOverlay/musicOverlay type errors also occur in a
+  stock audit-base DefaultWideHD run without the plugin), 76 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration and Translator (no skin/GUI
+  Frustration, Translator and ShowTimes (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

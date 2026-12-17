@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 20 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 21 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -91,13 +91,22 @@ is functionally complete.
   focuses target-language selectbutton, RIGHT switches Deutsch -> Englisch
   (saves DictCC#TargetLang=Englisch); data/MediaPortal.xml flushed on clean
   WM_CLOSE exit contains both entries, screenshots show from=Deutsch and
-  to=Englisch),
-  77 blocked.
-- P4: 20 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  to=Englisch; ShowTimes 1.5.7: fixture with seeded ScheduleStore disk cache
+  (fixture JSON in audit/fixtures/ShowTimes/cache, TEMP/TMP redirected to
+  {work}\temp) and package skin DefaultWideHD executed x64+x86, logs
+  `ShowTimes: using disk cache for Fixture - Fixture Cinema` and
+  `ShowTimes: 2 entries, error=`, screenshots show 2 Filmeinträge, both
+  fixture movies and details 2D: 14:00, 17:30; the 6 DefaultWideHD
+  videoOverlay/musicOverlay type errors also appear in a stock
+  audit-base-x64 DefaultWideHD run with built-in Settings window 4 and no
+  plugin),
+  76 blocked.
+- P4: 21 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
-  CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration and
-  Translator: full integration client/skin matrix separate), 77 blocked.
+  CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
+  Translator and ShowTimes: full integration client/skin matrix separate),
+  76 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -300,6 +309,26 @@ is functionally complete.
   screenshots x64+x86 show from=Deutsch and to=Englisch. x64 log errors 0;
   x86 log errors 2 baseline only (FilterChecker TsReader, SQLiteClient
   MusicDatabase query). P4 remains pending.
+- ShowTimes 1.5.7: P3 fixture PASS x64+x86 and P2 corrected from an invalid
+  Titan screenshot to a rendered DefaultWideHD window. The package ships
+  ShowTimesGUI.xml only for [DEFAULT]/DefaultWideHD/Apollo/Backdrop/
+  PureVisionHD, so the earlier Titan run showed `Missing or invalid file
+  ...\skin\Titan\ShowTimesGUI.xml` while its log token still marked P2 pass.
+  `audit_runner.py` now accepts manifest `skin` (default Titan) and `env`
+  (with {work} substitution, used to point TEMP/TMP at the work dir so
+  Path.GetTempPath resolves the seeded ScheduleStore cache). Fixture
+  (audit/fixtures/ShowTimes/cache/fa73cdac...json, key = sha1 of
+  `serpapi|Fixture Cinema|Fixture City|Fixture Cinema showtimes`) holds one
+  day with two movies and FetchedAt 9999-12-31, which passes the plugin's
+  age check; MediaPortal.xml section ShowTimes sets the cinemas JSON, plain
+  apiKey fixture-key (migrated to DPAPI on load), no TMDB/OMDb/Fanart keys.
+  Window 7111992 logs controls list=True facade=False details=True,
+  `using disk cache for Fixture - Fixture Cinema` and `2 entries, error=`;
+  screenshots show both fixture movies and details `2D: 14:00, 17:30`.
+  x64 log errors 6, x86 8 — all six overlay type errors come from the bundled
+  DefaultWideHD videoOverlay/musicOverlay XML and were reproduced 1:1 in a
+  stock audit-base-x64 DefaultWideHD run opening built-in Settings window 4;
+  x86 adds the two baseline FilterChecker/SQLiteClient lines. P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -334,8 +363,9 @@ per-package evidence.
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
-   WorldPlaces, WorldWeather, Frustration and Translator P3 fixtures now pass
-   x64+x86; NetworkDriveReconnector and Backdrop cover the negative path only).
+   WorldPlaces, WorldWeather, Frustration, Translator and ShowTimes P3
+   fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
+   negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics

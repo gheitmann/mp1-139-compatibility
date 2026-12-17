@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 39 | 0 | 0 | 22 | 36 |
-| P3 | 20 | 0 | 0 | 77 | 0 |
-| P4 | 0 | 0 | 20 | 77 | 0 |
+| P3 | 21 | 0 | 0 | 76 | 0 |
+| P4 | 0 | 0 | 21 | 76 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -87,7 +87,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | RadioTime | mpe1 | 0 | 2 | pass | pass | pass | blocked | blocked |
 | ScreenControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | ShortCuter | mpe1 | 0 | 1 | pass | pass | n/a | blocked | blocked |
-| ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | SleepControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
