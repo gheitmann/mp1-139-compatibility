@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 39 | 0 | 0 | 22 | 36 |
-| P3 | 17 | 0 | 0 | 80 | 0 |
-| P4 | 0 | 0 | 17 | 80 | 0 |
+| P3 | 18 | 0 | 0 | 79 | 0 |
+| P4 | 0 | 0 | 18 | 79 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -111,7 +111,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WorldNews | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| WorldWeather | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| WorldWeather | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | Xtreme | mpe1 | 2 | 1 | pass | pass | n/a | blocked | blocked |
 | Yahtzee | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 

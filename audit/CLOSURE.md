@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 17 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 18 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -73,13 +73,20 @@ is functionally complete.
   0 error(s), source=manual`, `facade items=2 layout=SmallIcons` and `focus
   moved to facade 50 after first load (2 items, SmallIcons)`; screenshots show
   2 Webcams, both fixture tiles and the selected preview FIXTURE WEBCAM ONE
-  with Fixture One metadata),
-  80 blocked.
-- P4: 17 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  with Fixture One metadata; WorldWeather 1.3.1.999: weather fixture executed
+  x64+x86, data/WorldWeather.xml configures one location FixtureCity at
+  52.52/13.41 (Open-Meteo); the 2 s timer refresh logs `WorldWeather: fetching
+  weather for FixtureCity (52,52, 13,41) from Open-Meteo` and `WorldWeather:
+  published FixtureCity (Open-Meteo): 8°C, Overcast, wind 6 km/h, pressure
+  1014 hPa, humidity 85%, icon 26; hours=16 days=7`; keys RIGHT/RIGHT/DOWN
+  log `WorldWeather: view -> Image`, `WorldWeather: view -> Astronomy` and
+  `WorldWeather: condition view -> Graphic`),
+  79 blocked.
+- P4: 18 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
-  CallerId, MyPipes, WorldClock and WorldPlaces: full integration client/skin
-  matrix separate), 80 blocked.
+  CallerId, MyPipes, WorldClock, WorldPlaces and WorldWeather: full
+  integration client/skin matrix separate), 79 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -243,6 +250,19 @@ is functionally complete.
   fixture tiles and the selected preview FIXTURE WEBCAM ONE with Fixture One
   metadata. x64 log errors 0; x86 baseline FilterChecker/SQLiteClient only.
   P4 remains pending.
+- WorldWeather 1.3.1.999: P3 fixture (`audit/fixtures/WorldWeather/WorldWeather.xml`)
+  copies to work `data/WorldWeather.xml` and configures one location FixtureCity
+  at 52.52/13.41 with the Open-Meteo provider (Enabled=true, RefreshMinutes=1440).
+  Opening window 7977 logs `WorldWeather: Init (window 7977, skin loaded=True,
+  locations=1, enabled=True, active=0)`; the 2 s timer refresh logs
+  `WorldWeather: fetching weather for FixtureCity (52,52, 13,41) from Open-Meteo`
+  and `WorldWeather: published FixtureCity (Open-Meteo): 8°C, Overcast, wind
+  6 km/h, pressure 1014 hPa, humidity 85%, icon 26; hours=16 days=7` in both
+  clean clients. Keys RIGHT (view Image), RIGHT (view Astronomy), DOWN
+  (condition view Graphic) log the corresponding view switches. Screenshots
+  x64+x86 show the Titan My Weather header with FixtureCity, DE (Titan content
+  panels not evaluated here, P4 pending). x64 log errors 0; x86 baseline
+  FilterChecker/SQLiteClient only. P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -276,9 +296,9 @@ per-package evidence.
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
-   MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock and
-   WorldPlaces P3 fixtures now pass x64+x86; NetworkDriveReconnector and
-   Backdrop cover the negative path only).
+   MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
+   WorldPlaces and WorldWeather P3 fixtures now pass x64+x86;
+   NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
