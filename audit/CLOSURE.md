@@ -16,16 +16,18 @@ is functionally complete.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
 - P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
   20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
-- P3: 4 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 5 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
   firing and routed to the snooze dialog — MyAlarm itself logs one wrong-thread
   LoadSkin error from its background dialog worker; MediaTip: library-scan
   fixture executed x64+x86, exact counts logged `1 song(s), 1 video(s),
-  2 picture(s), 4110 bytes`), 93 blocked by P0/P2.
-- P4: 4 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip:
-  full integration client/skin matrix separate), 93 blocked.
+  2 picture(s), 4110 bytes`; NetworkDriveReconnector: startup reconnect fixture
+  executed x64+x86, configured missing SMB share logged the WNetAddConnection2
+  failure error 67 in both clients — negative path only), 92 blocked by P0/P2.
+- P4: 5 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
+  NetworkDriveReconnector: full integration client/skin matrix separate), 92 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -54,6 +56,14 @@ is functionally complete.
   MediaTip sets roots/readTags/refreshSeconds via the runner's new `mp_entries`
   manifest hook. Opening window 7980 runs the library scan and both clean 1.39
   clients log the exact per-type counts and byte total. P4 remains pending.
+- NetworkDriveReconnector 0.5.999: P3 fixture
+  (`audit/fixtures/NetworkDriveReconnector/NetworkDriveReconnector.xml`)
+  copied to `data/` and configures one mapping Y: ->
+  `\\127.0.0.1\audit_missing_share`. At client start the process plugin reads
+  the config and calls `WNetAddConnection2`; both clean 1.39 clients log
+  `reconnect Y: -> \\127.0.0.1\audit_missing_share failed (error 67)`. This is
+  a negative-path check of the reconnect logic; no SMB share was available on
+  the host. P4 remains pending.
 
 ## Integrity rules applied
 
@@ -76,6 +86,8 @@ per-package evidence.
 1. Resolve the remaining 17 P0 dependency/version cases (bundle compatible
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
-   (MPCleaner, MultiShortcut and MyAlarm P3 fixtures now pass x64+x86).
+   (MPCleaner, MultiShortcut, MyAlarm, MediaTip and NetworkDriveReconnector P3
+   fixtures now pass x64+x86; NetworkDriveReconnector covers the negative path
+   only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
