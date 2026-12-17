@@ -65,6 +65,13 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   skin matrix are the next real work packages. Hardware/external services stay
   explicitly marked instead of being counted as passed.
 
+## Status meanings
+
+- `pass`: the stage was executed and verified on x64 and x86 (for P2: log token + full screenshot).
+- `n/a`: stage not applicable (process plugin, overlays, standalone tool, skin/resource package).
+- `blocked`: stage cannot be executed in the current clean test environment; reason is recorded in the manifest (`evidence`), never counted as pass.
+- P3/P4 are `blocked` for all packages until functional fixtures and the skin/integration matrix are authored and run; P0-fail packages block P1-P4.
+
 ## Known baseline-only errors
 
 The clean 1.39 baseline itself logs two harmless messages that the runner ignores:
