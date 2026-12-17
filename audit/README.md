@@ -31,6 +31,13 @@ The special 11 KB padding / `MediaPortal.xml` size rule: MediaPortal rejects
 configuration files smaller than 10,000 bytes and starts Configuration instead;
 the runner pads newly written audit configs accordingly.
 
+`audit-base-x86` carries the System.Data.SQLite 1.0.118 managed wrapper and its
+matching native `x86\SQLite.Interop.dll` (Stub.System.Data.SQLite.Core.NetFramework
+1.0.118). Without the interop file SQLite-based plugins throw
+`DllNotFoundException: SQLite.Interop.dll` in the x86 client; `audit-base-x64`
+uses the monolithic System.Data.SQLite 1.0.117 assembly and needs no separate
+interop file.
+
 ## Commands
 
 ```text
@@ -59,10 +66,12 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
 - P2: 41 pass, 36 `n/a` (process/no-GUI packages), 20 blocked.
-- P3/P4: 1 pending (MPCleaner, no fixture authored yet) and 96 blocked; functional
-  fixtures, external mocks and the integration/skin matrix are the next real work
-  packages. Hardware/external services stay explicitly marked instead of being
-  counted as passed.
+- P3/P4: 1 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+  thumb deleted, 41 thumbs removed, logs retained), 96 blocked; P4 pending for
+  MPCleaner (no skin/GUI window, integration matrix not run) and blocked for the
+  rest. Functional fixtures, external mocks and the integration/skin matrix are
+  the next real work packages. Hardware/external services stay explicitly marked
+  instead of being counted as passed.
 
 ## Status meanings
 

@@ -1,0 +1,2161 @@
+{
+ "generated": "2026-12-17T10:11:43",
+ "package_count": 97,
+ "file_entries": 25249,
+ "destinations": 25170,
+ "collision_destinations": 76,
+ "content_conflicts": 24,
+ "conditional_same_package": 6,
+ "identical_duplicates": 46,
+ "conflicts": [
+  {
+   "dest": "%base%/extension_settings.xml",
+   "packages": [
+    "AtmoLight",
+    "IMDbPlus",
+    "MPEIPlugin",
+    "RadioTime"
+   ],
+   "packages_count": 4,
+   "writers": [
+    {
+     "repo": "AtmoLight",
+     "asset": "AtmoLight-1.18.6.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "1b860172886eed009792f87a7d2b451c9e21e20f4fe1a264cb63370ade1478ac",
+     "size": 21727
+    },
+    {
+     "repo": "IMDbPlus",
+     "asset": "IMDBPlus-v2.1.0.581.mpe1",
+     "condition": "None",
+     "sha256": "264b4f7beb04957274388ca18ec98c52c210406737acb39c09bbd8f615278cbc",
+     "size": 2691
+    },
+    {
+     "repo": "MPEIPlugin",
+     "asset": "Extensions-1.6.0.14.mpe1",
+     "condition": "None",
+     "sha256": "dfa6354bc1267b913ebf231ad854bbe132f429c8f09e398e20c18e2921930bb1",
+     "size": 1340
+    },
+    {
+     "repo": "RadioTime",
+     "asset": "RadioTime-0.7.0.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "a943136d2b0122edec348888e2c5ed90d019e8c7a3a8dc99d1df2a38bb4b669d",
+     "size": 1434
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 4
+  },
+  {
+   "dest": "%base%/subtitledownloaders/sratim.dll",
+   "packages": [
+    "HebrewSubtitleDownloader",
+    "SubCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "HebrewSubtitleDownloader",
+     "asset": "HebrewSubtitleDownloader_Titan.mpe1",
+     "condition": "None",
+     "sha256": "73ac1cbf1c7b4448ea016c6c480a6073e2d429b773e8c644691de30cb59de244",
+     "size": 20992
+    },
+    {
+     "repo": "SubCentral",
+     "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "31600a268dd8710c92a04c09026efeeb9f4b698054c44ea035d520a0cb9c8a5f",
+     "size": 18432
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%base%/subtitledownloaders/subscenterorg.dll",
+   "packages": [
+    "HebrewSubtitleDownloader",
+    "SubCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "HebrewSubtitleDownloader",
+     "asset": "HebrewSubtitleDownloader_Titan.mpe1",
+     "condition": "None",
+     "sha256": "34b58ff7683311249265f70c98f893d2ce8bc5a963431b77e1eb2a2476ea2427",
+     "size": 23040
+    },
+    {
+     "repo": "SubCentral",
+     "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "c4674f6c3fbd884811a595deb6675b1a061b0150561e181e8017541319b7dfde",
+     "size": 17920
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%plugins%/windows/cornerstone.dll",
+   "packages": [
+    "MovingPictures",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "4a7b601ce32033411a529d138afb06c655a33527ad7db0685274f378efe04e06",
+     "size": 773120
+    },
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "b25af7c15c13a657babf38b2678dd33f19babfc3312634a8959b0ea049f938b5",
+     "size": 257536
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%plugins%/windows/cornerstone.mp.dll",
+   "packages": [
+    "MovingPictures",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "ab7b167392d81ad78458fa76e63e60a6d1615972d6b48435112821d6d7e234ac",
+     "size": 28160
+    },
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "c99285daaaf87791832bfc20d0f86d4908ddfb24411d8c1bf63a9c2bfd241465",
+     "size": 28160
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%plugins%/windows/subtitledownloader.dll",
+   "packages": [
+    "HebrewSubtitleDownloader",
+    "SubCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "HebrewSubtitleDownloader",
+     "asset": "HebrewSubtitleDownloader_Titan.mpe1",
+     "condition": "None",
+     "sha256": "3f5113a0a223d19fdcf90424ea7ea1b1f025e015302fa3efec35011874109705",
+     "size": 976896
+    },
+    {
+     "repo": "SubCentral",
+     "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "c85cbda7fb5a843c7acb9d24870cdf25f5ec2a2539b85ef5aab340bb361a1283",
+     "size": 775168
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/apollo/bingimage.xml",
+   "packages": [
+    "Apollo",
+    "BingImage"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Apollo",
+     "asset": "Apollo-1.2.0.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "793a5bc8d7f118e8d22883088692a970cbe39ac852f5391ded57e06a24ad2fd1",
+     "size": 5551
+    },
+    {
+     "repo": "BingImage",
+     "asset": "BingImage-1.0.6.mpe1",
+     "condition": "None",
+     "sha256": "80d6eb8a0b5bd7d36fdb5afd892000cbddc705160fce9f32133f040680427f4c",
+     "size": 2551
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/apollo/htpcinfo.xml",
+   "packages": [
+    "Apollo",
+    "HTPCInfo"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Apollo",
+     "asset": "Apollo-1.2.0.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "3aeb36385bd00a0b72baf675908bf742b8c72ac08bdd5528f97763121212aa67",
+     "size": 6920
+    },
+    {
+     "repo": "HTPCInfo",
+     "asset": "HTPCInfo-2.0.10-AnyCPU.zip",
+     "condition": "None",
+     "sha256": "bd00aa2aa79c0304b2ff14813d18bb0f4aa4b92115a75d7f08d3dd069cfae2a9",
+     "size": 19026
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/apollo/showtimesgui.xml",
+   "packages": [
+    "Apollo",
+    "ShowTimes"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Apollo",
+     "asset": "Apollo-1.2.0.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "bd9a8ce450ce3dec95e62eab095e79cd85f693547472fc96abacdc19dc004f2f",
+     "size": 11512
+    },
+    {
+     "repo": "ShowTimes",
+     "asset": "ShowTimes-1.5.7.mpe1",
+     "condition": "None",
+     "sha256": "10ad410516fd4042e6fbeaa71c050126fcf29cb56f8474d88b1454931a46e6a6",
+     "size": 6623
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/apollo/themes/darkness/showtimesgui.xml",
+   "packages": [
+    "Apollo",
+    "ShowTimes"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Apollo",
+     "asset": "Apollo-1.2.0.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "2ef64e292fa8b28a3056b6f5a3f0b50b5cf1f972ea50a4f970a37739f2e9487a",
+     "size": 10639
+    },
+    {
+     "repo": "ShowTimes",
+     "asset": "ShowTimes-1.5.7.mpe1",
+     "condition": "None",
+     "sha256": "10ad410516fd4042e6fbeaa71c050126fcf29cb56f8474d88b1454931a46e6a6",
+     "size": 6623
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/apollo/wikipedia.xml",
+   "packages": [
+    "Apollo",
+    "GUIWikipedia"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Apollo",
+     "asset": "Apollo-1.2.0.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "e0e1e91562547de673ad61624696cd3d6146b98c13468c2fb40198c4bab86ec2",
+     "size": 4495
+    },
+    {
+     "repo": "GUIWikipedia",
+     "asset": "GUIWikipedia-1.39.0.6.mpe1",
+     "condition": "None",
+     "sha256": "0fa35ff78d31e6c140bdd0d05adb8631738bd765884043d25d0fc6de92632f6e",
+     "size": 4541
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/apollo/worldnews.xml",
+   "packages": [
+    "Apollo",
+    "WorldNews"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Apollo",
+     "asset": "Apollo-1.2.0.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "ad08893ae2bb3f11876f908b2633d2ae54423c82675977c6b78c117eb1fb1ad1",
+     "size": 12591
+    },
+    {
+     "repo": "WorldNews",
+     "asset": "WorldNews-2.1.2.mpe1",
+     "condition": "None",
+     "sha256": "29525a937fc394a0c8a4911b63e93d618efec6310e8f10164cfc63a1c2fa473c",
+     "size": 7704
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/backdrop/showtimesgui.xml",
+   "packages": [
+    "Backdrop",
+    "ShowTimes"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Backdrop",
+     "asset": "Backdrop-MP139-1.39.0.48.mpe1",
+     "condition": "None",
+     "sha256": "eb67bc2f5ba571e8979590e6b42feda6aba6d2c0c841921bf468200030516d3a",
+     "size": 7316
+    },
+    {
+     "repo": "ShowTimes",
+     "asset": "ShowTimes-1.5.7.mpe1",
+     "condition": "None",
+     "sha256": "42ad9fb369fd241d989ead16371ec2cf7f46480a434cc925f86327fea1acc0b2",
+     "size": 6623
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/backdrop/sleepcontrol.xml",
+   "packages": [
+    "Backdrop",
+    "SleepControl"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Backdrop",
+     "asset": "Backdrop-MP139-1.39.0.48.mpe1",
+     "condition": "None",
+     "sha256": "98186b56cb3ea43a3b10cc8f7863eb5d1a0509868fc3d584b2b693ba0f6d1130",
+     "size": 13046
+    },
+    {
+     "repo": "SleepControl",
+     "asset": "SleepControl-1.0.1.mpe1",
+     "condition": "None",
+     "sha256": "ec1db1447ee1f3ab994001c70266e027bf23e737430b7d5310b45e27fc40f512",
+     "size": 1577
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/backdrop/wikipedia.xml",
+   "packages": [
+    "Backdrop",
+    "GUIWikipedia"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Backdrop",
+     "asset": "Backdrop-MP139-1.39.0.48.mpe1",
+     "condition": "None",
+     "sha256": "936cc0e56dcc2327cc04700fcb3f495d8179dfff2128018210ca41cf511a9d48",
+     "size": 12661
+    },
+    {
+     "repo": "GUIWikipedia",
+     "asset": "GUIWikipedia-1.39.0.6.mpe1",
+     "condition": "None",
+     "sha256": "6420151513958b473f4b910a332695a6faf15096b784efa70afcd614ce7be6bf",
+     "size": 12665
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/streamedmp/mvcentral.playlist.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "986fb37910a0a447c931e4bac1ba485108b6d237b3e1a4ce6650d2c328d6fd10",
+     "size": 20555
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "e159d7d61f4e1f1040d8d6167f0dc857dff1e206ba2a5467f9807304b144b30c",
+     "size": 20374
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/streamedmp/mvcentral.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "332aaed9482e1e10d3cb29af9b10ce6ead135f38f88874ede34fe85bcfcda5a4",
+     "size": 57979
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "36764509696faac1864b952a383486cb5092f4ee822c0689fc1c9cd99a166a83",
+     "size": 57617
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/streamedmp/tvseries.artworkchooser.panels.xml",
+   "packages": [
+    "MP-TVSeries",
+    "StreamedMP"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "b5324df5c72919a55f44d83028ee5d6441160a6bf30b2720b6c1c28c14fba2af",
+     "size": 6856
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "64971110d5f8acd43ff90f4912dd935286133e6887cfac448e8a38c92ac869e9",
+     "size": 6889
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/titan/media/hover_subcentral.png",
+   "packages": [
+    "DownloadCentral",
+    "TitanExtended"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "DownloadCentral",
+     "asset": "dlCentral-1.0.5.999.mpe1",
+     "condition": "None",
+     "sha256": "1618e3032363080a0df512950e7cae4c20b99cc41dc24b1ccbfe709d93883529",
+     "size": 136459
+    },
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "73207689e9537d3387553d99f6d41dff6e5b4b3dd1756f9759a662a329186586",
+     "size": 232610
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/titan/media/starblue_rating.png",
+   "packages": [
+    "MovingPictures",
+    "Trakt"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "85bc782001a987745a0d89c7873ff7c876ac9f432462ed7274d8c87f0d2c4a3b",
+     "size": 1547
+    },
+    {
+     "repo": "Trakt",
+     "asset": "Trakt-6.0.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "f5aaf17b306add5d73e7aa15d50adf65e0bbacab9afa46c013a3f42c60d9661f",
+     "size": 722
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/titan/movingpictures.hiddenmenu.xml",
+   "packages": [
+    "DownloadCentral",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "DownloadCentral",
+     "asset": "dlCentral-1.0.5.999.mpe1",
+     "condition": "None",
+     "sha256": "33b3af19b93179f81a1d8096ea165e437ec9d2881cd97de78fea6fc894876dc1",
+     "size": 4661
+    },
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "188de9da85a9cb87a1970e3e8defd76f510f9442cc20f3fcab14d7ba356b2880",
+     "size": 14146
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/titan/powercontrol.xml",
+   "packages": [
+    "PowerControl",
+    "TitanExtended"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "PowerControl",
+     "asset": "PowerControl-1.0.1.mpe1",
+     "condition": "None",
+     "sha256": "5d7c00631655c754ab5a731a686e798ef4c5b9cf9ab022f96c56e7cdad8d0252",
+     "size": 1643
+    },
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "ca66877adc881a3c8a326752e3413af1d180ed19ece4e544673ae41f0febd79d",
+     "size": 1118
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/titan/sleepcontrol.xml",
+   "packages": [
+    "SleepControl",
+    "TitanExtended"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "SleepControl",
+     "asset": "SleepControl-1.0.1.mpe1",
+     "condition": "None",
+     "sha256": "9b9140c57d090bb986d121fa454152a3c390160e15b79ddc06026c528ff83f6f",
+     "size": 1643
+    },
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "5732b2cef7ff297b55fe0dd84606c3617e063393c9c09521253ca8e0c6844355",
+     "size": 7850
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%skin%/titan/tvseries.hiddenmenu.xml",
+   "packages": [
+    "DownloadCentral",
+    "MP-TVSeries"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "DownloadCentral",
+     "asset": "dlCentral-1.0.5.999.mpe1",
+     "condition": "None",
+     "sha256": "d272374ba565c986d6abd4d92b10e1a7fa85543baec10dbd27574a7015a34dfb",
+     "size": 5397
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "e2cc1bec413be305ae4c1987a1c5b3255cbc3d1e8d54a0060873d120a6319492",
+     "size": 13361
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": true,
+   "conditional_same_package": false,
+   "distinct_contents": 2
+  }
+ ],
+ "conditional": [
+  {
+   "dest": "%base%/dvdart_pluginlauncher.exe",
+   "packages": [
+    "DVDArt Plugin"
+   ],
+   "packages_count": 1,
+   "writers": [
+    {
+     "repo": "DVDArt Plugin",
+     "asset": "DVDArt_Plugin-v1.0.5.999.mpe1",
+     "condition": "PlatformTarget_x86",
+     "sha256": "87848e3e6e90407058bc631fc806c96a5de1cbdd417fbe2e7536881122cd1f8d",
+     "size": 76800
+    },
+    {
+     "repo": "DVDArt Plugin",
+     "asset": "DVDArt_Plugin-v1.0.5.999.mpe1",
+     "condition": "PlatformTarget_x64",
+     "sha256": "c6e5d3f350cad8139770d2b9183d34b7631d5ac7fd414611c6434884305c8ec8",
+     "size": 76800
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": false,
+   "conditional_same_package": true,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%base%/mpeihelper.exe",
+   "packages": [
+    "MPEIPlugin"
+   ],
+   "packages_count": 1,
+   "writers": [
+    {
+     "repo": "MPEIPlugin",
+     "asset": "Extensions-1.6.0.14.mpe1",
+     "condition": "PlatformTarget_x64",
+     "sha256": "14c73f8bebd1e05dc6145bdce8ebb26f2d4b7c14eed56c64f3a41c7b7c75d481",
+     "size": 14848
+    },
+    {
+     "repo": "MPEIPlugin",
+     "asset": "Extensions-1.6.0.14.mpe1",
+     "condition": "PlatformTarget_x86",
+     "sha256": "d318a4ba31c3f10c9ace1d40761979b99a68661fe21e82f2189084fc99dd3141",
+     "size": 15360
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": false,
+   "conditional_same_package": true,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%plugins%/process/libcecsharp/cec.dll",
+   "packages": [
+    "CECRemote"
+   ],
+   "packages_count": 1,
+   "writers": [
+    {
+     "repo": "CECRemote",
+     "asset": "CECRemote-1.0.0.999.mpe1",
+     "condition": "PlatformTarget_x64",
+     "sha256": "964adea006c5ebb020d4f26d7d5e39afe030cc825ca4d4e666d913f5d57e1253",
+     "size": 815616
+    },
+    {
+     "repo": "CECRemote",
+     "asset": "CECRemote-1.0.0.999.mpe1",
+     "condition": "PlatformTarget_x86",
+     "sha256": "9e048ed73ed117bd4b30ef5dd4e7d87eecc883052f19d09067ee1ca29b9ca79e",
+     "size": 711680
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": false,
+   "conditional_same_package": true,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%plugins%/process/libcecsharp/libcecsharp.dll",
+   "packages": [
+    "CECRemote"
+   ],
+   "packages_count": 1,
+   "writers": [
+    {
+     "repo": "CECRemote",
+     "asset": "CECRemote-1.0.0.999.mpe1",
+     "condition": "PlatformTarget_x64",
+     "sha256": "5f92cde201723f582ce71c34642d117cc3fe9fbb55ee6fc35871ccc2705ef870",
+     "size": 361984
+    },
+    {
+     "repo": "CECRemote",
+     "asset": "CECRemote-1.0.0.999.mpe1",
+     "condition": "PlatformTarget_x86",
+     "sha256": "595e1a677d986046728f562b54b5db4743eabe2826317309cfdf6a951257d6d8",
+     "size": 312320
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": false,
+   "conditional_same_package": true,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%plugins%/process/sqlite.interop.dll",
+   "packages": [
+    "DVDArt Plugin"
+   ],
+   "packages_count": 1,
+   "writers": [
+    {
+     "repo": "DVDArt Plugin",
+     "asset": "DVDArt_Plugin-v1.0.5.999.mpe1",
+     "condition": "PlatformTarget_x86",
+     "sha256": "91a7df1934f4955d98ee2e30658e9f36fc595bb471256a5fc3ba16bbcc391a08",
+     "size": 1425072
+    },
+    {
+     "repo": "DVDArt Plugin",
+     "asset": "DVDArt_Plugin-v1.0.5.999.mpe1",
+     "condition": "PlatformTarget_x64",
+     "sha256": "5f0e72e1839db4aa41f560e0a68c7a95c9e1656bc2f4f4ff64803655d02e5272",
+     "size": 1830064
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": false,
+   "conditional_same_package": true,
+   "distinct_contents": 2
+  },
+  {
+   "dest": "%plugins%/windows/compression.dll",
+   "packages": [
+    "FileExplorer"
+   ],
+   "packages_count": 1,
+   "writers": [
+    {
+     "repo": "FileExplorer",
+     "asset": "FileExplorer-1.7.0.999.mpe1",
+     "condition": "PlatformTarget_x86",
+     "sha256": "87f6073af7723c4ac15fdd124b06f8a8e0fe9915c13d1d08bc41239ff23d7a1c",
+     "size": 309760
+    },
+    {
+     "repo": "FileExplorer",
+     "asset": "FileExplorer-1.7.0.999.mpe1",
+     "condition": "PlatformTarget_x64",
+     "sha256": "2de91a6e0f25f03ad33cb229f890fa5187c53ee927c3b44d01cd8afc7493c334",
+     "size": 411648
+    }
+   ],
+   "same_content": false,
+   "cross_package_conflict": false,
+   "conditional_same_package": true,
+   "distinct_contents": 2
+  }
+ ],
+ "identical": [
+  {
+   "dest": "%plugins%/process/skintranslations.dll",
+   "packages": [
+    "Avalon",
+    "Mustayaluca",
+    "Xtreme"
+   ],
+   "packages_count": 3,
+   "writers": [
+    {
+     "repo": "Avalon",
+     "asset": "Avalon-1.5.3.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "ea1123a8e71c64d14fea7368236b57c7a22bfd812e011a3fce3f71265dbfa218",
+     "size": 12800
+    },
+    {
+     "repo": "Mustayaluca",
+     "asset": "Mustayaluca-0.6.3.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "ea1123a8e71c64d14fea7368236b57c7a22bfd812e011a3fce3f71265dbfa218",
+     "size": 12800
+    },
+    {
+     "repo": "Xtreme",
+     "asset": "Xtreme-1.9.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "ea1123a8e71c64d14fea7368236b57c7a22bfd812e011a3fce3f71265dbfa218",
+     "size": 12800
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%base%/interop.shdocvw.dll",
+   "packages": [
+    "Avalon",
+    "Mustayaluca"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Avalon",
+     "asset": "Avalon-1.5.3.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "1500a90a1a6f493d96add31c86cfb5247ab99a7d3cb70cef2042909276afe326",
+     "size": 139264
+    },
+    {
+     "repo": "Mustayaluca",
+     "asset": "Mustayaluca-0.6.3.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "1500a90a1a6f493d96add31c86cfb5247ab99a7d3cb70cef2042909276afe326",
+     "size": 139264
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%base%/microsoft.mshtml.dll",
+   "packages": [
+    "Avalon",
+    "Mustayaluca"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Avalon",
+     "asset": "Avalon-1.5.3.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "e3ba35c5572761c20eb59e25b2332a0cdfb726c48963d40291d7f977531e47a3",
+     "size": 8007680
+    },
+    {
+     "repo": "Mustayaluca",
+     "asset": "Mustayaluca-0.6.3.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "e3ba35c5572761c20eb59e25b2332a0cdfb726c48963d40291d7f977531e47a3",
+     "size": 8007680
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%base%/subtitledownloaders/subscenterorg.xml",
+   "packages": [
+    "HebrewSubtitleDownloader",
+    "SubCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "HebrewSubtitleDownloader",
+     "asset": "HebrewSubtitleDownloader_Titan.mpe1",
+     "condition": "None",
+     "sha256": "a424c71409d6938ff60769c730e6e23bf165b06311ad4a1d803c363fe2c9b409",
+     "size": 310
+    },
+    {
+     "repo": "SubCentral",
+     "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "a424c71409d6938ff60769c730e6e23bf165b06311ad4a1d803c363fe2c9b409",
+     "size": 310
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%fonts%/avalontypelight.ttf",
+   "packages": [
+    "Ares",
+    "Avalon"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Ares",
+     "asset": "Ares-1.4.0.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "16db938935ed75cc5aba67628739f4451f5ef6f0b041c31449fadded26995704",
+     "size": 36408
+    },
+    {
+     "repo": "Avalon",
+     "asset": "Avalon-1.5.3.0-MP139.mpe1",
+     "condition": "None",
+     "sha256": "16db938935ed75cc5aba67628739f4451f5ef6f0b041c31449fadded26995704",
+     "size": 36408
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%plugins%/process/system.data.sqlite.dll",
+   "packages": [
+    "DVDArt Plugin",
+    "MPSync"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MPSync",
+     "asset": "MPSync.mpe1",
+     "condition": "None",
+     "sha256": "12d3ced0acce97bf28037f901f9829d36a97c5353a3ab7304146abf273aedb70",
+     "size": 441008
+    },
+    {
+     "repo": "DVDArt Plugin",
+     "asset": "DVDArt_Plugin-v1.0.5.999.mpe1",
+     "condition": "None",
+     "sha256": "12d3ced0acce97bf28037f901f9829d36a97c5353a3ab7304146abf273aedb70",
+     "size": 441008
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/default/dialogmultiselect.xml",
+   "packages": [
+    "IMDbPlus",
+    "SubCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "IMDbPlus",
+     "asset": "IMDBPlus-v2.1.0.581.mpe1",
+     "condition": "None",
+     "sha256": "f8efdbacea0684ea931b0f08cfefe6c7ea697dd0e94256726aeddf0b4e5a27b8",
+     "size": 3898
+    },
+    {
+     "repo": "SubCentral",
+     "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "f8efdbacea0684ea931b0f08cfefe6c7ea697dd0e94256726aeddf0b4e5a27b8",
+     "size": 3898
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/defaultwide/dialogmultiselect.xml",
+   "packages": [
+    "IMDbPlus",
+    "SubCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "IMDbPlus",
+     "asset": "IMDBPlus-v2.1.0.581.mpe1",
+     "condition": "None",
+     "sha256": "e1af32b51c6a5b6b9841ad35f99365e49f58a4761c79529c3114a76faab71a67",
+     "size": 3791
+    },
+    {
+     "repo": "SubCentral",
+     "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "e1af32b51c6a5b6b9841ad35f99365e49f58a4761c79529c3114a76faab71a67",
+     "size": 3791
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/dialogmvmultiselect.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "3ad63fd7f8681d84a1709aa0f79b31f483be519db9a193b8130dce823a46e13a",
+     "size": 3831
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "3ad63fd7f8681d84a1709aa0f79b31f483be519db9a193b8130dce823a46e13a",
+     "size": 3831
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/darkwithboarder.png",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "d1566d5f187e681870e4ebd74bb076e9715754fa1d4ba9dbccabd9f9e231e708",
+     "size": 5480
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "d1566d5f187e681870e4ebd74bb076e9715754fa1d4ba9dbccabd9f9e231e708",
+     "size": 5480
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/defaultartist.png",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "eb02e2e84a866d0b6784ce13f2dc949d70b664e9ecabe061f1458c303df4bf74",
+     "size": 3514
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "eb02e2e84a866d0b6784ce13f2dc949d70b664e9ecabe061f1458c303df4bf74",
+     "size": 3514
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/defaultartistbig.png",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "8ad5a5a0af53226153c8d386a8aa13c47806704ebcf8cf2fa7572ead0151c569",
+     "size": 34258
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "8ad5a5a0af53226153c8d386a8aa13c47806704ebcf8cf2fa7572ead0151c569",
+     "size": 34258
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/defaultgenre.png",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "3d7fead05896a0e5643585f7ac26423f5114fe945982a48ea355a8403f199d91",
+     "size": 56055
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "3d7fead05896a0e5643585f7ac26423f5114fe945982a48ea355a8403f199d91",
+     "size": 56055
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/hover_mvcentral.png",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "d59d8d1d1bad355bf990d0778968422c359d738f13d695461d0c0e92becf4b5b",
+     "size": 123174
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "d59d8d1d1bad355bf990d0778968422c359d738f13d695461d0c0e92becf4b5b",
+     "size": 123174
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/missing_coverart2.png",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "93b35de60e4c0cb57e154d582c07b5f2ece8b56dc6baa428c61230122772375b",
+     "size": 89355
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "93b35de60e4c0cb57e154d582c07b5f2ece8b56dc6baa428c61230122772375b",
+     "size": 89355
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/mvcsmartdj.jpg",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "ec4a6920d26ea2bb42b52bb4448679f854ccfb0908b07ff2bfe070a0905c1af1",
+     "size": 137753
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "ec4a6920d26ea2bb42b52bb4448679f854ccfb0908b07ff2bfe070a0905c1af1",
+     "size": 137753
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/media/thumb_mask2.png",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "c1fdfd4160ff383a861b44f5ffbc868a36674909216ea6ddedac303df9dfa598",
+     "size": 312
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "c1fdfd4160ff383a861b44f5ffbc868a36674909216ea6ddedac303df9dfa598",
+     "size": 312
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/mvcentral.playstart.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "bfc74dd5d75a897ab83be3ffac4df2a9971eeb1ab10e33aa2422cc2aa25aceb0",
+     "size": 4587
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "bfc74dd5d75a897ab83be3ffac4df2a9971eeb1ab10e33aa2422cc2aa25aceb0",
+     "size": 4587
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/mvcentral.smartdj.selected.fanart.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "d998cc04cf19bb1cf2d8069cab0918bb11998ba0f299b1deffda4edfe7ab2399",
+     "size": 5006
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "d998cc04cf19bb1cf2d8069cab0918bb11998ba0f299b1deffda4edfe7ab2399",
+     "size": 5006
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/mvcentral.smartdj.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "7c2b6746b1224db8a9d2720f25925d936d65d83d2d55b6e03fc1bdbb338d8a63",
+     "size": 16383
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "7c2b6746b1224db8a9d2720f25925d936d65d83d2d55b6e03fc1bdbb338d8a63",
+     "size": 16383
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/mvcentral.statsandinfo.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "7d257442af92cc039e078ef0e1d937508fff99892a39e2600ab9d1b19b8cb893",
+     "size": 17360
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "7d257442af92cc039e078ef0e1d937508fff99892a39e2600ab9d1b19b8cb893",
+     "size": 17360
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/tvseries.artworkchooser.banners.xml",
+   "packages": [
+    "MP-TVSeries",
+    "StreamedMP"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "801f59eec63f117be49520891e468ee4dd68ea0eb8c8d7f7f4f5a783773735f3",
+     "size": 6758
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "801f59eec63f117be49520891e468ee4dd68ea0eb8c8d7f7f4f5a783773735f3",
+     "size": 6758
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/tvseries.artworkchooser.posters.xml",
+   "packages": [
+    "MP-TVSeries",
+    "StreamedMP"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "61ab6ec21a5900a6d770b5c8181e808cac2c1c1698e0d153ddee524de68f824d",
+     "size": 6751
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "61ab6ec21a5900a6d770b5c8181e808cac2c1c1698e0d153ddee524de68f824d",
+     "size": 6751
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/tvseries.artworkchooser.xml",
+   "packages": [
+    "MP-TVSeries",
+    "StreamedMP"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "8bf72f5e28629da510b69a744fe62766a410330c7bfa26e5afae01dc253ce218",
+     "size": 10126
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "8bf72f5e28629da510b69a744fe62766a410330c7bfa26e5afae01dc253ce218",
+     "size": 10126
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/videofullscreen.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "2f122da6c50409cf0fb178921c9e6e4347a6fe3b22e2329b81f531fe13bb79fa",
+     "size": 7820
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "2f122da6c50409cf0fb178921c9e6e4347a6fe3b22e2329b81f531fe13bb79fa",
+     "size": 7820
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/streamedmp/videoosd.xml",
+   "packages": [
+    "StreamedMP",
+    "mvCentral"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "mvCentral",
+     "asset": "mvCentral-1.0.8.999.mpe1",
+     "condition": "None",
+     "sha256": "bdf256e13d789b30ad28a22ebea5a4e0b35f8e542380d5472a61aaab47e2ac25",
+     "size": 8318
+    },
+    {
+     "repo": "StreamedMP",
+     "asset": "StreamedMP-3.2.3-MP139.mpe1",
+     "condition": "None",
+     "sha256": "bdf256e13d789b30ad28a22ebea5a4e0b35f8e542380d5472a61aaab47e2ac25",
+     "size": 8318
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/basichome_button_trakt.png",
+   "packages": [
+    "TitanExtended",
+    "Trakt"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "6c1d8b5e43f2940c8bae773c8a5c9774f755c904f4e12f24869be86f6cb09324",
+     "size": 287796
+    },
+    {
+     "repo": "Trakt",
+     "asset": "Trakt-6.0.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "6c1d8b5e43f2940c8bae773c8a5c9774f755c904f4e12f24869be86f6cb09324",
+     "size": 287796
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/hover_clickfinderprogramguide.png",
+   "packages": [
+    "ClickfinderProgramGuide",
+    "TitanExtended"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "ClickfinderProgramGuide",
+     "asset": "ClickfinderProgramGuide-1.6.4.1004-MP139.mpe1",
+     "condition": "None",
+     "sha256": "028b84056981fadd0370fde256abb2cbdfd6090c6638018575a63343b517f6e7",
+     "size": 3026907
+    },
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "028b84056981fadd0370fde256abb2cbdfd6090c6638018575a63343b517f6e7",
+     "size": 3026907
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/hover_moving pictures.png",
+   "packages": [
+    "MovingPictures",
+    "TitanExtended"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "1f0052a584ba56532a9892cedb71305d2e1a42865efa61e9699728e0156637ab",
+     "size": 659219
+    },
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "1f0052a584ba56532a9892cedb71305d2e1a42865efa61e9699728e0156637ab",
+     "size": 659219
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/hover_my tv series.png",
+   "packages": [
+    "MP-TVSeries",
+    "TitanExtended"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "c93c24757e003afe75baeb67701a16ccd810e29af04326aae9725c7e7683a3fa",
+     "size": 3599454
+    },
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "c93c24757e003afe75baeb67701a16ccd810e29af04326aae9725c7e7683a3fa",
+     "size": 3599454
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/hover_trakt.png",
+   "packages": [
+    "TitanExtended",
+    "Trakt"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "26a1508e1a52bd5901cc4bba347a5b89e964ce05ec7381bcdeba16bd8b1538d5",
+     "size": 695513
+    },
+    {
+     "repo": "Trakt",
+     "asset": "Trakt-6.0.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "26a1508e1a52bd5901cc4bba347a5b89e964ce05ec7381bcdeba16bd8b1538d5",
+     "size": 695513
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/panel_myfilms_menu.png",
+   "packages": [
+    "MovingPictures",
+    "TitanExtended"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "1fa673cfafd2f5cdcb11c3c60245a5996b4d5276335d7c2dea95fbb30855f604",
+     "size": 12031
+    },
+    {
+     "repo": "TitanExtended",
+     "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+     "condition": "None",
+     "sha256": "1fa673cfafd2f5cdcb11c3c60245a5996b4d5276335d7c2dea95fbb30855f604",
+     "size": 12031
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated1.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "cd1290c458fcd8a6f79fdd3d79b6ce58f9f2373f374fcd97a6bf3fa3586ff4ee",
+     "size": 2676
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "cd1290c458fcd8a6f79fdd3d79b6ce58f9f2373f374fcd97a6bf3fa3586ff4ee",
+     "size": 2676
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated10.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "dde2685d91a4c329f5ef67d215c3c83115c30167deb80e6d8c17f27866978632",
+     "size": 3233
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "dde2685d91a4c329f5ef67d215c3c83115c30167deb80e6d8c17f27866978632",
+     "size": 3233
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated2.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "975b0b3839ada0a5602b8b4ded66680db921bcb9d6d981d99e141bb1793c6a8d",
+     "size": 2904
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "975b0b3839ada0a5602b8b4ded66680db921bcb9d6d981d99e141bb1793c6a8d",
+     "size": 2904
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated3.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "0e6149efa1cf4d8c18f0dbcf6222ba3ed860d474cf104bef549832a4c7ef5d36",
+     "size": 2987
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "0e6149efa1cf4d8c18f0dbcf6222ba3ed860d474cf104bef549832a4c7ef5d36",
+     "size": 2987
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated4.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "9f4bf4af37ee00d6987c5a44c78f433dcf28e15633e09d80796ec46e440169f1",
+     "size": 2909
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "9f4bf4af37ee00d6987c5a44c78f433dcf28e15633e09d80796ec46e440169f1",
+     "size": 2909
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated5.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "5a4a58c0eeca17081b4e85f89b7740d6515896bfc04862506095ee79c5564126",
+     "size": 2992
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "5a4a58c0eeca17081b4e85f89b7740d6515896bfc04862506095ee79c5564126",
+     "size": 2992
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated6.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "6d7bba9f76cd6c4a76f47842f3477abebcbd286c4c078598fcb63c1d8bb412c2",
+     "size": 3042
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "6d7bba9f76cd6c4a76f47842f3477abebcbd286c4c078598fcb63c1d8bb412c2",
+     "size": 3042
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated7.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "c2795868487ca81fcebc250a28dd9a3b305eaa953402471929ae74cdd3d7ea77",
+     "size": 2906
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "c2795868487ca81fcebc250a28dd9a3b305eaa953402471929ae74cdd3d7ea77",
+     "size": 2906
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated8.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "55d8bc544eb32c0e41a71bb62fad57eb47aa2aaa2812daffe702543c03d8328f",
+     "size": 3040
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "55d8bc544eb32c0e41a71bb62fad57eb47aa2aaa2812daffe702543c03d8328f",
+     "size": 3040
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/rated9.png",
+   "packages": [
+    "MP-TVSeries",
+    "MovingPictures"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "fde4cb96f5a8d607049489ac9edebf5c3208b2795b4819970592bec431c10fe8",
+     "size": 2979
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "fde4cb96f5a8d607049489ac9edebf5c3208b2795b4819970592bec431c10fe8",
+     "size": 2979
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/media/starblack_rating.png",
+   "packages": [
+    "MovingPictures",
+    "Trakt"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "MovingPictures",
+     "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+     "condition": "None",
+     "sha256": "2d5856e8c6df3af7d06171c09c7a21c6a4c2125a2675aa98256c89eba3cae10a",
+     "size": 1518
+    },
+    {
+     "repo": "Trakt",
+     "asset": "Trakt-6.0.7.999-MP139.mpe1",
+     "condition": "None",
+     "sha256": "2d5856e8c6df3af7d06171c09c7a21c6a4c2125a2675aa98256c89eba3cae10a",
+     "size": 1518
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/sounds/dice.snd",
+   "packages": [
+    "Frustration",
+    "Yahtzee"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Frustration",
+     "asset": "Frustration.mpe1",
+     "condition": "None",
+     "sha256": "6ae34b3342a166111be6e5b657c65adccf8590b2c3c44afc622ba2564f245ff6",
+     "size": 7488
+    },
+    {
+     "repo": "Yahtzee",
+     "asset": "Yahtzee.mpe1",
+     "condition": "None",
+     "sha256": "6ae34b3342a166111be6e5b657c65adccf8590b2c3c44afc622ba2564f245ff6",
+     "size": 7488
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%skin%/titan/sounds/tick.wav",
+   "packages": [
+    "Frustration",
+    "Yahtzee"
+   ],
+   "packages_count": 2,
+   "writers": [
+    {
+     "repo": "Frustration",
+     "asset": "Frustration.mpe1",
+     "condition": "None",
+     "sha256": "a797a293428afe1e9999a5ffccd1ad7b9b581d427189de02caf66f389a70a31b",
+     "size": 616
+    },
+    {
+     "repo": "Yahtzee",
+     "asset": "Yahtzee.mpe1",
+     "condition": "None",
+     "sha256": "a797a293428afe1e9999a5ffccd1ad7b9b581d427189de02caf66f389a70a31b",
+     "size": 616
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  },
+  {
+   "dest": "%base%/mp-tvseries-configuration.exe",
+   "packages": [
+    "MP-TVSeries"
+   ],
+   "packages_count": 1,
+   "writers": [
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "PlatformTarget_x86",
+     "sha256": "7c4a028448ce0a7dc4fe168664f274cebf870aecdaff7912a2d7ba7cb140bc51",
+     "size": 379392
+    },
+    {
+     "repo": "MP-TVSeries",
+     "asset": "MP-TVSeries-4.5.1.999-MP139.mpe1",
+     "condition": "PlatformTarget_x64",
+     "sha256": "7c4a028448ce0a7dc4fe168664f274cebf870aecdaff7912a2d7ba7cb140bc51",
+     "size": 379392
+    }
+   ],
+   "same_content": true,
+   "cross_package_conflict": false,
+   "conditional_same_package": false,
+   "distinct_contents": 1
+  }
+ ]
+}
