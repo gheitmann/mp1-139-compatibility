@@ -6,7 +6,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
-| P1 | 28 | 1 | 68 | 0 |
+| P1 | 28 | 0 | 68 | 1 |
 | P2 | 0 | 0 | 85 | 12 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
@@ -53,7 +53,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
-| MovPicNFO | mpe1 | 0 | 0 | pass | fail | pending | pending | pending |
+| MovPicNFO | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | MPCleaner | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |

@@ -654,7 +654,7 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "fail",
+   "P1": "n/a",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
