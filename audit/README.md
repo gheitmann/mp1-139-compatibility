@@ -66,7 +66,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
 - P2: 41 pass, 36 `n/a` (process/no-GUI packages), 20 blocked.
-- P3/P4: 6 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 7 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -76,11 +76,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   reconnect fixture on x64 and x86, configured missing SMB share logged the
   WNetAddConnection2 failure error 67 — negative path only; OneButtonMusic
   startup autoplay folder fixture on x64 and x86, logs `AutoPlay on startup.`
-  and `Added 2 songs from folder <path>` with the non-music file ignored),
-  91 blocked; P4 pending for MPCleaner, MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector and OneButtonMusic (no skin/GUI window or integration
-  matrix not run) and blocked for the rest. Functional fixtures, external mocks
-  and the integration/skin matrix are the next real work packages.
+  and `Added 2 songs from folder <path>` with the non-music file ignored;
+  MyVideoImporter movie-share scan fixture on x64 and x86, logs the folder scan,
+  watcher and queued `FixtureMovie.mkv`, with IMDB lookup erroring on a missing
+  grabber script in the clean baseline), 90 blocked; P4 pending for MPCleaner,
+  MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic and
+  MyVideoImporter (no skin/GUI window or integration matrix not run) and blocked
+  for the rest. Functional fixtures, external mocks and the integration/skin
+  matrix are the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as
   passed.
 

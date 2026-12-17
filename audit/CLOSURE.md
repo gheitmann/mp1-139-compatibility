@@ -16,7 +16,7 @@ is functionally complete.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
 - P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
   20 blocked (17 P0-blocked + external/configuration or missing-skin cases).
-- P3: 6 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 7 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -27,11 +27,13 @@ is functionally complete.
   executed x64+x86, configured missing SMB share logged the WNetAddConnection2
   failure error 67 in both clients — negative path only; OneButtonMusic: startup
   autoplay folder fixture executed x64+x86, logs `AutoPlay on startup.` and
-  `Added 2 songs from folder <path>` with the non-music file ignored),
-  91 blocked by P0/P2.
-- P4: 6 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector, OneButtonMusic: full integration client/skin matrix
-  separate), 91 blocked.
+  `Added 2 songs from folder <path>` with the non-music file ignored;
+  MyVideoImporter: movie-share scan fixture executed x64+x86, logs the folder
+  scan and queues FixtureMovie.mkv — IMDB lookup error noted, see below),
+  90 blocked by P0/P2.
+- P4: 7 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
+  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter: full integration
+  client/skin matrix separate), 90 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -75,6 +77,20 @@ is functionally complete.
   Both clean 1.39 clients log `OneButtonMusic: AutoPlay on startup.` and
   `OneButtonMusic: Added 2 songs from folder <path>.` in the process plugin's
   `Start()` call. P4 remains pending.
+- MyVideoImporter 1.2.0.0: P3 fixture (`audit/fixtures/MyVideoImporter/videos`:
+  FixtureMovie.mkv, 2222 bytes) copied to the work dir and configured as the
+  movie share through `MediaPortal.xml` section `movies` (`sharepath0`,
+  `sharescan0=yes`). Activating window 99555 starts `VideoImporter`; both clean
+  1.39 clients write to the plugin's own NLog file `data/log/MyVideoImporter.log`:
+  `MyVideo Importer is started.`, `Scan of MyVideo folders.`, `Started watching
+  '<work>\fixture_videos' - Path is now being monitored for changes.` and
+  `Add new file <work>\fixture_videos\FixtureMovie.mkv to IMDB fetch queue.`
+  Plugin-side errors in the MediaPortal log: x64 2, x86 4 (x86 additionally the
+  baseline FilterChecker/SQLiteClient lines) — `IMDBFetcher ... grabber script
+  not found: data\scripts\MovieInfo\TI_IMDB.csscript` (clean 1.39 baseline has no
+  MovieInfo grabber scripts) and `No translation found for id 199555` from the
+  plugin's skin. The local scan/queue path is verified; IMDB lookup did not
+  complete because the grabber script is absent. P4 remains pending.
 
 ## Integrity rules applied
 
@@ -97,8 +113,8 @@ per-package evidence.
 1. Resolve the remaining 17 P0 dependency/version cases (bundle compatible
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
-   (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector and
-   OneButtonMusic P3 fixtures now pass x64+x86; NetworkDriveReconnector covers
-   the negative path only).
+   (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
+   OneButtonMusic and MyVideoImporter P3 fixtures now pass x64+x86;
+   NetworkDriveReconnector covers the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
