@@ -14,11 +14,15 @@ is functionally complete.
   dependencies (version/architecture variants included). They are documented in
   `p0_repair_plan.md` and deferred to package/dependency work.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
-- P2: 40 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
-  21 blocked (17 P0-blocked + external/configuration or missing-skin cases;
+- P2: 39 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
+  22 blocked (17 P0-blocked + external/configuration or missing-skin cases;
   includes WiFiManager, whose clean-client window init stops before rendering and
-  whose earlier token-only pass was withdrawn).
-- P3: 8 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+  whose earlier token-only pass was withdrawn, and MyPrograms, whose earlier
+  pass armed ID 1206 = ProgramInfo dialog GUIFileInfo and showed a missing
+  DialogFileInfo.xml error page; the real main window ID 3 throws
+  NullReferenceException in OnPageLoad/Render on clean Titan because stock
+  1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
+- P3: 10 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -36,10 +40,14 @@ is functionally complete.
   ENTER launches the configured emulator with the fixture ROM path and writes
   the marker file; MPSync: folder-synchronization fixture executed x64+x86,
   nested poster/cover propagate from fixture_sync_client to fixture_sync_server
-  with matching content), 88 blocked by P0/P2.
-- P4: 9 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators and
-  MPSync: full integration client/skin matrix separate), 88 blocked.
+  with matching content; Backdrop: DayNight startup fixture executed x64+x86,
+  data/DayNight.xml (mode Day) loads settings and logs
+  `DayNight: Titan:False:day:night` — unsupported-skin negative path only),
+  87 blocked by P0/P2.
+- P4: 10 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
+  MyEmulators, MPSync and Backdrop: full integration client/skin matrix
+  separate), 87 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -120,6 +128,23 @@ is functionally complete.
   `getobjectsDetails` derives the relative folder from the first path separator
   after the root, so root-level files are skipped; the fixture uses nested files.
   P4 remains pending.
+- Backdrop 1.39.0.48: P3 fixture (`audit/fixtures/Backdrop/DayNight.xml` copied
+  to `data/DayNight.xml`, mode Day with four phase start times) executed
+  x64+x86. Both clean clients load DayNight.Backgrounds.dll 0.2.0.0, start
+  Backdrop.DayNight.DayNightPlugin and log
+  `DayNight: Titan:False:day:night`: settings valid (mode day), Titan has no
+  Media/DayNight/skin-support.xml so supported=False and the original
+  backgrounds remain. Negative/unsupported-skin path only; x64 log errors 0,
+  x86 only baseline FilterChecker/SQLiteClient messages. P4 pending.
+- MyPrograms 1.0.1.999: P2 corrected from PASS to blocked. The old pass armed
+  window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
+  `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
+  (GUIPrograms) logs its init line but OnPageLoad throws
+  NullReferenceException in WindowPluginBase.InitLayoutSelections() and
+  Render throws in RefreshThumbnail because stock 1.39 skins Titan and
+  DefaultWideHD ship no myprograms.xml and the package ships no 1.39 skin
+  files. Probe fixture (audit/fixtures/MyPrograms/make_db.py, one APPEXEC
+  marker app) loads the DB but cannot render/launch; P2/P3/P4 remain blocked.
 
 ## Integrity rules applied
 
@@ -143,8 +168,9 @@ per-package evidence.
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
-   OneButtonMusic, MyVideoImporter, MyEmulators and MPSync P3 fixtures now pass
-   x64+x86; NetworkDriveReconnector covers the negative path only).
+   OneButtonMusic, MyVideoImporter, MyEmulators, MPSync and Backdrop P3
+   fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
+   negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics

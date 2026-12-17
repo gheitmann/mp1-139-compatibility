@@ -65,14 +65,20 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 - P1: 76 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
-- P2: 40 pass, 36 `n/a` (process/no-GUI packages), 21 blocked. Includes
+- P2: 39 pass, 36 `n/a` (process/no-GUI packages), 22 blocked. Includes
   WiFiManager: its clean-client window init stops before any rendered frame
   (`Window: WiFiManager.GuiWifiManager init` is the last MPMain line, host has
   no wireless interface), so the earlier token-only pass was withdrawn. The
   axiscameras, mvcentral and mylyrics P2 passes were re-verified with full
   1952x1148 screenshots on x64 and x86 (AxisCameras: ENTER dismisses the
-  empty-state No Cameras dialog).
-- P3/P4: 9 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+  empty-state No Cameras dialog). MyPrograms P2 was withdrawn from pass to
+  blocked: its earlier pass armed ID 1206 (the ProgramInfo dialog
+  GUIFileInfo) and its screenshot showed `Missing or invalid file:
+  ...DialogFileInfo.xml`; the real main window is ID 3 (GUIPrograms) and on
+  the clean Titan baseline OnPageLoad/Render throw NullReferenceException
+  because stock 1.39 skins ship no myprograms.xml and the port package ships
+  no 1.39 skin files.
+- P3/P4: 10 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -89,11 +95,13 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   on x64 and x86, window key sequence ENTER/DOWN/ENTER launches the configured
   emulator with the fixture ROM path and writes the marker file; MPSync
   folder-synchronization fixture on x64 and x86, nested files propagate from
-  fixture_sync_client to fixture_sync_server with matching content), 88 blocked;
-  P4 pending for MPCleaner, MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators and
-  MPSync (no skin/GUI window or integration matrix not run) and blocked for the
-  rest. Functional fixtures, external mocks and the integration/skin matrix are
+  fixture_sync_client to fixture_sync_server with matching content; Backdrop
+  DayNight startup fixture on x64 and x86, `data/DayNight.xml` (mode Day) logged
+  `DayNight: Titan:False:day:night` — unsupported-skin negative path only), 87
+  blocked; P4 pending for MPCleaner, MultiShortcut, MyAlarm, MediaTip,
+  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators,
+  MPSync and Backdrop (no skin/GUI window or integration matrix not run) and
+  blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as
   passed.

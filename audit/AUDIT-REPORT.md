@@ -7,9 +7,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
-| P2 | 40 | 0 | 0 | 21 | 36 |
-| P3 | 9 | 0 | 0 | 88 | 0 |
-| P4 | 0 | 0 | 9 | 88 | 0 |
+| P2 | 39 | 0 | 0 | 22 | 36 |
+| P3 | 10 | 0 | 0 | 87 | 0 |
+| P4 | 0 | 0 | 10 | 87 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -26,7 +26,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Avallanche | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | Avalon | mpe1 | 3 | 0 | fail | blocked | blocked | blocked | blocked |
 | AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | blocked | blocked |
-| Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | blocked | blocked |
+| Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pass | pending |
 | BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | BingImage | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | CallerId | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
@@ -74,7 +74,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
-| MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| MyPrograms | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MySleepTimer | mpe1 | 0 | 2 | pass | pass | n/a | blocked | blocked |
 | MyTorrents | mpe1 | 0 | 9 | fail | blocked | blocked | blocked | blocked |
