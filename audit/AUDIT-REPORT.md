@@ -6,8 +6,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | n/a |
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
-| P1 | 18 | 0 | 79 | 0 |
-| P2 | 0 | 0 | 88 | 9 |
+| P1 | 28 | 1 | 68 | 0 |
+| P2 | 0 | 0 | 85 | 12 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -41,20 +41,20 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | FanartHandler | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | FileExplorer | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
-| Frustration | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| GUIWikipedia | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pending | pending | pending | pending |
+| Frustration | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pending | pending | pending |
 | HTPCInfo | layout_zip | 0 | 1 | fail | pending | pending | pending | pending |
 | IMDbPlus | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
-| IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pending | pending | pending | pending |
+| IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | pending | pending |
 | LatestMediaHandler | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
-| ListeningTo | mpe1 | 2 | 0 | pass | pending | pending | pending | pending |
-| MailTip | mpe1 | 0 | 9 | pass | pending | pending | pending | pending |
-| MediaTip | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |
-| MessagePlugin | mpe1 | 1 | 0 | pass | pending | pending | pending | pending |
-| MovingPictures | mpe1 | 0 | 3 | pass | pending | pending | pending | pending |
-| MovPicNFO | mpe1 | 0 | 0 | pass | pending | pending | pending | pending |
-| mp-transmission | mpe1 | 0 | 3 | pass | pending | pending | pending | pending |
+| ListeningTo | mpe1 | 2 | 0 | pass | pass | n/a | pending | pending |
+| MailTip | mpe1 | 0 | 9 | pass | pass | pending | pending | pending |
+| MediaTip | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
+| MovingPictures | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
+| MovPicNFO | mpe1 | 0 | 0 | pass | fail | pending | pending | pending |
+| mp-transmission | mpe1 | 0 | 3 | pass | pass | pending | pending | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | MPCleaner | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pending | pending | pending | pending |

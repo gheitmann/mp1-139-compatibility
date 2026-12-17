@@ -419,12 +419,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:44"
+  "last_audit": "2026-12-17T11:04:02"
  },
  "guiwikipedia": {
   "repo": "GUIWikipedia",
@@ -442,12 +442,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:46"
+  "last_audit": "2026-12-17T11:04:43"
  },
  "hebrewsubtitledownloader": {
   "repo": "HebrewSubtitleDownloader",
@@ -458,12 +458,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:46"
+  "last_audit": "2026-12-17T11:05:24"
  },
  "htpcinfo": {
   "repo": "HTPCInfo",
@@ -522,12 +522,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:48"
+  "last_audit": "2026-12-17T11:06:08"
  },
  "latestmediahandler": {
   "repo": "LatestMediaHandler",
@@ -556,12 +556,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:50"
+  "last_audit": "2026-12-17T11:06:51"
  },
  "mailtip": {
   "repo": "MailTip",
@@ -580,12 +580,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:51"
+  "last_audit": "2026-12-17T11:07:35"
  },
  "mediatip": {
   "repo": "MediaTip",
@@ -604,12 +604,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:51"
+  "last_audit": "2026-12-17T11:08:16"
  },
  "messageplugin": {
   "repo": "MessagePlugin",
@@ -620,12 +620,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
-   "P2": "pending",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:57"
+  "last_audit": "2026-12-17T11:08:58"
  },
  "movingpictures": {
   "repo": "MovingPictures",
@@ -638,12 +638,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:06"
+  "last_audit": "2026-12-17T11:09:41"
  },
  "movpicnfo": {
   "repo": "MovPicNFO",
@@ -654,12 +654,12 @@
   "skin_roots": [],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "fail",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:05"
+  "last_audit": "2026-12-17T11:10:58"
  },
  "mp_transmission": {
   "repo": "mp-transmission",
@@ -672,12 +672,12 @@
   ],
   "status": {
    "P0": "pass",
-   "P1": "pending",
+   "P1": "pass",
    "P2": "pending",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:09"
+  "last_audit": "2026-12-17T11:11:39"
  },
  "mp_tvseries": {
   "repo": "MP-TVSeries",
@@ -728,7 +728,7 @@
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:19"
+  "last_audit": "2026-12-17T11:11:56"
  },
  "mpnzb": {
   "repo": "mpNZB",
