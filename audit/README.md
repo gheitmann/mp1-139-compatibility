@@ -83,7 +83,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 21 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 22 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -146,12 +146,15 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   skin log `using disk cache for Fixture - Fixture Cinema` and `2 entries,
   error=`, screenshots show 2 Filmeinträge and details 2D: 14:00, 17:30;
   the 6 DefaultWideHD videoOverlay/musicOverlay type errors also occur in a
-  stock audit-base DefaultWideHD run without the plugin), 76 blocked; P4 pending for
+  stock audit-base DefaultWideHD run without the plugin; MailTip 2.1.0 fixture
+  on x64 and x86, a local mock POP3 server (127.0.0.1:11099, 3 messages) is
+  read by the mailbox worker and logs `MailTip: loaded 3 message(s) from
+  127.0.0.1`, screenshots show Fixture Mail One/Two/Three), 75 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration, Translator and ShowTimes (no skin/GUI
+  Frustration, Translator, ShowTimes and MailTip (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

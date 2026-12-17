@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 21 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 22 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -99,14 +99,17 @@ is functionally complete.
   fixture movies and details 2D: 14:00, 17:30; the 6 DefaultWideHD
   videoOverlay/musicOverlay type errors also appear in a stock
   audit-base-x64 DefaultWideHD run with built-in Settings window 4 and no
-  plugin),
-  76 blocked.
-- P4: 21 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  plugin; MailTip 2.1.0: local mock POP3 server fixture (127.0.0.1:11099,
+  3 messages) executed x64+x86, the mailbox worker logs
+  `MailTip: loaded 3 message(s) from 127.0.0.1` and screenshots show
+  Fixture Mail One/Two/Three with the selected body),
+  75 blocked.
+- P4: 22 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
-  Translator and ShowTimes: full integration client/skin matrix separate),
-  76 blocked.
+  Translator, ShowTimes and MailTip: full integration client/skin matrix separate),
+  75 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -329,6 +332,17 @@ is functionally complete.
   DefaultWideHD videoOverlay/musicOverlay XML and were reproduced 1:1 in a
   stock audit-base-x64 DefaultWideHD run opening built-in Settings window 4;
   x86 adds the two baseline FilterChecker/SQLiteClient lines. P4 pending.
+- MailTip 2.1.0: P3 fixture PASS x64+x86. `audit/fixtures/MailTip/mock_pop3.py`
+  serves three RFC822 fixture messages over POP3 on 127.0.0.1:11099
+  (USER/PASS/STAT/LIST/RETR, no TLS); MediaPortal.xml section MailTip sets the
+  accounts JSON (Protocol POP3, Host 127.0.0.1, Port 11099, UseSsl=false, User
+  fixture, MaxMessages 25, DownloadAttachments=false), activeAccount=0,
+  refreshSeconds=5, sortOrder=DateDesc, filter=All. Opening window 7970 loads
+  the mailbox on a worker thread; both clean clients log `MailTip: loaded 3
+  message(s) from 127.0.0.1`, screenshots show Fixture Mailbox with Fixture
+  Mail One/Two/Three and the selected message body. x64 log errors 0; x86 log
+  errors 2 baseline only (FilterChecker TsReader, SQLiteClient MusicDatabase
+  query). P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -363,7 +377,7 @@ per-package evidence.
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
-   WorldPlaces, WorldWeather, Frustration, Translator and ShowTimes P3
+   WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes and MailTip P3
    fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
    negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
