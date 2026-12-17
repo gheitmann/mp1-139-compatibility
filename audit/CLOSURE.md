@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 10 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 11 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -42,12 +42,16 @@ is functionally complete.
   nested poster/cover propagate from fixture_sync_client to fixture_sync_server
   with matching content; Backdrop: DayNight startup fixture executed x64+x86,
   data/DayNight.xml (mode Day) loads settings and logs
-  `DayNight: Titan:False:day:night` — unsupported-skin negative path only),
-  87 blocked by P0/P2.
-- P4: 10 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  `DayNight: Titan:False:day:night` — unsupported-skin negative path only;
+  MySleepTimer 2.0.3.0: timer fixture executed x64+x86, AutoActivate fires at
+  the configured minute and logs `Shutdown Timer set to 1 minutes!`, then the
+  timer fires, logs `Main: Exiting` and MediaPortal shuts down cleanly — the
+  plugin's own timer dialog worker logs one wrong-thread LoadSkin error),
+  86 blocked by P0/P2.
+- P4: 11 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
-  MyEmulators, MPSync and Backdrop: full integration client/skin matrix
-  separate), 87 blocked.
+  MyEmulators, MPSync, Backdrop and MySleepTimer: full integration
+  client/skin matrix separate), 86 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -136,6 +140,20 @@ is functionally complete.
   Media/DayNight/skin-support.xml so supported=False and the original
   backgrounds remain. Negative/unsupported-skin path only; x64 log errors 0,
   x86 only baseline FilterChecker/SQLiteClient messages. P4 pending.
+- MySleepTimer 2.0.3.0: P3 fixture sets section MySleepTimer in
+  MediaPortal.xml (AutoActivate=yes, AutoActivateTime next minute via the
+  runner placeholder `{future:75:%H:%M:00}`, Step=1, SleepBehavior=`Exit
+  MediaPortal`, NotifyBeforeSleep=0, NotifyTimeOut=1,
+  UsePowerSchedulerSettings=no). Both clean clients x64+x86 log
+  `MySleepTimer: Settings.Load()`, `AutoActivate enabled, trigger at HH:MM:00`
+  and `AutoActivateShutdownTimer: Shutdown Timer set to 1 minutes!`; one
+  minute later the timer fires, the plugin's timer worker logs one
+  wrong-thread LoadSkin error for its notify dialog, then `Main: Exiting` and
+  the clean shutdown sequence follow. x64 log errors 1, x86 log errors 3 (two
+  baseline FilterChecker/SQLiteClient lines plus the plugin wrong-thread
+  line). `audit_runner.py` gained `{future:<seconds>:<strftime>}` mp_entries
+  placeholders, optional manifest `post_wait` and `no_gui_window` (P2 n/a).
+  P4 remains pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked. The old pass armed
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -168,8 +186,8 @@ per-package evidence.
    dependencies or update the package/reference).
 2. Author and execute P3 functional fixtures for the remaining packages
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
-   OneButtonMusic, MyVideoImporter, MyEmulators, MPSync and Backdrop P3
-   fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
+   OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop and
+   MySleepTimer P3 fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
    negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.

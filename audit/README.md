@@ -78,7 +78,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   the clean Titan baseline OnPageLoad/Render throw NullReferenceException
   because stock 1.39 skins ship no myprograms.xml and the port package ships
   no 1.39 skin files.
-- P3/P4: 10 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 11 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -97,11 +97,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   folder-synchronization fixture on x64 and x86, nested files propagate from
   fixture_sync_client to fixture_sync_server with matching content; Backdrop
   DayNight startup fixture on x64 and x86, `data/DayNight.xml` (mode Day) logged
-  `DayNight: Titan:False:day:night` — unsupported-skin negative path only), 87
-  blocked; P4 pending for MPCleaner, MultiShortcut, MyAlarm, MediaTip,
-  NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators,
-  MPSync and Backdrop (no skin/GUI window or integration matrix not run) and
-  blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
+  `DayNight: Titan:False:day:night` — unsupported-skin negative path only;
+  MySleepTimer timer fixture on x64 and x86, MediaPortal.xml AutoActivate set
+  to the next minute logs `Shutdown Timer set to 1 minutes!`, then `Main:
+  Exiting` for a clean shutdown, with one wrong-thread LoadSkin log error from
+  its own timer dialog worker), 86 blocked; P4 pending for MPCleaner,
+  MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
+  MyVideoImporter, MyEmulators, MPSync, Backdrop and MySleepTimer (no skin/GUI
+  window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as
   passed.
@@ -111,7 +114,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 - `pass`: the stage was executed and verified on x64 and x86 (for P2: log token + full screenshot).
 - `n/a`: stage not applicable (process plugin, overlays, standalone tool, skin/resource package).
 - `blocked`: stage cannot be executed in the current clean test environment; reason is recorded in the manifest (`evidence`), never counted as pass.
-- P3/P4 are `blocked` for all packages until functional fixtures and the skin/integration matrix are authored and run; P0-fail packages block P1-P4.
+- P3/P4 are `blocked` for packages without a functional fixture or integration run; P0-fail packages block P1-P4.
 
 ## Known baseline-only errors
 
