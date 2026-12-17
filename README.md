@@ -14,7 +14,7 @@ Status: **15 December 2026**. Maintained by the MediaPortal 1.39 port work (GitH
 | 3 | Extensions browser (MyExtensions2) 1.6.0.2 | [gheitmann/MPEIPlugin releases](https://github.com/gheitmann/MPEIPlugin/releases/latest) |
 | 4 | Any other plugin or skin from the tables below | column **Download** in the row |
 
-Rows marked **✅ 1.39** ship a packaged port that passed preflight and load/smoke checks in x86 and x64; this is a release-and-load status, not a proof of full functionality. Evidence stages P0-P4 are tracked in the audit report (audit/AUDIT-REPORT.md). Everything else is marked as open or blocked.
+Rows marked **✅ 1.39** ship a packaged port that passed preflight and load/smoke checks in x86 and x64; this is a release-and-load status, not a proof of full functionality. Evidence stages P0-P4 are tracked in the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md). Everything else is marked as open or blocked.
 
 ## Where the data comes from
 
