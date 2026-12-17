@@ -284,7 +284,7 @@
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T14:25:45"
+  "last_audit": "2026-12-17T15:51:11"
  },
  "comskipmonitored": {
   "repo": "ComSkipMonitored",
@@ -483,11 +483,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "fail",
+   "P2": "pass",
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T15:34:31"
+  "last_audit": "2026-12-17T15:50:02"
  },
  "imdbplus": {
   "repo": "IMDbPlus",
@@ -988,7 +988,7 @@
    "P3": "pending",
    "P4": "pending"
   },
-  "last_audit": "2026-12-17T13:13:31"
+  "last_audit": "2026-12-17T15:48:53"
  },
  "mypipes": {
   "repo": "MyPipes",

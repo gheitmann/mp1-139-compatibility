@@ -7,9 +7,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 79 | 18 | 0 | 0 |
 | P1 | 75 | 0 | 0 | 4 |
-| P2 | 40 | 0 | 0 | 35 |
-| P3 | 0 | 0 | 0 | 0 |
-| P4 | 0 | 0 | 0 | 0 |
+| P2 | 41 | 1 | 0 | 35 |
+| P3 | 0 | 0 | 1 | 0 |
+| P4 | 0 | 0 | 1 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -44,7 +44,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | blocked | blocked |
-| HTPCInfo | layout_zip | 0 | 1 | pass | pass | blocked | blocked | blocked |
+| HTPCInfo | layout_zip | 0 | 1 | pass | pass | pass | blocked | blocked |
 | IMDbPlus | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | blocked | blocked |
 | LatestMediaHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
@@ -72,7 +72,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
-| MyMPlayer | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
+| MyMPlayer | mpe1 | 0 | 2 | pass | pass | fail | pending | pending |
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
