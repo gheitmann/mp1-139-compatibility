@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 38 | 0 | 33 | 26 |
+| P2 | 38 | 0 | 29 | 30 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -53,7 +53,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pending | pending |
-| MovPicNFO | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
+| MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | pending | pending |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pending | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | MPCleaner | mpe1 | 1 | 0 | fail | pending | pending | pending | pending |
@@ -90,10 +90,10 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
-| StreamedMP | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
+| StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | pending | pending |
 | SubCentral | mpe1 | 0 | 3 | fail | pending | pending | pending | pending |
-| SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
-| TitanExtended | mpe1 | 0 | 0 | pass | n/a | pending | pending | pending |
+| SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | pending | pending |
+| TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | pending | pending |
 | Trailers | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | Trakt | mpe1 | 0 | 1 | fail | pending | pending | pending | pending |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
