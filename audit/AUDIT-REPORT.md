@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|
 | P0 | 71 | 26 | 0 | 0 |
 | P1 | 67 | 0 | 26 | 4 |
-| P2 | 38 | 0 | 34 | 25 |
+| P2 | 38 | 0 | 33 | 26 |
 | P3 | 0 | 0 | 97 | 0 |
 | P4 | 0 | 0 | 97 | 0 |
 
@@ -86,7 +86,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | PowerControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | RadioTime | mpe1 | 0 | 2 | pass | pass | pass | pending | pending |
 | ScreenControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
-| ShortCuter | mpe1 | 0 | 1 | pass | pass | pending | pending | pending |
+| ShortCuter | mpe1 | 0 | 1 | pass | pass | n/a | pending | pending |
 | ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pending | pending |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pending | pending |
