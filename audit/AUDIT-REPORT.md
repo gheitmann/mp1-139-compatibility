@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 43 | 0 | 0 | 19 | 36 |
-| P3 | 63 | 0 | 0 | 35 | 0 |
-| P4 | 0 | 0 | 63 | 35 | 0 |
+| P3 | 64 | 0 | 0 | 34 | 0 |
+| P4 | 0 | 0 | 64 | 34 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -46,7 +46,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | blocked | blocked |
 | HTPCInfo | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | IMDbPlus | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
-| IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | blocked | blocked |
+| IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | pass | pending |
 | LatestMediaHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | ListeningTo | mpe1 | 2 | 0 | pass | pass | n/a | pass | pending |
 | MailTip | mpe1 | 0 | 9 | pass | pass | pass | pass | pending |
