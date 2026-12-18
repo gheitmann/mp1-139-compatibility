@@ -356,19 +356,19 @@
  },
  "fanarthandler": {
   "repo": "FanartHandler",
-  "asset": "FanartHandler-4.0.5.999.mpe1",
+  "asset": "FanartHandler-4.0.6.0.mpe1",
   "kind": "mpe1",
   "process_dlls": 1,
   "window_dlls": 0,
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
+   "P1": "pass",
+   "P2": "n/a",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T10:33:43"
+  "last_audit": "2026-12-18T22:45:35"
  },
  "fileexplorer": {
   "repo": "FileExplorer",

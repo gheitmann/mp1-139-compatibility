@@ -6,8 +6,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
-| P1 | 78 | 0 | 0 | 16 | 4 |
-| P2 | 44 | 0 | 0 | 18 | 36 |
+| P1 | 79 | 0 | 0 | 15 | 4 |
+| P2 | 44 | 0 | 0 | 17 | 37 |
 | P3 | 69 | 0 | 0 | 29 | 0 |
 | P4 | 0 | 0 | 69 | 29 | 0 |
 
@@ -38,7 +38,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | DownloadCentral | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | DVDArt Plugin | mpe1 | 4 | 0 | pass | pass | n/a | pass | pending |
 | EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
-| FanartHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
+| FanartHandler | mpe1 | 1 | 0 | fail | pass | n/a | blocked | blocked |
 | FileExplorer | mpe1 | 0 | 3 | fail | blocked | blocked | blocked | blocked |
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |

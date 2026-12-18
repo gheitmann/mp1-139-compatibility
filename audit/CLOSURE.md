@@ -13,9 +13,8 @@ is functionally complete.
   clean 1.39 x64/x86 baseline because of missing optional plugin or library
   dependencies (version/architecture variants included). They are documented in
   `p0_repair_plan.md` and deferred to package/dependency work.
-- P1: 78 PASS (x64+x86), 4 n/a, 16 blocked by P0.
-- P2: 44 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
-  18 blocked (16 P0-blocked + external/configuration cases; SubCentral P2 resolved
+- P1: 79 PASS (x64+x86), 4 n/a, 15 blocked by P0.
+- P2: 44 PASS (x64+x86, log token plus full 1952x1148 screenshot), 37 n/a, 17 blocked (16 P0-blocked + external/configuration cases; SubCentral P2 resolved
   in 1.2.9.999: Titan 1920x1080 skin files added, window 84623 renders on Titan x64+x86;
   includes WiFiManager, whose clean-client window init stops before rendering and
   whose earlier token-only pass was withdrawn; MyPrograms P2 resolved in 1.0.2.0:
