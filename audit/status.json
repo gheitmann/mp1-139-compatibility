@@ -1016,15 +1016,18 @@
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 1,
-  "skin_roots": [],
+  "skin_roots": [
+   "titan",
+   "defaultwidehd"
+  ],
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P2": "pass",
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T21:34:43"
+  "last_audit": "2026-12-18T14:21:05"
  },
  "myshares": {
   "repo": "MyShares",

@@ -14,19 +14,20 @@ is functionally complete.
   dependencies (version/architecture variants included). They are documented in
   `p0_repair_plan.md` and deferred to package/dependency work.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
-- P2: 40 PASS (x64+x86, log token plus full 1952x1148 screenshot), 35 n/a,
-  22 blocked (17 P0-blocked + external/configuration or missing-skin cases;
+- P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 35 n/a,
+  21 blocked (17 P0-blocked + external/configuration or missing-skin cases;
   includes WiFiManager, whose clean-client window init stops before rendering and
-  whose earlier token-only pass was withdrawn, MyPrograms, whose earlier
-  pass armed ID 1206 = ProgramInfo dialog GUIFileInfo and showed a missing
-  DialogFileInfo.xml error page; the real main window ID 3 throws
-  NullReferenceException in OnPageLoad/Render on clean Titan because stock
-  1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files,
-  and MyHexxagon, whose package ships skin/Blue3 and skin/Blue3wide only while
+  whose earlier token-only pass was withdrawn; MyPrograms P2 resolved in 1.0.2.0:
+  the earlier pass armed ID 1206 = ProgramInfo dialog GUIFileInfo and showed a
+  missing DialogFileInfo.xml error page, the real main window ID 3 then threw
+  NullReferenceException in OnPageLoad/Render on clean Titan because stock 1.39
+  skins and the package shipped no 1.39 skin files — 1.0.2.0 ships 1920x1080
+  myprograms.xml and DialogFileInfo.xml for Titan and DefaultWideHD and binds the
+  base view handler (P2 pass x64+x86); and MyHexxagon, whose package ships skin/Blue3 and skin/Blue3wide only while
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files: P2 pass x64+x86).
-- P3: 46 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 47 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -139,14 +140,15 @@ is functionally complete.
   ShortCuter 2.1.3.1: data/ShortCuter.xml fixture defines one F12 shortcut to WindowID 2, the runner brings the MP window to the foreground and sends a real F12 (keybd_event, RawInput), the log shows ShortCut'er: Go to shortcut destination, ShortCut "Fixture Pictures" Key=<F12> -->WindowID=2 and Window: MediaPortal.GUI.Pictures.GUIPictures init on x64+x86; package 2.1.3.1 fixes the x64 RAWINPUT layout that made 2.1.3.0 ignore every key on x64; x64 errors 2 (MP HidListener NRE on WM_INPUT, GUIPictures GetShare), x86 4 (same plus FilterChecker/SQLiteClient baseline);
   Ares 1.4.0.999: skin name Ares set in MediaPortal.xml, AresPlugin.Start() enumerates skin/Ares/media/btn/unfocus, updates the #PluginTileList and #PluginTileListApollo defines in PluginDefines.xml (BreakingBad1 among the tile names) and writes data/log/AresPlugin.log ("Tile image list updated and written to xml." / "Tile image list for Apollo theme updated and written to xml."); graceful WM_CLOSE runs Stop(), which copies SkinSettings.xml to data/AresSettingsBak.xml (10517 bytes, booleansettings section); x64 errors 0, x86 baseline FilterChecker/SQLiteClient only;
   MyHexxagon 0.4.2.0: Titan and DefaultWideHD 1920x1080 skins shipped, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64+x86, screenshots show the rendered Titan layout and initial 3+3 stones; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
-  51 blocked.
-- P4: 46 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  MyPrograms 1.0.2.0: 1920x1080 Titan and DefaultWideHD skins shipped, fixture DB lists FixtureApp in window 3 and RIGHT+ENTER launches the configured cmd.exe marker application on x64+x86 (myprograms_marker.txt = myprograms-ok), DefaultWideHD skin run also passes P2+P3; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
+  50 blocked.
+- P4: 47 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
   mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage,
-  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares and MyHexxagon: full integration client/skin matrix separate), 51 blocked.
+  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon and MyPrograms: full integration client/skin matrix separate), 50 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 

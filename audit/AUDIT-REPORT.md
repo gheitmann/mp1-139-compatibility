@@ -7,9 +7,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
-| P2 | 40 | 0 | 0 | 22 | 35 |
-| P3 | 46 | 0 | 0 | 51 | 0 |
-| P4 | 0 | 0 | 46 | 51 | 0 |
+| P2 | 41 | 0 | 0 | 21 | 35 |
+| P3 | 47 | 0 | 0 | 50 | 0 |
+| P4 | 0 | 0 | 47 | 50 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -74,7 +74,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| MyPrograms | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
+| MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MySleepTimer | mpe1 | 0 | 2 | pass | pass | n/a | pass | pending |
 | MyTorrents | mpe1 | 0 | 9 | fail | blocked | blocked | blocked | blocked |
