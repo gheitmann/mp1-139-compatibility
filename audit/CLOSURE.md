@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 29 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 30 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -135,15 +135,15 @@ is functionally complete.
   fixture rolls the dice (DOWN x4, ENTER) and opens the computed hint
   dialog (DOWN, ENTER; GUIDialogText 7900), screenshots show rolled dice,
   Wurf 2 von 3 and the Beste Kombination/Berechneter Endwert hint text;
-  #header.label placeholder unresolved — cosmetic skin follow-up; mpNZB: local SABnzbd API mock (127.0.0.1:19100, mode=version/qstatus/queue/history) executed x64+x86, window 3847 loads the queue on OnPageLoad, LEFT + DOWN x4 + ENTER on History loads the history list and screenshots show Fixture.History.One/Completed and Fixture.History.Two/Failed with the queue stats),
-  68 blocked.
-- P4: 29 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  #header.label placeholder unresolved — cosmetic skin follow-up; mpNZB: local SABnzbd API mock (127.0.0.1:19100, mode=version/qstatus/queue/history) executed x64+x86, window 3847 loads the queue on OnPageLoad, LEFT + DOWN x4 + ENTER on History loads the history list and screenshots show Fixture.History.One/Completed and Fixture.History.Two/Failed with the queue stats; VeraControl: local Vera Luup HTTP mock (127.0.0.1:13480, lu_sdata + lu_action) executed x64+x86, window 1972 lists Fixture Living/Fixture Bedroom, DOWN + RIGHT + DOWN + ENTER opens device dialog 1973 for Fixture Lamp, LEFT + ENTER sends lu_action SetTarget newTargetValue=0 for DeviceNum=10, screenshots show the dialog with Off/On),
+  67 blocked.
+- P4: 30 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
-  mp-transmission, Connect4, Yahtzee and mpNZB: full integration client/skin
-  matrix separate), 68 blocked.
+  mp-transmission, Connect4, Yahtzee, mpNZB and VeraControl: full integration
+  client/skin matrix separate), 67 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -467,6 +467,25 @@ is functionally complete.
   Failed and the queue stats (Downloading, 1.234,56 KB/s, 1.100,00 /
   1.800,00 MB, Count 2, 123,45 GB, 456,78 GB, ETA 0:05:30). x64 log errors 0;
   x86 log errors 2 baseline only. P4 pending.
+- VeraControl (VeraControl.mpe1): P3 fixture PASS x64+x86.
+  `audit/fixtures/VeraControl/mock_vera.py` serves the Vera Luup HTTP endpoint
+  on 127.0.0.1:13480 (/data_request?id=lu_sdata&output_format=xml and
+  ?id=lu_action); mp_entries configures MediaPortal.xml section veracontroller
+  for one box (ipaddress_00=127.0.0.1, portnumber_00=13480, connectiontype_00=1
+  LocalOnly, serialnumber_00=1001, name_00=Fixture Vera). The lu_sdata XML
+  returns Fixture Section, rooms Fixture Living/Fixture Bedroom, scene Fixture
+  Scene and devices Fixture Lamp (switch, status=1), Fixture Dimmer (level=50)
+  and Fixture Temp (21 C). Window 1972 loads the rooms list; keys DOWN select
+  Fixture Living (AutoSelectRoom fills the devices list), RIGHT focus the right
+  list, DOWN select Fixture Lamp, ENTER open device control dialog 1973, LEFT
+  focus the Off button and ENTER send the Vera lu_action SetTarget
+  newTargetValue=0 for DeviceNum=10. Both clean clients log `Window:
+  VeraControl.VeraControl init`; the mock request log records the lu_sdata
+  full=1 response and the lu_action SetTarget status 200; screenshots show the
+  Fixture Living dialog for Fixture Lamp with Off/On buttons. x64 log errors 2
+  and x86 log errors 4 are the plugin baseline `No translation found for id
+  101972/101973` (package ships no language strings for its window titles) plus
+  the x86 baseline FilterChecker/SQLiteClient messages. P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -510,8 +529,8 @@ per-package evidence.
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
-   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee
-   and mpNZB P3 fixtures now pass x64+x86;
+   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee,
+   mpNZB and VeraControl P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
