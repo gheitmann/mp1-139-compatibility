@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 27 | 0 | 0 | 70 | 0 |
-| P4 | 0 | 0 | 27 | 70 | 0 |
+| P3 | 28 | 0 | 0 | 69 | 0 |
+| P4 | 0 | 0 | 28 | 69 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -113,7 +113,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WorldWeather | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | Xtreme | mpe1 | 2 | 1 | pass | pass | n/a | blocked | blocked |
-| Yahtzee | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| Yahtzee | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 
 ## Legend
 - **P0 Paket**: MPE1 installierbar / Preflight auf sauberem 1.39-Ziel

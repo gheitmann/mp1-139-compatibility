@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 27 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 28 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -177,14 +177,18 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   yellow Player 1 disc bottom row column 2 and the red computer disc bottom
   row column 4, screenshots show Runde: 1 and Spieler 1; the packaged Titan
   XML keeps old Blue3 font names font16/font12 and unresolved #header.label
-  — cosmetic skin follow-up),
-  70 blocked; P4 pending for
+  — cosmetic skin follow-up; Yahtzee window key fixture on x64 and x86,
+  DOWN x4 + ENTER rolls the dice (x64 1,4,3,3,5; x86 1,6,4,2,2), Wurf 2 von 3,
+  DOWN + ENTER opens GUIDialogText 7900 with the computed hint (Beste
+  Kombination/Berechneter Endwert); #header.label unresolved — cosmetic
+  skin follow-up),
+  69 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
-  GUIWikipedia, mp-transmission and Connect4 (no
+  GUIWikipedia, mp-transmission, Connect4 and Yahtzee (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

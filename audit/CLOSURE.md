@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 27 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 28 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -131,15 +131,19 @@ is functionally complete.
   column 2 and the red computer disc in bottom row column 4, and the
   screenshots show Runde: 1 and Spieler 1; the bundled Titan XML copy keeps
   old Blue3 font names font16/font12 (fallback warnings) and #header.label
-  is unresolved — cosmetic skin follow-up),
-  70 blocked.
-- P4: 27 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  is unresolved — cosmetic skin follow-up; Yahtzee: window 22031923 key
+  fixture rolls the dice (DOWN x4, ENTER) and opens the computed hint
+  dialog (DOWN, ENTER; GUIDialogText 7900), screenshots show rolled dice,
+  Wurf 2 von 3 and the Beste Kombination/Berechneter Endwert hint text;
+  #header.label placeholder unresolved — cosmetic skin follow-up),
+  69 blocked.
+- P4: 28 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
-  mp-transmission and Connect4: full integration client/skin matrix
-  separate), 70 blocked.
+  mp-transmission, Connect4 and Yahtzee: full integration client/skin
+  matrix separate), 69 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -438,6 +442,17 @@ is functionally complete.
   skin XML is the old Blue3wide layout (font16/font12 fallback warnings,
   unresolved #header.label, 1366x768 coordinates upper-left at 1080p) —
   cosmetic skin follow-up, P4 pending.
+- Yahtzee (Yahtzee.mpe1): P3 fixture PASS x64+x86. Window 22031923 key
+  sequence DOWN x4 (Wuerfel, id 6) + ENTER rolls the five dice (x64
+  1,4,3,3,5; x86 1,6,4,2,2) and updates the status to `Wurf 2 von 3`;
+  DOWN + ENTER on Gib mir einen Tip (id 7) opens GUIDialogText 7900 with
+  the computed hint (`Beste Kombination: halte 345`, `Berechneter
+  Endwert: 233` on x64; `halte 22`, `Berechneter Endwert: 231` on x86).
+  Both clients log the window init, the route line and the dialog init.
+  x64 log errors 0; x86 log errors 2 baseline only. The packaged Titan
+  skin XML shows the unresolved #header.label placeholder and keeps the
+  old 1280x720 layout in the upper-left at 1080p — cosmetic skin
+  follow-up, P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -481,8 +496,8 @@ per-package evidence.
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
-   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission and Connect4 P3
-   fixtures now pass x64+x86;
+   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4 and
+   Yahtzee P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
