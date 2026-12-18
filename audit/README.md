@@ -65,7 +65,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 - P1: 76 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
-- P2: 39 pass, 36 `n/a` (process/no-GUI packages), 22 blocked. Includes
+- P2: 38 pass, 36 `n/a` (process/no-GUI packages), 23 blocked. Includes
   WiFiManager: its clean-client window init stops before any rendered frame
   (`Window: WiFiManager.GuiWifiManager init` is the last MPMain line, host has
   no wireless interface), so the earlier token-only pass was withdrawn. The
@@ -77,7 +77,13 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   ...DialogFileInfo.xml`; the real main window is ID 3 (GUIPrograms) and on
   the clean Titan baseline OnPageLoad/Render throw NullReferenceException
   because stock 1.39 skins ship no myprograms.xml and the port package ships
-  no 1.39 skin files. ShowTimes P2 was re-verified after its earlier Titan
+  no 1.39 skin files. MyHexxagon P2 was withdrawn from pass to blocked: the
+  package ships skin files only for Blue3 and Blue3wide (not present in the
+  1.39 baselines, which have DefaultWideHD and Titan), and the archived x64
+  and x86 screenshots show the error page `Missing or invalid file:
+  ...\data\skin\Titan\MyHexxagon.xml`; the window init token alone was the
+  earlier pass basis. MyMenu P2 stands: it has no window skin by design and
+  the P3 run exercised its global hotkey menu. ShowTimes P2 was re-verified after its earlier Titan
   screenshot turned out to be a `Missing or invalid file ...\skin\Titan\
   ShowTimesGUI.xml` stub (the package ships skin files only for
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new

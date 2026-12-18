@@ -14,14 +14,18 @@ is functionally complete.
   dependencies (version/architecture variants included). They are documented in
   `p0_repair_plan.md` and deferred to package/dependency work.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
-- P2: 39 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
-  22 blocked (17 P0-blocked + external/configuration or missing-skin cases;
+- P2: 38 PASS (x64+x86, log token plus full 1952x1148 screenshot), 36 n/a,
+  23 blocked (17 P0-blocked + external/configuration or missing-skin cases;
   includes WiFiManager, whose clean-client window init stops before rendering and
-  whose earlier token-only pass was withdrawn, and MyPrograms, whose earlier
+  whose earlier token-only pass was withdrawn, MyPrograms, whose earlier
   pass armed ID 1206 = ProgramInfo dialog GUIFileInfo and showed a missing
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
-  1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
+  1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files,
+  and MyHexxagon, whose package ships skin/Blue3 and skin/Blue3wide only while
+  the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
+  show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
+  earlier token-only pass was withdrawn).
 - P3: 23 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
@@ -374,6 +378,14 @@ is functionally complete.
   DefaultWideHD ship no myprograms.xml and the package ships no 1.39 skin
   files. Probe fixture (audit/fixtures/MyPrograms/make_db.py, one APPEXEC
   marker app) loads the DB but cannot render/launch; P2/P3/P4 remain blocked.
+- MyHexxagon (Hexxagon.mpe1): P2 corrected from PASS to blocked. The archived
+  x64 and x86 screenshots (audit/runs/myhexxagon-x64.png, -x86.png) show the
+  MediaPortal error page `Missing or invalid file:
+  ...\data\skin\Titan\MyHexxagon.xml`, not a rendered game. The package ships
+  skin files only for Blue3 and Blue3wide, which the 1.39 baselines do not
+  contain (only DefaultWideHD and Titan). The earlier pass was based on the
+  `Window: Hexxagon.HexxagonGUI init` token alone. P2/P3/P4 remain blocked
+  until 1.39 skin XML is shipped or supplied.
 
 ## Integrity rules applied
 
