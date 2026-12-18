@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 33 | 0 | 0 | 64 | 0 |
-| P4 | 0 | 0 | 33 | 64 | 0 |
+| P3 | 34 | 0 | 0 | 63 | 0 |
+| P4 | 0 | 0 | 34 | 63 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -25,7 +25,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | AudioSwitcher | mpe1 | 0 | 3 | pass | pass | blocked | blocked | blocked |
 | Avallanche | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | Avalon | mpe1 | 3 | 0 | fail | blocked | blocked | blocked | blocked |
-| AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | blocked | blocked |
+| AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | pass | pending |
 | Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pass | pending |
 | BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | BingImage | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
