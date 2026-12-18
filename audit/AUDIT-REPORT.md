@@ -6,7 +6,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
-| P1 | 79 | 0 | 0 | 15 | 4 |
+| P1 | 80 | 0 | 0 | 14 | 4 |
 | P2 | 44 | 0 | 0 | 16 | 38 |
 | P3 | 69 | 0 | 0 | 29 | 0 |
 | P4 | 0 | 0 | 69 | 29 | 0 |
@@ -68,7 +68,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | mvCentral | mpe1 | 0 | 3 | pass | pass | pass | pass | pending |
 | MyAlarm | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| MyFilms | mpe1 | 0 | 4 | fail | blocked | blocked | blocked | blocked |
+| MyFilms | mpe1 | 0 | 4 | fail | pass | blocked | blocked | blocked |
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
