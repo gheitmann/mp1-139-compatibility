@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 37 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 38 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -209,15 +209,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   window 3363 selects the newer FixtureMemo.wav, DELETE opens the yes/no dialog and ENTER
   deletes the file; FixtureKeep.wav remains and the screenshot shows the Deleted status); MessagePlugin 1.0.5.0 WM_APP bridge fixture on x64 and x86
   (runner manifest `messages` posts WM_APP 32768 / WParam 24 / LParam 73, mapped button My Pictures -> WINDOW 2;
-  plugin logs the default mapping load and MP switches to Pictures),
-  60 blocked; P4 pending for
+  plugin logs the default mapping load and MP switches to Pictures); RadioTime 0.7.0.999 live OPML fixture on x64 and x86
+  (window 25650 loads the RadioTime OPML index on OnPageLoad and renders 8 top-level categories in Titan,
+  ENTER on By Language loads the live language list with 92 Objects, log shows the page loading line),
+  59 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo and MessagePlugin (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin and RadioTime (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
