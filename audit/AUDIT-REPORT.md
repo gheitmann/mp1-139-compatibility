@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 35 |
-| P3 | 51 | 0 | 0 | 46 | 0 |
-| P4 | 0 | 0 | 51 | 46 | 0 |
+| P3 | 52 | 0 | 0 | 45 | 0 |
+| P4 | 0 | 0 | 52 | 45 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -33,7 +33,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | CECRemote | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
-| ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
+| ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | DownloadCentral | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | DVDArt Plugin | mpe1 | 5 | 0 | pass | pass | n/a | blocked | blocked |
