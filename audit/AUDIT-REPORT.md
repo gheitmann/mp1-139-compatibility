@@ -7,9 +7,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
-| P2 | 42 | 0 | 0 | 19 | 37 |
-| P3 | 62 | 0 | 0 | 36 | 0 |
-| P4 | 0 | 0 | 62 | 36 | 0 |
+| P2 | 43 | 0 | 0 | 19 | 36 |
+| P3 | 63 | 0 | 0 | 35 | 0 |
+| P4 | 0 | 0 | 63 | 35 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -113,7 +113,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | WorldNews | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WorldWeather | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| Xtreme | mpe1 | 2 | 1 | pass | pass | n/a | blocked | blocked |
+| Xtreme | mpe1 | 1 | 1 | pass | pass | pass | pass | pending |
 | Yahtzee | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 
 ## Legend
