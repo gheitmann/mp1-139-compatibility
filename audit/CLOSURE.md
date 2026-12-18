@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 30 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 31 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -135,15 +135,15 @@ is functionally complete.
   fixture rolls the dice (DOWN x4, ENTER) and opens the computed hint
   dialog (DOWN, ENTER; GUIDialogText 7900), screenshots show rolled dice,
   Wurf 2 von 3 and the Beste Kombination/Berechneter Endwert hint text;
-  #header.label placeholder unresolved — cosmetic skin follow-up; mpNZB: local SABnzbd API mock (127.0.0.1:19100, mode=version/qstatus/queue/history) executed x64+x86, window 3847 loads the queue on OnPageLoad, LEFT + DOWN x4 + ENTER on History loads the history list and screenshots show Fixture.History.One/Completed and Fixture.History.Two/Failed with the queue stats; VeraControl: local Vera Luup HTTP mock (127.0.0.1:13480, lu_sdata + lu_action) executed x64+x86, window 1972 lists Fixture Living/Fixture Bedroom, DOWN + RIGHT + DOWN + ENTER opens device dialog 1973 for Fixture Lamp, LEFT + ENTER sends lu_action SetTarget newTargetValue=0 for DeviceNum=10, screenshots show the dialog with Off/On),
-  67 blocked.
-- P4: 30 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  #header.label placeholder unresolved — cosmetic skin follow-up; mpNZB: local SABnzbd API mock (127.0.0.1:19100, mode=version/qstatus/queue/history) executed x64+x86, window 3847 loads the queue on OnPageLoad, LEFT + DOWN x4 + ENTER on History loads the history list and screenshots show Fixture.History.One/Completed and Fixture.History.Two/Failed with the queue stats; VeraControl: local Vera Luup HTTP mock (127.0.0.1:13480, lu_sdata + lu_action) executed x64+x86, window 1972 lists Fixture Living/Fixture Bedroom, DOWN + RIGHT + DOWN + ENTER opens device dialog 1973 for Fixture Lamp, LEFT + ENTER sends lu_action SetTarget newTargetValue=0 for DeviceNum=10, screenshots show the dialog with Off/On; VolumeControl 1.0.2: volprobe fixture sets the Windows master volume endpoint to 40% unmuted, keys UP + UP + RIGHT + ENTER change it to level=62 muted=yes on x64+x86 (1.0.1 stopped at the first key because the topbar overlay grabbed focus; GetFocusControlId override fixed it)),
+  66 blocked.
+- P4: 31 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
-  mp-transmission, Connect4, Yahtzee, mpNZB and VeraControl: full integration
-  client/skin matrix separate), 67 blocked.
+  mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl and VolumeControl: full
+  integration client/skin matrix separate), 66 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -486,6 +486,22 @@ is functionally complete.
   and x86 log errors 4 are the plugin baseline `No translation found for id
   101972/101973` (package ships no language strings for its window titles) plus
   the x86 baseline FilterChecker/SQLiteClient messages. P4 pending.
+- VolumeControl 1.0.2 (VolumeControl-1.0.2.mpe1): P3 fixture PASS x64+x86 and
+  package rebuilt. Fixture `audit/fixtures/VolumeControl/run_volumecontrol.py` sets
+  the Windows master volume endpoint to 40% unmuted via volprobe.exe, runs window
+  3362 and checks the endpoint readback after keys UP, UP, RIGHT, ENTER (expected
+  level=62 muted=yes). First run of 1.0.1 stopped at level=50: a debug build showed
+  VolumeControlWindow.OnAction received exactly one ACTION_MOVE_UP; the window XML
+  has labels only (GUILabelControl.CanFocus false), so after the MOVE_UP
+  GUIWindowManager.OnAction invoked the overlay focus path and GUITopbar.ShouldFocus
+  (MOVE_UP) focused the topbar, which then swallowed all following LEFT/RIGHT/UP/
+  DOWN/SELECT actions (ENTER even triggered ShowPreviousWindow). 1.0.2 overrides
+  GetFocusControlId to return 5 (volume label), keeping focus handling inside the
+  window without touching any skin XML. Rebuilt DLL 1.0.2.0, MPE1 cloned from 1.0.1
+  with version 1.0.2.0 and Force to uninstall on update = no, preflight PASS x64+x86;
+  both clean clients log window init and readback level=62 muted=yes; x64 log errors
+  0, x86 baseline FilterChecker/SQLiteClient only. README/SKINNING skin list also
+  corrected (Backdrop, Titan, Apollo + generic fallback). P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -530,7 +546,7 @@ per-package evidence.
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
    MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee,
-   mpNZB and VeraControl P3 fixtures now pass x64+x86;
+   mpNZB, VeraControl and VolumeControl P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.

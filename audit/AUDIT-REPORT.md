@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 30 | 0 | 0 | 67 | 0 |
-| P4 | 0 | 0 | 30 | 67 | 0 |
+| P3 | 31 | 0 | 0 | 66 | 0 |
+| P4 | 0 | 0 | 31 | 66 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -104,7 +104,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | VeraControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
-| VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WatchedSynchronizer | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | WiFiManager | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
 | WifiRemote | mpe1 | 2 | 0 | fail | blocked | blocked | blocked | blocked |

@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 30 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 31 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -189,14 +189,19 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   (Fixture Living/Bedroom rooms, Fixture Lamp/Dimmer/Temp devices) and
   lu_action, window 1972 DOWN selects Fixture Living, RIGHT/DOWN selects
   Fixture Lamp, ENTER opens device dialog 1973, LEFT + ENTER sends SetTarget
-  newTargetValue=0 for DeviceNum=10, screenshots show the dialog with Off/On),
-  67 blocked; P4 pending for
+  newTargetValue=0 for DeviceNum=10, screenshots show the dialog with Off/On;
+  VolumeControl 1.0.2 volprobe fixture on x64 and x86, endpoint preset 40% unmuted,
+  window 3362 keys UP + UP + RIGHT + ENTER reach the plugin after the 1.0.2
+  GetFocusControlId fix and the readback is level=62 muted=yes (1.0.1 stopped at
+  the first key)),
+  66 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
-  GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB and VeraControl (no
+  GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl and
+  VolumeControl (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
