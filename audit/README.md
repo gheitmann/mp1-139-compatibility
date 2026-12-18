@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 23 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 24 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -161,12 +161,16 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   mymenu-ok>{work}\mymenu_marker.txt), key M routes
   MyMenu.MyMenu:5678->GUIDialogMenu:2012, ENTER runs the child and writes
   `mymenu_marker.txt` with `mymenu-ok`, screenshots show the Fixture Menu
-  dialog with `1 Fixture Command`), 74 blocked; P4 pending for
+  dialog with `1 Fixture Command`; AndroidRemote listener fixture on x64 and
+  x86, section android server=127.0.0.1 port=18200, GET /info returns XML
+  `<Info><ServerVersion>0.2.4.0</ServerVersion><ComputerName>GEREON-PC
+  </ComputerName></Info>` captured by the runner), 73 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration, Translator, ShowTimes, MailTip and MyMenu (no skin/GUI
+  Frustration, Translator, ShowTimes, MailTip, MyMenu and AndroidRemote (no
+  skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

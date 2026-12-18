@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 23 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 24 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -111,14 +111,18 @@ is functionally complete.
   KeyChar=77 (M) with one child executeCommand (cmd.exe /C echo
   mymenu-ok>{work}\mymenu_marker.txt), key M opens GUIDialogMenu 2012 from
   window 5678, ENTER runs the child and writes mymenu_marker.txt with
-  mymenu-ok; screenshots show the Fixture Menu dialog with 1 Fixture Command),
-  74 blocked.
-- P4: 23 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  mymenu-ok; screenshots show the Fixture Menu dialog with 1 Fixture Command;
+  AndroidRemote: built-in HTTP listener fixture on section android
+  server=127.0.0.1 port=18200, Start/controller log lines verified and
+  GET /info returns the XML reply `<Info><ServerVersion>0.2.4.0</ServerVersion>
+  <ComputerName>GEREON-PC</ComputerName></Info>` captured by the runner),
+  73 blocked.
+- P4: 24 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
-  Translator, ShowTimes, MailTip and MyMenu: full integration client/skin matrix separate),
-  74 blocked.
+  Translator, ShowTimes, MailTip, MyMenu and AndroidRemote: full integration
+  client/skin matrix separate), 73 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -369,6 +373,16 @@ is functionally complete.
   XmlParseur does not copy keyChar for executeCommand/activateWindow, so the
   root action must be showMenu (a root executeCommand threw int.Parse(null) in
   Init). P4 pending.
+- AndroidRemote (0.2.4.0 package): P3 fixture PASS x64+x86. `mp_entries`
+  sets MediaPortal.xml section android server=127.0.0.1, port=18200; plugin
+  Start() logs `Android remote | Start server` and `Android remote | Command
+  controler 127.0.0.1:18200 is running`. `audit_runner.py` tcp_after now reads
+  the socket reply (new manifest step `assert_tcp_contains`, and the wait loop
+  keeps pending tcp senders from being skipped when wait tokens are already
+  present); GET /info returns HTTP 200 Ok with `<Info><ServerVersion>0.2.4.0
+  </ServerVersion><ComputerName>GEREON-PC</ComputerName></Info>`. x64 log
+  errors 0; x86 log errors 2 baseline only (FilterChecker TsReader, SQLiteClient
+  MusicDatabase query). P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -411,9 +425,9 @@ per-package evidence.
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
-   WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip and
-   MyMenu P3 fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop
-   cover the negative path only).
+   WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
+   MyMenu and AndroidRemote P3 fixtures now pass x64+x86;
+   NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
