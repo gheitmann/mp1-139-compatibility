@@ -1767,5 +1767,21 @@
    "P4": "blocked"
   },
   "last_audit": "2026-12-17T10:49:45"
+ },
+ "tvserverkodi": {
+  "repo": "TVServerKodi",
+  "asset": "TVServerKodi-v1.25.0.143.mpe1",
+  "kind": "mpe1",
+  "process_dlls": 0,
+  "window_dlls": 0,
+  "skin_roots": [],
+  "status": {
+   "P0": "pass",
+   "P1": "pass",
+   "P2": "n/a",
+   "P3": "pass",
+   "P4": "pending"
+  },
+  "last_audit": "2026-12-18T17:06:00"
  }
 }

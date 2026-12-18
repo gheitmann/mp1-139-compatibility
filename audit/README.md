@@ -70,17 +70,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 
 ## Findings (17 Dec 2026)
 
-- 97 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999).
+- 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24
   cross-package content conflicts**, 46 identical duplicates.
-- P0: **80 pass / 17 fail** on clean x64+x86 baseline. Failure categories:
+- P0: **81 pass / 17 fail** on clean x64+x86 baseline. Failure categories:
   optional plugin dependencies, external/unresolved dependencies, architecture
   variants, and TV-Server-only payloads. MPCleaner left the failure list in 1.1.2.0
   (P0+P1 pass x64+x86).
-- P1: 76 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
+- P1: 77 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
-- P2: 42 pass, 35 `n/a` (process/no-GUI packages), 20 blocked. Includes
+- P2: 42 pass, 36 `n/a` (process/no-GUI packages), 20 blocked. Includes
   WiFiManager: its clean-client window init stops before any rendered frame
   (`Window: WiFiManager.GuiWifiManager init` is the last MPMain line, host has
   no wireless interface), so the earlier token-only pass was withdrawn. The
@@ -104,7 +104,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 56 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 57 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -260,14 +260,19 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   (ClickFinder fixture mdb read through the packaged 32-bit Jet helper, HERMES_FIXTURE_SHOW inserted for
   channel 2 with extended description/ratings/classification, import timer 180 s, insert-thread cleanup 60 s;
   host CommonLogger hook and System.Threading.Tasks.Extensions binding redirect added; x86 n/a),
-  41 blocked; P4 pending for
+  TVServerKodi 1.25.0.143 TV Server fixture on the cloned test database via the runtime-tv-server harness
+  (official package, TCP protocol on 127.0.0.1:9596, Kodi PVR / XBMC PVR / legacy TVServerXBMC sessions, 51/51
+  assertions: 38 handlers, GetVersion, GetChannelCount 20, channel lists, GetEPG with HERMES_KODI_SHOW, recording
+  and schedule counts, GetCardSettings, user name round trip, rejected unknown protocol; commands reaching the
+  production TV Service via TvControl.RemoteControl not sent; controller proxy GetAssemblyVersion added; x86 n/a),
+  40 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo and TVMovie++ (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo, TVMovie++ and TVServerKodi (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
