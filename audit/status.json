@@ -1328,7 +1328,7 @@
  },
  "subcentral": {
   "repo": "SubCentral",
-  "asset": "SubCentral-1.2.7.999-MP139.mpe1",
+  "asset": "SubCentral-1.2.8.999-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 3,
@@ -1338,12 +1338,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
+   "P1": "pass",
+   "P2": "fail",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T12:59:26"
+  "last_audit": "2026-12-18T22:03:02"
  },
  "subtitledownloader": {
   "repo": "SubtitleDownloader",
