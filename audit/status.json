@@ -126,7 +126,7 @@
  },
  "avalon": {
   "repo": "Avalon",
-  "asset": "Avalon-1.5.3.0-MP139.mpe1",
+  "asset": "Avalon-1.5.3.2-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 3,
   "window_dlls": 0,
@@ -135,12 +135,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P1": "pass",
+   "P2": "pass",
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:30"
+  "last_audit": "2026-12-19T00:02:18"
  },
  "axiscameras": {
   "repo": "AxisCameras",
@@ -832,7 +832,7 @@
  },
  "mustayaluca": {
   "repo": "Mustayaluca",
-  "asset": "Mustayaluca-0.6.3.0-MP139.mpe1",
+  "asset": "Mustayaluca-0.6.3.1-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 2,
   "window_dlls": 1,
@@ -841,12 +841,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P1": "pass",
+   "P2": "pass",
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:34:37"
+  "last_audit": "2026-12-19T00:00:59"
  },
  "mvcentral": {
   "repo": "mvCentral",

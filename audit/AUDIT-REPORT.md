@@ -6,10 +6,10 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
-| P1 | 80 | 0 | 0 | 14 | 4 |
-| P2 | 44 | 0 | 0 | 16 | 38 |
-| P3 | 69 | 0 | 0 | 29 | 0 |
-| P4 | 0 | 0 | 69 | 29 | 0 |
+| P1 | 82 | 0 | 0 | 12 | 4 |
+| P2 | 46 | 0 | 0 | 14 | 38 |
+| P3 | 71 | 0 | 0 | 27 | 0 |
+| P4 | 0 | 0 | 71 | 27 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -24,7 +24,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | blocked | blocked |
 | AudioSwitcher | mpe1 | 0 | 3 | pass | pass | n/a | pass | pending |
 | Avallanche | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
-| Avalon | mpe1 | 3 | 0 | fail | blocked | blocked | blocked | blocked |
+| Avalon | mpe1 | 2 | 1 | fail | pass | pass | pass | pending |
 | AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | pass | pending |
 | Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pass | pending |
 | BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
@@ -64,7 +64,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | pass | blocked | blocked |
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
-| Mustayaluca | mpe1 | 2 | 1 | fail | blocked | blocked | blocked | blocked |
+| Mustayaluca | mpe1 | 2 | 1 | fail | pass | pass | pass | pending |
 | mvCentral | mpe1 | 0 | 3 | pass | pass | pass | pass | pending |
 | MyAlarm | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
