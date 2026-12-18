@@ -267,16 +267,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   production TV Service via TvControl.RemoteControl not sent; controller proxy GetAssemblyVersion added; x86 n/a),
   MyShares 0.1.1.0 process-plugin fixture on x64 and x86
   (data/MyShares.xml lists an existing fixture folder as Pictures share plus a stale missing folder; logs show Start/LoadSettings/adding new share/worker/Stop, and SaveKnownShares rewrites the XML keeping the fixture share and dropping the stale entry),
-  VideoBackgroundAutoSwitcher 1.0.5.0 process-plugin fixture on x64 and x86
-  (FixtureVideoSwitch.dll starts playback of FixtureVideo.wmv through g_Player.Play(path, MediaType.Video); the plugin sets GUIGraphicsContext.ShowBackground/Overlay to False on PlayBackStarted and restores True on PlayBackEnded, verified by the fixture before/after_start/after_stop log lines; expected DirectShow filter errors in the clean baseline),
-  39 blocked; P4 pending for
+  40 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo, TVMovie++, TVServerKodi, MyShares and VideoBackgroundAutoSwitcher (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo, TVMovie++, TVServerKodi and MyShares (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
