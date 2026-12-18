@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 35 |
-| P3 | 54 | 0 | 0 | 43 | 0 |
-| P4 | 0 | 0 | 54 | 43 | 0 |
+| P3 | 55 | 0 | 0 | 42 | 0 |
+| P4 | 0 | 0 | 55 | 42 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -48,7 +48,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | IMDbPlus | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | blocked | blocked |
 | LatestMediaHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
-| ListeningTo | mpe1 | 2 | 0 | pass | pass | n/a | blocked | blocked |
+| ListeningTo | mpe1 | 2 | 0 | pass | pass | n/a | pass | pending |
 | MailTip | mpe1 | 0 | 9 | pass | pass | pass | pass | pending |
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |

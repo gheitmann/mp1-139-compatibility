@@ -27,7 +27,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files: P2 pass x64+x86).
-- P3: 54 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 55 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -147,14 +147,15 @@ is functionally complete.
   ComSkipMonitored 1.0.2.999 (TV Server, x64 only): functional fixture on the cloned test TV database via the runtime-tv-server harness (TvServerHost.exe raised TvServerEvent RecordingEnded); the plugin scanned the recording table, queued HERMES_COMSKIP_REC and ran the configured comskip test double on the fixture .ts (`queued for comskip`, `scan: 1 new recording(s) queued`, `comskip finished ok`), fakeskip.out holds the .ts argument, hermes_fixture.txt was written and the queue emptied; a second run queues nothing; x86 n/a;
   TsBufferExtractor 0.6.2.999 (TV Server, x64 only): functional fixture in the runtime-tv-server harness; Start() opened the .NET Remoting HttpChannel on port 9998 and the fixture client tsbufclient.exe called ManualRecordingStarted("FixtureUser") on http://127.0.0.1:9998/TsBufferExtractorServer successfully (remoting call ok, exit 0), host Start/Stop clean (RESULT: OK), port closed after Stop(); timeshift buffer copy/merge path not exercised (needs a live TV Service timeshift session); x86 n/a;
   TvWishList 1.4.6.999 (TV Server part, x64 only): functional fixture in the runtime-tv-server harness; wish "Fixture Wish" matched the inserted EPG program HERMES_WISH_SHOW, the plugin created one schedule row (channel 2) and persisted the scheduled message (`schedule created`, `TvWishList did schedule the program`), a second pass logs `Program HERMES_WISH_SHOW already scheduled`; "No Smtp Server defined" is expected without SMTP config; x86 n/a;
-  43 blocked.
-- P4: 54 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  ListeningTo 0.5.0.0: process-plugin fixture on x64+x86, FixturePlay.dll starts playback of FixtureSong.mp3 through g_Player.Play(path, MediaType.Music) on the MPMain thread, log shows GetMusicInfo and the serialized PlayingInfo XML (Title Fixture Song, Artist Fixture Artist), and the mock TCP listener on 127.0.0.1:3000 captures the UTF-16 PlayingInfo XML plus the clearing message at playback end; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
+  42 blocked.
+- P4: 55 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
   mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage,
-  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor and TvWishList: full integration client/skin matrix separate), 43 blocked.
+  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList and ListeningTo: full integration client/skin matrix separate), 42 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a); EpgCleaner, ComSkipMonitored
   , TsBufferExtractor and TvWishList additionally P3 PASS x64 against the
@@ -162,6 +163,8 @@ is functionally complete.
   remoting-call and EPG-wish scheduling fixtures on the cloned test database).
 
 ## Changes in this pass
+
+- ListeningTo 0.5.0.0: P3 fixture. FixturePlay.dll (test process plugin, IPluginReceiver) is enabled via MediaPortal.xml and starts playback of FixtureSong.mp3 (8 s MPEG1 Layer III with ID3v2 tag Fixture Song / Fixture Artist / Fixture Album) through MediaPortal's own g_Player.Play(path, MediaType.Music) on the MPMain thread after a WM_APP 32768 / WParam 24 message from the runner. data/ListeningTo.xml enables SendMusic and SendToOtherPC (ServerHost 127.0.0.1, port 3000 hardcoded) and disables the messenger transports. The log shows Settings.Load(), GetMusicInfo for the fixture mp3 and the serialized PlayingInfo XML; the mock TCP listener mock_listeningto.py on 127.0.0.1:3000 received the UTF-16 PlayingInfo XML (<Playing>true</Playing>, Title/Artist/Album from the mp3 tags, Length 80790000) and the clearing message at playback end (captures in audit/runs/listeningto-x64.received.txt and -x86.received.txt). Preflight PASS x64+x86, P0/P1/P3 PASS, P2 n/a (process plugin), P4 pending. x64 log errors 0; x86 2 baseline only (FilterChecker TsReader, SQLiteClient MusicDatabase query). No package changes.
 
 - Ares 1.4.0.999: P3 fixture for the bundled AresPlugin process plugin. MediaPortal.xml skin name set to Ares; Start() rewrites the #PluginTileList / #PluginTileListApollo defines from the package tile images in skin/Ares/media/btn/unfocus (PluginDefines.xml), logs the update lines to data/log/AresPlugin.log, compares the remote and local version files (8 vs 9 -> No updates available, the dead Movieweb RSS feed logs its error line) and Stop() backs up SkinSettings.xml to data/AresSettingsBak.xml on graceful WM_CLOSE. Steps assert the skin log line, both AresPlugin.log update lines, the tile define with BreakingBad1, the backup with its booleansettings section, Main: Exiting and the Stop() log line. Preflight PASS x64+x86 (2182 package files), P0/P1/P3 PASS, P2 n/a (process plugin), P4 pending. x64 log errors 0; x86 2 baseline only (FilterChecker TsReader, SQLiteClient MusicDatabase query). No package changes.
 - ShortCuter 2.1.3.1: P3 fixture and package fix. The 2.1.3.0 package parsed the RawInput keyboard event at a fixed offset 16, which is only correct in the 32-bit header layout; on the x64 client every key was read as key-up and no shortcut fired. `RAWINPUT` now uses `LayoutKind.Sequential` (header 16/24 bytes x86/x64), assembly version 2.1.3.1. Fixture `data/ShortCuter.xml` defines one shortcut (Fixture Pictures, F12, WindowID 2); the runner (`input_mode` sendinput, foreground activation) sends a real F12 so the plugin raw-input filter sees it, logs `Go to shortcut destination, ShortCut "Fixture Pictures" Key=<F12> -->WindowID=2` and MP opens GUIPictures. Preflight PASS x64+x86, P0/P1/P3 PASS, P2 n/a (hidden shortcut helper), P4 pending. x64 log errors 2 (MP 1.39 HidListener NullReferenceException on WM_INPUT from the synthetic key, GUIPictures GetShare on the empty clean picture share), x86 4 (same plus FilterChecker/SQLiteClient baseline). New release v2.1.3.1.
