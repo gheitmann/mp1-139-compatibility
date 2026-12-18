@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 42 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 43 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -217,14 +217,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   (section SleepControl action=Shutdown, window 3360, ENTER logs the 15 minute timer start and KEYR cancels it); Apollo 1.2.0.0 skin plugin fixture on x64 and x86
   (skin name Apollo, FixtureTile.png added, plugin logs the tile-list init, PluginDefines.xml gains FixtureTile and Stop writes ApolloSettingsBak.xml); PowerControl 1.0.1 power-menu fixture on x64 and x86
   (window 3361 action list, DOWN selects Hibernate, ENTER opens GUIDialogYesNo:100 and ESC cancels without executing),
-  55 blocked; P4 pending for
+  ShortCuter 2.1.3.1 keyboard-shortcut fixture on x64 and x86
+  (data/ShortCuter.xml defines one F12 shortcut to WindowID 2, runner sends a real F12 via keybd_event,
+  log shows Go to shortcut destination + GUIPictures init; package 2.1.3.1 fixes the x64 RAWINPUT layout),
+  54 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo and PowerControl (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl and ShortCuter (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
