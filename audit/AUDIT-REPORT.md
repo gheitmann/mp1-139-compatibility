@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 35 |
-| P3 | 52 | 0 | 0 | 45 | 0 |
-| P4 | 0 | 0 | 52 | 45 | 0 |
+| P3 | 53 | 0 | 0 | 44 | 0 |
+| P4 | 0 | 0 | 53 | 44 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -97,7 +97,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Trailers | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Trakt | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
+| TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |

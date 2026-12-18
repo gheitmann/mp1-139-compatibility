@@ -27,7 +27,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files: P2 pass x64+x86).
-- P3: 52 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 53 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -145,19 +145,20 @@ is functionally complete.
   ScreenControl 1.0.3: window 3359 armed, OnPageLoad logs the enumerated display modes and the current mode (`ScreenControl: loaded 64 display mode(s), current 3440 x 1440 @ 100 Hz (32 bit)`), key KEYR (ACTION_RECORD) runs the Windows-default reset and logs `ScreenControl: reset to Windows default (result=True)`, screenshots show the list, current marker and reset status line on x64+x86; apply path not exercised because it changes the host display resolution; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
   EpgCleaner 1.0.3.999 (TV Server, x64 only): functional fixture against the cloned test TV database mptvdb_hermes_test via the runtime-tv-server harness (TvServerHost.exe raised TvServerEvent ImportEpgPrograms); EpgCleaner.log shows 1 orphan schedule, 1 orphan program and 2765 programs older than the 9 day cutoff deleted (`cleanup done: keepDays=9, removed rows=2767`), the DB afterwards holds 1438 programs with HERMES_FUTURE_EPG and HERMES_RECENT_EPG kept, HERMES_OLD_EPG/HERMES_ORPHAN_EPG removed, only HERMES_VALID_SCHEDULE in schedule and EpgCleaner_LastRun persisted; a second run removes 0 rows; x86 n/a (TV Server 1.39 is x64 only);
   ComSkipMonitored 1.0.2.999 (TV Server, x64 only): functional fixture on the cloned test TV database via the runtime-tv-server harness (TvServerHost.exe raised TvServerEvent RecordingEnded); the plugin scanned the recording table, queued HERMES_COMSKIP_REC and ran the configured comskip test double on the fixture .ts (`queued for comskip`, `scan: 1 new recording(s) queued`, `comskip finished ok`), fakeskip.out holds the .ts argument, hermes_fixture.txt was written and the queue emptied; a second run queues nothing; x86 n/a;
-  45 blocked.
-- P4: 52 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  TsBufferExtractor 0.6.2.999 (TV Server, x64 only): functional fixture in the runtime-tv-server harness; Start() opened the .NET Remoting HttpChannel on port 9998 and the fixture client tsbufclient.exe called ManualRecordingStarted("FixtureUser") on http://127.0.0.1:9998/TsBufferExtractorServer successfully (remoting call ok, exit 0), host Start/Stop clean (RESULT: OK), port closed after Stop(); timeshift buffer copy/merge path not exercised (needs a live TV Service timeshift session); x86 n/a;
+  44 blocked.
+- P4: 53 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
   mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage,
-  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner and ComSkipMonitored: full integration client/skin matrix separate), 45 blocked.
+  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored and TsBufferExtractor: full integration client/skin matrix separate), 44 blocked.
 - TV Server: four server-only packages verified separately against
-  `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a); EpgCleaner and
-  ComSkipMonitored additionally P3 PASS x64 against the runtime-tv-server
-  harness (functional EPG cleanup and recording-scan/comskip fixtures on the
-  cloned test database).
+  `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a); EpgCleaner, ComSkipMonitored
+  and TsBufferExtractor additionally P3 PASS x64 against the runtime-tv-server
+  harness (functional EPG cleanup, recording-scan/comskip and remoting-call
+  fixtures on the cloned test database).
 
 ## Changes in this pass
 
