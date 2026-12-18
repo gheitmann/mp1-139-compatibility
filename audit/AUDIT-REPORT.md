@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
-| P2 | 38 | 0 | 0 | 23 | 36 |
+| P2 | 39 | 0 | 0 | 23 | 35 |
 | P3 | 45 | 0 | 0 | 52 | 0 |
 | P4 | 0 | 0 | 45 | 52 | 0 |
 
@@ -62,7 +62,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | pass | pending |
 | MultiShortcut | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
-| MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | n/a | blocked | blocked |
+| MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | pass | blocked | blocked |
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | Mustayaluca | mpe1 | 2 | 1 | fail | blocked | blocked | blocked | blocked |
 | mvCentral | mpe1 | 0 | 3 | pass | pass | pass | blocked | blocked |
