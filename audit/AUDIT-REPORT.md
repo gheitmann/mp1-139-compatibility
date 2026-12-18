@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 43 | 0 | 0 | 19 | 36 |
-| P3 | 65 | 0 | 0 | 33 | 0 |
-| P4 | 0 | 0 | 65 | 33 | 0 |
+| P3 | 66 | 0 | 0 | 32 | 0 |
+| P4 | 0 | 0 | 66 | 32 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -65,7 +65,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | pass | blocked | blocked |
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | Mustayaluca | mpe1 | 2 | 1 | fail | blocked | blocked | blocked | blocked |
-| mvCentral | mpe1 | 0 | 3 | pass | pass | pass | blocked | blocked |
+| mvCentral | mpe1 | 0 | 3 | pass | pass | pass | pass | pending |
 | MyAlarm | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | blocked | blocked | blocked | blocked |
