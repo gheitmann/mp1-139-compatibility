@@ -45,7 +45,7 @@ Package-provided skin roots as declared in the MPE1 manifests. A blank cell mean
 | ScreenControl | X | X |  |  |  | X |  |  |  |  | X |  |  |  | X | X |  | X |  |
 | ShortCuter |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |
 | ShowTimes | X | X |  |  |  | X |  |  |  |  | X |  |  |  | X | X |  |  |  |
-| SleepControl | X | X |  |  |  | X |  |  |  |  | X |  |  |  | X | X |  | X |  |
+| SleepControl | X | X |  |  |  | X |  |  |  |  |  |  |  |  |  |  |  | X |  |
 | SpectrumAnalyzer |  |  |  |  |  |  |  |  |  |  |  | X |  |  |  |  |  |  |  |
 | StreamedMP |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |  |
 | SubCentral |  |  |  |  |  |  |  |  | X | X |  |  |  |  |  |  |  |  |  |

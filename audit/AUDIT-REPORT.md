@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 39 | 0 | 0 | 58 | 0 |
-| P4 | 0 | 0 | 39 | 58 | 0 |
+| P3 | 40 | 0 | 0 | 57 | 0 |
+| P4 | 0 | 0 | 40 | 57 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -88,7 +88,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | ScreenControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | ShortCuter | mpe1 | 0 | 1 | pass | pass | n/a | blocked | blocked |
 | ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| SleepControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
 | SubCentral | mpe1 | 0 | 3 | fail | blocked | blocked | blocked | blocked |

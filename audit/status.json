@@ -1269,27 +1269,24 @@
  },
  "sleepcontrol": {
   "repo": "SleepControl",
-  "asset": "SleepControl-1.0.1.mpe1",
+  "asset": "SleepControl-1.0.2.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 1,
   "skin_roots": [
-   "[default]",
    "apollo",
    "backdrop",
-   "defaultwidehd",
-   "purevisionhd 1080",
-   "purevisionhd 1080 xmas 2025",
-   "titan"
+   "titan",
+   "[default]"
   ],
   "status": {
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:31:36"
+  "last_audit": "2026-12-18T09:52:11"
  },
  "spectrumanalyzer": {
   "repo": "SpectrumAnalyzer",
