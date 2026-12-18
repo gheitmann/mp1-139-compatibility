@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 24 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 25 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -164,12 +164,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   dialog with `1 Fixture Command`; AndroidRemote listener fixture on x64 and
   x86, section android server=127.0.0.1 port=18200, GET /info returns XML
   `<Info><ServerVersion>0.2.4.0</ServerVersion><ComputerName>GEREON-PC
-  </ComputerName></Info>` captured by the runner), 73 blocked; P4 pending for
+  </ComputerName></Info>` captured by the runner; GUIWikipedia local
+  MediaWiki Special:Export fixture on x64 and x86, section English URL
+  http://127.0.0.1:8766/wiki/Special:Export/, ENTER on Search opens
+  stdKeyboard 1002, typed FIXTURE is confirmed with Done, the log shows the
+  URL/download/parse lines and the screenshot shows the fixture article
+  text), 72 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration, Translator, ShowTimes, MailTip, MyMenu and AndroidRemote (no
+  Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote and GUIWikipedia (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

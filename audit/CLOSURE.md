@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 24 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 25 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -115,14 +115,21 @@ is functionally complete.
   AndroidRemote: built-in HTTP listener fixture on section android
   server=127.0.0.1 port=18200, Start/controller log lines verified and
   GET /info returns the XML reply `<Info><ServerVersion>0.2.4.0</ServerVersion>
-  <ComputerName>GEREON-PC</ComputerName></Info>` captured by the runner),
-  73 blocked.
-- P4: 24 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  <ComputerName>GEREON-PC</ComputerName></Info>` captured by the runner;
+  GUIWikipedia 1.39.0.6: local MediaWiki Special:Export fixture (wikipedia.xml
+  section English URL http://127.0.0.1:8766/wiki/Special:Export/,
+  audit/fixtures/GUIWikipedia/wiki_server.py) executed x64+x86, ENTER on the
+  focused Search button opens the stdKeyboard dialog, typed FIXTURE is
+  confirmed with the selected Done key, and the plugin logs the URL,
+  download and parse lines while the screenshot shows the fixture article
+  text),
+  72 blocked.
+- P4: 25 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
-  Translator, ShowTimes, MailTip, MyMenu and AndroidRemote: full integration
-  client/skin matrix separate), 73 blocked.
+  Translator, ShowTimes, MailTip, MyMenu, AndroidRemote and GUIWikipedia: full
+  integration client/skin matrix separate), 72 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -383,6 +390,21 @@ is functionally complete.
   </ServerVersion><ComputerName>GEREON-PC</ComputerName></Info>`. x64 log
   errors 0; x86 log errors 2 baseline only (FilterChecker TsReader, SQLiteClient
   MusicDatabase query). P4 pending.
+- GUIWikipedia (1.39.0.6 package): P3 fixture PASS x64+x86.
+  `audit/fixtures/GUIWikipedia/wikipedia.xml` replaces `data/wikipedia.xml`
+  and points the English site URL at `http://127.0.0.1:8766/wiki/Special:Export/`;
+  `audit/fixtures/GUIWikipedia/wiki_server.py` serves a MediaWiki Special:Export
+  document for any path. Window 4711 has the Search button (10) focused;
+  ENTER opens the stdKeyboard dialog (1002, Done key selected), character
+  keys posted as WM_CHAR type FIXTURE and ENTER presses the selected Done
+  key. Both clients log `Wikipedia: Searchterm gotten from OSD keyboard:
+  FIXTURE`, `Wikipedia: Language set to English.`, `Wikipedia: Trying to get
+  following URL: http://127.0.0.1:8766/wiki/Special:Export/FIXTURE`,
+  `Wikipedia: Success! Downloaded all data.`, `Wikipedia: Unparsed string
+  extracted.` and `Wikipedia: Finished parsing.`; the server log records one
+  GET /wiki/Special:Export/FIXTURE per run and the screenshots show the
+  fixture article text. x64 log errors 0; x86 log errors 2 baseline only.
+  P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -426,7 +448,7 @@ per-package evidence.
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
-   MyMenu and AndroidRemote P3 fixtures now pass x64+x86;
+   MyMenu, AndroidRemote and GUIWikipedia P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
