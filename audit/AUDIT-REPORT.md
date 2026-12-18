@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 35 |
-| P3 | 55 | 0 | 0 | 42 | 0 |
-| P4 | 0 | 0 | 55 | 42 | 0 |
+| P3 | 56 | 0 | 0 | 41 | 0 |
+| P4 | 0 | 0 | 56 | 41 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -98,7 +98,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Trakt | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
-| TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
+| TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | VeraControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |

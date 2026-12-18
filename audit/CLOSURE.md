@@ -27,7 +27,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files: P2 pass x64+x86).
-- P3: 55 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 56 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -148,21 +148,25 @@ is functionally complete.
   TsBufferExtractor 0.6.2.999 (TV Server, x64 only): functional fixture in the runtime-tv-server harness; Start() opened the .NET Remoting HttpChannel on port 9998 and the fixture client tsbufclient.exe called ManualRecordingStarted("FixtureUser") on http://127.0.0.1:9998/TsBufferExtractorServer successfully (remoting call ok, exit 0), host Start/Stop clean (RESULT: OK), port closed after Stop(); timeshift buffer copy/merge path not exercised (needs a live TV Service timeshift session); x86 n/a;
   TvWishList 1.4.6.999 (TV Server part, x64 only): functional fixture in the runtime-tv-server harness; wish "Fixture Wish" matched the inserted EPG program HERMES_WISH_SHOW, the plugin created one schedule row (channel 2) and persisted the scheduled message (`schedule created`, `TvWishList did schedule the program`), a second pass logs `Program HERMES_WISH_SHOW already scheduled`; "No Smtp Server defined" is expected without SMTP config; x86 n/a;
   ListeningTo 0.5.0.0: process-plugin fixture on x64+x86, FixturePlay.dll starts playback of FixtureSong.mp3 through g_Player.Play(path, MediaType.Music) on the MPMain thread, log shows GetMusicInfo and the serialized PlayingInfo XML (Title Fixture Song, Artist Fixture Artist), and the mock TCP listener on 127.0.0.1:3000 captures the UTF-16 PlayingInfo XML plus the clearing message at playback end; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
-  42 blocked.
-- P4: 55 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  TVMovie++ 1.7.0.90 (TV Server, x64 only): functional fixture in the runtime-tv-server harness; the ClickFinder fixture database (audit/fixtures/TvMovieEPG/clickfinder.mdb, Sender HERMES_TV, Sendungen HERMES_FIXTURE_SHOW) was read through the packaged 32-bit Jet helper and the plugin inserted HERMES_FIXTURE_SHOW for channel 2 (Studio One HD) with the extended description, starRating 10, classification 6, parentalRating 6 and episodeName Fixture Originaltitel (`Imported 1 database entries for 1 stations`), TvMovieLastUpdate/TvMovieImportIsRunning updated; the BusinessLayer idle cleanup removes old cloned programs (epgKeepDuration 24 h); host CommonLogger hook and binding redirects were needed to surface/execute MySql.Data BeginTransaction(); x86 n/a;
+  41 blocked.
+- P4: 56 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
   mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage,
-  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList and ListeningTo: full integration client/skin matrix separate), 42 blocked.
+  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo and TVMovie++ (TV Server): full integration client/skin matrix separate), 41 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a); EpgCleaner, ComSkipMonitored
-  , TsBufferExtractor and TvWishList additionally P3 PASS x64 against the
-  runtime-tv-server harness (functional EPG cleanup, recording-scan/comskip,
-  remoting-call and EPG-wish scheduling fixtures on the cloned test database).
+  , TsBufferExtractor, TvWishList and TVMovie++ additionally P3 PASS x64 against
+  the runtime-tv-server harness (functional EPG cleanup, recording-scan/comskip,
+  remoting-call, EPG-wish scheduling and ClickFinder EPG import fixtures on the
+  cloned test database).
 
 ## Changes in this pass
+
+- TVMovie++ 1.7.0.90 (TV Movie EPG import++, TV Server): P3 fixture. audit/fixtures/TvMovieEPG/make_clickfinder.vbs builds a Jet 4.0 ClickFinder database (Sender HERMES_TV, Sendungen HERMES_FIXTURE_SHOW now-30m..now+90m, SendungenDetails) with 32-bit cscript/ADOX; setup_db.py clones mptvdb_hermes_test, inserts the TvMovieMapping row (channel 2 -> HERMES_TV) and the TvMovie* settings. TvServerHost runs the plugin for 265 s (import timer fires at 180 s, BusinessLayer insert thread exits 60 s after the insert): TvMovie++.log shows "Mapped 1 stations for EPG import", "Importing 1 time frame(s) for MP channel [1/1] - Studio One HD", "Inserted 1 programs" and "Imported 1 database entries for 1 stations", and the program table holds HERMES_FIXTURE_SHOW on channel 2 with the extended description (Folge/Aus/Wertung/Regie/Mit/FSK), starRating 10, classification 6, parentalRating 6 and episodeName Fixture Originaltitel. Harness: TvServerHost.cs now hooks CommonLogger.Instance so TvLibrary.Log lines land in tvshost.log, and TvServerHost.exe.config carries the TvService.exe.config binding redirects (System.Threading.Tasks.Extensions 4.2.4.0, System.Runtime.CompilerServices.Unsafe 6.0.3.0); without the redirect MySql.Data BeginTransaction() fails and TvBusinessLayer.InsertProgramsMySql silently inserts nothing. The plugin hardcodes mptvdb.<table> in Helper.CreateOrClearTvMovieProgramTables() and touches the empty plugin-only TVMovieProgram/TvMovieSeriesMapping/TVMovieEpisodeMapping tables in MpTvDb. x86 n/a (TV Server x64 only), P4 pending. No package changes.
 
 - ListeningTo 0.5.0.0: P3 fixture. FixturePlay.dll (test process plugin, IPluginReceiver) is enabled via MediaPortal.xml and starts playback of FixtureSong.mp3 (8 s MPEG1 Layer III with ID3v2 tag Fixture Song / Fixture Artist / Fixture Album) through MediaPortal's own g_Player.Play(path, MediaType.Music) on the MPMain thread after a WM_APP 32768 / WParam 24 message from the runner. data/ListeningTo.xml enables SendMusic and SendToOtherPC (ServerHost 127.0.0.1, port 3000 hardcoded) and disables the messenger transports. The log shows Settings.Load(), GetMusicInfo for the fixture mp3 and the serialized PlayingInfo XML; the mock TCP listener mock_listeningto.py on 127.0.0.1:3000 received the UTF-16 PlayingInfo XML (<Playing>true</Playing>, Title/Artist/Album from the mp3 tags, Length 80790000) and the clearing message at playback end (captures in audit/runs/listeningto-x64.received.txt and -x86.received.txt). Preflight PASS x64+x86, P0/P1/P3 PASS, P2 n/a (process plugin), P4 pending. x64 log errors 0; x86 2 baseline only (FilterChecker TsReader, SQLiteClient MusicDatabase query). No package changes.
 
