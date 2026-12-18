@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 28 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 29 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -181,14 +181,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   DOWN x4 + ENTER rolls the dice (x64 1,4,3,3,5; x86 1,6,4,2,2), Wurf 2 von 3,
   DOWN + ENTER opens GUIDialogText 7900 with the computed hint (Beste
   Kombination/Berechneter Endwert); #header.label unresolved — cosmetic
-  skin follow-up),
-  69 blocked; P4 pending for
+  skin follow-up; mpNZB local SABnzbd API fixture on x64 and x86, mock serves
+  version 4.3.2, qstatus, queue (Fixture.Job.One/Two) and history
+  (Fixture.History.One Completed, Two Failed), LEFT + DOWN x4 + ENTER on History
+  loads the history list, screenshots show History Loaded and the queue stats),
+  68 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
-  GUIWikipedia, mp-transmission, Connect4 and Yahtzee (no
+  GUIWikipedia, mp-transmission, Connect4, Yahtzee and mpNZB (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

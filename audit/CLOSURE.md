@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 28 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 29 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -135,15 +135,15 @@ is functionally complete.
   fixture rolls the dice (DOWN x4, ENTER) and opens the computed hint
   dialog (DOWN, ENTER; GUIDialogText 7900), screenshots show rolled dice,
   Wurf 2 von 3 and the Beste Kombination/Berechneter Endwert hint text;
-  #header.label placeholder unresolved — cosmetic skin follow-up),
-  69 blocked.
-- P4: 28 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  #header.label placeholder unresolved — cosmetic skin follow-up; mpNZB: local SABnzbd API mock (127.0.0.1:19100, mode=version/qstatus/queue/history) executed x64+x86, window 3847 loads the queue on OnPageLoad, LEFT + DOWN x4 + ENTER on History loads the history list and screenshots show Fixture.History.One/Completed and Fixture.History.Two/Failed with the queue stats),
+  68 blocked.
+- P4: 29 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
-  mp-transmission, Connect4 and Yahtzee: full integration client/skin
-  matrix separate), 69 blocked.
+  mp-transmission, Connect4, Yahtzee and mpNZB: full integration client/skin
+  matrix separate), 68 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -453,6 +453,20 @@ is functionally complete.
   skin XML shows the unresolved #header.label placeholder and keeps the
   old 1280x720 layout in the upper-left at 1080p — cosmetic skin
   follow-up, P4 pending.
+- mpNZB (mpNZB-1.5.5.999-MP139.mpe1): P3 fixture PASS x64+x86.
+  `audit/fixtures/mpNZB/mpNZB.xml` (sections #Plugin/#Client/#Sites) copied
+  to data/mpNZB.xml points the SABnzbd client at 127.0.0.1:19100 with APIKey
+  fixturekey; `audit/fixtures/mpNZB/mock_sabnzbd.py` serves /sabnzbd/api for
+  mode=version (4.3.2), qstatus, queue (Fixture.Job.One.nzb Downloading 50%,
+  Fixture.Job.Two.nzb Paused 25%), history (Fixture.History.One Completed,
+  Fixture.History.Two Failed) and pause/resume. Window 3847 loads the queue
+  on OnPageLoad; keys LEFT + DOWN x4 focus History (id 7) and ENTER loads the
+  history list. Both clean clients log `Window: mpNZB.mpNZB init`; the mock
+  request log records version/qstatus/queue/history at status 200; screenshots
+  show History Loaded, Fixture.History.One/Completed, Fixture.History.Two/
+  Failed and the queue stats (Downloading, 1.234,56 KB/s, 1.100,00 /
+  1.800,00 MB, Count 2, 123,45 GB, 456,78 GB, ETA 0:05:30). x64 log errors 0;
+  x86 log errors 2 baseline only. P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -496,8 +510,8 @@ per-package evidence.
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
-   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4 and
-   Yahtzee P3 fixtures now pass x64+x86;
+   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee
+   and mpNZB P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
