@@ -65,7 +65,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 - P1: 76 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
   StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
   at P0.
-- P2: 38 pass, 36 `n/a` (process/no-GUI packages), 23 blocked. Includes
+- P2: 40 pass, 35 `n/a` (process/no-GUI packages), 22 blocked. Includes
   WiFiManager: its clean-client window init stops before any rendered frame
   (`Window: WiFiManager.GuiWifiManager init` is the last MPMain line, host has
   no wireless interface), so the earlier token-only pass was withdrawn. The
@@ -82,14 +82,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   1.39 baselines, which have DefaultWideHD and Titan), and the archived x64
   and x86 screenshots show the error page `Missing or invalid file:
   ...\data\skin\Titan\MyHexxagon.xml`; the window init token alone was the
-  earlier pass basis. MyMenu P2 stands: it has no window skin by design and
+  earlier pass basis; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files (P2 pass x64+x86). MyMenu P2 stands: it has no window skin by design and
   the P3 run exercised its global hotkey menu. ShowTimes P2 was re-verified after its earlier Titan
   screenshot turned out to be a `Missing or invalid file ...\skin\Titan\
   ShowTimesGUI.xml` stub (the package ships skin files only for
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 44 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 46 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -222,14 +222,14 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   log shows Go to shortcut destination + GUIPictures init; package 2.1.3.1 fixes the x64 RAWINPUT layout),
   Ares 1.4.0.999 process-plugin fixture on x64 and x86
   (skin name Ares, AresPlugin.Start() rewrites the PluginDefines.xml #PluginTileList define with the package tile names, writes data/log/AresPlugin.log and Stop() backs up SkinSettings.xml to data/AresSettingsBak.xml),
-  54 blocked; P4 pending for
+  51 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter and Ares (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares and MyHexxagon (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

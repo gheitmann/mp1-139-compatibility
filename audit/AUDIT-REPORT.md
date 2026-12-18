@@ -7,9 +7,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
-| P2 | 39 | 0 | 0 | 23 | 35 |
-| P3 | 45 | 0 | 0 | 52 | 0 |
-| P4 | 0 | 0 | 45 | 52 | 0 |
+| P2 | 40 | 0 | 0 | 22 | 35 |
+| P3 | 46 | 0 | 0 | 51 | 0 |
+| P4 | 0 | 0 | 46 | 51 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -69,7 +69,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyAlarm | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | blocked | blocked | blocked | blocked |
-| MyHexxagon | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
+| MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |

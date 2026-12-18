@@ -929,16 +929,18 @@
   "window_dlls": 1,
   "skin_roots": [
    "blue3",
-   "blue3wide"
+   "blue3wide",
+   "titan",
+   "defaultwidehd"
   ],
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P2": "pass",
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-18T01:08:24"
+  "last_audit": "2026-12-18T13:33:00"
  },
  "mylyrics": {
   "repo": "MyLyrics",
