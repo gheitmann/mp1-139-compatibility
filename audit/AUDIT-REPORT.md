@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 44 | 0 | 0 | 53 | 0 |
-| P4 | 0 | 0 | 44 | 53 | 0 |
+| P3 | 45 | 0 | 0 | 52 | 0 |
+| P4 | 0 | 0 | 45 | 52 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -81,7 +81,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | myTvNiveauChecker | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MyVideoImporter | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
-| NotificationBar | mpe1 | 0 | 1 | pass | pass | n/a | blocked | blocked |
+| NotificationBar | mpe1 | 0 | 1 | pass | pass | n/a | pass | pending |
 | OneButtonMusic | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | PowerControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | RadioTime | mpe1 | 0 | 2 | pass | pass | pass | pass | pending |
