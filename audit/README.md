@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 26 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 27 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -171,13 +171,20 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   URL/download/parse lines and the screenshot shows the fixture article
   text; mp-transmission local Transmission RPC fixture on x64 and x86, mock
   session-stats/torrent-get replies with CSRF handshake, timer-populated list
-  gets ENTER and opens details window 56348 showing Fixture Torrent One),
-  71 blocked; P4 pending for
+  gets ENTER and opens details window 56348 showing Fixture Torrent One;
+  Connect4 window key fixture on x64 and x86, ENTER starts New Game, RIGHT
+  focuses column 2 and ENTER drops, screenshot pixel assertions verify the
+  yellow Player 1 disc bottom row column 2 and the red computer disc bottom
+  row column 4, screenshots show Runde: 1 and Spieler 1; the packaged Titan
+  XML keeps old Blue3 font names font16/font12 and unresolved #header.label
+  — cosmetic skin follow-up),
+  70 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia and mp-transmission (no
+  Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
+  GUIWikipedia, mp-transmission and Connect4 (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

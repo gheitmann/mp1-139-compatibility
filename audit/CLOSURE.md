@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 26 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 27 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -125,14 +125,21 @@ is functionally complete.
   text; mp-transmission: local Transmission RPC mock (127.0.0.1:19091,
   session-stats/torrent-get with 409 session handshake) executed x64+x86,
   the timer-populated torrent list gets ENTER and opens details window 56348
-  with Fixture Torrent One details),
-  71 blocked.
-- P4: 25 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  with Fixture Torrent One details; Connect4: key fixture drives window
+  22031969 (ENTER starts New Game, RIGHT focuses column 2, ENTER drops),
+  screenshot pixel assertions verify the yellow Player 1 disc in bottom row
+  column 2 and the red computer disc in bottom row column 4, and the
+  screenshots show Runde: 1 and Spieler 1; the bundled Titan XML copy keeps
+  old Blue3 font names font16/font12 (fallback warnings) and #header.label
+  is unresolved — cosmetic skin follow-up),
+  70 blocked.
+- P4: 27 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
-  Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia and
-  mp-transmission: full integration client/skin matrix separate), 71 blocked.
+  Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
+  mp-transmission and Connect4: full integration client/skin matrix
+  separate), 70 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -420,6 +427,17 @@ is functionally complete.
   the screenshots show Name Fixture Torrent One, ETA 5min 0s, Download
   100.00 KB/s, Upload 20.00 KB/s, Size 1.00 MB, Peers 1, Seeds 2, Progress
   50.00%. x64 log errors 0; x86 log errors 2 baseline only. P4 pending.
+- Connect4 (Connect4.mpe1): P3 fixture PASS x64+x86. Window 22031969 key
+  sequence ENTER (New Game / Neues Spiel), RIGHT (column focus) and ENTER
+  (drop) is driven through the running client; `assert_png_regions` samples
+  the board cells in the 1952x1148 screenshots and verifies the yellow
+  Player 1 disc in bottom row column 2 (mean 228,218,104 vs 239,236,102)
+  and the red computer disc in bottom row column 4 (mean 210.5,68.1,70.7
+  vs 219,69,71); the screenshots also show `Runde: 1` and `Spieler 1`.
+  x64 log errors 0; x86 log errors 2 baseline only. The packaged Titan
+  skin XML is the old Blue3wide layout (font16/font12 fallback warnings,
+  unresolved #header.label, 1366x768 coordinates upper-left at 1080p) —
+  cosmetic skin follow-up, P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -463,7 +481,8 @@ per-package evidence.
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
-   MyMenu, AndroidRemote, GUIWikipedia and mp-transmission P3 fixtures now pass x64+x86;
+   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission and Connect4 P3
+   fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.

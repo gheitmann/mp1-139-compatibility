@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 26 | 0 | 0 | 71 | 0 |
-| P4 | 0 | 0 | 26 | 71 | 0 |
+| P3 | 27 | 0 | 0 | 70 | 0 |
+| P4 | 0 | 0 | 27 | 70 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -34,7 +34,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
 | ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
-| Connect4 | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | DownloadCentral | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | DVDArt Plugin | mpe1 | 5 | 0 | pass | pass | n/a | blocked | blocked |
 | EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
