@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 43 | 0 | 0 | 19 | 36 |
-| P3 | 64 | 0 | 0 | 34 | 0 |
-| P4 | 0 | 0 | 64 | 34 | 0 |
+| P3 | 65 | 0 | 0 | 33 | 0 |
+| P4 | 0 | 0 | 65 | 33 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -52,7 +52,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MailTip | mpe1 | 0 | 9 | pass | pass | pass | pass | pending |
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
-| MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | blocked | blocked |
+| MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pass | pending |
 | MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pass | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
