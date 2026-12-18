@@ -53,6 +53,21 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 `audit/status.json`, `audit/AUDIT-REPORT.md`, `audit/collisions.md` and
 `audit/skin_coverage.md`.
 
+### Runner notes
+
+- Use the Python interpreter that has Pillow installed (`python`, 3.15 here; the
+  Hermes `python3` 3.14 build has no PIL). `capture_window.py` runs under
+  `sys.executable`; without PIL it exits immediately and the previous PNG stays
+  on disk while the run reports success.
+- `assert_log_contains` steps double as wait tokens: the runner waits for every
+  such line before it sends manifest `keys`. Lines that only appear after key
+  input must use `assert_log_regex`, otherwise the wait loop runs into its
+  timeout and the keys are sent late.
+- `mp_entries` sets `MediaPortal.xml` sections before launch. Plugins that check
+  an enable flag in `GUI_MSG_WINDOW_INIT` (external players, e.g.
+  `plugins`/`MPlayer=yes`) never reach the window init line until that entry is
+  set.
+
 ## Findings (17 Dec 2026)
 
 - 97 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999).
