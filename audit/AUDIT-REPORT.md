@@ -7,9 +7,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
-| P2 | 42 | 0 | 0 | 20 | 36 |
-| P3 | 61 | 0 | 0 | 37 | 0 |
-| P4 | 0 | 0 | 61 | 37 | 0 |
+| P2 | 42 | 0 | 0 | 19 | 37 |
+| P3 | 62 | 0 | 0 | 36 | 0 |
+| P4 | 0 | 0 | 62 | 36 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -22,7 +22,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Apollo | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | Ares | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | blocked | blocked |
-| AudioSwitcher | mpe1 | 0 | 3 | pass | pass | blocked | blocked | blocked |
+| AudioSwitcher | mpe1 | 0 | 3 | pass | pass | n/a | pass | pending |
 | Avallanche | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | Avalon | mpe1 | 3 | 0 | fail | blocked | blocked | blocked | blocked |
 | AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | pass | pending |
