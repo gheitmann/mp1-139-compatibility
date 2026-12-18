@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 38 | 0 | 0 | 59 | 0 |
-| P4 | 0 | 0 | 38 | 59 | 0 |
+| P3 | 39 | 0 | 0 | 58 | 0 |
+| P4 | 0 | 0 | 39 | 58 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -44,7 +44,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | blocked | blocked |
-| HTPCInfo | layout_zip | 0 | 1 | pass | pass | pass | blocked | blocked |
+| HTPCInfo | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | IMDbPlus | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | blocked | blocked |
 | LatestMediaHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |

@@ -467,8 +467,8 @@
  },
  "htpcinfo": {
   "repo": "HTPCInfo",
-  "asset": "HTPCInfo-2.0.10-AnyCPU.zip",
-  "kind": "layout_zip",
+  "asset": "HTPCInfo-2.0.12.999-MP139.mpe1",
+  "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 1,
   "skin_roots": [
@@ -484,10 +484,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T15:50:02"
+  "last_audit": "2026-12-18T09:40:19"
  },
  "imdbplus": {
   "repo": "IMDbPlus",
