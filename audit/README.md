@@ -104,7 +104,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 53 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 54 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -252,14 +252,16 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   hermes_fixture.txt and empties the queue; second run queues nothing; x86 n/a),
   TsBufferExtractor 0.6.2.999 TV Server fixture on the runtime-tv-server harness
   (Start() opens the remoting HttpChannel on port 9998, tsbufclient.exe calls ManualRecordingStarted("FixtureUser") successfully, host Start/Stop clean, port closed after Stop; x86 n/a),
-  44 blocked; P4 pending for
+  TvWishList 1.4.6.999 TV Server fixture on the cloned test database via the runtime-tv-server harness
+  (wish Fixture Wish matches the inserted EPG program HERMES_WISH_SHOW, one schedule row created, scheduled message persisted, second pass already scheduled; x86 n/a),
+  43 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored and TsBufferExtractor (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor and TvWishList (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

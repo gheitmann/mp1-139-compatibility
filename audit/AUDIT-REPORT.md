@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 35 |
-| P3 | 53 | 0 | 0 | 44 | 0 |
-| P4 | 0 | 0 | 53 | 44 | 0 |
+| P3 | 54 | 0 | 0 | 43 | 0 |
+| P4 | 0 | 0 | 54 | 43 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -99,7 +99,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | blocked | blocked |
-| TVWishList | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| TVWishList | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | VeraControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
