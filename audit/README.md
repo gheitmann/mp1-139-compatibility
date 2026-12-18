@@ -83,7 +83,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 22 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 23 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -149,12 +149,18 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   stock audit-base DefaultWideHD run without the plugin; MailTip 2.1.0 fixture
   on x64 and x86, a local mock POP3 server (127.0.0.1:11099, 3 messages) is
   read by the mailbox worker and logs `MailTip: loaded 3 message(s) from
-  127.0.0.1`, screenshots show Fixture Mail One/Two/Three), 75 blocked; P4 pending for
+  127.0.0.1`, screenshots show Fixture Mail One/Two/Three; MyMenu hotkey menu
+  fixture on x64 and x86, `data/myMenu.xml` holds a root showMenu action
+  KeyChar=77 (M) with one child executeCommand (cmd.exe /C echo
+  mymenu-ok>{work}\mymenu_marker.txt), key M routes
+  MyMenu.MyMenu:5678->GUIDialogMenu:2012, ENTER runs the child and writes
+  `mymenu_marker.txt` with `mymenu-ok`, screenshots show the Fixture Menu
+  dialog with `1 Fixture Command`), 74 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration, Translator, ShowTimes and MailTip (no skin/GUI
+  Frustration, Translator, ShowTimes, MailTip and MyMenu (no skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as

@@ -967,10 +967,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T13:42:53"
+  "last_audit": "2026-12-18T01:05:34"
  },
  "mymplayer": {
   "repo": "MyMPlayer",

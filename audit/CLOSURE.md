@@ -22,7 +22,7 @@ is functionally complete.
   DialogFileInfo.xml error page; the real main window ID 3 throws
   NullReferenceException in OnPageLoad/Render on clean Titan because stock
   1.39 skins ship no myprograms.xml and the package ships no 1.39 skin files).
-- P3: 22 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 23 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -102,14 +102,19 @@ is functionally complete.
   plugin; MailTip 2.1.0: local mock POP3 server fixture (127.0.0.1:11099,
   3 messages) executed x64+x86, the mailbox worker logs
   `MailTip: loaded 3 message(s) from 127.0.0.1` and screenshots show
-  Fixture Mail One/Two/Three with the selected body),
-  75 blocked.
-- P4: 22 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  Fixture Mail One/Two/Three with the selected body; MyMenu: hotkey menu
+  fixture executed x64+x86, data/myMenu.xml holds a root showMenu action
+  KeyChar=77 (M) with one child executeCommand (cmd.exe /C echo
+  mymenu-ok>{work}\mymenu_marker.txt), key M opens GUIDialogMenu 2012 from
+  window 5678, ENTER runs the child and writes mymenu_marker.txt with
+  mymenu-ok; screenshots show the Fixture Menu dialog with 1 Fixture Command),
+  74 blocked.
+- P4: 23 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
-  Translator, ShowTimes and MailTip: full integration client/skin matrix separate),
-  75 blocked.
+  Translator, ShowTimes, MailTip and MyMenu: full integration client/skin matrix separate),
+  74 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -343,6 +348,23 @@ is functionally complete.
   Mail One/Two/Three and the selected message body. x64 log errors 0; x86 log
   errors 2 baseline only (FilterChecker TsReader, SQLiteClient MusicDatabase
   query). P4 pending.
+- MyMenu (1.5.0.0 package): P3 fixture PASS x64+x86.
+  `audit/fixtures/MyMenu/myMenu.xml` is copied to `data/myMenu.xml` (Config.Dir.Config=10,
+  template with `{work}`) and holds a root `showMenu` action with KeyChar=77
+  (M) and one child `executeCommand` action starting
+  `C:\Windows\System32\cmd.exe` with `/C echo mymenu-ok>{work}\mymenu_marker.txt`
+  hidden. Opening window 5678 loads the plugin (Init parses the first action
+  and hooks GUIGraphicsContext.OnNewAction) and logs `Window: MyMenu.MyMenu init`;
+  posting key M routes `MyMenu.MyMenu:5678->MediaPortal.Dialogs.GUIDialogMenu:2012`,
+  ENTER selects Fixture Command, unroutes and creates `mymenu_marker.txt`
+  containing `mymenu-ok`; screenshots show the Fixture Menu dialog with
+  `1 Fixture Command`. x64 log errors 0; x86 log errors 2 baseline only
+  (FilterChecker TsReader, SQLiteClient MusicDatabase query). `audit_runner.py`
+  now maps character keys and posts WM_CHAR for them (a synthetic WM_KEYDOWN
+  without scan code did not produce WinForms KeyPress/ACTION_KEY_PRESSED).
+  XmlParseur does not copy keyChar for executeCommand/activateWindow, so the
+  root action must be showMenu (a root executeCommand threw int.Parse(null) in
+  Init). P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -377,9 +399,9 @@ per-package evidence.
    (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
-   WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes and MailTip P3
-   fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop cover the
-   negative path only).
+   WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip and
+   MyMenu P3 fixtures now pass x64+x86; NetworkDriveReconnector and Backdrop
+   cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
 4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
