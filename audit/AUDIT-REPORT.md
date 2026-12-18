@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 43 | 0 | 0 | 19 | 36 |
-| P3 | 66 | 0 | 0 | 32 | 0 |
-| P4 | 0 | 0 | 66 | 32 | 0 |
+| P3 | 68 | 0 | 0 | 30 | 0 |
+| P4 | 0 | 0 | 68 | 30 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -90,10 +90,10 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
-| StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
+| StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pending |
 | SubCentral | mpe1 | 0 | 3 | fail | blocked | blocked | blocked | blocked |
 | SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
-| TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
+| TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pending |
 | Trailers | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Trakt | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
