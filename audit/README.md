@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 32 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 33 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -195,15 +195,18 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   GetFocusControlId fix and the readback is level=62 muted=yes (1.0.1 stopped at
   the first key); BingImage 1.0.6 live Bing feed fixture on x64 and x86, key r
   (ACTION_RECORD via WM_KEYDOWN keymap) archives image 1/8, archive folder holds
-  <startdate>_de-DE.jpg and <startdate>_de-DE.txt and the metadata text checks out),
-  65 blocked; P4 pending for
+  <startdate>_de-DE.jpg and <startdate>_de-DE.txt and the metadata text checks out;
+  APODPlugin 1.0.7.3 live NASA feed fixture on x64 and x86 with new Titan skin, key
+  LEFT advances to the next APOD entry, temp dir holds apod0.jpg/apod1.jpg, screenshot
+  shows the Geminids title over the image),
+  64 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl and BingImage (no
+  VolumeControl, BingImage and APODPlugin (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 32 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 33 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -135,15 +135,15 @@ is functionally complete.
   fixture rolls the dice (DOWN x4, ENTER) and opens the computed hint
   dialog (DOWN, ENTER; GUIDialogText 7900), screenshots show rolled dice,
   Wurf 2 von 3 and the Beste Kombination/Berechneter Endwert hint text;
-  #header.label placeholder unresolved — cosmetic skin follow-up; mpNZB: local SABnzbd API mock (127.0.0.1:19100, mode=version/qstatus/queue/history) executed x64+x86, window 3847 loads the queue on OnPageLoad, LEFT + DOWN x4 + ENTER on History loads the history list and screenshots show Fixture.History.One/Completed and Fixture.History.Two/Failed with the queue stats; VeraControl: local Vera Luup HTTP mock (127.0.0.1:13480, lu_sdata + lu_action) executed x64+x86, window 1972 lists Fixture Living/Fixture Bedroom, DOWN + RIGHT + DOWN + ENTER opens device dialog 1973 for Fixture Lamp, LEFT + ENTER sends lu_action SetTarget newTargetValue=0 for DeviceNum=10, screenshots show the dialog with Off/On; VolumeControl 1.0.2: volprobe fixture sets the Windows master volume endpoint to 40% unmuted, keys UP + UP + RIGHT + ENTER change it to level=62 muted=yes on x64+x86 (1.0.1 stopped at the first key because the topbar overlay grabbed focus; GetFocusControlId override fixed it); BingImage 1.0.6: live Bing HPImageArchive feed loaded by window 3356, key r (ACTION_RECORD) archives image 1/8, archive folder holds <startdate>_de-DE.jpg and <startdate>_de-DE.txt and the metadata text checks out on x64+x86),
-  65 blocked.
-- P4: 32 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  #header.label placeholder unresolved — cosmetic skin follow-up; mpNZB: local SABnzbd API mock (127.0.0.1:19100, mode=version/qstatus/queue/history) executed x64+x86, window 3847 loads the queue on OnPageLoad, LEFT + DOWN x4 + ENTER on History loads the history list and screenshots show Fixture.History.One/Completed and Fixture.History.Two/Failed with the queue stats; VeraControl: local Vera Luup HTTP mock (127.0.0.1:13480, lu_sdata + lu_action) executed x64+x86, window 1972 lists Fixture Living/Fixture Bedroom, DOWN + RIGHT + DOWN + ENTER opens device dialog 1973 for Fixture Lamp, LEFT + ENTER sends lu_action SetTarget newTargetValue=0 for DeviceNum=10, screenshots show the dialog with Off/On; VolumeControl 1.0.2: volprobe fixture sets the Windows master volume endpoint to 40% unmuted, keys UP + UP + RIGHT + ENTER change it to level=62 muted=yes on x64+x86 (1.0.1 stopped at the first key because the topbar overlay grabbed focus; GetFocusControlId override fixed it); BingImage 1.0.6: live Bing HPImageArchive feed loaded by window 3356, key r (ACTION_RECORD) archives image 1/8, archive folder holds <startdate>_de-DE.jpg and <startdate>_de-DE.txt and the metadata text checks out on x64+x86; APODPlugin 1.0.7.3: new Titan skin, live NASA APOD feed fixture on x64+x86, LEFT navigates to the next entry and writes apod0.jpg/apod1.jpg in the redirected temp dir, screenshot shows the Geminids title over the image),
+  64 blocked.
+- P4: 33 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
-  mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl and BingImage: full
-  integration client/skin matrix separate), 65 blocked.
+  mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage and
+  APODPlugin: full integration client/skin matrix separate), 64 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -502,6 +502,19 @@ is functionally complete.
   both clean clients log window init and readback level=62 muted=yes; x64 log errors
   0, x86 baseline FilterChecker/SQLiteClient only. README/SKINNING skin list also
   corrected (Backdrop, Titan, Apollo + generic fallback). P4 pending.
+- APODPlugin 1.0.7.3 (APODPlugin-1.0.7.3.mpe1): P2 corrected and P3 fixture PASS x64+x86.
+  1.0.7.2 shipped skin files for Backdrop/DefaultWide/Default and a generic fallback, but
+  none for Titan (the default 1.39 skin); Load() failed there, the window opened without
+  controls (a debug build logged all SkinControl fields null) and
+  downloader_onDownloadComplete threw NullReferenceException, so the earlier token-only
+  P2 pass was withdrawn. 1.0.7.3 adds Skins/Titan/APODPlugin.xml (1920x1080, controls
+  2/3/4/5/6, Titan fonts and stock button textures), installs it to
+  %Skin%\Titan\APODPlugin.xml and updates the README/SKINNING layout list. Fixture
+  redirects TEMP/TMP to {work}\temp: window 3355 loads the live NASA APOD feed, writes
+  apod0.jpg, key LEFT advances to entry 2 and writes apod1.jpg; steps assert both files
+  and the listing, screenshots show the Geminids title over the image. x64 log errors 0,
+  x86 baseline FilterChecker/SQLiteClient only. Release v1.0.7.3 published (mpe1, AnyCPU
+  zip, sha256 sidecars). P4 pending.
 - BingImage 1.0.6 (BingImage-1.0.6.mpe1): P3 fixture PASS x64+x86. MediaPortal.xml section
   BingImage sets market de-DE, archiveFolder {work}\bing_archive and showInfo no;
   TEMP/TMP point at the work dir so the download cache stays inside the run. Window 3356
@@ -557,7 +570,8 @@ per-package evidence.
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
    MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee,
-   mpNZB, VeraControl, VolumeControl and BingImage P3 fixtures now pass x64+x86;
+   mpNZB, VeraControl, VolumeControl, BingImage and APODPlugin P3 fixtures now pass
+   x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
