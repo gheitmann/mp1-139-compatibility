@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 36 |
-| P3 | 57 | 0 | 0 | 41 | 0 |
-| P4 | 0 | 0 | 57 | 41 | 0 |
+| P3 | 58 | 0 | 0 | 40 | 0 |
+| P4 | 0 | 0 | 58 | 40 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -75,7 +75,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | pass | pass | pending |
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| MyShares | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
+| MyShares | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | MySleepTimer | mpe1 | 0 | 2 | pass | pass | n/a | pass | pending |
 | MyTorrents | mpe1 | 0 | 9 | fail | blocked | blocked | blocked | blocked |
 | myTvNiveauChecker | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
