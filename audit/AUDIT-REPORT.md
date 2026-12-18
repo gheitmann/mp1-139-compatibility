@@ -8,7 +8,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 36 |
-| P3 | 60 | 1 | 0 | 37 | 0 |
+| P3 | 61 | 0 | 0 | 37 | 0 |
 | P4 | 0 | 0 | 61 | 37 | 0 |
 
 Packages: **98**  
@@ -36,7 +36,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | DownloadCentral | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
-| DVDArt Plugin | mpe1 | 5 | 0 | pass | pass | n/a | fail | pending |
+| DVDArt Plugin | mpe1 | 4 | 0 | pass | pass | n/a | pass | pending |
 | EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
 | FanartHandler | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | FileExplorer | mpe1 | 0 | 3 | fail | blocked | blocked | blocked | blocked |
