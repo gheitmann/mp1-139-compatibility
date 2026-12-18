@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 34 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 35 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -201,15 +201,18 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   shows the Geminids title over the image); AxisCameras 1.1.3.0 fixture on x64 and x86,
   data/AxisCameras.xml with camera Fixture Cam (127.0.0.1:19548), window 9548 lists
   Cameras: 1, ENTER starts PlayLiveVideo and logs the axrtsp URL (DShow error dialog
-  closed with ESC)),
-  63 blocked; P4 pending for
+  closed with ESC)); FritzBox 1.0.0.0 call monitor fixture on x64 and x86 (mock on
+  127.0.0.1:11012 sends a RING for caller 01701234567 after window init, notification
+  dialog shows the number; language folder mismatch in the old package leaves a
+  [missing label] heading),
+  62 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin and AxisCameras (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras and FritzBox (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
