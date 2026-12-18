@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 43 | 0 | 0 | 19 | 36 |
-| P3 | 68 | 0 | 0 | 30 | 0 |
-| P4 | 0 | 0 | 68 | 30 | 0 |
+| P3 | 69 | 0 | 0 | 29 | 0 |
+| P4 | 0 | 0 | 69 | 29 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -57,7 +57,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pass | pending |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | MPCleaner | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
-| MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | pass | pending |
 | MultiShortcut | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
