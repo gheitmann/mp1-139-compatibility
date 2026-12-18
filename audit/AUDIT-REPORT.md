@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 82 | 0 | 0 | 12 | 4 |
 | P2 | 46 | 0 | 0 | 14 | 38 |
-| P3 | 71 | 0 | 0 | 27 | 0 |
-| P4 | 0 | 0 | 71 | 27 | 0 |
+| P3 | 72 | 0 | 0 | 26 | 0 |
+| P4 | 0 | 0 | 72 | 26 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -70,7 +70,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyFilms | mpe1 | 0 | 4 | fail | pass | blocked | blocked | blocked |
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | MyMPlayer | mpe1 | 0 | 2 | pass | pass | pass | pass | pending |
 | MyPipes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |

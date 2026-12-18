@@ -953,10 +953,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T20:27:00"
+  "last_audit": "2026-12-19T00:27:30"
  },
  "mymenu": {
   "repo": "MyMenu",

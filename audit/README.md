@@ -77,10 +77,12 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   optional plugin dependencies, external/unresolved dependencies, architecture
   variants, and TV-Server-only payloads. MPCleaner left the failure list in 1.1.2.0
   (P0+P1 pass x64+x86).
-- P1: 77 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
-  StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 17 blocked
+- P1: 78 pass on x64 and x86, 4 `n/a` (MovPicNFO standalone EXE;
+  StreamedMP/SubtitleDownloader/TitanExtended skin/resource packages), 16 blocked
   at P0.
-- P2: 42 pass, 36 `n/a` (process/no-GUI packages), 20 blocked. Includes
+- P2: 43 pass, 36 `n/a` (process/no-GUI packages), 18 blocked and 1 fail
+  (SubCentral: window init on Titan, but the package ships no 1.39 skin file
+  and the plugin shows CannotLoadSkin). Includes
   WiFiManager: its clean-client window init stops before any rendered frame
   (`Window: WiFiManager.GuiWifiManager init` is the last MPMain line, host has
   no wireless interface), so the earlier token-only pass was withdrawn. The
@@ -104,7 +106,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 58 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 72 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -267,8 +269,9 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   production TV Service via TvControl.RemoteControl not sent; controller proxy GetAssemblyVersion added; x86 n/a),
   MyShares 0.1.1.0 process-plugin fixture on x64 and x86
   (data/MyShares.xml lists an existing fixture folder as Pictures share plus a stale missing folder; logs show Start/LoadSettings/adding new share/worker/Stop, and SaveKnownShares rewrites the XML keeping the fixture share and dropping the stale entry),
+  MyLyrics v2.2.2.311 lyrics-database fixture on x64 and x86 (seeded LyricsDatabaseV2.db/LyricsMarkedDatabaseV2.db built by FixtureLyricsDb.exe against the packaged LyricsEngine.dll, skin DefaultWideHD because stock 1.39 DefaultWideHD ships myLyrics.xml while Titan has none; FixturePlay.dll plays FixtureSong.mp3, MyLyrics resolves the lyric from the database and publishes #Play.Current.Lyrics=Fixture lyric line one, FixtureLyricsProp.dll logs the #Play.Current.* properties, screenshots show the rendered My Lyrics screen with both fixture lyric lines; P2 corrected from the earlier Titan run that only showed the No lyric database found dialog),
   DVDArt Plugin 1.0.5.999 process-plugin fixture on x64 and x86: x86 PASS (DVDArt_Plugin.xml settings enable the background scraper with delay 0, missing scan disabled and future lastrun; dvdart.db3 holds processed_movies tt1000001 and a minimal movingpictures.db3 movie_info row with the same IMDb id, so the importer loads the movie list and logs 'No new movies found for import' without a network download; FixtureDumpProps.dll dumps all ten #MovingPictures.* / #TVSeries.* / #Music.* / #Person.Thumb skin properties pointing at the thumbs subfolders; x86 log errors 2 baseline only), x64 FAIL (the plugin worker dies in DVDArt_Common.Initialize -> readMovingPicturesDB with System.IO.FileLoadException for System.Data.SQLite 1.0.118.0, HRESULT 0x80131040, because the clean MP 1.39 x64 installation loads System.Data.SQLite 1.0.117.0 from its base folder; only the first log line appears, all properties stay empty; needs a per-arch rebuild against 1.0.117.0);
-  37 blocked and 1 fail (DVDArt Plugin, x64); P4 pending for
+  26 blocked and 0 fail; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
