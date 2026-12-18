@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 38 | 0 | 0 | 23 | 36 |
-| P3 | 40 | 0 | 0 | 57 | 0 |
-| P4 | 0 | 0 | 40 | 57 | 0 |
+| P3 | 41 | 0 | 0 | 56 | 0 |
+| P4 | 0 | 0 | 41 | 56 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -19,7 +19,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 |---|---|---:|---:|---|---|---|---|---|
 | AndroidRemote | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | APODPlugin | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| Apollo | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
+| Apollo | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | Ares | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | blocked | blocked |
 | AudioSwitcher | mpe1 | 0 | 3 | pass | pass | blocked | blocked | blocked |
