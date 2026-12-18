@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 77 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 36 |
-| P3 | 58 | 0 | 0 | 40 | 0 |
-| P4 | 0 | 0 | 58 | 40 | 0 |
+| P3 | 59 | 0 | 0 | 39 | 0 |
+| P4 | 0 | 0 | 59 | 39 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -103,7 +103,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | VeraControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
-| VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
+| VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | WatchedSynchronizer | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |

@@ -1525,10 +1525,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "n/a",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T11:41:53"
+  "last_audit": "2026-12-18T17:31:00"
  },
  "voicememo": {
   "repo": "VoiceMemo",
