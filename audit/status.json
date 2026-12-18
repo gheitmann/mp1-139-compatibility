@@ -1181,10 +1181,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:29:22"
+  "last_audit": "2026-12-18T10:10:54"
  },
  "radiotime": {
   "repo": "RadioTime",
