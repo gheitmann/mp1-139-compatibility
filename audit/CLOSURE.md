@@ -27,7 +27,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files: P2 pass x64+x86).
-- P3: 48 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 49 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -588,7 +588,12 @@ per-package evidence.
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
    MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee,
    mpNZB, VeraControl, VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime and HTPCInfo P3 fixtures now pass
-   x64+x86;
+   x64+x86; MusicRatingUpdater 1.0.1.0: fixture MusicRatingUpdater/FixtureRating.dll
+   receives WM_APP 32768 / WParam 24 on the MPMain thread and calls MusicDatabase.AddSong
+   + SetRating, firing the real MusicRatingChanged event; MusicRatingUpdater queues the
+   rating, its 20 s timer writes POPM user=MediaPortal rating=4 into FixtureSong.mp3
+   (read back with tagprobe.exe/TagLibSharp) and Stop() logs stopped on graceful WM_CLOSE
+   (x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only);
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.
