@@ -104,7 +104,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 48 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 51 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -244,14 +244,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   ScreenControl 1.0.3 display-mode fixture on x64 and x86
   (window 3359, OnPageLoad logs the enumerated mode count and current mode, KEYR runs the Windows-default reset
   and logs the result; apply path not exercised because it changes the host display resolution),
-  47 blocked; P4 pending for
+  EpgCleaner 1.0.3.999 TV Server fixture on the cloned test database via the runtime-tv-server harness
+  (ImportEpgPrograms event deletes 1 orphan schedule, 1 orphan program and 2765 old programs, keeps the future
+  and recent rows, persists EpgCleaner_LastRun; second run removes 0 rows; x86 n/a),
+  46 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer and ScreenControl (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl and EpgCleaner (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.

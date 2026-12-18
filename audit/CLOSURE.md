@@ -27,7 +27,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files: P2 pass x64+x86).
-- P3: 50 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 51 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -143,16 +143,19 @@ is functionally complete.
   MyPrograms 1.0.2.0: 1920x1080 Titan and DefaultWideHD skins shipped, fixture DB lists FixtureApp in window 3 and RIGHT+ENTER launches the configured cmd.exe marker application on x64+x86 (myprograms_marker.txt = myprograms-ok), DefaultWideHD skin run also passes P2+P3; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
   MyMPlayer: external-player fixture on x64+x86, MediaPortal.xml plugins MPlayer=yes plus section mplayer mplayerPath pointing at the FixtureMPlayer.exe stub, data/MPlayer_GUIPlugin.xml share Fixture Share with FixtureClip.avi; window 9533 lists the share on the shipped Titan skin, ENTER + DOWN + ENTER plays the file through MPlayer_ExtPlayer, log shows MPlayer: All Arguments: ... FixtureClip.avi and MPlayer: Player exited, mymplayer_marker.txt contains FixtureClip.avi; x64 log errors 3 (MediaInfo probe of the .mplayer pseudo file, placeholder AVI MediaInfo lookup), x86 5 (plus baseline FilterChecker/SQLiteClient);
   ScreenControl 1.0.3: window 3359 armed, OnPageLoad logs the enumerated display modes and the current mode (`ScreenControl: loaded 64 display mode(s), current 3440 x 1440 @ 100 Hz (32 bit)`), key KEYR (ACTION_RECORD) runs the Windows-default reset and logs `ScreenControl: reset to Windows default (result=True)`, screenshots show the list, current marker and reset status line on x64+x86; apply path not exercised because it changes the host display resolution; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
-  47 blocked.
-- P4: 50 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  EpgCleaner 1.0.3.999 (TV Server, x64 only): functional fixture against the cloned test TV database mptvdb_hermes_test via the runtime-tv-server harness (TvServerHost.exe raised TvServerEvent ImportEpgPrograms); EpgCleaner.log shows 1 orphan schedule, 1 orphan program and 2765 programs older than the 9 day cutoff deleted (`cleanup done: keepDays=9, removed rows=2767`), the DB afterwards holds 1438 programs with HERMES_FUTURE_EPG and HERMES_RECENT_EPG kept, HERMES_OLD_EPG/HERMES_ORPHAN_EPG removed, only HERMES_VALID_SCHEDULE in schedule and EpgCleaner_LastRun persisted; a second run removes 0 rows; x86 n/a (TV Server 1.39 is x64 only);
+  46 blocked.
+- P4: 51 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
   mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage,
-  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer and ScreenControl: full integration client/skin matrix separate), 47 blocked.
+  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl and EpgCleaner: full integration client/skin matrix separate), 46 blocked.
 - TV Server: four server-only packages verified separately against
-  `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
+  `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a); EpgCleaner additionally
+  P3 PASS x64 against the runtime-tv-server harness (functional EPG cleanup
+  fixture on the cloned test database).
 
 ## Changes in this pass
 

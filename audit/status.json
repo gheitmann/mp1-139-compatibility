@@ -349,10 +349,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "n/a",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T10:33:40"
+  "last_audit": "2026-12-18T15:14:00"
  },
  "fanarthandler": {
   "repo": "FanartHandler",
