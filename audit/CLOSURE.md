@@ -14,8 +14,8 @@ is functionally complete.
   dependencies (version/architecture variants included). They are documented in
   `p0_repair_plan.md` and deferred to package/dependency work.
 - P1: 76 PASS (x64+x86), 4 n/a, 17 blocked by P0.
-- P2: 41 PASS (x64+x86, log token plus full 1952x1148 screenshot), 35 n/a,
-  21 blocked (17 P0-blocked + external/configuration or missing-skin cases;
+- P2: 42 PASS (x64+x86, log token plus full 1952x1148 screenshot), 35 n/a,
+  20 blocked (17 P0-blocked + external/configuration or missing-skin cases;
   includes WiFiManager, whose clean-client window init stops before rendering and
   whose earlier token-only pass was withdrawn; MyPrograms P2 resolved in 1.0.2.0:
   the earlier pass armed ID 1206 = ProgramInfo dialog GUIFileInfo and showed a
@@ -23,11 +23,11 @@ is functionally complete.
   NullReferenceException in OnPageLoad/Render on clean Titan because stock 1.39
   skins and the package shipped no 1.39 skin files — 1.0.2.0 ships 1920x1080
   myprograms.xml and DialogFileInfo.xml for Titan and DefaultWideHD and binds the
-  base view handler (P2 pass x64+x86); and MyHexxagon, whose package ships skin/Blue3 and skin/Blue3wide only while
+  base view handler (P2 pass x64+x86); MyMPlayer P2 resolved 2026-12-18: the plugin aborts GUI_MSG_WINDOW_INIT with a GUIDialogOK while MediaPortal.xml plugins MPlayer is false, which hid the window init in earlier trials; with MPlayer=yes and the external-player config fixture the window renders on the shipped Titan skin (P2 pass x64+x86); and MyHexxagon, whose package ships skin/Blue3 and skin/Blue3wide only while
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn; resolved in MyHexxagon 0.4.2.0 with new 1920x1080 Titan and DefaultWideHD skin files: P2 pass x64+x86).
-- P3: 47 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 48 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -141,14 +141,15 @@ is functionally complete.
   Ares 1.4.0.999: skin name Ares set in MediaPortal.xml, AresPlugin.Start() enumerates skin/Ares/media/btn/unfocus, updates the #PluginTileList and #PluginTileListApollo defines in PluginDefines.xml (BreakingBad1 among the tile names) and writes data/log/AresPlugin.log ("Tile image list updated and written to xml." / "Tile image list for Apollo theme updated and written to xml."); graceful WM_CLOSE runs Stop(), which copies SkinSettings.xml to data/AresSettingsBak.xml (10517 bytes, booleansettings section); x64 errors 0, x86 baseline FilterChecker/SQLiteClient only;
   MyHexxagon 0.4.2.0: Titan and DefaultWideHD 1920x1080 skins shipped, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64+x86, screenshots show the rendered Titan layout and initial 3+3 stones; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
   MyPrograms 1.0.2.0: 1920x1080 Titan and DefaultWideHD skins shipped, fixture DB lists FixtureApp in window 3 and RIGHT+ENTER launches the configured cmd.exe marker application on x64+x86 (myprograms_marker.txt = myprograms-ok), DefaultWideHD skin run also passes P2+P3; x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only;
-  50 blocked.
-- P4: 47 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
+  MyMPlayer: external-player fixture on x64+x86, MediaPortal.xml plugins MPlayer=yes plus section mplayer mplayerPath pointing at the FixtureMPlayer.exe stub, data/MPlayer_GUIPlugin.xml share Fixture Share with FixtureClip.avi; window 9533 lists the share on the shipped Titan skin, ENTER + DOWN + ENTER plays the file through MPlayer_ExtPlayer, log shows MPlayer: All Arguments: ... FixtureClip.avi and MPlayer: Player exited, mymplayer_marker.txt contains FixtureClip.avi; x64 log errors 3 (MediaInfo probe of the .mplayer pseudo file, placeholder AVI MediaInfo lookup), x86 5 (plus baseline FilterChecker/SQLiteClient);
+  49 blocked.
+- P4: 48 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
   Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia,
   mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage,
-  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon and MyPrograms: full integration client/skin matrix separate), 50 blocked.
+  APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms and MyMPlayer: full integration client/skin matrix separate), 49 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
