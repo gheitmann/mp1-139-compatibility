@@ -1209,7 +1209,7 @@
  },
  "screencontrol": {
   "repo": "ScreenControl",
-  "asset": "ScreenControl-1.0.2.mpe1",
+  "asset": "ScreenControl-1.0.3.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 1,
@@ -1217,19 +1217,16 @@
    "[default]",
    "apollo",
    "backdrop",
-   "defaultwidehd",
-   "purevisionhd 1080",
-   "purevisionhd 1080 xmas 2025",
    "titan"
   ],
   "status": {
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:30:06"
+  "last_audit": "2026-12-18T15:02:30"
  },
  "shortcuter": {
   "repo": "ShortCuter",

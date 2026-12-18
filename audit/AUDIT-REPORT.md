@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 80 | 17 | 0 | 0 | 0 |
 | P1 | 76 | 0 | 0 | 17 | 4 |
 | P2 | 42 | 0 | 0 | 20 | 35 |
-| P3 | 49 | 0 | 0 | 48 | 0 |
-| P4 | 0 | 0 | 49 | 48 | 0 |
+| P3 | 50 | 0 | 0 | 47 | 0 |
+| P4 | 0 | 0 | 50 | 47 | 0 |
 
 Packages: **97**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -85,7 +85,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | OneButtonMusic | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | PowerControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | RadioTime | mpe1 | 0 | 2 | pass | pass | pass | pass | pending |
-| ScreenControl | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
+| ScreenControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | ShortCuter | mpe1 | 0 | 1 | pass | pass | n/a | pass | pending |
 | ShowTimes | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |

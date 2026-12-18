@@ -241,14 +241,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   (ProgramDatabaseV4.db3 lists FixtureApp in window 3 on the shipped Titan skin, RIGHT+ENTER launches cmd.exe and writes myprograms_marker.txt with myprograms-ok; DefaultWideHD skin run also passes P2+P3),
   MyMPlayer external-player fixture on x64 and x86
   (plugins MPlayer=yes, mplayerPath points at the FixtureMPlayer.exe stub, MPlayer_GUIPlugin.xml share holds FixtureClip.avi; ENTER+DOWN+ENTER plays it, log shows MPlayer: All Arguments: ... FixtureClip.avi, mymplayer_marker.txt contains FixtureClip.avi),
-  49 blocked; P4 pending for
+  ScreenControl 1.0.3 display-mode fixture on x64 and x86
+  (window 3359, OnPageLoad logs the enumerated mode count and current mode, KEYR runs the Windows-default reset
+  and logs the result; apply path not exercised because it changes the host display resolution),
+  47 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms and MyMPlayer (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer and ScreenControl (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
