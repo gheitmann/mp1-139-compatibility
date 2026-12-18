@@ -26,7 +26,7 @@ is functionally complete.
   the 1.39 baselines have DefaultWideHD and Titan; both archived screenshots
   show `Missing or invalid file: ...\data\skin\Titan\MyHexxagon.xml`, so the
   earlier token-only pass was withdrawn).
-- P3: 25 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
+- P3: 26 PASS (MPCleaner: Pictures thumb-cleanup fixture executed x64+x86, orphan
   thumb deleted, log counter 41 in both runs; MultiShortcut: OnPageLoad program
   launch fixture executed x64+x86, marker file written and content verified;
   MyAlarm: enabled alarm fixture executed x64+x86, scheduler logged the alarm
@@ -122,14 +122,17 @@ is functionally complete.
   focused Search button opens the stdKeyboard dialog, typed FIXTURE is
   confirmed with the selected Done key, and the plugin logs the URL,
   download and parse lines while the screenshot shows the fixture article
-  text),
-  72 blocked.
+  text; mp-transmission: local Transmission RPC mock (127.0.0.1:19091,
+  session-stats/torrent-get with 409 session handshake) executed x64+x86,
+  the timer-populated torrent list gets ENTER and opens details window 56348
+  with Fixture Torrent One details),
+  71 blocked.
 - P4: 25 pending (MPCleaner: no skin/GUI window; MultiShortcut, MyAlarm,
   MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter,
   MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews,
   CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration,
-  Translator, ShowTimes, MailTip, MyMenu, AndroidRemote and GUIWikipedia: full
-  integration client/skin matrix separate), 72 blocked.
+  Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia and
+  mp-transmission: full integration client/skin matrix separate), 71 blocked.
 - TV Server: four server-only packages verified separately against
   `audit-tvserver-base` (P0/P1 PASS x64, P2 n/a).
 
@@ -405,6 +408,18 @@ is functionally complete.
   GET /wiki/Special:Export/FIXTURE per run and the screenshots show the
   fixture article text. x64 log errors 0; x86 log errors 2 baseline only.
   P4 pending.
+- mp-transmission (mptransmission.mpe1): P3 fixture PASS x64+x86.
+  `audit/fixtures/mp_transmission/mock_transmission.py` serves Transmission
+  RPC on 127.0.0.1:19091 (409 X-Transmission-Session-Id handshake,
+  session-stats, torrent-get returning Fixture Torrent One at 50.00%);
+  MediaPortal.xml section mptransmission sets hostname/port/authentication
+  False/refreshRate 5 Seconds/username/encrypted password. Window 56345
+  populates listcontrol 5 after the first timer tick; ENTER opens torrent
+  details window 56348. Both clients log the window init lines, the mock
+  request log records session-stats 409 then 200 and torrent-get 200, and
+  the screenshots show Name Fixture Torrent One, ETA 5min 0s, Download
+  100.00 KB/s, Upload 20.00 KB/s, Size 1.00 MB, Peers 1, Seeds 2, Progress
+  50.00%. x64 log errors 0; x86 log errors 2 baseline only. P4 pending.
 - MyPrograms 1.0.1.999: P2 corrected from PASS to blocked.
   window ID 1206 (ProgramInfo dialog GUIFileInfo) and its screenshot showed
   `Missing or invalid file: ...DialogFileInfo.xml`; actual main window ID 3
@@ -448,7 +463,7 @@ per-package evidence.
    OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
    MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
    WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
-   MyMenu, AndroidRemote and GUIWikipedia P3 fixtures now pass x64+x86;
+   MyMenu, AndroidRemote, GUIWikipedia and mp-transmission P3 fixtures now pass x64+x86;
    NetworkDriveReconnector and Backdrop cover the negative path only).
 3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
    resolve the recorded 24 cross-package conflicts without trimming skins.

@@ -89,7 +89,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 25 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3/P4: 26 P3 pass (MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -169,12 +169,15 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   http://127.0.0.1:8766/wiki/Special:Export/, ENTER on Search opens
   stdKeyboard 1002, typed FIXTURE is confirmed with Done, the log shows the
   URL/download/parse lines and the screenshot shows the fixture article
-  text), 72 blocked; P4 pending for
+  text; mp-transmission local Transmission RPC fixture on x64 and x86, mock
+  session-stats/torrent-get replies with CSRF handshake, timer-populated list
+  gets ENTER and opens details window 56348 showing Fixture Torrent One),
+  71 blocked; P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote and GUIWikipedia (no
+  Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia and mp-transmission (no
   skin/GUI
   window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
