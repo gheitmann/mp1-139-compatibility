@@ -17,7 +17,7 @@
  },
  "apodplugin": {
   "repo": "APODPlugin",
-  "asset": "APODPlugin-1.0.7.2.mpe1",
+  "asset": "APODPlugin-1.0.7.3.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 1,
@@ -92,7 +92,7 @@
  },
  "audioswitcher": {
   "repo": "AudioSwitcher",
-  "asset": "AudioSwitcher_1.1.3.5.mpe1",
+  "asset": "AudioSwitcher_1.1.3.5-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 3,
@@ -1012,7 +1012,7 @@
  },
  "myprograms": {
   "repo": "MyPrograms",
-  "asset": "MyPrograms-1.0.1.999-MP139.mpe1",
+  "asset": "MyPrograms-1.0.2.0-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 1,
@@ -1556,7 +1556,7 @@
  },
  "volumecontrol": {
   "repo": "VolumeControl",
-  "asset": "VolumeControl-1.0.1.mpe1",
+  "asset": "VolumeControl-1.0.2.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 1,
@@ -1718,7 +1718,7 @@
  },
  "xtreme": {
   "repo": "Xtreme",
-  "asset": "Xtreme-1.9.1-MP139.mpe1",
+  "asset": "Xtreme-1.9.2-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 2,
   "window_dlls": 1,
@@ -1754,7 +1754,7 @@
  },
  "dvdart_plugin": {
   "repo": "DVDArt Plugin",
-  "asset": "DVDArt_Plugin-v1.0.5.999.mpe1",
+  "asset": "DVDArt_Plugin-v1.0.6.0.mpe1",
   "kind": "mpe1",
   "process_dlls": 5,
   "window_dlls": 0,
