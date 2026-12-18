@@ -267,16 +267,17 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   production TV Service via TvControl.RemoteControl not sent; controller proxy GetAssemblyVersion added; x86 n/a),
   MyShares 0.1.1.0 process-plugin fixture on x64 and x86
   (data/MyShares.xml lists an existing fixture folder as Pictures share plus a stale missing folder; logs show Start/LoadSettings/adding new share/worker/Stop, and SaveKnownShares rewrites the XML keeping the fixture share and dropping the stale entry),
-  40 blocked; P4 pending for
+  DVDArt Plugin 1.0.5.999 process-plugin fixture on x64 and x86: x86 PASS (DVDArt_Plugin.xml settings enable the background scraper with delay 0, missing scan disabled and future lastrun; dvdart.db3 holds processed_movies tt1000001 and a minimal movingpictures.db3 movie_info row with the same IMDb id, so the importer loads the movie list and logs 'No new movies found for import' without a network download; FixtureDumpProps.dll dumps all ten #MovingPictures.* / #TVSeries.* / #Music.* / #Person.Thumb skin properties pointing at the thumbs subfolders; x86 log errors 2 baseline only), x64 FAIL (the plugin worker dies in DVDArt_Common.Initialize -> readMovingPicturesDB with System.IO.FileLoadException for System.Data.SQLite 1.0.118.0, HRESULT 0x80131040, because the clean MP 1.39 x64 installation loads System.Data.SQLite 1.0.117.0 from its base folder; only the first log line appears, all properties stay empty; needs a per-arch rebuild against 1.0.117.0);
+  37 blocked and 1 fail (DVDArt Plugin, x64); P4 pending for
   MPCleaner,
   MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
   MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
   WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
   Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
   GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo, TVMovie++, TVServerKodi and MyShares (no
+  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo, TVMovie++, TVServerKodi, MyShares and DVDArt Plugin (no
   skin/GUI
-  window or integration matrix not run) and blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
+  window or integration matrix not run) and 37 blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
   the next real work packages.
   Hardware/external services stay explicitly marked instead of being counted as
   passed.
