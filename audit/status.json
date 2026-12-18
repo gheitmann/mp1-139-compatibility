@@ -1550,10 +1550,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T12:32:20"
+  "last_audit": "2026-12-18T09:08:08"
  },
  "volumecontrol": {
   "repo": "VolumeControl",
