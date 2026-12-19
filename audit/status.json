@@ -280,11 +280,11 @@
   "status": {
    "P0": "pass",
    "P1": "pass",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P2": "pass",
+   "P3": "pass",
+   "P4": "pending"
   },
-  "last_audit": "2026-12-17T15:53:55"
+  "last_audit": "2026-12-19T02:25:48"
  },
  "comskipmonitored": {
   "repo": "ComSkipMonitored",

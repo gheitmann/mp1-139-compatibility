@@ -7,9 +7,9 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 82 | 0 | 0 | 12 | 4 |
-| P2 | 47 | 0 | 0 | 13 | 38 |
-| P3 | 75 | 0 | 0 | 23 | 0 |
-| P4 | 0 | 0 | 75 | 23 | 0 |
+| P2 | 48 | 0 | 0 | 12 | 38 |
+| P3 | 76 | 0 | 0 | 22 | 0 |
+| P4 | 0 | 0 | 76 | 22 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -32,7 +32,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | CallerId | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | CECRemote | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | CentralizedDatabase | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
-| ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | blocked | blocked | blocked |
+| ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | pass | pass | pending |
 | ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | pass | pending |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | DownloadCentral | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
