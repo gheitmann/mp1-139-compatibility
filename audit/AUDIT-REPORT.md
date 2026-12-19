@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 93 | 1 | 0 | 0 | 4 |
-| P2 | 53 | 0 | 0 | 3 | 42 |
+| P2 | 54 | 0 | 0 | 2 | 42 |
 | P3 | 82 | 0 | 0 | 16 | 0 |
 | P4 | 82 | 0 | 0 | 16 | 0 |
 
@@ -107,7 +107,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | WatchedSynchronizer | mpe1 | 1 | 0 | fail | pass | n/a | blocked | blocked |
-| WiFiManager | mpe1 | 0 | 1 | pass | pass | blocked | blocked | blocked |
+| WiFiManager | mpe1 | 0 | 1 | pass | pass | pass | blocked | blocked |
 | WifiRemote | mpe1 | 2 | 0 | fail | pass | n/a | pass | pass |
 | WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | WorldNews | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
