@@ -8,7 +8,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
-| P3 | 88 | 0 | 0 | 10 | 0 |
+| P3 | 89 | 0 | 0 | 9 | 0 |
 | P4 | 88 | 0 | 0 | 10 | 0 |
 
 Packages: **98**  
@@ -53,7 +53,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
-| MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
+| MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | pass | blocked |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pass | pass | pass | pass |
 | MPCleaner | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
