@@ -3,7 +3,8 @@
 Tool: `C:\OpenCode\mp-tools\audit_p4.py`
 
 Full clients are built from the clean 1.39 bases and contain all packages whose
-P3 status is `pass` (77 packages, 0 install errors):
+P3 status is `pass` (77 packages, 0 install errors; Avallanche 1.6.1.0 added
+afterwards with `audit_p4.py --build`, 78 P3-pass packages, 0 install errors):
 
 - `C:\OpenCode\audit-full-x64`
 - `C:\OpenCode\audit-full-x86`
@@ -16,21 +17,22 @@ selected skin was actually loaded.
 
 ## Matrix (2026-12-19)
 
-All 9 selectable skin roots (the others only contain plugin files, no
+All 10 selectable skin roots (the others only contain plugin files, no
 `references.xml`/`fonts.xml` and are not offered by MediaPortal) render Basic
 Home on both architectures at 1952x1148:
 
 | Skin | x64 screenshot / log errors | x86 screenshot / log errors |
 |---|---|---|
-| Apollo | 595,074 B / 5 | 595,257 B / 5 |
-| Ares | 1,105,724 B / 4 | 1,105,323 B / 5 |
-| Avalon | 1,076,587 B / 5 | 1,073,643 B / 6 |
-| Backdrop | 2,956,900 B / 5 | 2,953,594 B / 6 |
-| DefaultWideHD | 1,146,540 B / 11 | 1,161,405 B / 12 |
-| mustayaluca | 1,822,418 B / 5 | 1,822,648 B / 6 |
-| StreamedMP | 2,380,112 B / 5 | 2,348,240 B / 6 |
-| Titan | 1,659,484 B / 5 | 1,659,299 B / 6 |
-| Xtreme | 1,204,847 B / 4 | 1,241,053 B / 5 |
+| Apollo | 594,983 B / 5 | 595,297 B / 6 |
+| Ares | 1,105,833 B / 5 | 1,105,559 B / 6 |
+| Avallanche | 959,444 B / 5 | 964,337 B / 6 |
+| Avalon | 1,076,972 B / 5 | 1,073,905 B / 6 |
+| Backdrop | 2,957,124 B / 5 | 2,952,667 B / 6 |
+| DefaultWideHD | 1,146,782 B / 11 | 1,162,035 B / 12 |
+| mustayaluca | 1,822,802 B / 5 | 1,822,643 B / 6 |
+| StreamedMP | 2,380,709 B / 5 | 2,347,864 B / 6 |
+| Titan | 1,659,572 B / 5 | 1,659,464 B / 6 |
+| Xtreme | 1,344,208 B / 5 | 1,239,418 B / 6 |
 
 Screenshots and per-run JSON: `audit/p4/{x64,x86}-<Skin>.png|json`.
 Contact sheet: `audit/p4/contact-x64.png`.
@@ -69,7 +71,7 @@ label `Extras`; the full clients carried that overwritten `settings.xml`
 only (177 files). Both full clients were rebuilt from the clean bases with all
 76 packages (0 install errors); the Titan skin was re-run on x64 and x86 (row
 above) and both clients keep the stock Titan `settings.xml`/`settings.menu.xml`
-(SHA-256 `78b2b21deff4` / `f075fcea189a`). The other 8 skin roots do not use the
+(SHA-256 `78b2b21deff4` / `f075fcea189a`). The other 9 skin roots do not use the
 Titan folder and are unaffected by the removed files.
 
 FileExplorer 1.7.0.999 (P1-P3 pass 2026-12-19) was then added to the package set:
@@ -78,6 +80,18 @@ both full clients were rebuilt from the clean bases with all 77 P3-pass packages
 x64 and x86 (18 screenshots). FileExplorer ships skin files for Titan, Default
 and DefaultWide; the Titan and DefaultWideHD rows cover them, and no run shows a
 skin render exception.
+
+Avallanche 1.6.1.0 (P1+P3 pass 2026-12-19; P0 stays fail on the kept
+AvallancheEditor.dll legacy optional assembly references) was added to both full
+clients with `audit_p4.py --build` (78 P3-pass packages, 0 install errors) and
+the full 10-skin matrix above was re-captured on x64 and x86 (20 screenshots).
+All 10 runs log the matching `Main: Skin is ...` line and reach Basic Home at
+1952x1148; the Avallanche screenshots show the skin Basic Home (Home header,
+clock, EXIT button, horizontal menu Music / Weather / OnlineVideo / LiveTV /
+Video). Unresolved `#latestMediaHandler.tvrecordings.*` and `#WorldWeather.*`
+labels in the Avallanche widgets are a property-data gap (LatestMediaHandler is
+not installed, WorldWeather has no configured location), not a skin render
+exception.
 
 ## Collision review
 
