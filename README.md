@@ -23,7 +23,7 @@ Functional audit of all 98 released packages on clean and full MediaPortal 1.39 
 | Stage | pass | fail | blocked | n/a |
 |---|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 |
-| P1 | 92 | 2 | 0 | 4 |
+| P1 | 93 | 1 | 0 | 4 |
 | P2 | 52 | 0 | 4 | 42 |
 | P3 | 82 | 0 | 16 | 0 |
 | P4 | 82 | 0 | 16 | 0 |
