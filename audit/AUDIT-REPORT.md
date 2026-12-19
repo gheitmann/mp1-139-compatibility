@@ -9,7 +9,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
 | P3 | 90 | 0 | 0 | 8 | 0 |
-| P4 | 88 | 0 | 0 | 10 | 0 |
+| P4 | 90 | 0 | 0 | 8 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -53,7 +53,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
-| MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | pass | blocked |
+| MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | MP-TVSeries | mpe1 | 0 | 1 | fail | pass | pass | pass | pass |
 | MPCleaner | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
@@ -106,7 +106,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| WatchedSynchronizer | mpe1 | 1 | 0 | fail | pass | n/a | pass | blocked |
+| WatchedSynchronizer | mpe1 | 1 | 0 | fail | pass | n/a | pass | pass |
 | WiFiManager | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | WifiRemote | mpe1 | 2 | 0 | fail | pass | n/a | pass | pass |
 | WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
