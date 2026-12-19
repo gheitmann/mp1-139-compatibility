@@ -9,7 +9,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
 | P3 | 91 | 0 | 0 | 7 | 0 |
-| P4 | 90 | 0 | 0 | 8 | 0 |
+| P4 | 91 | 0 | 0 | 7 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -27,7 +27,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Avalon | mpe1 | 2 | 1 | fail | pass | pass | pass | pass |
 | AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | pass | pass |
 | Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pass | pass |
-| BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | pass | blocked |
+| BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | BingImage | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | CallerId | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | CECRemote | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
