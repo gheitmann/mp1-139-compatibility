@@ -1,6 +1,6 @@
 # MediaPortal 1.39 — plugin & skin compatibility overview
 
-Status: **15 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
+Status: **19 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
 
 **Wiki version (community-editable):** https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility
 (short link: https://www.team-mediaportal.com/wiki/x/AwBSQ)
@@ -11,10 +11,22 @@ Status: **15 December 2026**. Maintained by the MediaPortal 1.39 port work (GitH
 |---|---|---|
 | 1 | MediaPortal 1.39 setup (x64 or x86) | [MediaPortal-1 release](https://github.com/MediaPortal/MediaPortal-1/releases/tag/Release_1.39.0) |
 | 2 | Skin: Backdrop (the 1.39 port of the classic look) | [gheitmann/Backdrop releases](https://github.com/gheitmann/Backdrop/releases/latest) |
-| 3 | Extensions browser (MyExtensions2) 1.6.0.2 | [gheitmann/MPEIPlugin releases](https://github.com/gheitmann/MPEIPlugin/releases/latest) |
+| 3 | Extensions browser (MyExtensions2) 1.6.0.8 | [gheitmann/MPEIPlugin releases](https://github.com/gheitmann/MPEIPlugin/releases/latest) |
 | 4 | Any other plugin or skin from the tables below | column **Download** in the row |
 
 Rows marked **✅ 1.39** ship a packaged port that passed preflight and load/smoke checks in x86 and x64; this is a release-and-load status, not a proof of full functionality. Evidence stages P0-P4 are tracked in the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md). Everything else is marked as open or blocked.
+
+## Audit status (19 December 2026)
+
+Functional audit of all 98 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md).
+
+| Stage | pass | fail | blocked | n/a |
+|---|---:|---:|---:|---:|
+| P0 | 81 | 17 | 0 | 0 |
+| P1 | 90 | 4 | 0 | 4 |
+| P2 | 51 | 0 | 6 | 41 |
+| P3 | 82 | 0 | 15 | 0 |
+| P4 | 82 | 0 | 15 | 0 |
 
 ## Where the data comes from
 
@@ -40,7 +52,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Avallanche | ✅ 1.39 | 1.6.0.9 → 1.6.1.0 | 2026-12-14 | 2014-11-02 | [yes](https://github.com/gheitmann/Avallanche) | [Release](https://github.com/gheitmann/Avallanche/releases/latest) | sweborn · [thread](https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852) | 2023-01-01 AvallancheAddict (an Aval... |
 | Avalon Skin | ✅ 1.39 | 1.5.2.0 → 1.5.3.0 | 2026-12-14 | 2015-01-01 | [yes](https://github.com/gheitmann/Avalon) | [Release](https://github.com/gheitmann/Avalon/releases/latest) | dlarge500 · [forum](https://forum.team-mediaportal.com/forums/avalon.553/) | 2019-01-28 Avalon 1.5.2.0 ***01-01-1... |
 | StreamedMP | ✅ 1.39 | 3.2.1.0 → 3.2.3 | 2026-12-14 | 2017-11-04 | [yes](https://github.com/gheitmann/StreamedMP) | [Release](https://github.com/gheitmann/StreamedMP/releases/latest) | ltfearme · [forum](https://forum.team-mediaportal.com/forums/streamedmp.301/) | 2025-10-23 StreamedMP MP x64 support |
-| Titan Extended | ✅ 1.39 | 5.0.1.5 → 5.0.1.6 | 2026-12-14 | 2024-03-26 | [yes](https://github.com/gheitmann/TitanExtended) | [Release](https://github.com/gheitmann/TitanExtended/releases/latest) | ncoH · [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - |
+| Titan Extended | ✅ 1.39 | 5.0.1.5 → 5.0.1.7 | 2026-12-14 | 2024-03-26 | [yes](https://github.com/gheitmann/TitanExtended) | [Release](https://github.com/gheitmann/TitanExtended/releases/latest) | ncoH · [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - |
 | Xtreme | ✅ 1.39 | 1.9.0.0 → 1.9.1 | 2026-12-14 | 2025-07-07 | [yes](https://github.com/gheitmann/Xtreme) | [Release](https://github.com/gheitmann/Xtreme/releases/latest) | marduk65 · [thread](https://forum.team-mediaportal.com/threads/themes-mods-addons-for-skin-xtreme.112445) | 2025-07-07 Skin Xtreme (Widescreen 1... |
 | Apollo | ✅ 1.39 | 1.1.0.0 → 1.2.0 | 2026-12-12 | 2016-03-15 | [yes](https://github.com/gheitmann/Apollo) | [Release](https://github.com/gheitmann/Apollo/releases/latest) | wizard123 · [thread](https://forum.team-mediaportal.com/threads/apollo-for-mediaportal-1.130802) | 2022-11-30 Mods |
 | MayaHD | ✅ 1.39 | 1.8.0.0 | 2026-12-12 | 2014-10-09 | [yes](https://github.com/gheitmann/MayaHD) | [Release](https://github.com/gheitmann/MayaHD/releases/latest) | dlarge500 · [thread](https://forum.team-mediaportal.com/threads/mayahd-1-2-0-0-final-17-07-2012-for-mp-1-2-x.109472/#post-883456) | 2024-11-14 MayaHD 1.6.0.0 stable ***... |
@@ -139,7 +151,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MovPicNFO | ✅ 1.39 | 1.6.0.0 → 1.6.0.999 | 2019-03-21 | 2013-12-31 | [yes](https://github.com/Scrounger/movpicnfo) | - | [thread](https://forum.team-mediaportal.com/threads/movpicnfo-v-1-0-1-1.108725) | x86, standalone tool, needs admin, build and start verified on 1.39 |
 | My Films | ✅ 1.39 | 6.1.2.999 | 2017-10-08 | 2015-10-25 | [yes](https://github.com/GuzziMP/my-films) | - | - | NLog 1.0, MediaInfoWrapper, WScript.Shell late binding, x86 and x64 verified |
 | TsBufferExtractor | ✅ 1.39 | 0.6.2.0 → 0.6.2.999 | 2017-05-27 | - | [yes](https://github.com/regeszter/TsBufferExtractor) | - | [thread](https://forum.team-mediaportal.com/threads/tsbufferextractor-plugin-for-tvserver.125776) | verified in the real TV Server 1.39 x64: loads, starts, HTTP channel port 9998 open, clean stop |
-| MPCleaner | ✅ 1.39 | 1.1.0.22 → 1.1.1 | 2016-09-14 | 2021-10-30 | [yes](https://github.com/m3rcury/MPCleaner) | - | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | port of 1.1.0.16, SQLite 1.0.117 refs, x86 and x64 verified |
+| MPCleaner | ✅ 1.39 | 1.1.0.22 → 1.1.2.0 | 2016-09-14 | 2021-10-30 | [yes](https://github.com/m3rcury/MPCleaner) | - | [thread](https://forum.team-mediaportal.com/threads/mpcleaner-plugin-to-delete-images-from-your-thumbs-folder-that-are-no-longer-in-use.108953) | 1.39 port; optional-dependency handling fixed, x86 and x64 verified |
 | TVWishList | ✅ 1.39 | 1.4.5.0 → 1.4.6.999 | 2016-02-03 | - | [yes](https://github.com/huha001/TvWishList) | - | - | client loads in x86/x64; TV Server DLL verified in the real TV Server 1.39 x64; fixed stop hang (pipe Connect(500), AnyCPU) |
 | Intelligent Frame Correction | ✅ 1.39 | 2.0.4 → 2.0.4.999 | 2015-03-26 | 2013-12-14 | [yes](https://github.com/Marvman/intelligent-frame-correction) | - | - | DirectX-using entfernt, AnyCPU, x86 and x64 verified |
 | mp-transmission | ✅ 1.39 | 0.2.2 → 1.0.0.0 | 2015-03-16 | 2013-06-20 | [yes](https://github.com/bushbrother/mp-transmission) | - | [thread](https://forum.team-mediaportal.com/threads/release-mp-transmission-a-transmission-torrent-plugin.103772) | AnyCPU build; clean MPE1 with Titan skin XMLs and Jayrock/Jayrock.Json dependencies (149,748 B); window 56345 opens and renders Current Torrents/Torrent Stats in x64 Titan client (no daemon configured); release gheitmann/mp-transmission v1.0.0.0 passes preflight and client smoke; old skin shows literal #header.label |
