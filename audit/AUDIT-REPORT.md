@@ -8,7 +8,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
-| P3 | 91 | 0 | 0 | 7 | 0 |
+| P3 | 92 | 0 | 0 | 6 | 0 |
 | P4 | 91 | 0 | 0 | 7 | 0 |
 
 Packages: **98**  
@@ -94,7 +94,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | SubCentral | mpe1 | 0 | 3 | fail | pass | pass | blocked | blocked |
 | SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
-| Trailers | mpe1 | 0 | 1 | fail | pass | n/a | blocked | blocked |
+| Trailers | mpe1 | 0 | 1 | fail | pass | n/a | pass | blocked |
 | Trakt | mpe1 | 0 | 1 | fail | pass | pass | blocked | blocked |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
