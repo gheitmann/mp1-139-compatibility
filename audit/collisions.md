@@ -84,3 +84,20 @@ File entries: 25249
 | `%skin%/titan/sounds/dice.snd` | Frustration, Yahtzee |
 | `%skin%/titan/sounds/tick.wav` | Frustration, Yahtzee |
 | `%base%/mp-tvseries-configuration.exe` | MP-TVSeries |
+
+## Stock 1.39 skin overwrite scan (2026-12-19)
+
+Every package payload under `%Skin%\Titan\...` / `%Skin%\DefaultWideHD\...`
+was compared by SHA-256 with the same path in the clean 1.39 stock skins
+(`audit/scratch/scan_stock_overwrites.py`, result `audit/stock_overwrites.json`).
+13 packages write files whose path exists in a stock skin; none overwrites a
+core stock file (`references.xml`, `fonts.xml`, `settings.xml`,
+`settings.menu.xml`, Basic Home XML). Remaining differing files are plugin-owned
+window XML/art (wikipedia.xml, WorldNews.xml, mvCentral.xml,
+mvCentral.Playlist.xml, mytvFullScreen.xml, mytvhomeServer.xml,
+ShowTimesGUI.xml, MyHexxagon.xml + Hexxagon art, MP-TVSeries certification art,
+MPEIPlugin hover_extensions.png, SubCentral/DownloadCentral subtitle art) and a
+style-only variant of the shared `Titan/DialogMultiSelect.xml` in Trakt 6.0.7.999
+(same window id 2100 and same 7 control ids/types as stock, only colours and
+positions differ). MovingPictures 1.9.0.2 and TitanExtended 5.0.1.7 no longer
+appear in the scan.

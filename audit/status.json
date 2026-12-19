@@ -1364,7 +1364,7 @@
  },
  "titanextended": {
   "repo": "TitanExtended",
-  "asset": "TitanExtended-5.0.1.6-MP139.mpe1",
+  "asset": "TitanExtended-5.0.1.7-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 0,
@@ -1376,9 +1376,9 @@
    "P1": "n/a",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T03:25:19"
+  "last_audit": "2026-12-19T03:30:50"
  },
  "trailers": {
   "repo": "Trailers",

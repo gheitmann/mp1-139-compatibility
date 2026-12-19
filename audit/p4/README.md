@@ -78,4 +78,19 @@ Titan folder and are unaffected by the removed files.
 Basic Home regression from them: TitanExtended's 27 stock Titan overwrites are
 resolved in 5.0.1.7 (see above), mvCentral/GUIWikipedia/WorldNews install
 their own window XML/hover images, MyVideoImporter ships two common include XMLs.
+
+Systematic stock-overwrite scan 2026-12-19 (`audit/scratch/scan_stock_overwrites.py`,
+result `audit/stock_overwrites.json`): every audit package payload under
+`%Skin%\Titan\...` or `%Skin%\DefaultWideHD\...` whose path also exists in the
+clean 1.39 stock skins was compared by SHA-256. 13 packages touch stock paths,
+none overwrites a core stock file (`references.xml`, `fonts.xml`, `settings.xml`,
+`settings.menu.xml`, Basic Home XML). The differing files are plugin-owned window
+XMLs and plugin art (Titan: wikipedia.xml, WorldNews.xml, mvCentral.xml,
+mvCentral.Playlist.xml, mytvFullScreen.xml, mytvhomeServer.xml,
+Media/certification/TV-*.png, Media/hover_extensions.png,
+Media/defaultSubtitlesFolder.png, Media/Logos/nosubtitles.png; DefaultWideHD:
+ShowTimesGUI.xml, MyHexxagon.xml + Hexxagon art) or style-only variants of the
+shared `Titan/DialogMultiSelect.xml` (Trakt 6.0.7.999: same window id 2100 and
+the same 7 control ids/types as stock, only colours/positions differ).
+MovingPictures 1.9.0.2 and TitanExtended 5.0.1.7 no longer appear in the scan.
 They remain documented; no skin files were stripped.
