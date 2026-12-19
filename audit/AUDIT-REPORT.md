@@ -6,7 +6,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
-| P1 | 90 | 4 | 0 | 0 | 4 |
+| P1 | 91 | 3 | 0 | 0 | 4 |
 | P2 | 52 | 0 | 0 | 4 | 42 |
 | P3 | 82 | 0 | 0 | 16 | 0 |
 | P4 | 82 | 0 | 0 | 16 | 0 |
@@ -31,7 +31,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | BingImage | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | CallerId | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | CECRemote | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
-| CentralizedDatabase | mpe1 | 0 | 1 | fail | fail | blocked | blocked | blocked |
+| CentralizedDatabase | mpe1 | 0 | 1 | fail | pass | blocked | blocked | blocked |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | pass | pass | pass |
 | ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |

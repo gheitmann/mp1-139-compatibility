@@ -259,12 +259,12 @@
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "fail",
+   "P1": "pass",
    "P2": "blocked",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T11:40:00"
+  "last_audit": "2026-12-19T13:07:56"
  },
  "clickfinderprogramguide": {
   "repo": "ClickfinderProgramGuide",
@@ -696,7 +696,7 @@
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T12:56:58"
+  "last_audit": "2026-12-19T13:03:06"
  },
  "mpcleaner": {
   "repo": "MPCleaner",
