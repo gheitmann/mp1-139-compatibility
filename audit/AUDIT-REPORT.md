@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 93 | 1 | 0 | 0 | 4 |
-| P2 | 52 | 0 | 0 | 4 | 42 |
+| P2 | 53 | 0 | 0 | 3 | 42 |
 | P3 | 82 | 0 | 0 | 16 | 0 |
 | P4 | 82 | 0 | 0 | 16 | 0 |
 
@@ -35,7 +35,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | pass | pass | pass |
 | ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| DownloadCentral | mpe1 | 0 | 1 | fail | pass | blocked | blocked | blocked |
+| DownloadCentral | mpe1 | 0 | 1 | fail | pass | pass | blocked | blocked |
 | DVDArt Plugin | mpe1 | 4 | 0 | pass | pass | n/a | pass | pass |
 | EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | FanartHandler | mpe1 | 1 | 0 | fail | pass | n/a | blocked | blocked |

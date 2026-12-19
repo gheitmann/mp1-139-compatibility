@@ -332,11 +332,11 @@
   "status": {
    "P0": "fail",
    "P1": "pass",
-   "P2": "blocked",
+   "P2": "pass",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T13:19:10"
+  "last_audit": "2026-12-19T13:22:23"
  },
  "epgcleaner": {
   "repo": "EpgCleaner",
