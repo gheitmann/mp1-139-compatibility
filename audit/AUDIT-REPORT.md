@@ -6,10 +6,10 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
-| P1 | 82 | 0 | 0 | 12 | 4 |
-| P2 | 48 | 0 | 0 | 12 | 38 |
-| P3 | 76 | 0 | 0 | 22 | 0 |
-| P4 | 76 | 0 | 0 | 22 | 0 |
+| P1 | 83 | 0 | 0 | 11 | 4 |
+| P2 | 49 | 0 | 0 | 11 | 38 |
+| P3 | 77 | 0 | 0 | 21 | 0 |
+| P4 | 77 | 0 | 0 | 21 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -39,7 +39,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | DVDArt Plugin | mpe1 | 4 | 0 | pass | pass | n/a | pass | pass |
 | EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | FanartHandler | mpe1 | 1 | 0 | fail | pass | n/a | blocked | blocked |
-| FileExplorer | mpe1 | 0 | 3 | fail | blocked | blocked | blocked | blocked |
+| FileExplorer | mpe1 | 0 | 3 | fail | pass | pass | pass | pass |
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |

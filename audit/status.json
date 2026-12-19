@@ -383,12 +383,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P1": "pass",
+   "P2": "pass",
+   "P3": "pass",
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T12:53:20"
+  "last_audit": "2026-12-19T04:30:00"
  },
  "fritzbox": {
   "repo": "FritzBox",

@@ -3,7 +3,7 @@
 Tool: `C:\OpenCode\mp-tools\audit_p4.py`
 
 Full clients are built from the clean 1.39 bases and contain all packages whose
-P3 status is `pass` (76 packages, 0 install errors):
+P3 status is `pass` (77 packages, 0 install errors):
 
 - `C:\OpenCode\audit-full-x64`
 - `C:\OpenCode\audit-full-x86`
@@ -22,15 +22,15 @@ Home on both architectures at 1952x1148:
 
 | Skin | x64 screenshot / log errors | x86 screenshot / log errors |
 |---|---|---|
-| Apollo | 595,675 B / 5 | 595,232 B / 6 |
-| Ares | 1,106,705 B / 5 | 1,105,557 B / 6 |
-| Avalon | 1,077,818 B / 5 | 1,077,281 B / 6 |
-| Backdrop | 2,957,506 B / 5 | 2,954,397 B / 6 |
-| DefaultWideHD | 1,146,552 B / 11 | 1,162,771 B / 12 |
-| mustayaluca | 1,822,731 B / 5 | 1,822,701 B / 6 |
-| StreamedMP | 2,380,379 B / 5 | 2,347,170 B / 6 |
-| Titan | 1,660,720 B / 4 | 1,660,011 B / 5 |
-| Xtreme | 1,214,199 B / 5 | 1,231,118 B / 5 |
+| Apollo | 595,074 B / 5 | 595,257 B / 5 |
+| Ares | 1,105,724 B / 4 | 1,105,323 B / 5 |
+| Avalon | 1,076,587 B / 5 | 1,073,643 B / 6 |
+| Backdrop | 2,956,900 B / 5 | 2,953,594 B / 6 |
+| DefaultWideHD | 1,146,540 B / 11 | 1,161,405 B / 12 |
+| mustayaluca | 1,822,418 B / 5 | 1,822,648 B / 6 |
+| StreamedMP | 2,380,112 B / 5 | 2,348,240 B / 6 |
+| Titan | 1,659,484 B / 5 | 1,659,299 B / 6 |
+| Xtreme | 1,204,847 B / 4 | 1,241,053 B / 5 |
 
 Screenshots and per-run JSON: `audit/p4/{x64,x86}-<Skin>.png|json`.
 Contact sheet: `audit/p4/contact-x64.png`.
@@ -71,6 +71,13 @@ only (177 files). Both full clients were rebuilt from the clean bases with all
 above) and both clients keep the stock Titan `settings.xml`/`settings.menu.xml`
 (SHA-256 `78b2b21deff4` / `f075fcea189a`). The other 8 skin roots do not use the
 Titan folder and are unaffected by the removed files.
+
+FileExplorer 1.7.0.999 (P1-P3 pass 2026-12-19) was then added to the package set:
+both full clients were rebuilt from the clean bases with all 77 P3-pass packages
+(0 install errors) and the complete 9-skin matrix above was captured again on
+x64 and x86 (18 screenshots). FileExplorer ships skin files for Titan, Default
+and DefaultWide; the Titan and DefaultWideHD rows cover them, and no run shows a
+skin render exception.
 
 ## Collision review
 

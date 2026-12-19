@@ -6,6 +6,8 @@ MyFilms 6.1.3.0 ships the previously missing GoogleTranslateAPI.dll 0.3.0.100 an
 
 Avalon 1.5.3.2 / Mustayaluca 0.6.3.1: the WebBrowser plugin is fixed in both skin packages (Interop.SHDocVw.dll rebuilt as AnyCPU; Avalon also installs WebBrowser.dll to %Plugins%\windows, Mustayaluca installs the x86-only MustayalucaEditor.dll on x86 only). Clean clients: P1+P2+P3 pass x64+x86 (WebBrowser window 16002 renders). P0 stays fail only because of the bundled editor components (AvalonEditor: Cornerstone/MovingPictures/MP-TVSeries/OnlineVideos/MyFilms legacy references; MustayalucaEditor x86: SMPCheckSum/MP-TVSeries/OnlineVideos/WindowPlugins); the editors are kept and not stripped.
 
+FileExplorer 1.7.0.999: P1+P2+P3+P4 pass x64+x86; P0 stays fail on the clean single-package target because File Explorer.dll references the optional plugin assemblies MP-TVSeries 4.5.1.764, MovingPictures 1.9.7.249 and Cornerstone 1.9.0.0 (all weak-named; with the dependency set present the preflight is PASS and the version differences resolve by simple name: MP-TVSeries 4.5.1.999, MovingPictures 1.9.0.1/1.9.0.2, Cornerstone 1.9.0.0).
+
 MPCleaner is no longer in this list: 1.1.2.0 removed the MyFilms assembly reference, aligned per-architecture System.Data.SQLite references, and passes P0+P1 on clean x64/x86 clients.
 
 
