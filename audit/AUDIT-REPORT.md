@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 82 | 0 | 0 | 12 | 4 |
 | P2 | 47 | 0 | 0 | 13 | 38 |
-| P3 | 74 | 0 | 0 | 24 | 0 |
-| P4 | 0 | 0 | 74 | 24 | 0 |
+| P3 | 75 | 0 | 0 | 23 | 0 |
+| P4 | 0 | 0 | 75 | 23 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -21,7 +21,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | APODPlugin | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
 | Apollo | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | Ares | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
-| AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | blocked | blocked |
+| AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | pass | pending |
 | AudioSwitcher | mpe1 | 0 | 3 | pass | pass | n/a | pass | pending |
 | Avallanche | mpe1 | 1 | 0 | fail | blocked | blocked | blocked | blocked |
 | Avalon | mpe1 | 2 | 1 | fail | pass | pass | pass | pending |
