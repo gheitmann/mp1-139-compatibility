@@ -3,8 +3,8 @@
 Tool: `C:\OpenCode\mp-tools\audit_p4.py`
 
 Full clients are built from the clean 1.39 bases and contain all packages whose
-P3 status is `pass` (79 P3-pass packages, 0 install errors; Avallanche 1.6.1.0 and
-MusicBrainzRating 1.2.0.0 were added afterwards with `audit_p4.py --build`):
+P3 status is `pass` (80 P3-pass packages, 0 install errors; Avallanche 1.6.1.0,
+MusicBrainzRating 1.2.0.0 and MusicInfoHandler 2.0.0.4 included):
 
 - `C:\OpenCode\audit-full-x64`
 - `C:\OpenCode\audit-full-x86`
@@ -25,16 +25,16 @@ Home on both architectures at 1952x1148:
 |---|---|---|
 | Skin | x64 screenshot / log errors | x86 screenshot / log errors |
 |---|---|---|
-| Apollo | 593,522 B / 5 | 595,885 B / 6 |
-| Ares | 1,106,029 B / 5 | 1,106,393 B / 6 |
-| Avallanche | 967,708 B / 5 | 970,310 B / 6 |
-| Avalon | 1,074,626 B / 5 | 1,073,189 B / 6 |
-| Backdrop | 3,262,630 B / 5 | 3,262,830 B / 6 |
-| DefaultWideHD | 1,147,910 B / 11 | 1,163,483 B / 12 |
-| mustayaluca | 1,823,245 B / 5 | 1,823,709 B / 6 |
-| StreamedMP | 2,380,540 B / 5 | 2,349,424 B / 6 |
-| Titan | 1,659,615 B / 5 | 1,659,907 B / 6 |
-| Xtreme | 1,210,567 B / 5 | 1,247,172 B / 6 |
+| Apollo | 595,775 B / 5 | 595,800 B / 6 |
+| Ares | 1,106,511 B / 5 | 1,105,528 B / 6 |
+| Avallanche | 967,921 B / 5 | 965,741 B / 6 |
+| Avalon | 1,073,572 B / 5 | 1,074,577 B / 6 |
+| Backdrop | 3,262,441 B / 5 | 3,262,898 B / 6 |
+| DefaultWideHD | 1,147,639 B / 11 | 1,162,817 B / 12 |
+| mustayaluca | 1,823,668 B / 5 | 1,823,468 B / 6 |
+| StreamedMP | 2,381,166 B / 5 | 2,348,749 B / 6 |
+| Titan | 1,660,367 B / 5 | 1,659,672 B / 6 |
+| Xtreme | 1,210,004 B / 5 | 1,220,950 B / 6 |
 
 Screenshots and per-run JSON: `audit/p4/{x64,x86}-<Skin>.png|json`.
 Contact sheet: `audit/p4/contact-x64.png`.

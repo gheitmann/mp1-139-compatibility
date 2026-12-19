@@ -2,20 +2,20 @@
  "arch": "x86",
  "skin": "Apollo",
  "log_exists": true,
- "skin_line": "[2026-12-19 10:22:26,444] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Apollo using theme Darkness",
+ "skin_line": "[2026-12-19 10:50:17,927] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Apollo using theme Darkness",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Apollo.png",
  "screenshot_exists": true,
- "screenshot_bytes": 595885,
+ "screenshot_bytes": 595800,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Apollo.png (1952, 1148)\n",
  "log_errors": [
-  "[2026-12-19 10:22:28,647] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
-  "[2026-12-19 10:22:30,700] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
-  "[2026-12-19 10:22:31,031] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
-  "[2026-12-19 10:22:31,052] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-19 10:22:34,840] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-19 10:22:49,726] [Error  ] [45       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+  "[2026-12-19 10:50:22,912] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-19 10:50:24,228] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-19 10:50:30,772] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-19 10:50:31,136] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-19 10:50:45,308] [Error  ] [44       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception",
+  "[2026-12-19 10:50:46,579] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!"
  ],
  "log_error_count": 6,
- "finished": "2026-12-19T10:22:59"
+ "finished": "2026-12-19T10:50:51"
 }

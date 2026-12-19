@@ -2,19 +2,19 @@
  "arch": "x64",
  "skin": "Ares",
  "log_exists": true,
- "skin_line": "[2026-12-19 10:21:48,936] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Ares using theme default",
+ "skin_line": "[2026-12-19 10:44:39,305] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Ares using theme default",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Ares.png",
  "screenshot_exists": true,
- "screenshot_bytes": 1106029,
+ "screenshot_bytes": 1106511,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Ares.png (1952, 1148)\n",
  "log_errors": [
-  "[2026-12-19 10:21:51,527] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
-  "[2026-12-19 10:21:53,504] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
-  "[2026-12-19 10:21:53,527] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-19 10:21:57,732] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-19 10:22:12,620] [Error  ] [57       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+  "[2026-12-19 10:44:41,764] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-19 10:44:43,615] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-19 10:44:43,632] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-19 10:44:47,435] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-19 10:45:02,863] [Error  ] [38       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
  ],
  "log_error_count": 5,
- "finished": "2026-12-19T10:22:23"
+ "finished": "2026-12-19T10:45:13"
 }
