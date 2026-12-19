@@ -2,23 +2,23 @@
  "arch": "x86",
  "skin": "Avalon",
  "log_exists": true,
- "skin_line": "[2026-12-19 13:50:38,494] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Avalon using theme Skin default",
+ "skin_line": "[2026-12-19 23:16:56,440] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Avalon using theme Skin default",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Avalon.png",
  "screenshot_exists": true,
- "screenshot_bytes": 1076396,
+ "screenshot_bytes": 1073957,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Avalon.png (1952, 1148)\n",
  "log_errors": [
-  "[2026-12-19 13:50:41,216] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
-  "[2026-12-19 13:50:42,805] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
-  "[2026-12-19 13:50:42,956] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
-  "[2026-12-19 13:50:42,971] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-19 13:50:45,732] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-19 13:50:48,712] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-19 13:50:48,715] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-19 13:50:48,716] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-19 13:50:48,729] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows"
+  "[2026-12-19 23:17:00,239] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-19 23:17:00,907] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-19 23:17:02,261] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-19 23:17:02,284] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-19 23:17:05,491] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-19 23:17:09,351] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 23:17:09,354] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 23:17:09,356] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 23:17:09,370] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows"
  ],
  "log_error_count": 9,
- "finished": "2026-12-19T13:50:59"
+ "finished": "2026-12-19T23:17:16"
 }

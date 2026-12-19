@@ -2,24 +2,22 @@
  "arch": "x64",
  "skin": "Apollo",
  "log_exists": true,
- "skin_line": "[2026-12-19 13:44:39,797] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Apollo using theme Darkness",
+ "skin_line": "[2026-12-19 23:10:50,604] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Apollo using theme Darkness",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Apollo.png",
  "screenshot_exists": true,
- "screenshot_bytes": 593558,
+ "screenshot_bytes": 593632,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: []\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Apollo.png (1952, 1148)\n",
  "log_errors": [
-  "[2026-12-19 13:44:42,045] [Error  ] [MPMain   ] [ERROR] - SQLiteClient: TVSeriesDatabase4.db3 cmd:sqlite3_prepare16:pvm=null err:ERROR/ERROR detailed:no such table: options query:SELECT value FROM options WHERE property = 'SQLLoggingEnabled'",
-  "[2026-12-19 13:44:44,293] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
-  "[2026-12-19 13:44:48,154] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
-  "[2026-12-19 13:44:48,171] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-19 13:44:48,501] [Error  ] [MPMain   ] [ERROR] - SQLiteClient: TVSeriesDatabase4.db3 cmd:sqlite3_prepare16:pvm=null err:ERROR/ERROR detailed:no such table: FormattingRules query:delete from FormattingRules",
-  "[2026-12-19 13:44:53,659] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-19 13:44:57,909] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-19 13:44:57,911] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-19 13:44:57,912] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-19 13:44:57,934] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows"
+  "[2026-12-19 23:10:55,331] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-19 23:10:59,766] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-19 23:10:59,801] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-19 23:11:05,930] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-19 23:11:10,626] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 23:11:10,629] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 23:11:10,630] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 23:11:10,656] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows"
  ],
- "log_error_count": 10,
- "finished": "2026-12-19T13:45:01"
+ "log_error_count": 8,
+ "finished": "2026-12-19T23:11:15"
 }
