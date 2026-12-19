@@ -9,7 +9,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
 | P3 | 88 | 0 | 0 | 10 | 0 |
-| P4 | 85 | 0 | 0 | 13 | 0 |
+| P4 | 88 | 0 | 0 | 10 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -35,7 +35,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | pass | pass | pass |
 | ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| DownloadCentral | mpe1 | 0 | 1 | fail | pass | pass | pass | blocked |
+| DownloadCentral | mpe1 | 0 | 1 | fail | pass | pass | pass | pass |
 | DVDArt Plugin | mpe1 | 4 | 0 | pass | pass | n/a | pass | pass |
 | EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | FanartHandler | mpe1 | 1 | 0 | fail | pass | n/a | blocked | blocked |
@@ -43,7 +43,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | pass | blocked |
+| HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | pass | pass |
 | HTPCInfo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | IMDbPlus | mpe1 | 0 | 1 | fail | pass | pass | blocked | blocked |
 | IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | pass | pass |
@@ -77,7 +77,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MySleepTimer | mpe1 | 0 | 2 | pass | pass | n/a | pass | pass |
-| MyTorrents | mpe1 | 0 | 9 | fail | pass | pass | pass | blocked |
+| MyTorrents | mpe1 | 0 | 9 | fail | pass | pass | pass | pass |
 | myTvNiveauChecker | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
 | MyVideoImporter | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
