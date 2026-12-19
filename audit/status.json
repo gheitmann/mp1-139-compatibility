@@ -1593,7 +1593,7 @@
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T14:01:58"
+  "last_audit": "2026-12-19T14:24:00"
  },
  "wifimanager": {
   "repo": "WiFiManager",
@@ -1608,10 +1608,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T13:27:21"
+  "last_audit": "2026-12-19T23:07:39"
  },
  "wifiremote": {
   "repo": "WifiRemote",
