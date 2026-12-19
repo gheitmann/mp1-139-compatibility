@@ -1,6 +1,6 @@
 # MediaPortal 1.39 Port Audit - Closure Status
 
-Date: 2026-12-18
+Date: 2026-12-19 (initial closure 2026-12-18)
 
 ## Verdict
 
@@ -635,27 +635,25 @@ per-package evidence.
 ## Deferred work
 
 1. Resolve the remaining 17 P0 dependency/version cases (bundle compatible
-   dependencies or update the package/reference).
-2. Author and execute P3 functional fixtures for the remaining packages
-   (MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector,
-   OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop,
-   MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock,
-   WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip,
-   MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee,
-   mpNZB, VeraControl, VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime and HTPCInfo P3 fixtures now pass
-   x64+x86; MusicRatingUpdater 1.0.1.0: fixture MusicRatingUpdater/FixtureRating.dll
-   receives WM_APP 32768 / WParam 24 on the MPMain thread and calls MusicDatabase.AddSong
-   + SetRating, firing the real MusicRatingChanged event; MusicRatingUpdater queues the
-   rating, its 20 s timer writes POPM user=MediaPortal rating=4 into FixtureSong.mp3
-   (read back with tagprobe.exe/TagLibSharp) and Stop() logs stopped on graceful WM_CLOSE
-   (x64 log errors 0, x86 baseline FilterChecker/SQLiteClient only);
-   NetworkDriveReconnector and Backdrop cover the negative path only).
-3. Execute P4 skin/integration matrix (MPCleaner P4 pending: no skin/GUI) and
-   resolve the recorded 24 cross-package conflicts without trimming skins.
-4. P2 screenshot re-check done 2026-12-17: axiscameras, mvcentral and mylyrics
-   re-ran on clean x64+x86 with full 1952x1148 screenshots (AxisCameras needs
-   ENTER to dismiss the empty-state dialog). wifimanager's token-only pass was
-   withdrawn: window init never renders, now P2 blocked (needs WLAN
-   interface/fixture or plugin fix).
+   dependencies or update the package/reference). The 17 rows are listed in
+   `p0_failures.md` / `p0_dependencies.md` (regenerated from manifest evidence);
+   they stay P0 fail on a clean single-package target and are not forced green
+   by dropping features or editor components.
+2. P3/P4 blocked for 21 packages (avallanche, backupsettings, cecremote,
+   centralizeddatabase, downloadcentral, fanarthandler,
+   hebrewsubtitledownloader, imdbplus, latestmediahandler, movpicnfo,
+   mp_tvseries, musicbrainzrating, musicinfohandler, mytorrents,
+   mytvniveauchecker, subcentral, trailers, trakt, watchedsynchronizer,
+   wifimanager, wifiremote): 11 are blocked by P0, the rest need hardware,
+   external accounts/services or a local fixture that does not exist.
+   NetworkDriveReconnector and Backdrop cover the negative path only.
+3. P2 blocked for 11 packages (avallanche, centralizeddatabase, downloadcentral,
+   imdbplus, latestmediahandler, mp_tvseries, mytorrents, trailers, trakt,
+   wifimanager, wifiremote): the P0-blocked set except watchedsynchronizer,
+   plus wifimanager (window init never renders on a host without a wireless
+   interface).
+4. P4 skin/integration matrix is done (77 pass / 21 blocked, `audit/p4/`); the
+   24 cross-package conflicts are documented in `collisions.md` and
+   `audit/p4/README.md`, no skins trimmed.
 
 - 2026-12-19 03:35 - P4 collision follow-up: TitanExtended 5.0.1.7 package fix - removed 27 older copies of stock Titan 1.39 files (settings.xml, settings.menu.xml, 25 Media images) that 5.0.1.6 installed over the 1.39 Titan skin; clean clients P3 pass x64+x86 (177 files, theme DWHD Home, BasicHome render, x64 log errors 0, x86 baseline only), full clients rebuilt with 5.0.1.7 and Titan re-run x64+x86 (stock settings files preserved); release v5.0.1.7 published.

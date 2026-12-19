@@ -70,6 +70,12 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 
 ## Findings (17 Dec 2026)
 
+The bullet list below is the initial survey snapshot; the traceable current
+status lives in `AUDIT-REPORT.md`, `status.json` and `CLOSURE.md`. As of
+2026-12-19: P0 81 pass / 17 fail, P1 83 pass / 4 n/a / 11 blocked, P2 49 pass /
+38 n/a / 11 blocked, P3 77 pass / 21 blocked, P4 77 pass / 21 blocked,
+pending 0.
+
 - 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24
   cross-package content conflicts**, 46 identical duplicates.
