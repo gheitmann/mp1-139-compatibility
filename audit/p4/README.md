@@ -29,7 +29,7 @@ Home on both architectures at 1952x1148:
 | DefaultWideHD | 1,146,552 B / 11 | 1,162,771 B / 12 |
 | mustayaluca | 1,822,731 B / 5 | 1,822,701 B / 6 |
 | StreamedMP | 2,380,379 B / 5 | 2,347,170 B / 6 |
-| Titan | 1,659,770 B / 5 | 1,660,169 B / 6 |
+| Titan | 1,660,720 B / 4 | 1,660,011 B / 5 |
 | Xtreme | 1,214,199 B / 5 | 1,231,118 B / 5 |
 
 Screenshots and per-run JSON: `audit/p4/{x64,x86}-<Skin>.png|json`.
@@ -59,10 +59,23 @@ published) filters those files via `packaging/stock_titan_1.39.txt`, ships only
 the 56 plugin-specific Titan files and no longer installs `NLog.dll`; the full
 clients were rebuilt and the matrix above was captured afterwards.
 
+TitanExtended 5.0.1.6 shipped 27 older copies of stock Titan 1.39 files
+(`settings.xml`, `settings.menu.xml` and 25 `Media` images). Installing the
+package replaced Titan's 1.39 Settings window with an older layout that
+references an undefined `SettingsToggleButton` style and hardcodes the English
+label `Extras`; the full clients carried that overwritten `settings.xml`
+(SHA-256 `bb089c13097c`, 4427 B instead of the stock 3738 B file). TitanExtended
+5.0.1.7 (release published) removes those 27 files, so the package is additive
+only (177 files). Both full clients were rebuilt from the clean bases with all
+76 packages (0 install errors); the Titan skin was re-run on x64 and x86 (row
+above) and both clients keep the stock Titan `settings.xml`/`settings.menu.xml`
+(SHA-256 `78b2b21deff4` / `f075fcea189a`). The other 8 skin roots do not use the
+Titan folder and are unaffected by the removed files.
+
 ## Collision review
 
 `collisions.md` lists 24 cross-package content conflicts. The matrix shows no
-Basic Home regression from them: TitanExtended overwrites 27 stock Titan helper
-files by design (add-on for Titan), mvCentral/GUIWikipedia/WorldNews install
+Basic Home regression from them: TitanExtended's 27 stock Titan overwrites are
+resolved in 5.0.1.7 (see above), mvCentral/GUIWikipedia/WorldNews install
 their own window XML/hover images, MyVideoImporter ships two common include XMLs.
 They remain documented; no skin files were stripped.

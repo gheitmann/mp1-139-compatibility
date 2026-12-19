@@ -655,3 +655,5 @@ per-package evidence.
    ENTER to dismiss the empty-state dialog). wifimanager's token-only pass was
    withdrawn: window init never renders, now P2 blocked (needs WLAN
    interface/fixture or plugin fix).
+
+- 2026-12-19 03:35 - P4 collision follow-up: TitanExtended 5.0.1.7 package fix - removed 27 older copies of stock Titan 1.39 files (settings.xml, settings.menu.xml, 25 Media images) that 5.0.1.6 installed over the 1.39 Titan skin; clean clients P3 pass x64+x86 (177 files, theme DWHD Home, BasicHome render, x64 log errors 0, x86 baseline only), full clients rebuilt with 5.0.1.7 and Titan re-run x64+x86 (stock settings files preserved); release v5.0.1.7 published.
