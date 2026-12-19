@@ -106,7 +106,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   [DEFAULT]/DefaultWideHD/Apollo/Backdrop/PureVisionHD); the runner's new
   manifest `skin` override re-ran it on DefaultWideHD with a rendered window
   screenshot.
-- P3/P4: 76 P3 pass (MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
+- P3: 76 pass; P4: 76 pass (full-install skin matrix; P3 evidence: MyHexxagon 0.4.2.0: Titan skin renders, ENTER on the focused New Game button logs `MyHexx: new game started (mode=PlayerVsComputer, level=Easy, round=1)` on x64 and x86, screenshots show the initial 3+3 stones; MPCleaner Pictures-cleanup fixture on x64 and x86, orphan
   thumb deleted, 41 thumbs removed, logs retained; MultiShortcut program-launch
   fixture on x64 and x86, marker file written and content verified; MyAlarm
   alarm-scheduler fixture on x64 and x86, alarm fired and routed to the snooze
@@ -275,17 +275,7 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
   SubtitleDownloader 3.2.0.999 library runtime fixture on x64 and x86 (RuntimeTest_x64.exe/RuntimeTest_x86.exe from the repo tools/RuntimeTest.cs load the installed %Base%\SubtitleDownloader.dll, list the five providers, TvSubtitles episode search returns 2 results and SaveSubtitle downloads a 21326-byte .srt; other providers fail on their public sites with 403/renamed/unreachable, unchanged upstream; output in audit/runs/subtitledownloader-{x64,x86}.runtimetest.txt),
   ClickfinderProgramGuide 1.6.4.1004 TV-database fixture on x64 and x86: audit/fixtures/ClickfinderProgramGuide/setup_db.py clones mptvdb_hermes_test (tvdb_clone.exe), inserts HERMES_CPG_TIPP (channel 2 Studio One HD, 20:30, TVMovieBewertung 4) and HERMES_CPG_HIGHLIGHT (22:15, TVMovieBewertung 6) program/TvMovieProgram rows and sets TvMovieEnabled=true, ClickfinderDataAvailable=true, ClickfinderDatabasePath to the fixture clickfinder.mdb, TvMovieLastUpdate yesterday 16:00, ClickfinderStartGui=Highlights, overlays off; both clean clients connect to the test database with Gentle.config, log StartGuiWindow init then HighlightsGuiWindow init and the 1952x1148 screenshots show Movie Highlights HERMES_CPG_TIPP (Studio One HD, Spielfilm (2026), Fixture Kurzkritik ****, 20:30, 4 stars) and weitere Highlights HERMES_CPG_HIGHLIGHT (22:15); the plugin log (hardcoded %ProgramData%\Team MediaPortal\MediaPortal\log\ClickfinderProgramGuide.log, archived as audit/runs/clickfinderprogramguide-{x64,x86}.pluginlog) reports 1 Movie Highlights loaded from Database, TagesTipp added to Listcontrol and 1 Highlights loaded/added to Listcontrol; x64 log errors 0, x86 2 baseline (FilterChecker/SQLiteClient),
   DVDArt Plugin 1.0.5.999 process-plugin fixture on x64 and x86: x86 PASS (DVDArt_Plugin.xml settings enable the background scraper with delay 0, missing scan disabled and future lastrun; dvdart.db3 holds processed_movies tt1000001 and a minimal movingpictures.db3 movie_info row with the same IMDb id, so the importer loads the movie list and logs 'No new movies found for import' without a network download; FixtureDumpProps.dll dumps all ten #MovingPictures.* / #TVSeries.* / #Music.* / #Person.Thumb skin properties pointing at the thumbs subfolders; x86 log errors 2 baseline only), x64 FAIL (the plugin worker dies in DVDArt_Common.Initialize -> readMovingPicturesDB with System.IO.FileLoadException for System.Data.SQLite 1.0.118.0, HRESULT 0x80131040, because the clean MP 1.39 x64 installation loads System.Data.SQLite 1.0.117.0 from its base folder; only the first log line appears, all properties stay empty; needs a per-arch rebuild against 1.0.117.0);
-  22 blocked and 0 fail; P4 pending for
-  MPCleaner,
-  MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic,
-  MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl,
-  WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather,
-  Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote,
-  GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl,
-  VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, MyHexxagon, MyPrograms, MyMPlayer, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo, TVMovie++, TVServerKodi, MyShares, DVDArt Plugin, MyFilms, MyLyrics, SubtitleDownloader, AtmoLight and ClickfinderProgramGuide (no
-  skin/GUI
-  window or integration matrix not run) and 22 blocked for the rest. Functional fixtures, external mocks and the integration/skin matrix are
-  the next real work packages.
+  22 blocked and 0 fail; P4 PASS for all 76 (full-install clients audit-full-x64/x86 with all 76 P3-pass packages, 0 install errors; Basic Home renders on all 9 selectable skin roots Apollo, Ares, Avalon, Backdrop, DefaultWideHD, mustayaluca, StreamedMP, Titan, Xtreme on x64+x86; 18 screenshots 1952x1148 audit/p4/; baseline log errors x64 5 / x86 6 plus DefaultWideHD stock overlay errors; MovingPictures 1.9.0.1 Titan references.xml overwrite fixed in 1.9.0.2) and 22 blocked for the rest.
   Hardware/external services stay explicitly marked instead of being counted as
   passed.
 

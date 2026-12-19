@@ -1,0 +1,27 @@
+{
+ "arch": "x86",
+ "skin": "DefaultWideHD",
+ "log_exists": true,
+ "skin_line": "[2026-12-19 03:08:10,929] [Log    ] [MPMain   ] [INFO ] - Main: Skin is DefaultWideHD using theme Skin default",
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-DefaultWideHD.png",
+ "screenshot_exists": true,
+ "screenshot_bytes": 1162771,
+ "capture_rc": 0,
+ "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-DefaultWideHD.png (1952, 1148)\n",
+ "log_errors": [
+  "[2026-12-19 03:08:15,157] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-19 03:08:26,010] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x86\\data\\skin\\DefaultWideHD\\videoOverlay.xml' control id:0 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIGroup\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUIImage\" konvertiert werd",
+  "[2026-12-19 03:08:26,013] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x86\\data\\skin\\DefaultWideHD\\videoOverlay.xml' control id:1 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIImage\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUIVideoControl\" konvertie",
+  "[2026-12-19 03:08:26,023] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x86\\data\\skin\\DefaultWideHD\\videoOverlay.xml' control id:0 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIGroup\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUIImage\" konvertiert werd",
+  "[2026-12-19 03:08:26,023] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x86\\data\\skin\\DefaultWideHD\\videoOverlay.xml' control id:1 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIImage\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUIVideoControl\" konvertie",
+  "[2026-12-19 03:08:26,944] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-19 03:08:27,131] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x86\\data\\skin\\DefaultWideHD\\musicOverlay.xml' control id:0 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIGroup\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUIImage\" konvertiert werd",
+  "[2026-12-19 03:08:27,141] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x86\\data\\skin\\DefaultWideHD\\musicOverlay.xml' control id:0 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIGroup\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUIImage\" konvertiert werd",
+  "[2026-12-19 03:08:28,657] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-19 03:08:28,672] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-19 03:08:32,279] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-19 03:08:48,010] [Error  ] [42       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+ ],
+ "log_error_count": 12,
+ "finished": "2026-12-19T03:08:52"
+}

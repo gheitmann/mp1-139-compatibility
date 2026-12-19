@@ -1,0 +1,20 @@
+{
+ "arch": "x64",
+ "skin": "Avalon",
+ "log_exists": true,
+ "skin_line": "[2026-12-19 02:59:09,500] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Avalon using theme Skin default",
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Avalon.png",
+ "screenshot_exists": true,
+ "screenshot_bytes": 1077818,
+ "capture_rc": 0,
+ "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Avalon.png (1952, 1148)\n",
+ "log_errors": [
+  "[2026-12-19 02:59:18,964] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-19 02:59:20,529] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-19 02:59:20,542] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-19 02:59:22,737] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-19 02:59:40,028] [Error  ] [45       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+ ],
+ "log_error_count": 5,
+ "finished": "2026-12-19T02:59:50"
+}

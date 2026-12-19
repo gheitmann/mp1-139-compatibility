@@ -11,9 +11,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T01:18:34"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "apodplugin": {
   "repo": "APODPlugin",
@@ -34,9 +34,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T08:36:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "apollo": {
   "repo": "Apollo",
@@ -52,9 +52,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T10:04:23"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "ares": {
   "repo": "Ares",
@@ -70,9 +70,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T12:41:16"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "atmolight": {
   "repo": "AtmoLight",
@@ -86,9 +86,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T02:04:52"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "audioswitcher": {
   "repo": "AudioSwitcher",
@@ -102,9 +102,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T18:50:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "avallanche": {
   "repo": "Avallanche",
@@ -138,9 +138,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T00:02:18"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "axiscameras": {
   "repo": "AxisCameras",
@@ -156,9 +156,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T08:47:37"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "backdrop": {
   "repo": "Backdrop",
@@ -174,9 +174,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T21:32:49"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "backupsettings": {
   "repo": "BackupSettings",
@@ -214,9 +214,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T08:23:55"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "callerid": {
   "repo": "CallerId",
@@ -230,9 +230,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T22:42:37"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "cecremote": {
   "repo": "CECRemote",
@@ -282,9 +282,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T02:25:48"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "comskipmonitored": {
   "repo": "ComSkipMonitored",
@@ -298,9 +298,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T15:20:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "connect4": {
   "repo": "Connect4",
@@ -316,9 +316,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T02:05:29"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "downloadcentral": {
   "repo": "DownloadCentral",
@@ -350,9 +350,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T15:14:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "fanarthandler": {
   "repo": "FanartHandler",
@@ -404,9 +404,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T08:59:59"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "frustration": {
   "repo": "Frustration",
@@ -422,9 +422,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T00:02:41"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "guiwikipedia": {
   "repo": "GUIWikipedia",
@@ -445,9 +445,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T01:32:43"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "hebrewsubtitledownloader": {
   "repo": "HebrewSubtitleDownloader",
@@ -485,9 +485,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T09:40:19"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "imdbplus": {
   "repo": "IMDbPlus",
@@ -525,9 +525,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T19:28:08"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "latestmediahandler": {
   "repo": "LatestMediaHandler",
@@ -559,9 +559,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T16:05:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mailtip": {
   "repo": "MailTip",
@@ -583,9 +583,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T00:49:14"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mediatip": {
   "repo": "MediaTip",
@@ -607,9 +607,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T17:48:07"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "messageplugin": {
   "repo": "MessagePlugin",
@@ -623,13 +623,13 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T09:16:35"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "movingpictures": {
   "repo": "MovingPictures",
-  "asset": "MovingPictures-1.9.0.1-MP139.mpe1",
+  "asset": "MovingPictures-1.9.0.2-MP139.mpe1",
   "kind": "mpe1",
   "process_dlls": 0,
   "window_dlls": 3,
@@ -641,9 +641,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T19:58:25"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "movpicnfo": {
   "repo": "MovPicNFO",
@@ -675,9 +675,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T01:45:54"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mp_tvseries": {
   "repo": "MP-TVSeries",
@@ -710,9 +710,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T16:35:41"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mpeiplugin": {
   "repo": "MPEIPlugin",
@@ -726,9 +726,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T21:37:20"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mpnzb": {
   "repo": "mpNZB",
@@ -744,9 +744,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T02:53:31"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mpsync": {
   "repo": "MPSync",
@@ -760,9 +760,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T20:57:20"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "multishortcut": {
   "repo": "MultiShortcut",
@@ -776,9 +776,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T17:01:04"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "musicbrainzrating": {
   "repo": "MusicBrainzRating",
@@ -826,9 +826,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T14:51:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mustayaluca": {
   "repo": "Mustayaluca",
@@ -844,9 +844,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T00:00:59"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mvcentral": {
   "repo": "mvCentral",
@@ -865,9 +865,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T20:20:22"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "myalarm": {
   "repo": "MyAlarm",
@@ -883,9 +883,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T17:26:10"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "myemulators": {
   "repo": "MyEmulators",
@@ -901,9 +901,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T19:31:35"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "myfilms": {
   "repo": "MyFilms",
@@ -917,9 +917,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T00:45:09"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "myhexxagon": {
   "repo": "MyHexxagon",
@@ -938,9 +938,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T13:33:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mylyrics": {
   "repo": "MyLyrics",
@@ -954,9 +954,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T00:27:30"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mymenu": {
   "repo": "MyMenu",
@@ -970,9 +970,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T01:05:34"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mymplayer": {
   "repo": "MyMPlayer",
@@ -988,9 +988,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T14:37:12"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mypipes": {
   "repo": "MyPipes",
@@ -1006,9 +1006,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T22:54:11"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "myprograms": {
   "repo": "MyPrograms",
@@ -1025,9 +1025,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T14:21:05"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "myshares": {
   "repo": "MyShares",
@@ -1041,9 +1041,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T17:18:25"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mysleeptimer": {
   "repo": "MySleepTimer",
@@ -1059,9 +1059,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T22:02:01"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "mytorrents": {
   "repo": "MyTorrents",
@@ -1113,9 +1113,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T19:01:41"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "networkdrivereconnector": {
   "repo": "NetworkDriveReconnector",
@@ -1129,9 +1129,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T18:09:24"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "notificationbar": {
   "repo": "NotificationBar",
@@ -1147,9 +1147,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T12:57:56"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "onebuttonmusic": {
   "repo": "OneButtonMusic",
@@ -1163,9 +1163,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T18:36:12"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "powercontrol": {
   "repo": "PowerControl",
@@ -1187,9 +1187,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T10:10:54"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "radiotime": {
   "repo": "RadioTime",
@@ -1203,9 +1203,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T09:27:23"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "screencontrol": {
   "repo": "ScreenControl",
@@ -1224,9 +1224,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T15:02:30"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "shortcuter": {
   "repo": "ShortCuter",
@@ -1242,9 +1242,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T10:25:57"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "showtimes": {
   "repo": "ShowTimes",
@@ -1265,9 +1265,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T00:37:47"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "sleepcontrol": {
   "repo": "SleepControl",
@@ -1286,9 +1286,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T09:52:11"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "spectrumanalyzer": {
   "repo": "SpectrumAnalyzer",
@@ -1304,9 +1304,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T17:49:06"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "streamedmp": {
   "repo": "StreamedMP",
@@ -1322,9 +1322,9 @@
    "P1": "n/a",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T20:47:19"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "subcentral": {
   "repo": "SubCentral",
@@ -1358,9 +1358,9 @@
    "P1": "n/a",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-19T01:45:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "titanextended": {
   "repo": "TitanExtended",
@@ -1376,9 +1376,9 @@
    "P1": "n/a",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T20:44:19"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "trailers": {
   "repo": "Trailers",
@@ -1429,9 +1429,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T00:24:35"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "tsbufferextractor": {
   "repo": "TsBufferExtractor",
@@ -1445,9 +1445,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T15:30:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "tv_movie_epg_import_pp": {
   "repo": "TV-Movie-EPG-Import-PP",
@@ -1461,9 +1461,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T16:44:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "tvwishlist": {
   "repo": "TVWishList",
@@ -1477,9 +1477,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T15:43:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "updatecontrol": {
   "repo": "UpdateControl",
@@ -1493,9 +1493,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T22:22:15"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "veracontrol": {
   "repo": "VeraControl",
@@ -1511,9 +1511,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T03:08:09"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "videobackgroundautoswitcher": {
   "repo": "VideoBackgroundAutoSwitcher",
@@ -1527,9 +1527,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T17:31:00"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "voicememo": {
   "repo": "VoiceMemo",
@@ -1551,9 +1551,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T09:08:08"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "volumecontrol": {
   "repo": "VolumeControl",
@@ -1575,9 +1575,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T08:11:59"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "watchedsynchronizer": {
   "repo": "WatchedSynchronizer",
@@ -1649,9 +1649,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T23:06:09"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "worldnews": {
   "repo": "WorldNews",
@@ -1673,9 +1673,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T22:30:56"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "worldplaces": {
   "repo": "WorldPlaces",
@@ -1697,9 +1697,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T23:13:27"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "worldweather": {
   "repo": "WorldWeather",
@@ -1713,9 +1713,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T23:23:52"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "xtreme": {
   "repo": "Xtreme",
@@ -1731,9 +1731,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T19:09:45"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "yahtzee": {
   "repo": "Yahtzee",
@@ -1749,9 +1749,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T02:40:22"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "dvdart_plugin": {
   "repo": "DVDArt Plugin",
@@ -1765,9 +1765,9 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T18:30:02"
+  "last_audit": "2026-12-19T03:12:52"
  },
  "tvserverkodi": {
   "repo": "TVServerKodi",
@@ -1781,8 +1781,8 @@
    "P1": "pass",
    "P2": "n/a",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
-  "last_audit": "2026-12-18T17:06:00"
+  "last_audit": "2026-12-19T03:12:52"
  }
 }
