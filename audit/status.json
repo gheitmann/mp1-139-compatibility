@@ -189,10 +189,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "n/a",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T11:00:45"
+  "last_audit": "2026-12-20T00:12:59"
  },
  "bingimage": {
   "repo": "BingImage",
