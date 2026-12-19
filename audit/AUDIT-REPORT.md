@@ -6,7 +6,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
-| P1 | 93 | 1 | 0 | 0 | 4 |
+| P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 54 | 0 | 0 | 2 | 42 |
 | P3 | 84 | 0 | 0 | 14 | 0 |
 | P4 | 84 | 0 | 0 | 14 | 0 |
@@ -45,7 +45,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | blocked | blocked |
 | HTPCInfo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| IMDbPlus | mpe1 | 0 | 1 | fail | fail | blocked | blocked | blocked |
+| IMDbPlus | mpe1 | 0 | 1 | fail | pass | blocked | blocked | blocked |
 | IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | pass | pass |
 | LatestMediaHandler | mpe1 | 1 | 0 | fail | pass | n/a | pass | pass |
 | ListeningTo | mpe1 | 2 | 0 | pass | pass | n/a | pass | pass |
