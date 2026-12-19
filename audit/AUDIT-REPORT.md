@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 82 | 0 | 0 | 12 | 4 |
 | P2 | 47 | 0 | 0 | 13 | 38 |
-| P3 | 73 | 0 | 0 | 25 | 0 |
-| P4 | 0 | 0 | 73 | 25 | 0 |
+| P3 | 74 | 0 | 0 | 24 | 0 |
+| P4 | 0 | 0 | 74 | 24 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -92,7 +92,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pass | pending |
 | StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pending |
 | SubCentral | mpe1 | 0 | 3 | fail | pass | pass | blocked | blocked |
-| SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
+| SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pending |
 | TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pending |
 | Trailers | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
 | Trakt | mpe1 | 0 | 1 | fail | blocked | blocked | blocked | blocked |
