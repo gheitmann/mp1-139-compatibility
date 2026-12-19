@@ -8,7 +8,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
-| P3 | 92 | 0 | 0 | 6 | 0 |
+| P3 | 93 | 0 | 0 | 5 | 0 |
 | P4 | 92 | 0 | 0 | 6 | 0 |
 
 Packages: **98**  
@@ -91,7 +91,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
-| SubCentral | mpe1 | 0 | 3 | fail | pass | pass | blocked | blocked |
+| SubCentral | mpe1 | 0 | 3 | fail | pass | pass | pass | blocked |
 | SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | Trailers | mpe1 | 0 | 1 | fail | pass | n/a | pass | pass |

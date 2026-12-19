@@ -1341,10 +1341,10 @@
    "P0": "fail",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-18T22:27:35"
+  "last_audit": "2026-12-20T00:46:49"
  },
  "subtitledownloader": {
   "repo": "SubtitleDownloader",
