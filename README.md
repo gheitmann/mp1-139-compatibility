@@ -25,7 +25,7 @@ Functional audit of all 98 released packages on clean and full MediaPortal 1.39 
 | P0 | 81 | 17 | 0 | 0 |
 | P1 | 93 | 1 | 0 | 4 |
 | P2 | 54 | 0 | 2 | 42 |
-| P3 | 82 | 0 | 16 | 0 |
+| P3 | 83 | 0 | 15 | 0 |
 | P4 | 82 | 0 | 16 | 0 |
 
 ## Where the data comes from

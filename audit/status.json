@@ -261,10 +261,10 @@
    "P0": "fail",
    "P1": "pass",
    "P2": "blocked",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T13:07:56"
+  "last_audit": "2026-12-19T13:31:50"
  },
  "clickfinderprogramguide": {
   "repo": "ClickfinderProgramGuide",
