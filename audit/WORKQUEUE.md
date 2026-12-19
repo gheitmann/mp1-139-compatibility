@@ -4,10 +4,11 @@ Rule: work these points without waiting for repeated "mach weiter". Stop only fo
 Rule: never strip skin files/editor components to obtain a green result. Full skins stay intact; if needed, defer/roll back the skin until plugins are updated.
 Rule: package fixes must be built, preflighted on clean x64+x86, P1/P2/P3 run as applicable, uploaded as release asset, and recorded in audit manifests before PASS is claimed.
 
-## ACTIVE FINAL TASK (2026-12-19 10:50)
+## ACTIVE FINAL TASK (2026-12-19 12:05)
 
 Finish the remaining packages with verified fixes/fixtures or exact documented blockers. No pending, no fake PASS, no skin/editor stripping.
 - Done 2026-12-19: musicbrainzrating P3+P4 PASS x64+x86 (fixture audit/fixtures/MusicBrainzRating; manifest notes/evidence updated; full clients rebuilt with 79 packages, 10-skin matrix re-captured x64+x86).
+- Done 2026-12-19: wifiremote P3+P4 PASS x64+x86 and latestmediahandler P3+P4 PASS x64+x86 (fixtures audit/fixtures/LatestMediaHandler; WifiRemote TCP fixture on 127.0.0.1:8017; full clients rebuilt with 82 packages, skin matrix re-captured x64+x86). P1 measured for the stale P0-blocked set: P1 pass for mytorrents, trailers, mp_tvseries, trakt (P2 pass); P1 fail for centralizeddatabase, imdbplus, downloadcentral, watchedsynchronizer with the exact missing-assembly exception.
 - Done 2026-12-19: musicinfohandler P3+P4 PASS x64+x86 (fixture audit/fixtures/MusicInfoHandler MusicDatabaseV14.db3 with Fixture Artist/AlbumArtist/Album/Track; clean clients log the WebLookup threads and the GUI lookup Looking up Artist: Fixture Artist -> AllmusicScraper Searching-Artist -> Unable to get artist details; www.allmusic.com answers HTTP 403; full clients rebuilt with 80 packages, 10-skin matrix re-captured x64+x86).
 - P0-only residual (P3/P4 already pass, documented P0 fail on optional plugin deps): avallanche, avalon, fileexplorer, mustayaluca, myfilms.
 - P3/P4 blocked with P0 pass (exact blockers documented in manifest notes 2026-12-19): backupsettings, cecremote, hebrewsubtitledownloader, movpicnfo, mytvniveauchecker, wifimanager.
@@ -145,14 +146,14 @@ Remaining 23 items have exact blocker notes in their manifests; no further local
 4. P4 skin/integration matrix: DONE 2026-12-19 — 78 P4 pass / 20 blocked. All 10 selectable skin roots (incl. Avallanche) render Basic Home x64+x86 in the full-install clients; MovingPictures 1.9.0.2 and TitanExtended 5.0.1.7 fixed the stock-Titan overwrites; 24 collisions documented, no skins stripped. See `audit/p4/README.md`.
 5. Hardware/external blockers stay blocked until mocks/hardware/accounts exist (CEC, FritzBox, AtmoLight, provider services).
 
-## Current counts (2026-12-19 10:35)
-P0 81 pass / 17 fail; P1 84 pass / 4 n/a / 10 blocked; P2 49 pass / 39 n/a / 10 blocked; P3 80 pass (Avallanche, Avalon, Mustayaluca, MPCleaner, MultiShortcut, MyAlarm, MediaTip, NetworkDriveReconnector, OneButtonMusic, MyVideoImporter, MyEmulators, MPSync, Backdrop, MySleepTimer, UpdateControl, WorldNews, CallerId, MyPipes, WorldClock, WorldPlaces, WorldWeather, Frustration, Translator, ShowTimes, MailTip, MyMenu, AndroidRemote, GUIWikipedia, mp-transmission, Connect4, Yahtzee, mpNZB, VeraControl, VolumeControl, BingImage, APODPlugin, AxisCameras, FritzBox, VoiceMemo, MessagePlugin, RadioTime, HTPCInfo, SleepControl, Apollo, PowerControl, ShortCuter, Ares, NotificationBar, MyHexxagon, MyPrograms, MyMPlayer, MusicRatingUpdater, ScreenControl, EpgCleaner, ComSkipMonitored, TsBufferExtractor, TvWishList, ListeningTo, TVMovie++, TVServerKodi, MyShares, VideoBackgroundAutoSwitcher, SpectrumAnalyzer, DVDArt Plugin, AudioSwitcher, Xtreme, IntelligentFrameCorrection, MovingPictures, mvCentral, StreamedMP, TitanExtended, MPEIPlugin, MyLyrics, MyFilms, SubtitleDownloader, AtmoLight, ClickfinderProgramGuide, FileExplorer, MusicBrainzRating, MusicInfoHandler) / 18 blocked; P4 80 pass / 18 blocked; pending 0.
+## Current counts (2026-12-19 12:05)
+P0 81 pass / 17 fail; P1 90 pass / 4 fail / 4 n/a; P2 50 pass / 41 n/a / 7 blocked; P3 82 pass / 16 blocked; P4 82 pass / 16 blocked; pending 0. P3/P4 pass list adds WifiRemote and LatestMediaHandler; P3/P4 blocked: backupsettings, cecremote, fanarthandler, hebrewsubtitledownloader, movpicnfo, mytvniveauchecker, subcentral, wifimanager, centralizeddatabase, downloadcentral, imdbplus, mp_tvseries, mytorrents, trailers, trakt, watchedsynchronizer.
 Artifacts: `audit/CLOSURE.md`, `AUDIT-REPORT.md`, `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`.
 
 
-## Final remaining (2026-12-19 09:45)
-Finish the remaining 25 packages with verified fixtures/fixes or exact documented blockers; keep skin/feature integrity and no fake PASS.
+## Final remaining (2026-12-19 12:05)
+Finish the remaining 23 packages with verified fixtures/fixes or exact documented blockers; keep skin/feature integrity and no fake PASS. Status 12:05: 16 P3/P4 blocked remain with measured P1/P2 status and exact blockers (see above).
 - P0-only residual (P3/P4 pass): avallanche, avalon, fileexplorer, mustayaluca, myfilms.
-- P3/P4 blocked with P0 pass: backupsettings, cecremote, hebrewsubtitledownloader, movpicnfo, mytvniveauchecker, wifimanager.
-- P0 fail + P3/P4 blocked: centralizeddatabase, downloadcentral, fanarthandler, imdbplus, latestmediahandler, mp_tvseries, mytorrents, subcentral, trailers, trakt, watchedsynchronizer, wifiremote.
+- P3/P4 blocked with P0 pass: backupsettings, cecremote, fanarthandler, hebrewsubtitledownloader, movpicnfo, mytvniveauchecker, subcentral, wifimanager.
+- P0 fail + P3/P4 blocked: centralizeddatabase, downloadcentral, imdbplus, mp_tvseries, mytorrents, trailers, trakt, watchedsynchronizer. P0 fail but P1-P4 measured: mytorrents/trailers/mp_tvseries P1 pass, P2 blocked; trakt P1+P2 pass, P3 blocked; centralizeddatabase/imdbplus/downloadcentral/watchedsynchronizer P1 fail (missing optional plugin assembly).
 For each: build local fixture if feasible, otherwise record exact hardware/external blocker; revalidate in clean/full client; update manifest/WORKLOG/audit docs.

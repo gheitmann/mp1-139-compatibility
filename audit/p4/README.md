@@ -3,8 +3,8 @@
 Tool: `C:\OpenCode\mp-tools\audit_p4.py`
 
 Full clients are built from the clean 1.39 bases and contain all packages whose
-P3 status is `pass` (80 P3-pass packages, 0 install errors; Avallanche 1.6.1.0,
-MusicBrainzRating 1.2.0.0 and MusicInfoHandler 2.0.0.4 included):
+P3 status is `pass` (82 P3-pass packages, 0 install errors; MusicInfoHandler 2.0.0.4,
+WifiRemote 0.8.5.2026 and LatestMediaHandler 2.5.0.2026 included):
 
 - `C:\OpenCode\audit-full-x64`
 - `C:\OpenCode\audit-full-x86`
@@ -15,29 +15,34 @@ name in `data/MediaPortal.xml` while keeping the config above the MediaPortal
 10 kB threshold. Every run records the `Main: Skin is ...` log line to prove the
 selected skin was actually loaded.
 
-## Matrix (2026-12-19)
+## Matrix (2026-12-19, 82-package full install)
 
-All 10 selectable skin roots (the others only contain plugin files, no
-`references.xml`/`fonts.xml` and are not offered by MediaPortal) render Basic
-Home on both architectures at 1952x1148:
+Full clients rebuilt from the clean 1.39 bases with all 82 P3-pass packages
+(WifiRemote 0.8.5.2026 and LatestMediaHandler 2.5.0.2026 added), 0 install
+errors each. All 10 selectable skin roots (the others only contain plugin
+files, no `references.xml`/`fonts.xml` and are not offered by MediaPortal)
+render Basic Home on both architectures at 1952x1148:
 
 | Skin | x64 screenshot / log errors | x86 screenshot / log errors |
 |---|---|---|
-| Skin | x64 screenshot / log errors | x86 screenshot / log errors |
-|---|---|---|
-| Apollo | 595,775 B / 5 | 595,800 B / 6 |
-| Ares | 1,106,511 B / 5 | 1,105,528 B / 6 |
-| Avallanche | 967,921 B / 5 | 965,741 B / 6 |
-| Avalon | 1,073,572 B / 5 | 1,074,577 B / 6 |
-| Backdrop | 3,262,441 B / 5 | 3,262,898 B / 6 |
-| DefaultWideHD | 1,147,639 B / 11 | 1,162,817 B / 12 |
-| mustayaluca | 1,823,668 B / 5 | 1,823,468 B / 6 |
-| StreamedMP | 2,381,166 B / 5 | 2,348,749 B / 6 |
-| Titan | 1,660,367 B / 5 | 1,659,672 B / 6 |
-| Xtreme | 1,210,004 B / 5 | 1,220,950 B / 6 |
+| Apollo | 596,219 B / 9 | 593,966 B / 10 |
+| Ares | 1,104,200 B / 9 | 1,104,119 B / 10 |
+| Avallanche | 895,912 B / 199 | 897,197 B / 10 |
+| Avalon | 1,074,205 B / 49 | 1,074,718 B / 10 |
+| Backdrop | 2,956,034 B / 9 | 3,372,601 B / 10 |
+| DefaultWideHD | 1,146,288 B / 15 | 1,317,397 B / 16 |
+| mustayaluca | 1,820,448 B / 9 | 1,822,058 B / 10 |
+| StreamedMP | 2,378,686 B / 9 | 2,346,733 B / 132 |
+| Titan | 1,657,880 B / 9 | 1,668,764 B / 10 |
+| Xtreme | 1,340,696 B / 9 | 1,213,682 B / 10 |
 
 Screenshots and per-run JSON: `audit/p4/{x64,x86}-<Skin>.png|json`.
 Contact sheet: `audit/p4/contact-x64.png`.
+
+The 7 plugin-only skin folders without `references.xml`/`fonts.xml` (Blue3,
+Blue3wide, DefaultWide, Generic, MayaHD, PureVisionHD 1080, PureVisionHD 1080
+XMAS 2025) were also run on x64+x86; MediaPortal logs the configured name but
+they are not selectable in Configuration and are not part of the matrix.
 
 ## Baseline log errors in the full install
 
@@ -48,10 +53,18 @@ All runs share the same full-install baseline errors (not skin related):
 - `Could not decrypt config string!` (mpNZB/mptransmission config)
 - `AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!`
 - `FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception`
+- WifiRemote: 3 x `[WIFI_REMOTE] Could not decrypt config string!` and
+  `Bonjour enabled but not installed!` (no encrypted password configured, no
+  Bonjour on the host)
 - x86 only: `FilterChecker ... TsReader.ax` (clean baseline)
 
 DefaultWideHD adds the 6 stock `videoOverlay.xml`/`musicOverlay.xml` type
 errors that reproduce in the untouched MediaPortal 1.39 skin.
+
+Occasional `InputDevices - WndProc - exception caught from InputDevice:
+MediaPortal.InputDevices.HidListener` lines (Avallanche x64 199, Avalon x64 49,
+StreamedMP x86 132 in this capture) are MP RawInput/HID noise on WM_INPUT, not
+skin errors; the same lines occur in clean single-package ShortCuter runs.
 
 ## Finding fixed in this matrix
 

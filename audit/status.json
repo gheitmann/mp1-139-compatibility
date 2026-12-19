@@ -259,12 +259,12 @@
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
+   "P1": "fail",
    "P2": "blocked",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T10:33:37"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "clickfinderprogramguide": {
   "repo": "ClickfinderProgramGuide",
@@ -331,12 +331,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
+   "P1": "fail",
    "P2": "blocked",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T12:52:33"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "epgcleaner": {
   "repo": "EpgCleaner",
@@ -501,12 +501,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
+   "P1": "fail",
    "P2": "blocked",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T10:33:46"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "intelligentframecorrection": {
   "repo": "IntelligentFrameCorrection",
@@ -540,12 +540,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P1": "pass",
+   "P2": "n/a",
+   "P3": "pass",
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T10:33:50"
+  "last_audit": "2026-12-19T12:02:00"
  },
  "listeningto": {
   "repo": "ListeningTo",
@@ -691,12 +691,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
+   "P1": "pass",
    "P2": "blocked",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-18T22:27:35"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "mpcleaner": {
   "repo": "MPCleaner",
@@ -1072,12 +1072,12 @@
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
+   "P1": "pass",
    "P2": "blocked",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T12:58:40"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "mytvniveauchecker": {
   "repo": "myTvNiveauChecker",
@@ -1389,12 +1389,12 @@
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
+   "P1": "pass",
    "P2": "blocked",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T10:35:58"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "trakt": {
   "repo": "Trakt",
@@ -1407,12 +1407,12 @@
   ],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
+   "P1": "pass",
+   "P2": "pass",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T13:00:16"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "translator": {
   "repo": "Translator",
@@ -1588,12 +1588,12 @@
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
+   "P1": "fail",
    "P2": "n/a",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-18T23:00:00"
+  "last_audit": "2026-12-19T11:40:00"
  },
  "wifimanager": {
   "repo": "WiFiManager",
@@ -1622,12 +1622,12 @@
   "skin_roots": [],
   "status": {
    "P0": "fail",
-   "P1": "blocked",
-   "P2": "blocked",
-   "P3": "blocked",
-   "P4": "blocked"
+   "P1": "pass",
+   "P2": "n/a",
+   "P3": "pass",
+   "P4": "pass"
   },
-  "last_audit": "2026-12-17T10:36:59"
+  "last_audit": "2026-12-19T12:02:00"
  },
  "worldclock": {
   "repo": "WorldClock",
