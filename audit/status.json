@@ -502,11 +502,11 @@
   "status": {
    "P0": "fail",
    "P1": "pass",
-   "P2": "blocked",
+   "P2": "pass",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T13:58:21"
+  "last_audit": "2026-12-19T14:15:04"
  },
  "intelligentframecorrection": {
   "repo": "IntelligentFrameCorrection",
@@ -1593,7 +1593,7 @@
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T13:10:46"
+  "last_audit": "2026-12-19T14:01:58"
  },
  "wifimanager": {
   "repo": "WiFiManager",
