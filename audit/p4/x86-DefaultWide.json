@@ -1,0 +1,26 @@
+{
+ "arch": "x86",
+ "skin": "DefaultWide",
+ "log_exists": true,
+ "skin_line": "[2026-12-19 11:54:43,290] [Log    ] [MPMain   ] [INFO ] - Main: Skin is DefaultWide using theme Skin default",
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-DefaultWide.png",
+ "screenshot_exists": true,
+ "screenshot_bytes": 1656974,
+ "capture_rc": 0,
+ "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-DefaultWide.png (1952, 1148)\n",
+ "log_errors": [
+  "[2026-12-19 11:54:45,591] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-19 11:54:47,456] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-19 11:54:47,474] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-19 11:54:47,529] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-19 11:54:49,694] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-19 11:54:50,281] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 11:54:50,284] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 11:54:50,286] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-19 11:54:50,302] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-19 11:54:51,506] [Error  ] [MPMain   ] [ERROR] - No translation found for id 102020",
+  "[2026-12-19 11:55:06,658] [Error  ] [78       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+ ],
+ "log_error_count": 11,
+ "finished": "2026-12-19T11:55:17"
+}

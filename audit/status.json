@@ -262,7 +262,7 @@
    "P1": "pass",
    "P2": "blocked",
    "P3": "pass",
-   "P4": "blocked"
+   "P4": "pass"
   },
   "last_audit": "2026-12-19T13:31:50"
  },
@@ -694,7 +694,7 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "blocked"
+   "P4": "pass"
   },
   "last_audit": "2026-12-19T13:42:08"
  },
