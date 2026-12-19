@@ -8,8 +8,8 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 84 | 0 | 0 | 10 | 4 |
 | P2 | 49 | 0 | 0 | 10 | 39 |
-| P3 | 78 | 0 | 0 | 20 | 0 |
-| P4 | 78 | 0 | 0 | 20 | 0 |
+| P3 | 79 | 0 | 0 | 19 | 0 |
+| P4 | 79 | 0 | 0 | 19 | 0 |
 
 Packages: **98**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -61,7 +61,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MPSync | mpe1 | 3 | 0 | pass | pass | n/a | pass | pass |
 | MultiShortcut | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | blocked | blocked |
+| MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | pass | blocked | blocked |
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | Mustayaluca | mpe1 | 2 | 1 | fail | pass | pass | pass | pass |
