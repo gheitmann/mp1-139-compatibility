@@ -365,10 +365,10 @@
    "P0": "fail",
    "P1": "pass",
    "P2": "n/a",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-18T22:45:35"
+  "last_audit": "2026-12-20T00:53:15"
  },
  "fileexplorer": {
   "repo": "FileExplorer",
