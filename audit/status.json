@@ -460,10 +460,10 @@
    "P0": "pass",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-17T13:19:28"
+  "last_audit": "2026-12-19T23:28:29"
  },
  "htpcinfo": {
   "repo": "HTPCInfo",
@@ -1593,7 +1593,7 @@
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T14:24:00"
+  "last_audit": "2026-12-19T23:22:03"
  },
  "wifimanager": {
   "repo": "WiFiManager",

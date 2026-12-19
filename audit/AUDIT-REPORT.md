@@ -8,7 +8,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
-| P3 | 85 | 0 | 0 | 13 | 0 |
+| P3 | 86 | 0 | 0 | 12 | 0 |
 | P4 | 85 | 0 | 0 | 13 | 0 |
 
 Packages: **98**  
@@ -43,7 +43,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | blocked | blocked |
+| HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | pass | blocked |
 | HTPCInfo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | IMDbPlus | mpe1 | 0 | 1 | fail | pass | pass | blocked | blocked |
 | IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | pass | pass |
