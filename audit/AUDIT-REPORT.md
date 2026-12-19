@@ -7,7 +7,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 |---|---:|---:|---:|---:|---:|
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 90 | 4 | 0 | 0 | 4 |
-| P2 | 50 | 0 | 0 | 7 | 41 |
+| P2 | 51 | 0 | 0 | 6 | 41 |
 | P3 | 82 | 0 | 0 | 16 | 0 |
 | P4 | 82 | 0 | 0 | 16 | 0 |
 
@@ -55,7 +55,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | blocked | blocked |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
-| MP-TVSeries | mpe1 | 0 | 1 | fail | pass | blocked | blocked | blocked |
+| MP-TVSeries | mpe1 | 0 | 1 | fail | pass | pass | blocked | blocked |
 | MPCleaner | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
