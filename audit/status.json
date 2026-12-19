@@ -333,10 +333,10 @@
    "P0": "fail",
    "P1": "pass",
    "P2": "pass",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T13:22:23"
+  "last_audit": "2026-12-19T23:33:23"
  },
  "epgcleaner": {
   "repo": "EpgCleaner",
