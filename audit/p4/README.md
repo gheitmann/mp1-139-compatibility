@@ -1,8 +1,8 @@
 # P4 full-install / skin matrix
 
-Date: 2026-12-20 00:23
+Date: 2026-12-20 00:38
 
-Full clients audit-full-x64 and audit-full-x86 contain all 91 P3-pass packages
+Full clients audit-full-x64 and audit-full-x86 contain all 92 P3-pass packages
 (0 install errors each). The 10 selectable skin roots (Apollo, Ares, Avallanche,
 Avalon, Backdrop, DefaultWideHD, mustayaluca, StreamedMP, Titan, Xtreme) render
 Basic Home on x64 and x86; 20 fresh screenshots 1952x1148 are in this directory.
