@@ -8,7 +8,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P0 | 81 | 17 | 0 | 0 | 0 |
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
-| P3 | 89 | 0 | 0 | 9 | 0 |
+| P3 | 90 | 0 | 0 | 8 | 0 |
 | P4 | 88 | 0 | 0 | 10 | 0 |
 
 Packages: **98**  
@@ -106,7 +106,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| WatchedSynchronizer | mpe1 | 1 | 0 | fail | pass | n/a | blocked | blocked |
+| WatchedSynchronizer | mpe1 | 1 | 0 | fail | pass | n/a | pass | blocked |
 | WiFiManager | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | WifiRemote | mpe1 | 2 | 0 | fail | pass | n/a | pass | pass |
 | WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |

@@ -1590,10 +1590,10 @@
    "P0": "fail",
    "P1": "pass",
    "P2": "n/a",
-   "P3": "blocked",
+   "P3": "pass",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T23:22:03"
+  "last_audit": "2026-12-19T23:58:06"
  },
  "wifimanager": {
   "repo": "WiFiManager",
