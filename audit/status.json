@@ -696,7 +696,7 @@
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T12:18:24"
+  "last_audit": "2026-12-19T12:56:58"
  },
  "mpcleaner": {
   "repo": "MPCleaner",
@@ -1073,11 +1073,11 @@
   "status": {
    "P0": "fail",
    "P1": "pass",
-   "P2": "blocked",
+   "P2": "pass",
    "P3": "blocked",
    "P4": "blocked"
   },
-  "last_audit": "2026-12-19T11:40:00"
+  "last_audit": "2026-12-19T12:58:32"
  },
  "mytvniveauchecker": {
   "repo": "myTvNiveauChecker",
