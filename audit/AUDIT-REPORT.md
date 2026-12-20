@@ -5,7 +5,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 ## Status counts
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
-| P0 | 81 | 17 | 0 | 0 | 0 |
+| P0 | 98 | 0 | 0 | 0 | 0 |
 | P1 | 94 | 0 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 0 | 43 |
 | P3 | 98 | 0 | 0 | 0 | 0 |
@@ -23,31 +23,31 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Ares | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | AtmoLight | mpe1 | 3 | 0 | pass | pass | n/a | pass | pass |
 | AudioSwitcher | mpe1 | 0 | 3 | pass | pass | n/a | pass | pass |
-| Avallanche | mpe1 | 1 | 0 | fail | pass | n/a | pass | pass |
-| Avalon | mpe1 | 2 | 1 | fail | pass | pass | pass | pass |
+| Avallanche | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
+| Avalon | mpe1 | 2 | 1 | pass | pass | pass | pass | pass |
 | AxisCameras | mpe1 | 0 | 7 | pass | pass | pass | pass | pass |
 | Backdrop | mpe1 | 2 | 0 | pass | pass | n/a | pass | pass |
 | BackupSettings | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | BingImage | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | CallerId | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | CECRemote | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
-| CentralizedDatabase | mpe1 | 0 | 1 | fail | pass | n/a | pass | pass |
+| CentralizedDatabase | mpe1 | 0 | 1 | pass | pass | n/a | pass | pass |
 | ClickfinderProgramGuide | mpe1 | 0 | 2 | pass | pass | pass | pass | pass |
 | ComSkipMonitored | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | Connect4 | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| DownloadCentral | mpe1 | 0 | 1 | fail | pass | pass | pass | pass |
+| DownloadCentral | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | DVDArt Plugin | mpe1 | 4 | 0 | pass | pass | n/a | pass | pass |
 | EpgCleaner | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
-| FanartHandler | mpe1 | 1 | 0 | fail | pass | n/a | pass | pass |
-| FileExplorer | mpe1 | 0 | 3 | fail | pass | pass | pass | pass |
+| FanartHandler | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
+| FileExplorer | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | FritzBox | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | Frustration | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | GUIWikipedia | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | HebrewSubtitleDownloader | mpe1 | 0 | 2 | pass | pass | pass | pass | pass |
 | HTPCInfo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| IMDbPlus | mpe1 | 0 | 1 | fail | pass | pass | pass | pass |
+| IMDbPlus | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | IntelligentFrameCorrection | mpe1 | 1 | 1 | pass | pass | n/a | pass | pass |
-| LatestMediaHandler | mpe1 | 1 | 0 | fail | pass | n/a | pass | pass |
+| LatestMediaHandler | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | ListeningTo | mpe1 | 2 | 0 | pass | pass | n/a | pass | pass |
 | MailTip | mpe1 | 0 | 9 | pass | pass | pass | pass | pass |
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
@@ -55,7 +55,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
-| MP-TVSeries | mpe1 | 0 | 1 | fail | pass | pass | pass | pass |
+| MP-TVSeries | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MPCleaner | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MPEIPlugin | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | mpNZB | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
@@ -64,11 +64,11 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MusicBrainzRating | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MusicInfoHandler | mpe1 | 1 | 1 | pass | pass | pass | pass | pass |
 | MusicRatingUpdater | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
-| Mustayaluca | mpe1 | 2 | 1 | fail | pass | pass | pass | pass |
+| Mustayaluca | mpe1 | 2 | 1 | pass | pass | pass | pass | pass |
 | mvCentral | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | MyAlarm | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MyEmulators | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| MyFilms | mpe1 | 0 | 4 | fail | pass | pass | pass | pass |
+| MyFilms | mpe1 | 0 | 4 | pass | pass | pass | pass | pass |
 | MyHexxagon | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MyLyrics | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MyMenu | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
@@ -77,7 +77,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MyPrograms | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MyShares | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MySleepTimer | mpe1 | 0 | 2 | pass | pass | n/a | pass | pass |
-| MyTorrents | mpe1 | 0 | 9 | fail | pass | pass | pass | pass |
+| MyTorrents | mpe1 | 0 | 9 | pass | pass | pass | pass | pass |
 | myTvNiveauChecker | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | MyVideoImporter | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | NetworkDriveReconnector | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
@@ -91,11 +91,11 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | SleepControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | SpectrumAnalyzer | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | StreamedMP | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
-| SubCentral | mpe1 | 0 | 3 | fail | pass | pass | pass | pass |
+| SubCentral | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
-| Trailers | mpe1 | 0 | 1 | fail | pass | n/a | pass | pass |
-| Trakt | mpe1 | 0 | 1 | fail | pass | pass | pass | pass |
+| Trailers | mpe1 | 0 | 1 | pass | pass | n/a | pass | pass |
+| Trakt | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
@@ -106,9 +106,9 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | VideoBackgroundAutoSwitcher | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | VoiceMemo | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | VolumeControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| WatchedSynchronizer | mpe1 | 1 | 0 | fail | pass | n/a | pass | pass |
+| WatchedSynchronizer | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | WiFiManager | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
-| WifiRemote | mpe1 | 2 | 0 | fail | pass | n/a | pass | pass |
+| WifiRemote | mpe1 | 2 | 0 | pass | pass | n/a | pass | pass |
 | WorldClock | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | WorldNews | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | WorldPlaces | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |

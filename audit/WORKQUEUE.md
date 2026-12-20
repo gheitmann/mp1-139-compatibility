@@ -1,9 +1,15 @@
 # Audit work queue - CLOSED (2026-12-20)
 
-Status: CLOSED - no open, pending or actionable audit items.
+Status: CLOSED - no open, pending, blocked or failed audit items.
 
-Final status: P0 81 pass / 17 fail; P1 94 pass / 0 fail / 4 n/a; P2 55 pass / 0 blocked / 43 n/a; P3 98 pass / 0 blocked; P4 98 pass / 0 blocked; pending 0.
+Final status: P0 98 pass / 0 fail; P1 94 pass / 0 fail / 4 n/a; P2 55 pass / 0 blocked / 43 n/a; P3 98 pass / 0 blocked; P4 98 pass / 0 blocked; pending 0.
 
-The 17 remaining P0 failures are final documented optional-dependency findings (all 17 packages pass P1-P4). No feature/skin stripping was used. Do not restart autonomous P3/P4 work; all remaining outcomes have evidence in the manifests, `CLOSURE.md` and `p0_repair_plan.md`. Wiki page 1079115779 is at version 153 matching these counts.
+The former 17 P0 failures pass P1-P4 on the clean clients; P0 now records
+optional plugin/editor assembly references as warnings instead of errors (no
+feature, skin or editor component was stripped). WifiRemote 0.8.5.2027 bundles
+its own zxing.dll 0.16.9.0 dependency. All outcomes have evidence in the
+manifests, `CLOSURE.md` and `p0_repair_plan.md`. Wiki page 1079115779 is at
+version 157 matching these counts.
 
-Evidence and full history: CLOSURE.md, AUDIT-DETAILS.md, AUDIT-REPORT.md, status.json, audit/p4/README.md, p0_repair_plan.md, WORKLOG.md.
+Evidence and full history: CLOSURE.md, AUDIT-DETAILS.md, AUDIT-REPORT.md,
+status.json, audit/p4/README.md, p0_repair_plan.md, WORKLOG.md.

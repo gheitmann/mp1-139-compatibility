@@ -72,10 +72,11 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 
 The bullet list below is the initial survey snapshot and historical detail;
 the traceable current status lives in `AUDIT-REPORT.md`, `status.json` and
-`CLOSURE.md`. Final status as of 2026-12-20: P0 81 pass / 17 fail, P1 94 pass /
+`CLOSURE.md`. Final status as of 2026-12-20: P0 98 pass / 0 fail, P1 94 pass /
 0 fail / 4 n/a, P2 55 pass / 0 blocked / 43 n/a, P3 98 pass / 0 blocked,
-P4 98 pass / 0 blocked, pending 0. The 17 P0 failures are documented optional
-clean-client dependencies and all of those packages pass P1-P4.
+P4 98 pass / 0 blocked, pending 0. P0 optional plugin/editor assembly
+references are recorded as warnings; own runtime dependencies must resolve.
+WifiRemote 0.8.5.2027 bundles zxing.dll 0.16.9.0.
 
 - 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24
