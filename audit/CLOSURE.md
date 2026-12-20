@@ -27,9 +27,10 @@ warnings instead of errors: these assemblies are not part of MediaPortal 1.39
 and the plugins load without them, proven by the recorded P1-P4 runs. The
 warnings remain visible in every manifest's P0 evidence; no plugin, skin or
 editor component was stripped. A missing *own* runtime dependency still fails:
-WifiRemote 0.8.5.2027 now bundles zxing.dll 0.16.9.0 in `Plugins\process` for QR
-pairing (package 428,064 B, SHA-256
-`3d63251c4153f35268c620c49e78e71d0e635e1a7167e513a37dd0d3cd413c7e`).
+WifiRemote 0.8.5.2027 bundles zxing.dll 0.16.9.0 in `Plugins\process` for QR
+pairing and is published at
+https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
+428,064 B, SHA-256 `3d63251c4153f35268c620c49e78e71d0e635e1a7167e513a37dd0d3cd413c7e`).
 
 ## Evidence and invariants
 
@@ -57,7 +58,7 @@ pairing (package 428,064 B, SHA-256
   empty on 1.39). 32 matrix screenshots plus 2 MayaHD classic-Home screenshots
   (1952x1148) are in `audit/p4/`.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 157 (2026-12-20), matching the final counts.
+  1079115779, version 158 (2026-12-20), matching the final counts.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
