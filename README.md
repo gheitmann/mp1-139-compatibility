@@ -61,7 +61,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | LCARS | 1.39 official | 11.5 | 2023-11-18 | - | no | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - |
 | StreamedMP HD Theme | superseded | - | 2013-03-24 | - | [yes](https://github.com/gheitmann/StreamedMP) | [Release](https://github.com/gheitmann/StreamedMP/releases/latest) | m3rcury · [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support |
 | PureVisionHD | not tested | 5.2 | 2012-07-10 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
-| Reflex Skin | not tested | 0.0.0.161 | 2012-06-17 | - | no | - | pilehave · [thread](https://forum.team-mediaportal.com/threads/skin-preview-reflex.107951) | - |
 | PureVisionHD Horizon | not tested | 5.2 | 2012-03-18 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
 | PureVisionHD Metro | not tested | 5.1.1 | 2012-01-25 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
 | PureVision | not tested | 5.1 | 2012-01-24 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
@@ -83,6 +82,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Four2Three | not tested | 1.0 | - | - | no | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/support-thread-for-four2three.132766/#post-1161491) | - |
 | Frames | ✅ 1.39 | 1.4.2 → 1.4.2.999 | - | 2013-11-17 | [yes](https://github.com/gheitmann/Frames) | [Release](https://github.com/gheitmann/Frames/releases/latest) | Lbr_Lion · [forum](https://forum.team-mediaportal.com/forums/frames.640/) | 2021-03-05 Frames for MediaPortal 1.... |
 | Original Weather Logo(s)Pack | not tested | 1.0.0.0 | - | - | no | - | RicDigital · [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - |
+| Reflex Skin | ✅ 1.39 | 0.0.0.161 → 0.0.0.999 | - | 2012-06-17 | [yes](https://github.com/gheitmann/Reflex) | [Release](https://github.com/gheitmann/Reflex/releases/latest) | pilehave · [thread](https://forum.team-mediaportal.com/threads/skin-preview-reflex.107951) | - |
 | StreamedMP | ✅ 1.39 | 3.2.1.0 → 3.2.3 | - | 2017-11-04 | [yes](https://github.com/gheitmann/StreamedMPMOD) | [Release](https://github.com/gheitmann/StreamedMPMOD/releases/latest) | ltfearme · [forum](https://forum.team-mediaportal.com/forums/streamedmp.301/) | 2025-10-23 StreamedMP MP x64 support |
 | StreamedMP MOD | ✅ 1.39 | 3.1.0.3495 → 3.1.3495.999 | - | 2016-02-29 | [yes](https://github.com/gheitmann/StreamedMPMOD) | [Release](https://github.com/gheitmann/StreamedMPMOD/releases/latest) | m3rcury · [thread](https://forum.team-mediaportal.com/threads/mod-movingpictures-tvseries-layouts.86305) | 2025-10-23 StreamedMP MP x64 support |
 | X-Factor | not tested | - | - | - | no | - | cul8er · [forum](https://forum.team-mediaportal.com/forums/x-factor.316/) | 2014-06-12 x-factor 2 modification |
@@ -113,7 +113,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | IMDb+ | ✅ 1.39 | 2.1.0.291 → 2.1.0.581 | 2026-12-14 | 2020-01-21 | [yes](https://github.com/gheitmann/IMDbPlus) | [Release](https://github.com/gheitmann/IMDbPlus/releases/latest) | - | needs Moving Pictures |
 | Latest Media Handler | ✅ 1.39 | 2.3.0.65 → 2.5.0.2026 | 2026-12-14 | 2018-02-28 | [yes](https://github.com/gheitmann/LatestMediaHandler) | [Release](https://github.com/gheitmann/LatestMediaHandler/releases/latest) | - | upstream source andrewjswan/mediaportal-latest-media-handler |
 | Moving Pictures | ✅ 1.39 | 1.8.4.1 → 1.9.0.1 | 2026-12-14 | 2020-01-25 | [yes](https://github.com/gheitmann/MovingPictures) | [Release](https://github.com/gheitmann/MovingPictures/releases/latest) | - | upstream master, loads in x86 and x64 |
-| MyMenu | ✅ 1.39 | 1.5.0 → 1.5.0.0 | 2026-12-14 | 2013-12-27 | [yes](https://github.com/gheitmann/MyMenu) | [Release](https://github.com/gheitmann/MyMenu/releases/latest) | - | - |
 | MySleepTimer | ✅ 1.39 | 2.0.3.0 | 2026-12-14 | 2015-01-28 | [yes](https://github.com/gheitmann/MySleepTimer) | [Release](https://github.com/gheitmann/MySleepTimer/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/mysleeptimer.47353) | - |
 | Trakt | ✅ 1.39 | 6.0.3.0 → 6.0.7.999 | 2026-12-14 | 2020-01-04 | [yes](https://github.com/gheitmann/Trakt) | [Release](https://github.com/gheitmann/Trakt/releases/latest) | - | based on 6.0.7.466, loads in x86 and x64 |
 | WifiRemote | ✅ 1.39 | 0.8.5.1 → 0.8.5.2026 | 2026-12-14 | 2024-01-30 | [yes](https://github.com/gheitmann/WifiRemote) | [Release](https://github.com/gheitmann/WifiRemote/releases/latest) | - | upstream source andrewjswan/WifiRemote |
@@ -179,6 +178,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | My MPlayer | ✅ 1.39 | 1.1.0 → 1.0.1.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyMPlayer/) | - | - | rebuilt ExternalOSDLibrary, MPlayer_GUIPlugin and MPlayer_ExtPlayer for 1.39; fixed ambiguous Action aliases and IPlayer.Dispose override; new Titan skin XML for window 9533 (buttons 2/3/5/6/7, facade 50); hand-built MPE1 89,606 B (10 files) because MPEMaker hangs on MPlayer_GUIPlugin.dll; window 9533 opens and renders share category list in x64 Titan client; release gheitmann/MyMPlayer v1.0.1.0 passes preflight and smoke; playback/MPlayer exe not tested |
 | my TvNiveauChecker | ✅ 1.39 | 0.8.4.5 | - | - | [yes](https://code.google.com/archive/p/mytvniveauchecker/) | - | [thread](https://forum.team-mediaportal.com/threads/my-tvniveauchecker.123244) | Google Code archive; VB process plugin starts in x64 and x86; clean package manifest built (plugin, language, Titan/DefaultWide/Default skin assets); release gheitmann/myTvNiveauChecker v0.8.4.5 (MPE1 102,057 B + SHA256) passes preflight and client smoke |
 | MyAlarm | ✅ 1.39 | 2.9.3.3668 → 3.0.0.0 | - | 2010-10-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/) | - | - | builds x64 AnyCPU; window/detail IDs moved 5000/5001 -> 50900/50901 (1.39 reserves 5000 for WINDOW_PICTURE_EXIF); window opens in x64 test client (GUIAlarm init); release gheitmann/MyAlarm v3.0.0.0 (MPE1 48,085 B + SHA256) passes preflight and smoke |
+| MyMenu | ✅ 1.39 | 1.5.0 → 1.5.0.0 | - | 2013-12-27 | no | - | - | - |
 | MyPipes | ✅ 1.39 | 0.1.0.0 → 0.1.0.2 | - | 2010-10-31 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | - | SVN MyPipes; 83 missing skin/texture/sound assets recovered; clean MPE1 with Titan skin assets (44 files); window 426144 opens and renders 3x2 pipe board, tiles, cursor and status panel in x64 Titan client; release gheitmann/MyPipes v0.1.0.2 (MPE1 732,457 B + SHA256) passes preflight and client smoke |
 | MyShares | ✅ 1.39 | 0.1.1.0 | - | 2011-10-15 | no | - | - | - |
 | NotificationBar | ✅ 1.39 | 0.8.3.0 | - | 2012-08-05 | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | - | Google Code archive; rebuilt AnyCPU for 1.39 (x64+x86, 0 errors); CompatibleVersion 1.39.0.0; clean MPE1 19,396 B (4 files) with Titan NotificationBar.xml and Notification/Warning PNG; preflight PASS; x64+x86 client smoke PASS; overlay verified on x64 Titan BasicHome (information icon + text); release gheitmann/NotificationBar v0.8.3.0 |
@@ -341,9 +341,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 16 |
+| Skins ported by this project | 17 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 25 |
+| Other skins in the repository | 24 |
 | Plugins running on 1.39 | 100 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
