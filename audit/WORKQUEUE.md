@@ -9,7 +9,7 @@ optional plugin/editor assembly references as warnings instead of errors (no
 feature, skin or editor component was stripped). WifiRemote 0.8.5.2027 bundles
 its own zxing.dll 0.16.9.0 dependency. All outcomes have evidence in the
 manifests, `CLOSURE.md` and `p0_repair_plan.md`. Wiki page 1079115779 is at
-version 166 matching these counts.
+version 167 matching these counts.
 
 Evidence and full history: CLOSURE.md, AUDIT-DETAILS.md, AUDIT-REPORT.md,
 status.json, audit/p4/README.md, p0_repair_plan.md, WORKLOG.md.

@@ -69,7 +69,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Black Glass Nova | not tested | 1.5.0 | 2011-12-23 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Xmas AddOn for Default wide skin | not tested | 2011 | 2011-12-22 | - | no | - | ysmp · [forum](https://forum.team-mediaportal.com/forums/default-skins-feedback.541/) | - |
 | Xmas AddOn for Defaut (4x3) skin | not tested | 2011 | 2011-12-13 | - | no | - | ysmp · [forum](https://forum.team-mediaportal.com/forums/default-skins-feedback.541/) | - |
-| Fidelity Skin | not tested | 1.4.0.0 | 2011-10-06 | - | no | - | Harley · [forum](https://forum.team-mediaportal.com/forums/fidelity.527/) | 2013-04-03 Fidelity version 1.5 (Uno... |
 | Weather Backdrops for BleazleWide V8.1 | not tested | 1 | 2010-11-01 | - | no | - | Bleazle · [forum](https://forum.team-mediaportal.com/forums/bleazle.311/) | 2015-02-20 BleazleWide V8.1.1.0 for ... |
 | Black & White 1080 | not tested | 1.6 | 2010-10-30 | - | no | - | aj1405 · [forum](https://forum.team-mediaportal.com/forums/black-white-1080p.286/) | 2013-08-13 Black &amp; White 1080 v1.6 |
 | BleazleWide 8.1.1.0 | not tested | 8.1.1.0 | 2010-10-30 | - | no | - | Bleazle · [forum](https://forum.team-mediaportal.com/forums/bleazle.311/) | 2015-02-20 BleazleWide V8.1.1.0 for ... |
@@ -79,6 +78,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Athena | ✅ 1.39 | 1.1.0.0 → 1.1.0.999 | - | 2014-06-03 | [yes](https://github.com/gheitmann/Athena) | [Release](https://github.com/gheitmann/Athena/releases/latest) | wizard123 · [forum](https://forum.team-mediaportal.com/forums/athena.672/) | 2015-05-13 General Talk |
 | Black Glass | ✅ 1.39 | 2.8.1 → 2.8.1.999 | - | 2012-01-01 | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Black Glass Nova HD | not tested | 1.5.0 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
+| Fidelity Skin | ✅ 1.39 | 1.4.0.0 → 1.4.0.999 | - | 2011-10-06 | [yes](https://github.com/gheitmann/Fidelity) | [Release](https://github.com/gheitmann/Fidelity/releases/latest) | Harley · [forum](https://forum.team-mediaportal.com/forums/fidelity.527/) | 2013-04-03 Fidelity version 1.5 (Uno... |
 | Four2Three | not tested | 1.0 | - | - | no | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/support-thread-for-four2three.132766/#post-1161491) | - |
 | Frames | ✅ 1.39 | 1.4.2 → 1.4.2.999 | - | 2013-11-17 | [yes](https://github.com/gheitmann/Frames) | [Release](https://github.com/gheitmann/Frames/releases/latest) | Lbr_Lion · [forum](https://forum.team-mediaportal.com/forums/frames.640/) | 2021-03-05 Frames for MediaPortal 1.... |
 | Original Weather Logo(s)Pack | not tested | 1.0.0.0 | - | - | no | - | RicDigital · [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - |
@@ -113,7 +113,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | IMDb+ | ✅ 1.39 | 2.1.0.291 → 2.1.0.581 | 2026-12-14 | 2020-01-21 | [yes](https://github.com/gheitmann/IMDbPlus) | [Release](https://github.com/gheitmann/IMDbPlus/releases/latest) | - | needs Moving Pictures |
 | Latest Media Handler | ✅ 1.39 | 2.3.0.65 → 2.5.0.2026 | 2026-12-14 | 2018-02-28 | [yes](https://github.com/gheitmann/LatestMediaHandler) | [Release](https://github.com/gheitmann/LatestMediaHandler/releases/latest) | - | upstream source andrewjswan/mediaportal-latest-media-handler |
 | Moving Pictures | ✅ 1.39 | 1.8.4.1 → 1.9.0.1 | 2026-12-14 | 2020-01-25 | [yes](https://github.com/gheitmann/MovingPictures) | [Release](https://github.com/gheitmann/MovingPictures/releases/latest) | - | upstream master, loads in x86 and x64 |
-| MySleepTimer | ✅ 1.39 | 2.0.3.0 | 2026-12-14 | 2015-01-28 | [yes](https://github.com/gheitmann/MySleepTimer) | [Release](https://github.com/gheitmann/MySleepTimer/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/mysleeptimer.47353) | - |
 | Trakt | ✅ 1.39 | 6.0.3.0 → 6.0.7.999 | 2026-12-14 | 2020-01-04 | [yes](https://github.com/gheitmann/Trakt) | [Release](https://github.com/gheitmann/Trakt/releases/latest) | - | based on 6.0.7.466, loads in x86 and x64 |
 | WifiRemote | ✅ 1.39 | 0.8.5.1 → 0.8.5.2026 | 2026-12-14 | 2024-01-30 | [yes](https://github.com/gheitmann/WifiRemote) | [Release](https://github.com/gheitmann/WifiRemote/releases/latest) | - | upstream source andrewjswan/WifiRemote |
 | GUIWikipedia | ✅ 1.39 | 1.39.0.6 | 2026-12-10 | - | [yes](https://github.com/gheitmann/GUIWikipedia) | [Release](https://github.com/gheitmann/GUIWikipedia/releases/latest) | - | own port |
@@ -181,6 +180,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MyMenu | ✅ 1.39 | 1.5.0 → 1.5.0.0 | - | 2013-12-27 | no | - | - | - |
 | MyPipes | ✅ 1.39 | 0.1.0.0 → 0.1.0.2 | - | 2010-10-31 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyPipes/) | - | - | SVN MyPipes; 83 missing skin/texture/sound assets recovered; clean MPE1 with Titan skin assets (44 files); window 426144 opens and renders 3x2 pipe board, tiles, cursor and status panel in x64 Titan client; release gheitmann/MyPipes v0.1.0.2 (MPE1 732,457 B + SHA256) passes preflight and client smoke |
 | MyShares | ✅ 1.39 | 0.1.1.0 | - | 2011-10-15 | no | - | - | - |
+| MySleepTimer | ✅ 1.39 | 2.0.3.0 | - | 2015-01-28 | no | - | [thread](https://forum.team-mediaportal.com/threads/mysleeptimer.47353) | - |
 | NotificationBar | ✅ 1.39 | 0.8.3.0 | - | 2012-08-05 | [yes](https://code.google.com/archive/p/mpnotificationbar/) | - | - | Google Code archive; rebuilt AnyCPU for 1.39 (x64+x86, 0 errors); CompatibleVersion 1.39.0.0; clean MPE1 19,396 B (4 files) with Titan NotificationBar.xml and Notification/Warning PNG; preflight PASS; x64+x86 client smoke PASS; overlay verified on x64 Titan BasicHome (information icon + text); release gheitmann/NotificationBar v0.8.3.0 |
 | One Button Music | ✅ 1.39 | 2.0.2 → 2.0.2.0 | - | 2011-11-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | - | SVN OneButtonMusic; process plugin loads and starts in x64 and x86; release gheitmann/OneButtonMusic v2.0.2.0 (MPE1 20,818 B + SHA256) passes preflight and client smoke |
 | ShortCut'er | ✅ 1.39 | 2.1.3 → 2.1.3.0 | - | 2015-02-01 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | - | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN ShortCuter&SkinEditor; OutputType WinExe->Library, CompatibleVersion 1.39.0.0; 43 icons recovered from SVN; clean MPE1 726,245 B with Titan dialog skin and icons (45 files; built in &-free temp path because MPEMaker hangs on & in path); process plugin starts in x64 test client; release gheitmann/ShortCuter v2.1.3.0 passes preflight and client smoke |
@@ -341,9 +341,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 17 |
+| Skins ported by this project | 18 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 24 |
+| Other skins in the repository | 23 |
 | Plugins running on 1.39 | 100 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
