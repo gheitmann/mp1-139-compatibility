@@ -70,9 +70,8 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | PureVisionHD Metro | not tested | 5.1.1 | 2012-01-25 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
 | PureVision | not tested | 5.1 | 2012-01-24 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
 | PureVisionHD Blue | not tested | 5.1 | 2012-01-24 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
-| Black Glass | not tested | 2.8.1 | 2012-01-01 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
-| Black Glass HD | not tested | 2.8.1 | 2012-01-01 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
-| Black Glass Nova | not tested | 1.5.0 | 2011-12-23 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
+| Black Glass HD | not tested | 2.8.1 | 2012-01-01 | - | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
+| Black Glass Nova | not tested | 1.5.0 | 2011-12-23 | - | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Xmas AddOn for Default wide skin | not tested | 2011 | 2011-12-22 | - | no | - | ysmp · [forum](https://forum.team-mediaportal.com/forums/default-skins-feedback.541/) | - |
 | Xmas AddOn for Defaut (4x3) skin | not tested | 2011 | 2011-12-13 | - | no | - | ysmp · [forum](https://forum.team-mediaportal.com/forums/default-skins-feedback.541/) | - |
 | Fidelity Skin | not tested | 1.4.0.0 | 2011-10-06 | - | no | - | Harley · [forum](https://forum.team-mediaportal.com/forums/fidelity.527/) | 2013-04-03 Fidelity version 1.5 (Uno... |
@@ -82,7 +81,8 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Maya Skin | not tested | 1.0 | 2010-10-30 | - | no | - | dlarge500 · [forum](https://forum.team-mediaportal.com/forums/maya.520/) | 2024-11-14 MayaHD 1.6.0.0 stable ***... |
 | Xface Skin | not tested | 1.9 | 2010-10-30 | - | no | - | Harley · [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready f... |
 | CLR | not tested | 1.1 | 2010-10-25 | - | no | - | cul8er · [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - |
-| Black Glass Nova HD | not tested | 1.5.0 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
+| Black Glass | ✅ 1.39 | 2.8.1 → 2.8.1.999 | - | 2012-01-01 | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
+| Black Glass Nova HD | not tested | 1.5.0 | - | - | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Four2Three | not tested | 1.0 | - | - | no | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/support-thread-for-four2three.132766/#post-1161491) | - |
 | Original Weather Logo(s)Pack | not tested | 1.0.0.0 | - | - | no | - | RicDigital · [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - |
 | X-Factor | not tested | - | - | - | no | - | cul8er · [forum](https://forum.team-mediaportal.com/forums/x-factor.316/) | 2014-06-12 x-factor 2 modification |
@@ -119,7 +119,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MySleepTimer | ✅ 1.39 | 2.0.3.0 | 2026-12-14 | 2015-01-28 | [yes](https://github.com/gheitmann/MySleepTimer) | [Release](https://github.com/gheitmann/MySleepTimer/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/mysleeptimer.47353) | - |
 | Trailers | ✅ 1.39 | 1.3.0.1 → 1.3.5.126 | 2026-12-14 | 2020-02-23 | [yes](https://github.com/gheitmann/Trailers) | [Release](https://github.com/gheitmann/Trailers/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/new-trailers-plugin.122644) | needs OnlineVideos |
 | Trakt | ✅ 1.39 | 6.0.3.0 → 6.0.7.999 | 2026-12-14 | 2020-01-04 | [yes](https://github.com/gheitmann/Trakt) | [Release](https://github.com/gheitmann/Trakt/releases/latest) | - | based on 6.0.7.466, loads in x86 and x64 |
-| Video Background Auto Switcher | ✅ 1.39 | 1.0.5.1 | 2026-12-14 | - | [yes](https://github.com/gheitmann/VideoBackgroundAutoSwitcher) | [Release](https://github.com/gheitmann/VideoBackgroundAutoSwitcher/releases/latest) | - | - |
 | WifiRemote | ✅ 1.39 | 0.8.5.1 → 0.8.5.2026 | 2026-12-14 | 2024-01-30 | [yes](https://github.com/gheitmann/WifiRemote) | [Release](https://github.com/gheitmann/WifiRemote/releases/latest) | - | upstream source andrewjswan/WifiRemote |
 | GUIWikipedia | ✅ 1.39 | 1.39.0.6 | 2026-12-10 | - | [yes](https://github.com/gheitmann/GUIWikipedia) | [Release](https://github.com/gheitmann/GUIWikipedia/releases/latest) | - | own port |
 | MailTip | ✅ 1.39 | 1.4.1 → 2.1.0 | 2026-12-10 | 2016-02-20 | [yes](https://github.com/gheitmann/MailTip) | [Release](https://github.com/gheitmann/MailTip/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/mailtip-plugin-v0-3-13-for-mediaportal-1-3-0-and-higher.123070) | own port |
@@ -188,6 +187,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | ShortCut'er | ✅ 1.39 | 2.1.3 → 2.1.3.0 | - | 2015-02-01 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | - | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN ShortCuter&SkinEditor; OutputType WinExe->Library, CompatibleVersion 1.39.0.0; 43 icons recovered from SVN; clean MPE1 726,245 B with Titan dialog skin and icons (45 files; built in &-free temp path because MPEMaker hangs on & in path); process plugin starts in x64 test client; release gheitmann/ShortCuter v2.1.3.0 passes preflight and client smoke |
 | SkinInfo | ✅ 1.39 | 1.0.0 | - | 2023-11-23 | no | - | - | official release by PBK, AnyCPU, loads in x86 and x64 |
 | Translator | ✅ 1.39 | 1.0 → 1.0.0.999 | - | - | [yes](https://code.google.com/archive/p/mp-translator/) | - | - | mp-translator source rebuilt AnyCPU against 1.39 (0 errors); CompatibleVersion 1.39.0.0; assembly/file 1.0.0.999; obsolete output/post-build paths fixed, sgen disabled; DefaultWide + added Titan skins; clean MPE1 140,041 B (7 files); preflight PASS; x64 smoke PASS; Titan window renders Translator UI (DictCC, Englisch to Deutsch) without errors; release gheitmann/Translator v1.0.0.999; external translation request/virtual keyboard not tested |
+| Video Background Auto Switcher | ✅ 1.39 | 1.0.5.1 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/VideoBackgroundAutoSwitcher) | - | - | - |
 | W7 Caller ID | ✅ 1.39 | 3.0.1.0 → 1.3.0.0 | - | 2013-03-12 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | - | SVN CallerId; builds x64 AnyCPU; Outlook lookup late-bound (no Office PIA); CallerIdPlugin and ISDN Caller-ID start in x64 and x86 (ISDN reports no CAPI card); release gheitmann/CallerId v1.3.0.0 (MPE1 86,378 B + SHA256) passes preflight and client smoke (x64 + x86) |
 | WiFiManager | ✅ 1.39 | 1.1.0 → 1.1.0.0 | - | 2013-09-22 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/WiFiManager/) | - | - | SVN WiFiManager; new Titan skin XML (title, Scan, Refresh List, facade controls), missing hover/Secure/WiFi PNGs recovered; clean MPE1 61,741 B (5 files); window 4855 opens and renders in x64 Titan client; WLAN enumeration requires WLAN API access (non-elevated test got access denied, no networks listed); release gheitmann/WiFiManager v1.1.0.0 passes preflight and smoke |
 | World Weather Lite (SharpDX) | ✅ 1.39 | 1.3.4 | - | 2024-01-28 | no | - | [thread](https://forum.team-mediaportal.com/threads/world-weather-lite-sharpdx-1-1-0.141119) | x64, SharpDX: loads in the 1.39 x64 client (file version 1.3.4.0, 1213 ms); its source repo epbk/MediaPortal-1-Plugins is 404, but the binary is unobfuscated (60 readable types, ILSpy-recoverable); installs HtmlAgilityPack 1.11.46 into %Base% |
@@ -341,9 +341,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 12 |
+| Skins ported by this project | 13 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 29 |
+| Other skins in the repository | 28 |
 | Plugins running on 1.39 | 100 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
