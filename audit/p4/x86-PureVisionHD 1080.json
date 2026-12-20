@@ -2,24 +2,24 @@
  "arch": "x86",
  "skin": "PureVisionHD 1080",
  "log_exists": true,
- "skin_line": "[2026-12-20 10:11:23,864] [Log    ] [MPMain   ] [INFO ] - Main: Skin is PureVisionHD 1080 using theme Brave New World",
+ "skin_line": "[2026-12-20 11:34:27,851] [Log    ] [MPMain   ] [INFO ] - Main: Skin is PureVisionHD 1080 using theme Brave New World",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-PureVisionHD 1080.png",
  "screenshot_exists": true,
- "screenshot_bytes": 770170,
+ "screenshot_bytes": 1110075,
  "capture_rc": 0,
- "capture_out": "gefundene Fenster: []\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-PureVisionHD 1080.png (1952, 1148)\n",
+ "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-PureVisionHD 1080.png (1952, 1148)\n",
  "log_errors": [
-  "[2026-12-20 10:11:28,633] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
-  "[2026-12-20 10:11:47,694] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
-  "[2026-12-20 10:11:54,256] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
-  "[2026-12-20 10:11:54,660] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-20 10:12:08,772] [Error  ] [11       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception",
-  "[2026-12-20 10:12:19,289] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-20 10:12:23,963] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-20 10:12:23,967] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-20 10:12:23,968] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-20 10:12:24,036] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows"
+  "[2026-12-20 11:34:31,945] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-20 11:34:33,330] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-20 11:34:35,003] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-20 11:34:35,051] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-20 11:34:43,648] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-20 11:34:48,201] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-20 11:34:48,204] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-20 11:34:48,205] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-20 11:34:48,222] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-20 11:34:54,380] [Error  ] [10       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
  ],
  "log_error_count": 10,
- "finished": "2026-12-20T10:12:28"
+ "finished": "2026-12-20T11:35:03"
 }

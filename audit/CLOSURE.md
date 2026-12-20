@@ -64,16 +64,15 @@ were stripped or reduced.
   discovery by installing providers under `%Plugins%\Windows\SubtitleDownloaders`.
 - P4 full clients (`audit-full-x64`, `audit-full-x86`) contain all 98 P3-pass
   packages (0 install errors each) plus six extra skins: aMPed 4.1.0, TITANIUS
-  1.8.0.0, MayaHD 1.8.0.0, and the official PureVisionHD 1080 12.6,
-  PureVisionHD 1080 Xmas 2026 and LCARS 11.5 packages. The 16 selectable skin
-  roots were rendered and captured on x64 and x86: 13 render usable Basic Home
-  (10 standard roots, aMPed, TITANIUS, LCARS); MayaHD, PureVisionHD 1080 and
-  PureVisionHD 1080 Xmas are documented as partial (skin/frame renders, no
-  Basic Home tiles/menu on clean client; raw placeholder text only). 32 matrix
-  screenshots plus 2 MayaHD classic-Home screenshots (1952x1148) are in
-  `audit/p4/`.
+  1.8.0.0, MayaHD 1.8.0.1, and the official PureVisionHD 1080 12.6,
+  PureVisionHD 1080 Xmas 2026 and LCARS 11.5 packages. All 16 selectable skin
+  roots render usable Basic Home on x64 and x86: MayaHD 1.8.0.1 now uses a
+  static menu (also fixes classic Home); PureVisionHD 1080/Xmas render tiles
+  with BasicHome layout `Horizontal (scroll)` (package default `Horizon` is
+  empty on 1.39). 32 matrix screenshots plus 2 MayaHD classic-Home screenshots
+  (1952x1148) are in `audit/p4/`.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 155 (2026-12-20), matching the final counts.
+  1079115779, version 156 (2026-12-20), matching the final counts.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
