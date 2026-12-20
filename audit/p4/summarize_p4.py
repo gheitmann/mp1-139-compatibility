@@ -3,7 +3,7 @@ import json, os
 from PIL import Image, ImageDraw
 
 OUT = r'C:\OpenCode\mp-tools\audit\p4'
-skins = ['Titan', 'Apollo', 'Ares', 'Avalon', 'Backdrop', 'DefaultWideHD', 'mustayaluca', 'StreamedMP', 'Xtreme', 'Avallanche', 'aMPed', 'TITANIUS', 'MayaHD']
+skins = ['Titan', 'Apollo', 'Ares', 'Avalon', 'Backdrop', 'DefaultWideHD', 'mustayaluca', 'StreamedMP', 'Xtreme', 'Avallanche', 'aMPed', 'TITANIUS', 'MayaHD', 'PureVisionHD 1080', 'PureVisionHD 1080 XMAS 2026', 'LCARS']
 rows = []
 for arch in ('x64', 'x86'):
     for s in skins:
