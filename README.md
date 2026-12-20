@@ -59,7 +59,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | PureVisionHD Xmas Edition | 1.39 official | 12.6 | 2026-11-28 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/purevisionhd-1080.28714) | 2026-11-28 PureVisionHD 1080 |
 | DefaultWide HD | core | 1.4 | 2026-07-18 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DefaultWideHD) | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/defaultwide-hd.128001) | - |
 | LCARS | 1.39 official | 11.5 | 2023-11-18 | - | no | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - |
-| StreamedMP HD Theme | superseded | - | 2013-03-24 | - | [yes](https://github.com/gheitmann/StreamedMP) | [Release](https://github.com/gheitmann/StreamedMP/releases/latest) | m3rcury · [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support |
+| StreamedMP HD Theme | superseded | - | 2013-03-24 | - | no | - | m3rcury · [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support |
 | PureVisionHD | not tested | 5.2 | 2012-07-10 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
 | PureVisionHD Horizon | not tested | 5.2 | 2012-03-18 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
 | PureVisionHD Metro | not tested | 5.1.1 | 2012-01-25 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
@@ -72,7 +72,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Weather Backdrops for BleazleWide V8.1 | not tested | 1 | 2010-11-01 | - | no | - | Bleazle · [forum](https://forum.team-mediaportal.com/forums/bleazle.311/) | 2015-02-20 BleazleWide V8.1.1.0 for ... |
 | Black & White 1080 | not tested | 1.6 | 2010-10-30 | - | no | - | aj1405 · [forum](https://forum.team-mediaportal.com/forums/black-white-1080p.286/) | 2013-08-13 Black &amp; White 1080 v1.6 |
 | BleazleWide 8.1.1.0 | not tested | 8.1.1.0 | 2010-10-30 | - | no | - | Bleazle · [forum](https://forum.team-mediaportal.com/forums/bleazle.311/) | 2015-02-20 BleazleWide V8.1.1.0 for ... |
-| Xface Skin | not tested | 1.9 | 2010-10-30 | - | no | - | Harley · [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready f... |
 | Athena | ✅ 1.39 | 1.1.0.0 → 1.1.0.999 | - | 2014-06-03 | [yes](https://github.com/gheitmann/Athena) | [Release](https://github.com/gheitmann/Athena/releases/latest) | wizard123 · [forum](https://forum.team-mediaportal.com/forums/athena.672/) | 2015-05-13 General Talk |
 | Black Glass | ✅ 1.39 | 2.8.1 → 2.8.1.999 | - | 2012-01-01 | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Black Glass Nova HD | not tested | 1.5.0 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
@@ -86,6 +85,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | StreamedMP | ✅ 1.39 | 3.2.1.0 → 3.2.3 | - | 2017-11-04 | [yes](https://github.com/gheitmann/StreamedMPMOD) | [Release](https://github.com/gheitmann/StreamedMPMOD/releases/latest) | ltfearme · [forum](https://forum.team-mediaportal.com/forums/streamedmp.301/) | 2025-10-23 StreamedMP MP x64 support |
 | StreamedMP MOD | ✅ 1.39 | 3.1.0.3495 → 3.1.3495.999 | - | 2016-02-29 | [yes](https://github.com/gheitmann/StreamedMPMOD) | [Release](https://github.com/gheitmann/StreamedMPMOD/releases/latest) | m3rcury · [thread](https://forum.team-mediaportal.com/threads/mod-movingpictures-tvseries-layouts.86305) | 2025-10-23 StreamedMP MP x64 support |
 | X-Factor | ✅ 1.39 | 1.0.0.999 | - | - | [yes](https://github.com/gheitmann/XFactor) | [Release](https://github.com/gheitmann/XFactor/releases/latest) | cul8er · [forum](https://forum.team-mediaportal.com/forums/x-factor.316/) | 2014-06-12 x-factor 2 modification |
+| Xface Skin | ✅ 1.39 | 1.9 → 1.0.1.999 | - | 2010-10-30 | [yes](https://github.com/gheitmann/Xface) | [Release](https://github.com/gheitmann/Xface/releases/latest) | Harley · [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready f... |
 | Xtreme | ✅ 1.39 | 1.9.0.0 → 1.9.1 | - | 2025-07-07 | [yes](https://github.com/gheitmann/XtremeExtensionPack) | [Release](https://github.com/gheitmann/XtremeExtensionPack/releases/latest) | marduk65 · [thread](https://forum.team-mediaportal.com/threads/themes-mods-addons-for-skin-xtreme.112445) | 2025-07-07 Skin Xtreme (Widescreen 1... |
 | Xtreme eXtension Pack | ✅ 1.39 | 1.3.0.0 → 1.3.0.999 | - | 2018-04-10 | [yes](https://github.com/gheitmann/XtremeExtensionPack) | [Release](https://github.com/gheitmann/XtremeExtensionPack/releases/latest) | marduk65 · [forum](https://forum.team-mediaportal.com/forums/xtreme.687/) | 2025-07-07 Skin Xtreme (Widescreen 1... |
 
@@ -341,9 +341,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 22 |
+| Skins ported by this project | 23 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 19 |
+| Other skins in the repository | 18 |
 | Plugins running on 1.39 | 100 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
