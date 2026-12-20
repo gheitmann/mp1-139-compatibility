@@ -72,7 +72,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Weather Backdrops for BleazleWide V8.1 | not tested | 1 | 2010-11-01 | - | no | - | Bleazle · [forum](https://forum.team-mediaportal.com/forums/bleazle.311/) | 2015-02-20 BleazleWide V8.1.1.0 for ... |
 | Black & White 1080 | not tested | 1.6 | 2010-10-30 | - | no | - | aj1405 · [forum](https://forum.team-mediaportal.com/forums/black-white-1080p.286/) | 2013-08-13 Black &amp; White 1080 v1.6 |
 | BleazleWide 8.1.1.0 | not tested | 8.1.1.0 | 2010-10-30 | - | no | - | Bleazle · [forum](https://forum.team-mediaportal.com/forums/bleazle.311/) | 2015-02-20 BleazleWide V8.1.1.0 for ... |
-| Maya Skin | not tested | 1.0 | 2010-10-30 | - | no | - | dlarge500 · [forum](https://forum.team-mediaportal.com/forums/maya.520/) | 2024-11-14 MayaHD 1.6.0.0 stable ***... |
+| Maya Skin | not tested | 1.0 | 2010-10-30 | - | [yes](https://github.com/gheitmann/Maya) | [Release](https://github.com/gheitmann/Maya/releases/latest) | dlarge500 · [forum](https://forum.team-mediaportal.com/forums/maya.520/) | 2024-11-14 MayaHD 1.6.0.0 stable ***... |
 | Xface Skin | not tested | 1.9 | 2010-10-30 | - | no | - | Harley · [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready f... |
 | CLR | not tested | 1.1 | 2010-10-25 | - | no | - | cul8er · [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - |
 | Athena | ✅ 1.39 | 1.1.0.0 → 1.1.0.999 | - | 2014-06-03 | [yes](https://github.com/gheitmann/Athena) | [Release](https://github.com/gheitmann/Athena/releases/latest) | wizard123 · [forum](https://forum.team-mediaportal.com/forums/athena.672/) | 2015-05-13 General Talk |
@@ -341,9 +341,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 18 |
+| Skins ported by this project | 19 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 23 |
+| Other skins in the repository | 22 |
 | Plugins running on 1.39 | 100 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
