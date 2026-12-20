@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+import json, os
+from PIL import Image, ImageDraw
+
+OUT = r'C:\OpenCode\mp-tools\audit\p4'
+skins = ['Titan', 'Apollo', 'Ares', 'Avalon', 'Backdrop', 'DefaultWideHD', 'mustayaluca', 'StreamedMP', 'Xtreme', 'Avallanche', 'aMPed', 'TITANIUS', 'MayaHD']
+rows = []
+for arch in ('x64', 'x86'):
+    for s in skins:
+        p = os.path.join(OUT, f'{arch}-{s}.json')
+        if not os.path.exists(p):
+            continue
+        d = json.load(open(p, encoding='utf-8'))
+        png = os.path.join(OUT, f'{arch}-{s}.png')
+        im = Image.open(png).convert('RGB')
+        w, h = im.size
+        px = im.resize((32, 32))
+        vals = list(px.getdata())
+        nonblack = sum(1 for r, g, b in vals if r + g + b > 30) / len(vals)
+        rows.append((arch, s, w, h, d.get('screenshot_bytes', 0), d.get('log_error_count'), d.get('skin_line', '')[40:], round(nonblack, 2)))
+
+for r in rows:
+    print(r)
+
+# contact sheet x64 (3 columns x 4 rows)
+cols = 3
+rows_n = (len(skins) + cols - 1) // cols
+thumb_w, thumb_h = 640, 376
+sheet = Image.new('RGB', (thumb_w * cols, (thumb_h + 22) * rows_n), (20, 20, 20))
+dr = ImageDraw.Draw(sheet)
+for i, s in enumerate(skins):
+    png = os.path.join(OUT, f'x64-{s}.png')
+    if not os.path.exists(png):
+        continue
+    im = Image.open(png).convert('RGB').resize((thumb_w, thumb_h))
+    x = (i % cols) * thumb_w
+    y = (i // cols) * (thumb_h + 22)
+    sheet.paste(im, (x, y + 22))
+    dr.text((x + 5, y + 4), s, fill=(255, 255, 255))
+sheet.save(os.path.join(OUT, 'contact-x64.png'))
+print('sheet saved', len(skins), 'skins')

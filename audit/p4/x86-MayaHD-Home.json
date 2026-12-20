@@ -1,0 +1,28 @@
+{
+ "arch": "x86",
+ "skin": "MayaHD",
+ "log_exists": true,
+ "skin_line": "[2026-12-20 02:59:32,031] [Log    ] [MPMain   ] [INFO ] - Main: Skin is MayaHD using theme Skin default",
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-MayaHD-Home.png",
+ "screenshot_exists": true,
+ "screenshot_bytes": 2173663,
+ "capture_rc": 0,
+ "capture_out": "gefundene Fenster: ['MediaPortal - Home']\nFenster 'MediaPortal - Home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-MayaHD.png (1952, 1148)\n",
+ "log_errors": [
+  "[2026-12-20 02:59:34,200] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-20 02:59:35,877] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-20 02:59:35,894] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-20 02:59:36,189] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-20 02:59:40,227] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-20 02:59:40,257] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-20 02:59:41,456] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-20 02:59:42,847] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-20 02:59:42,850] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-20 02:59:42,851] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-20 02:59:42,863] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-20 02:59:55,285] [Error  ] [10       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+ ],
+ "log_error_count": 12,
+ "finished": "2026-12-20T03:00:06",
+ "variant": "classic home (startbasichome=no)"
+}
