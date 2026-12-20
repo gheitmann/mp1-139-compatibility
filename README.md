@@ -59,7 +59,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | PureVisionHD Xmas Edition | 1.39 official | 12.6 | 2026-11-28 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/purevisionhd-1080.28714) | 2026-11-28 PureVisionHD 1080 |
 | DefaultWide HD | core | 1.4 | 2026-07-18 | - | [yes](https://github.com/Mediaportal-Plugin-Team/DefaultWideHD) | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/defaultwide-hd.128001) | - |
 | LCARS | 1.39 official | 11.5 | 2023-11-18 | - | no | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/lcars-wide-16-9.33815) | - |
-| Athena | not tested | 1.1.0.0 | 2014-06-03 | - | no | - | wizard123 · [forum](https://forum.team-mediaportal.com/forums/athena.672/) | 2015-05-13 General Talk |
 | Frames | not tested | 1.4.2 | 2013-11-17 | - | no | - | Lbr_Lion · [forum](https://forum.team-mediaportal.com/forums/frames.640/) | 2021-03-05 Frames for MediaPortal 1.... |
 | StreamedMP HD Theme | superseded | - | 2013-03-24 | - | [yes](https://github.com/gheitmann/StreamedMP) | [Release](https://github.com/gheitmann/StreamedMP/releases/latest) | m3rcury · [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support |
 | PureVisionHD | not tested | 5.2 | 2012-07-10 | - | [yes](https://github.com/Mediaportal-Plugin-Team/PureVisionHD) | - | catavolt · [forum](https://forum.team-mediaportal.com/forums/purevision.258/) | 2026-11-28 PureVisionHD 1080 |
@@ -79,6 +78,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Maya Skin | not tested | 1.0 | 2010-10-30 | - | no | - | dlarge500 · [forum](https://forum.team-mediaportal.com/forums/maya.520/) | 2024-11-14 MayaHD 1.6.0.0 stable ***... |
 | Xface Skin | not tested | 1.9 | 2010-10-30 | - | no | - | Harley · [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready f... |
 | CLR | not tested | 1.1 | 2010-10-25 | - | no | - | cul8er · [forum](https://forum.team-mediaportal.com/forums/mediaportal-1-skins.50/) | - |
+| Athena | ✅ 1.39 | 1.1.0.0 → 1.1.0.999 | - | 2014-06-03 | [yes](https://github.com/gheitmann/Athena) | [Release](https://github.com/gheitmann/Athena/releases/latest) | wizard123 · [forum](https://forum.team-mediaportal.com/forums/athena.672/) | 2015-05-13 General Talk |
 | Black Glass | ✅ 1.39 | 2.8.1 → 2.8.1.999 | - | 2012-01-01 | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Black Glass Nova HD | not tested | 1.5.0 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/BlackGlass) | - | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Four2Three | not tested | 1.0 | - | - | no | - | catavolt · [thread](https://forum.team-mediaportal.com/threads/support-thread-for-four2three.132766/#post-1161491) | - |
@@ -116,7 +116,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | MyMenu | ✅ 1.39 | 1.5.0 → 1.5.0.0 | 2026-12-14 | 2013-12-27 | [yes](https://github.com/gheitmann/MyMenu) | [Release](https://github.com/gheitmann/MyMenu/releases/latest) | - | - |
 | MyShares | ✅ 1.39 | 0.1.1.0 | 2026-12-14 | 2011-10-15 | [yes](https://github.com/gheitmann/MyShares) | [Release](https://github.com/gheitmann/MyShares/releases/latest) | - | - |
 | MySleepTimer | ✅ 1.39 | 2.0.3.0 | 2026-12-14 | 2015-01-28 | [yes](https://github.com/gheitmann/MySleepTimer) | [Release](https://github.com/gheitmann/MySleepTimer/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/mysleeptimer.47353) | - |
-| Trailers | ✅ 1.39 | 1.3.0.1 → 1.3.5.126 | 2026-12-14 | 2020-02-23 | [yes](https://github.com/gheitmann/Trailers) | [Release](https://github.com/gheitmann/Trailers/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/new-trailers-plugin.122644) | needs OnlineVideos |
 | Trakt | ✅ 1.39 | 6.0.3.0 → 6.0.7.999 | 2026-12-14 | 2020-01-04 | [yes](https://github.com/gheitmann/Trakt) | [Release](https://github.com/gheitmann/Trakt/releases/latest) | - | based on 6.0.7.466, loads in x86 and x64 |
 | WifiRemote | ✅ 1.39 | 0.8.5.1 → 0.8.5.2026 | 2026-12-14 | 2024-01-30 | [yes](https://github.com/gheitmann/WifiRemote) | [Release](https://github.com/gheitmann/WifiRemote/releases/latest) | - | upstream source andrewjswan/WifiRemote |
 | GUIWikipedia | ✅ 1.39 | 1.39.0.6 | 2026-12-10 | - | [yes](https://github.com/gheitmann/GUIWikipedia) | [Release](https://github.com/gheitmann/GUIWikipedia/releases/latest) | - | own port |
@@ -186,6 +185,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | One Button Music | ✅ 1.39 | 2.0.2 → 2.0.2.0 | - | 2011-11-28 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/OneButtonMusic/) | - | - | SVN OneButtonMusic; process plugin loads and starts in x64 and x86; release gheitmann/OneButtonMusic v2.0.2.0 (MPE1 20,818 B + SHA256) passes preflight and client smoke |
 | ShortCut'er | ✅ 1.39 | 2.1.3 → 2.1.3.0 | - | 2015-02-01 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/ShortCuter&amp;SkinEditor/) | - | [thread](https://forum.team-mediaportal.com/threads/shortcuter-plugin-v2.121721) | SVN ShortCuter&SkinEditor; OutputType WinExe->Library, CompatibleVersion 1.39.0.0; 43 icons recovered from SVN; clean MPE1 726,245 B with Titan dialog skin and icons (45 files; built in &-free temp path because MPEMaker hangs on & in path); process plugin starts in x64 test client; release gheitmann/ShortCuter v2.1.3.0 passes preflight and client smoke |
 | SkinInfo | ✅ 1.39 | 1.0.0 | - | 2023-11-23 | no | - | - | official release by PBK, AnyCPU, loads in x86 and x64 |
+| Trailers | ✅ 1.39 | 1.3.0.1 → 1.3.5.126 | - | 2020-02-23 | [yes](https://github.com/Mediaportal-Plugin-Team/Trailers) | - | [thread](https://forum.team-mediaportal.com/threads/new-trailers-plugin.122644) | needs OnlineVideos |
 | Translator | ✅ 1.39 | 1.0 → 1.0.0.999 | - | - | [yes](https://code.google.com/archive/p/mp-translator/) | - | - | mp-translator source rebuilt AnyCPU against 1.39 (0 errors); CompatibleVersion 1.39.0.0; assembly/file 1.0.0.999; obsolete output/post-build paths fixed, sgen disabled; DefaultWide + added Titan skins; clean MPE1 140,041 B (7 files); preflight PASS; x64 smoke PASS; Titan window renders Translator UI (DictCC, Englisch to Deutsch) without errors; release gheitmann/Translator v1.0.0.999; external translation request/virtual keyboard not tested |
 | Video Background Auto Switcher | ✅ 1.39 | 1.0.5.1 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/VideoBackgroundAutoSwitcher) | - | - | - |
 | W7 Caller ID | ✅ 1.39 | 3.0.1.0 → 1.3.0.0 | - | 2013-03-12 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/CallerId/) | - | - | SVN CallerId; builds x64 AnyCPU; Outlook lookup late-bound (no Office PIA); CallerIdPlugin and ISDN Caller-ID start in x64 and x86 (ISDN reports no CAPI card); release gheitmann/CallerId v1.3.0.0 (MPE1 86,378 B + SHA256) passes preflight and client smoke (x64 + x86) |
@@ -341,9 +341,9 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 14 |
+| Skins ported by this project | 15 |
 | Skins shipped with MediaPortal 1.39 | 1 |
-| Other skins in the repository | 27 |
+| Other skins in the repository | 26 |
 | Plugins running on 1.39 | 100 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
