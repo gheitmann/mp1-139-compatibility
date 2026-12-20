@@ -58,7 +58,7 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   empty on 1.39). 32 matrix screenshots plus 2 MayaHD classic-Home screenshots
   (1952x1148) are in `audit/p4/`.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 174 (2026-12-20), matching the final counts.
+  1079115779, version 175 (2026-12-20), matching the final counts.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
