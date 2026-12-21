@@ -2,23 +2,23 @@
  "arch": "x64",
  "skin": "Xface",
  "log_exists": true,
- "skin_line": "[2026-12-21 00:23:53,127] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Xface using theme Skin default",
+ "skin_line": "[2026-12-21 02:25:26,657] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Xface using theme Skin default",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Xface.png",
  "screenshot_exists": true,
- "screenshot_bytes": 447772,
+ "screenshot_bytes": 449324,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1398x835\nPrintWindow: 1\nGetDIBits Zeilen: 835\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Xface.png (1398, 835)\n",
  "log_errors": [
-  "[2026-12-21 00:24:03,026] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MediaPortal.Dialogs.StandardKeyboard Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt. Dialogs    bei MediaPortal.Dialogs.StandardKeyboard.Init()",
-  "[2026-12-21 00:24:03,213] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
-  "[2026-12-21 00:24:05,121] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
-  "[2026-12-21 00:24:05,142] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-21 00:24:11,582] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-21 00:24:14,626] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 00:24:14,630] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 00:24:14,632] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 00:24:14,657] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows"
+  "[2026-12-21 02:25:28,336] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MediaPortal.Dialogs.StandardKeyboard Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt. Dialogs    bei MediaPortal.Dialogs.StandardKeyboard.Init()",
+  "[2026-12-21 02:25:30,058] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-21 02:25:36,191] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-21 02:25:40,579] [Error  ] [MPMain   ] [ERROR] - NetworkDriveReconnector: reconnect Y: -> \\\\127.0.0.1\\audit_missing_share failed (error 67)",
+  "[2026-12-21 02:25:40,736] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 02:25:40,739] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 02:25:40,740] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 02:25:40,756] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-21 02:25:49,566] [Error  ] [41       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
  ],
  "log_error_count": 9,
- "finished": "2026-12-21T00:24:24"
+ "finished": "2026-12-21T02:26:00"
 }

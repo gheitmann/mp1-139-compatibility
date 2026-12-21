@@ -2,23 +2,22 @@
  "arch": "x64",
  "skin": "Athena",
  "log_exists": true,
- "skin_line": "[2026-12-21 00:11:41,983] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Athena using theme Skin default",
+ "skin_line": "[2026-12-21 02:16:37,446] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Athena using theme Skin default",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Athena.png",
  "screenshot_exists": true,
- "screenshot_bytes": 1559376,
+ "screenshot_bytes": 1560930,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Athena.png (1952, 1148)\n",
  "log_errors": [
-  "[2026-12-21 00:11:51,516] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
-  "[2026-12-21 00:11:53,200] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
-  "[2026-12-21 00:11:53,218] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-21 00:11:59,944] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-21 00:12:03,169] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 00:12:03,173] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 00:12:03,174] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 00:12:03,195] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
-  "[2026-12-21 00:12:12,579] [Error  ] [54       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+  "[2026-12-21 02:16:40,943] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-21 02:16:47,751] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-21 02:16:52,279] [Error  ] [MPMain   ] [ERROR] - NetworkDriveReconnector: reconnect Y: -> \\\\127.0.0.1\\audit_missing_share failed (error 67)",
+  "[2026-12-21 02:16:52,408] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 02:16:52,410] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 02:16:52,411] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 02:16:52,425] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-21 02:17:00,447] [Error  ] [49       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
  ],
- "log_error_count": 9,
- "finished": "2026-12-21T00:12:13"
+ "log_error_count": 8,
+ "finished": "2026-12-21T02:17:11"
 }
