@@ -2,23 +2,15 @@
  "arch": "x86",
  "skin": "Fidelity 1.4",
  "log_exists": true,
- "skin_line": "[2026-12-21 06:43:03,698] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Fidelity 1.4 using theme Skin default",
+ "skin_line": "[2026-12-21 06:49:27,661] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Fidelity 1.4 using theme Skin default",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Fidelity 1.4.png",
  "screenshot_exists": true,
- "screenshot_bytes": 384328,
+ "screenshot_bytes": 384561,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1312x788\nPrintWindow: 1\nGetDIBits Zeilen: 788\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Fidelity 1.4.png (1312, 788)\n",
  "log_errors": [
-  "[2026-12-21 06:43:07,376] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
-  "[2026-12-21 06:43:07,911] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
-  "[2026-12-21 06:43:13,181] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
-  "[2026-12-21 06:43:16,613] [Error  ] [MPMain   ] [ERROR] - NetworkDriveReconnector: reconnect Y: -> \\\\127.0.0.1\\audit_missing_share failed (error 67)",
-  "[2026-12-21 06:43:16,735] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 06:43:16,738] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 06:43:16,739] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
-  "[2026-12-21 06:43:16,755] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
-  "[2026-12-21 06:43:26,650] [Error  ] [52       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+  "[2026-12-21 06:49:31,881] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!"
  ],
- "log_error_count": 9,
- "finished": "2026-12-21T06:43:45"
+ "log_error_count": 1,
+ "finished": "2026-12-21T06:50:04"
 }

@@ -59,3 +59,18 @@ Notes:
 - Full clients now load 115 packages; screenshots were taken with a 50 s wait so startup plugins finish before capture.
 - Port defects found and fixed during this matrix pass: legacy `<type>togglebutton</type>` controls in Fidelity, Reflex, Maya, X-Factor and CLR mapped to `<type>button</type>` (new package releases); StreamedMP MOD rebuilt to install into `%Skin%\StreamedMP` instead of a separate `StreamedMP MOD` folder; Fidelity progress1/duplicate IDs and Reflex missing warning-icon.png cleaned up (Fidelity 1.4.1.2, Reflex 0.0.1.4).
 - Residual log lines are baseline/optional-plugin notices (FritzBox localization folder, MPlayer_ExtPlayer.xml, decrypt config string, AtmoLight AtmoWinA.exe, WifiRemote/Bonjour, x86 FilterChecker/SQLiteClient and HID repeats; aMPed/TITANIUS/LCARS/PureVisionHD retain raw weather/plugin placeholders when their optional plugins are unconfigured). Fidelity and Reflex cosmetic skin log errors found in the first matrix pass were fixed (Fidelity 1.4.1.2, Reflex 0.0.1.4). No fatal startup errors.
+
+## Baseline log cleanup (2026-12-21)
+
+`audit_p4.clean_full()` now runs automatically after full-client installation. In the P4
+full clients only (the 98-package audit clients are unchanged) it disables optional or
+environment-dependent plugins that produced startup log noise: AtmoLight (no AtmoWinA.exe),
+FRITZ!Box Manager (no router/localization), WifiRemote (no Bonjour/encrypted settings),
+mptransmission (saved encrypted test settings), the leftover NetworkDriveReconnector Y:
+fixture, HID input mappings, and the PowerScheduler `RebootConfig` value. Verified on
+skin Fidelity 1.4: x64 log errors 0; x86 log errors 1, only the unavoidable
+`FilterChecker: Unable to detect registered filter: TsReader.ax` warning because the x86
+client carries a 64-bit TsReader.ax (PE32+ x86-64, no 32-bit filter installed).
+Error counts in the archived matrix JSON files are from the pre-cleanup runs; skin
+screenshots and pass status are unchanged.
+
