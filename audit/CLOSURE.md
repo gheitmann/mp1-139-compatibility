@@ -12,7 +12,7 @@ Every package and every audit stage is classified. There are **0 pending,
 | P0 install on clean x64/x86 | **100 pass / 0 fail** |
 | P1 client load | **94 pass / 0 fail / 4 n/a** |
 | P2 window evidence | **55 pass / 0 blocked / 43 n/a** |
-| P3 functional evidence | **99 pass / 0 blocked** |
+| P3 functional evidence | **100 pass / 0 blocked** |
 | P4 full-install + skin matrix | **98 pass / 0 blocked** |
 | Pending / open | **0** |
 
