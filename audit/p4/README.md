@@ -2,7 +2,7 @@
 
 Date: 2026-12-21
 
-Full clients `audit-full-x64` and `audit-full-x86` are rebuilt from the clean 1.39 bases with all 98 P3-pass audit packages plus the ported and official extra skins (115 package installs, 0 install errors per arch).
+Full clients `audit-full-x64` and `audit-full-x86` are rebuilt from the clean 1.39 bases with all 98 P3-pass audit packages plus the ported and official extra skins (all 98 P3-pass audit packages plus the extra skins below, 0 install errors per arch).
 
 Extra skin packages:
 

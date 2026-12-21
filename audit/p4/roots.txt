@@ -5,6 +5,7 @@ Athena
 Avallanche
 Avalon
 Backdrop
+Black & White 1080
 Black Glass
 CLR
 DefaultWideHD
