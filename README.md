@@ -94,9 +94,11 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
 | Asterisk Caller ID Lookup | ✅ 1.39 | 0.4 → 0.4.0.999 | 2026-12-21 | 2013-06-22 | [yes](https://github.com/gheitmann/AsteriskCallerID) | [Release](https://github.com/gheitmann/AsteriskCallerID/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/new-plugin-asterisk-caller-id-notify-acid-notify.109939) | SourceForge ACID retargeted to 1.39/.NET 4.7.2; Thumbs.Yac path replaced; Asterisk.NET bundled; plugin starts in x64; MPE1 120,156 B (2 files); release gheitmann/AsteriskCallerID v0.4.0.999 |
+| DirecTV SHEF IP Control | ✅ 1.39 | 1.2 → 1.2.0.999 | 2026-12-21 | - | [yes](https://github.com/gheitmann/DirecTVSHEF) | [Release](https://github.com/gheitmann/DirecTVSHEF/releases/latest) | - | original C# source from upstream 1.2 package retargeted to 1.39 TV Server/.NET 4.7.2; CompatibleVersion 1.39.0.0; TV Server smoke test OK (setup tabs DirecTV SHEF, Receiver Setup); NSIS installer 106,808 B; release gheitmann/DirecTVSHEF v1.2.0.999 |
 | Essential Widescreen | ✅ 1.39 | 0.9.5.2 → 0.9.5.999 | 2026-12-21 | 2014-11-24 | [yes](https://github.com/gheitmann/MPDisplayPlusPlus) | [Release](https://github.com/gheitmann/MPDisplayPlusPlus/releases/latest) | - | MPDisplay++ skin built from Wondermusic/Essential-WS; NSIS installer 3,688,814 B; release gheitmann/MPDisplayPlusPlus v1.2.0.999 |
 | Essential | ✅ 1.39 | 0.9.5.2 → 0.9.5.999 | 2026-12-21 | 2014-11-24 | [yes](https://github.com/gheitmann/MPDisplayPlusPlus) | [Release](https://github.com/gheitmann/MPDisplayPlusPlus/releases/latest) | - | MPDisplay++ skin built from Wondermusic/Essential; NSIS installer 3,689,370 B; release gheitmann/MPDisplayPlusPlus v1.2.0.999 |
 | EventGhostPlus | ✅ 1.39 | 1.1.3.5 → 1.1.3.999 | 2026-12-21 | 2014-11-03 | [yes](https://github.com/gheitmann/EventGhostPlus) | [Release](https://github.com/gheitmann/EventGhostPlus/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/eventghostplus.113463) | No public source found; sends and receives EventGhost events; binary only; rebuild around EventGhost event protocol (L). |
+| HNBTecaj | ✅ 1.39 | 1.1.1 → 1.1.1.999 | 2026-12-21 | 2011-09-29 | [yes](https://github.com/gheitmann/HNBTecaj) | [Release](https://github.com/gheitmann/HNBTecaj/releases/latest) | - | clean-room rebuild using HNB EUR API v3; Titan 1080p skin with original flags; x64 window 16580 shows live list 250 (12 currencies); MPE1 22,949 B; release gheitmann/HNBTecaj v1.1.1.999 |
 | IMDb+ | ✅ 1.39 | 2.1.0.291 → 2.1.0.582 | 2026-12-21 | 2020-01-21 | [yes](https://github.com/gheitmann/IMDbPlus) | [Release](https://github.com/gheitmann/IMDbPlus/releases/latest) | - | needs Moving Pictures; scheduled update check guarded; package includes Titan skin |
 | MP Upnp Renderer | ✅ 1.39 | 2.2.0.5 → 2.2.0.999 | 2026-12-21 | 2012-07-07 | [yes](https://github.com/gheitmann/MPUpnpRenderer) | [Release](https://github.com/gheitmann/MPUpnpRenderer/releases/latest) | - | GUI source retargeted to 1.39/.NET 4.7.2; Titan skin MyUPNP_Renderer.xml added; window 45645698 initializes in x64; MPE1 136,193 B (3 files); release gheitmann/MPUpnpRenderer v2.2.0.999 |
 | MPDisplay++ - Avallanche Skin (WideScreen) | ✅ 1.39 | 1.0.0.0 → 1.0.0.999 | 2026-12-21 | 2015-10-25 | [yes](https://github.com/gheitmann/MPDisplayPlusPlus) | [Release](https://github.com/gheitmann/MPDisplayPlusPlus/releases/latest) | - | MPDisplay++ skin built from Wondermusic/Avallanche-WS; NSIS installer 35,332,452 B; release gheitmann/MPDisplayPlusPlus v1.2.0.999 |
@@ -111,6 +113,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Streamradio | ✅ 1.39 | 0.6.5.1 → 0.6.5.999 | 2026-12-21 | 2010-10-30 | [yes](https://github.com/gheitmann/Streamradio) | [Release](https://github.com/gheitmann/Streamradio/releases/latest) | - | MyStreamRadio rebuilt for 1.39/.NET 4.7.2; upstream station lists, flags and helper data plus scaled Titan skin; window 15634330 initializes on Titan; MPE1 1,771,938 B (238 files); release gheitmann/Streamradio v0.6.5.999 |
 | WatchedSynchronizer | ✅ 1.39 | 0.5.4.3 → 0.5.4.5 | 2026-12-21 | 2015-01-28 | [yes](https://github.com/gheitmann/WatchedSynchronizer) | [Release](https://github.com/gheitmann/WatchedSynchronizer/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/plugin-watchedsyn.129230) | builds AnyCPU; worker queue event processing guarded against malformed/stale events; process loads and starts in x64 and x86; release gheitmann/WatchedSynchronizer v0.5.4.5 (MPE1 + SHA256) passes preflight and install/uninstall probe |
 | Web Radio Importer | ✅ 1.39 | 0.2.0.0 → 0.2.0.999 | 2026-12-21 | 2011-05-10 | [yes](https://github.com/gheitmann/WebRadioImporter) | [Release](https://github.com/gheitmann/WebRadioImporter/releases/latest) | - | VB TV Server plugin rebuilt for 1.39/.NET 4.7.2; TV Server smoke test OK; 50 country XMLs (4,778 stations); NSIS installer 233,242 B; release gheitmann/WebRadioImporter v0.2.0.999 |
+| WOL-PowerManager | ✅ 1.39 | 0.5.0.4 → 0.5.0.999 | 2026-12-21 | 2012-10-01 | [yes](https://github.com/gheitmann/WOLPowerManager) | [Release](https://github.com/gheitmann/WOLPowerManager/releases/latest) | - | clean-room process plugin; sends 102-byte WOL magic packets on MP start/stop; x64 UDP capture verified; MPE1 7,088 B (new GUID); release gheitmann/WOLPowerManager v0.5.0.999 |
 | ScoreCenter | ✅ 1.39 | 0.3.9 | 2026-12-20 | - | [yes](https://github.com/gheitmann/ScoreCenter) | [Release](https://github.com/gheitmann/ScoreCenter/releases/latest) | - | new plugin (OpenLigaDB and ESPN; league tables, matchdays, live scores), replaces the retired MyScoreCenter; release gheitmann/ScoreCenter v0.3.9 |
 | Ares | ✅ 1.39 | 1.4.0.999 | 2026-12-15 | - | [yes](https://github.com/gheitmann/Ares) | [Release](https://github.com/gheitmann/Ares/releases/latest) | - | skin+AresPlugin (fonts/textures/paths fixed), x86 and x64 verified |
 | AtmoLight | ✅ 1.39 | 1.18.6.0 → 1.18.6.999 | 2026-12-15 | 2016-09-21 | [yes](https://github.com/gheitmann/AtmoLight) | [Release](https://github.com/gheitmann/AtmoLight/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/atmolight-1-15-1-0-2015-01-12.125633) | AnyCPU + Core 3.0.1.0: SharpDX.Direct3D9 frame capture replaces Managed DirectX/SlimDX and native AtmoDXUtil.dll; x64+x86 client loads and starts (AtmoLight 1.18.6.999, Core 3.0.1.0, API receiver started); capture path needs playback/LED target; MPE1 |
@@ -271,17 +274,14 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | iSpy | blocked (L) | 1.1.7.0 | 2013-07-29 | - | no | - | - | No source found; legacy iSpy surveillance connection; software now Agent DVR; new camera client needed (L). |
 | meteo.hr | blocked (L) | 1.1.1 | 2013-07-21 | - | no | - | - | No source found; scrapes meteo.hr forecasts for Croatia; binary only; rewrite needs a maintained parser (M-L). |
 | Smart Playlists | blocked (L) | 1.1.4.7 | 2013-07-07 | - | no | - | - | No source found; builds smart playlists from the music database; binary only; full 1.39 rebuild needed (L). |
-| WOL-PowerManager | blocked (L) | 0.5.0.4 | 2012-10-01 | - | no | - | - | No source found; sends Wake-on-LAN packets at MP start/exit; binary only; small rewrite not started (L). |
 | MP ONLINE MIXES | blocked (L) | 1.0.0.2 | 2012-06-29 | - | no | - | [thread](https://forum.team-mediaportal.com/threads/new-plugin-mp-online-mixes.108988) | No source found; searches SoundCloud for DJ mixes; binary only; rewrite needs SoundCloud API/scraper (L). |
 | RAW Picture Viewer | blocked (L) | 0.3.0.3 | 2012-06-15 | - | no | - | [thread](https://forum.team-mediaportal.com/threads/raw-viewer-plugin-for-mediaportal-1-2-0.106245) | No source found; shows RAW camera images; depends on installed RAW codecs; binary only; new codec integration needed (L). |
 | MPStreamRipper | blocked (L) | 0.0.1.2 | 2011-11-20 | - | no | - | - | No source found; front end for discontinued external streamripper binary; new stream capture backend needed (L). |
 | Bluray Handler 0.9.7 | blocked (L) | 0.9.7.30 | 2011-10-25 | - | no | - | - | No source found; wraps the MP player factory to detect Blu-ray playback and launch external player; binary only (L). |
-| HNBTecaj | blocked (L) | 1.1.1 | 2011-09-29 | - | no | - | - | No source found; Croatian National Bank exchange rates; binary only; small rewrite not started (L). |
 | eventTrigger | blocked (L) | 1.4 | 2011-09-08 | - | no | - | - | No source found; project site htpcsolutions.com gone; EventGhost/Girder event trigger; rewrite from scratch (L). |
 | EndlessCheez | blocked (L) | 1.0.1 | 2011-07-16 | - | no | - | - | No source found; MP 1.2 BETA mini game; binary only; low value for a 1.39 rewrite (L). |
 | MuSh-Stopper | blocked (L) | 1.0.0.1 | 2011-01-07 | - | no | - | - | No source found; catalog marks no longer available; stopped apps launched by MultiShortcut; small rewrite not started (L). |
 | GuiControlsDemo | blocked (L) | 02 | 2010-11-14 | - | no | - | - | No source found; demo of controls available to skin/plugin developers; only a sample, rebuild not planned (L). |
-| DirecTV SHEF IP Control | blocked (L) | 1.2 | - | - | no | - | - | No source found; controls DirecTV receivers by SHEF IP commands; binary only; local HTTP command rewrite possible (L). |
 | EmailScheduler | blocked (L) | 1.0.6.0 | - | - | no | - | - | No source found; author stopped development; binary only; complete rebuild needed if still wanted (L). |
 | MPDomoticz | blocked (L) | 0.0.0.2 | - | - | no | - | [thread](https://forum.team-mediaportal.com/threads/mpdomoticz-a-plugin-for-domoticz.126633) | No source found; reads Domoticz home-automation sensors; binary only; Domoticz HTTP API rewrite needed (L). |
 | MPSeries mover | blocked (L) | 1.0.0.2 | - | - | no | - | [thread](https://forum.team-mediaportal.com/threads/mpseries-mover.137484) | No source found; small utility moving downloaded episode files into series folders; binary only (L). |
@@ -350,13 +350,13 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 27 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 14 |
-| Plugins running on 1.39 | 121 |
+| Plugins running on 1.39 | 124 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
 | Portable, S | 0 |
 | Portable, M | 0 |
 | Source found, port pending | 0 |
-| Blocked (no source, dead service, native code) | 55 |
+| Blocked (no source, dead service, native code) | 52 |
 
 ## 10. How this page is produced
 
