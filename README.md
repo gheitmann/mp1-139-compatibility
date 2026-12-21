@@ -224,7 +224,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
-| MyVolume | portable S | 1.0.6 | 2011-09-08 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | - | - | No source: github.com/jgm509/MyVolume returns 404 (deleted/private); SVN has only 1.0.5/1.0.6 MPE1. Original 1.0.6 binary tested on 1.39 x64: preflight/smoke PASS, MyVolume.dll loads and process starts, but loadConfig reports StringToNumber format error on the old/empty config (needs setup Save and Close); not released |
+| MyVolume | ✅ 1.39 | 1.0.6 → 1.0.6.999 | 2026-12-21 | 2011-09-08 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | [Release](https://github.com/gheitmann/MyVolume/releases/latest) | - | Original 1.0.6 binary retained (no public source); config MyVolume.xml installed to %Config% where the plugin reads it; x64+x86 clean clients log Config loaded and Start; release gheitmann/MyVolume v1.0.6.999 (MPE1 244,190 B + SHA256) |
 | MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | - | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | No source: github.com/edalex86/MySports contains only README (no commits with code). Original 1.0.0.0 binary tested on 1.39 x64: preflight/smoke PASS, plugin loads/starts and creates DB tables, but all_sports.php returns HTTP 400 (TheSportsDB v1 URL rejected) and the old DefaultWideHD skin leaves no content under Titan; not released |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
@@ -347,7 +347,7 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Plugins running on 1.39 | 102 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
-| Portable, S | 2 |
+| Portable, S | 1 |
 | Portable, M | 2 |
 | Blocked (no source, dead service, native code) | 69 |
 
