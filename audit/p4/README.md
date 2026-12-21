@@ -14,6 +14,7 @@ Extra skin packages:
 - Black Glass 2.8.1.999
 - Frames 1.4.2.999
 - Reflex 0.0.1.4
+- Black & White 1080 1.6.0.999
 - Fidelity 1.4.1.2
 - X-Factor 1.0.1.0
 - CLR 1.1.1.0
@@ -22,7 +23,7 @@ Extra skin packages:
 - XtremeExtensionPack 1.3.0.999 (overlay over Xtreme 1.9.2)
 - Official PureVisionHD 1080 12.6, PureVisionHD 1080 XMAS 2026 and LCARS 11.5 (tested as published, not forked)
 
-## Matrix results (25 selectable skin roots, x64 + x86: 25 pass)
+## Matrix results (26 selectable skin roots, x64 + x86: 26 pass)
 
 | Skin root | x64 | x86 | Notes |
 |---|---|---|---|
@@ -34,6 +35,7 @@ Extra skin packages:
 | Avalon | pass | pass | vertical menu + weather strip; log errors x64 34 / x86 35 |
 | Backdrop | pass | pass | bottom tile menu; log errors x64 31 / x86 27 |
 | Black Glass | pass | pass | collage Basic Home; log errors x64 8 / x86 64 |
+| Black & White 1080 | pass | pass | three-row Basic Home menu, monitor; refreshed after baseline cleanup; log errors 0 / 0 |
 | CLR | pass | pass | tabs and Pictures panel; log errors x64 9 / x86 10 |
 | DefaultWideHD | pass | pass | stock 1.39 skin with bottom menu; log errors x64 40 / x86 41 |
 | Fidelity 1.4 | pass | pass | My TV icon menu; no skin log errors; log errors x64 13 / x86 14 |
@@ -52,13 +54,13 @@ Extra skin packages:
 | XFactor | pass | pass | bottom tile menu; dark fanart background without FanartHandler; log errors x64 10 / x86 11 |
 | Xtreme | pass | pass | Xtreme 1.9.2 + XtremeExtensionPack overlay; log errors x64 34 / x86 35 |
 
-All 25 selectable roots render a usable Basic Home on x64 and x86. Screenshots and JSON records are in this directory (`x64-*.png`, `x86-*.png`, `x64-*.json`, `x86-*.json`); contact sheets `contact-x64.png` / `contact-x86.png`. Screenshot dimensions follow the native skin resolution: 1952x1148 for 1080p skins, 1398x835 for 1366x768 skins (Maya, Xface) and 1312x788 for 1280x720 skins (Black Glass, CLR, Fidelity 1.4, Frames, XFactor); all are full-window captures.
+All 26 selectable roots render a usable Basic Home on x64 and x86. Screenshots and JSON records are in this directory (`x64-*.png`, `x86-*.png`, `x64-*.json`, `x86-*.json`); contact sheets `contact-x64.png` / `contact-x86.png`. Screenshot dimensions follow the native skin resolution: 1952x1148 for 1080p skins, 1398x835 for 1366x768 skins (Maya, Xface) and 1312x788 for 1280x720 skins (Black Glass, CLR, Fidelity 1.4, Frames, XFactor); all are full-window captures.
 
 Notes:
 - PureVisionHD 1080 / XMAS 2026 SkinSettings.xml set to BasicHome layout `Horizontal (scroll)` in both full clients (the package default `Horizon` leaves Basic Home empty).
 - Full clients now load 115 packages; screenshots were taken with a 50 s wait so startup plugins finish before capture.
 - Port defects found and fixed during this matrix pass: legacy `<type>togglebutton</type>` controls in Fidelity, Reflex, Maya, X-Factor and CLR mapped to `<type>button</type>` (new package releases); StreamedMP MOD rebuilt to install into `%Skin%\StreamedMP` instead of a separate `StreamedMP MOD` folder; Fidelity progress1/duplicate IDs and Reflex missing warning-icon.png cleaned up (Fidelity 1.4.1.2, Reflex 0.0.1.4).
-- Residual log lines are baseline/optional-plugin notices (FritzBox localization folder, MPlayer_ExtPlayer.xml, decrypt config string, AtmoLight AtmoWinA.exe, WifiRemote/Bonjour, x86 FilterChecker/SQLiteClient and HID repeats; aMPed/TITANIUS/LCARS/PureVisionHD retain raw weather/plugin placeholders when their optional plugins are unconfigured). Fidelity and Reflex cosmetic skin log errors found in the first matrix pass were fixed (Fidelity 1.4.1.2, Reflex 0.0.1.4). No fatal startup errors.
+- The archived matrix JSON files with higher error counts were recorded before the P4 baseline cleanup below; after `clean_full()` and the 32-bit TsReader.ax installation the refreshed runs (Fidelity 1.4 and Black & White 1080, x64/x86) report 0 log errors. aMPed/TITANIUS/LCARS/PureVisionHD keep raw weather/plugin placeholders when optional plugins are unconfigured. Fidelity and Reflex cosmetic skin log errors found in the first matrix pass were fixed (Fidelity 1.4.1.2, Reflex 0.0.1.4). No fatal startup errors.
 
 ## Baseline log cleanup (2026-12-21)
 

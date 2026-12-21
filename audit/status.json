@@ -316,9 +316,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pass"
+   "P4": "pending"
   },
-  "last_audit": "2026-12-20T11:53:12"
+  "last_audit": "2026-12-21T17:38:05"
  },
  "downloadcentral": {
   "repo": "DownloadCentral",
@@ -422,9 +422,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pass"
+   "P4": "pending"
   },
-  "last_audit": "2026-12-20T11:53:19"
+  "last_audit": "2026-12-21T17:39:06"
  },
  "guiwikipedia": {
   "repo": "GUIWikipedia",
@@ -1006,9 +1006,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pass"
+   "P4": "pending"
   },
-  "last_audit": "2026-12-20T11:53:45"
+  "last_audit": "2026-12-21T17:39:59"
  },
  "myprograms": {
   "repo": "MyPrograms",
@@ -1410,9 +1410,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pass"
+   "P4": "pending"
   },
-  "last_audit": "2026-12-20T11:54:04"
+  "last_audit": "2026-12-21T17:34:26"
  },
  "translator": {
   "repo": "Translator",
@@ -1749,9 +1749,9 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pass"
+   "P4": "pending"
   },
-  "last_audit": "2026-12-20T11:54:18"
+  "last_audit": "2026-12-21T17:42:04"
  },
  "dvdart_plugin": {
   "repo": "DVDArt Plugin",

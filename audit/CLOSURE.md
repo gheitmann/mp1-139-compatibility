@@ -51,12 +51,12 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
 - P4 full clients (`audit-full-x64`, `audit-full-x86`) contain all 98 P3-pass
   packages (0 install errors each) plus the ported and official extra skins
   (115 installs per arch): aMPed 4.1.0, TITANIUS 1.8.0.2, MayaHD 1.8.0.3, Maya
-  1.0.1.1, Athena 1.1.0.999, Black Glass 2.8.1.999, Frames 1.4.2.999, Reflex
+  1.0.1.1, Athena 1.1.0.999, Black & White 1080 1.6.0.999, Black Glass 2.8.1.999, Frames 1.4.2.999, Reflex
   0.0.1.4, Fidelity 1.4.1.2, X-Factor 1.0.1.0, CLR 1.1.1.0, Xface 1.0.1.999,
   StreamedMP MOD 3.1.3495.1000 (overlay over StreamedMP 3.2.3),
   XtremeExtensionPack 1.3.0.999 (overlay over Xtreme 1.9.2), and the official
   PureVisionHD 1080 12.6, PureVisionHD 1080 Xmas 2026 and LCARS 11.5 packages.
-  All 25 selectable skin roots render usable Basic Home on x64 and x86 (50
+  All 26 selectable skin roots render usable Basic Home on x64 and x86 (52
   screenshots in `audit/p4/`, contact sheets `contact-x64.png` /
   `contact-x86.png`). PureVisionHD 1080/Xmas use BasicHome layout
   `Horizontal (scroll)`. Port defects found in this pass were fixed and
@@ -65,7 +65,7 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   `%Skin%\StreamedMP`; Fidelity 1.4.1.2 removes progress1/duplicate-ID errors;
   Reflex 0.0.1.4 adds warning-icon.png.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 181 (2026-12-21), matching the final counts.
+  1079115779, version 182 (2026-12-21), matching the final counts.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
