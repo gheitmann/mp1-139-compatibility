@@ -1,0 +1,28 @@
+{
+ "arch": "x64",
+ "skin": "Fidelity 1.4",
+ "log_exists": true,
+ "skin_line": "[2026-12-21 00:54:58,592] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Fidelity 1.4 using theme Skin default",
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Fidelity 1.4.png",
+ "screenshot_exists": true,
+ "screenshot_bytes": 384382,
+ "capture_rc": 0,
+ "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1312x788\nPrintWindow: 1\nGetDIBits Zeilen: 788\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x64-Fidelity 1.4.png (1312, 788)\n",
+ "log_errors": [
+  "[2026-12-21 00:55:00,055] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.",
+  "[2026-12-21 00:55:00,078] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.",
+  "[2026-12-21 00:55:00,160] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x64\\data\\skin\\Fidelity 1.4\\MyMusicPlayingNow.xml' control id:1 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIImage\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUILabelControl\" konve",
+  "[2026-12-21 00:55:00,174] [Error  ] [MPMain   ] [ERROR] - GUIWindow:OnWindowLoaded 'C:\\OpenCode\\audit-full-x64\\data\\skin\\Fidelity 1.4\\MyMusicPlayingNow.xml' control id:1 ex:Das Objekt mit dem Typ \"MediaPortal.GUI.Library.GUIImage\" kann nicht in den Typ \"MediaPortal.GUI.Library.GUILabelControl\" konve",
+  "[2026-12-21 00:55:00,513] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x64\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-21 00:55:02,206] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x64\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-21 00:55:02,226] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-21 00:55:07,512] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-21 00:55:09,612] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:55:09,616] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:55:09,617] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:55:09,641] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-21 00:55:21,599] [Error  ] [55       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+ ],
+ "log_error_count": 13,
+ "finished": "2026-12-21T00:55:30"
+}

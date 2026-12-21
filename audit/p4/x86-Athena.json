@@ -1,0 +1,25 @@
+{
+ "arch": "x86",
+ "skin": "Athena",
+ "log_exists": true,
+ "skin_line": "[2026-12-21 00:28:59,019] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Athena using theme Skin default",
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Athena.png",
+ "screenshot_exists": true,
+ "screenshot_bytes": 1551292,
+ "capture_rc": 0,
+ "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1952x1148\nPrintWindow: 1\nGetDIBits Zeilen: 1148\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Athena.png (1952, 1148)\n",
+ "log_errors": [
+  "[2026-12-21 00:29:03,216] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-21 00:29:08,052] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-21 00:29:09,761] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-21 00:29:09,781] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-21 00:29:16,428] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-21 00:29:19,241] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:29:19,245] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:29:19,246] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:29:19,262] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-21 00:29:29,118] [Error  ] [11       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+ ],
+ "log_error_count": 10,
+ "finished": "2026-12-21T00:29:30"
+}

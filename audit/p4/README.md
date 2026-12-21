@@ -1,43 +1,61 @@
 # P4 full-install / skin matrix
 
-Date: 2026-12-20 11:40
+Date: 2026-12-21
 
-Full clients audit-full-x64 and audit-full-x86 contain all 98 P3-pass packages
-(0 install errors each) plus six extra 1.39 skins:
+Full clients `audit-full-x64` and `audit-full-x86` are rebuilt from the clean 1.39 bases with all 98 P3-pass audit packages plus the ported and official extra skins (115 package installs, 0 install errors per arch).
 
-- Ported/extra skin packages: aMPed 4.1.0, TITANIUS 1.8.0.0, MayaHD 1.8.0.1
-- Official upstream packages (tested as published, not forked):
-  - PureVisionHD 1080 12.6 (SHA-256 `921f63803ddef05bc34db0794ae5333a0bd42667fd681bd7efe6450866dcfcde`)
-  - PureVisionHD 1080 Xmas 2026 (SHA-256 `5e2b05fa570f773be19ef06f17f51651619894ef67d4030cafb12a2dc0119bd5`)
-  - LCARS 11.5 (SHA-256 `3b7d6f94bcfffee0a90cc82a09231c7226ba283400bc155d510e57302f592cf3`)
+Extra skin packages:
 
-## Matrix results (16 selectable skin roots, x64 + x86: 16 pass)
+- aMPed 4.1.0.0 (1080p)
+- TITANIUS 1.8.0.2
+- MayaHD 1.8.0.3
+- Maya 1.0.1.1
+- Athena 1.1.0.999
+- Black Glass 2.8.1.999
+- Frames 1.4.2.999
+- Reflex 0.0.1.3
+- Fidelity 1.4.1.0
+- X-Factor 1.0.1.0
+- CLR 1.1.1.0
+- Xface 1.0.1.999
+- StreamedMP MOD 3.1.3495.1000 (overlay over StreamedMP 3.2.3)
+- XtremeExtensionPack 1.3.0.999 (overlay over Xtreme 1.9.2)
+- Official PureVisionHD 1080 12.6, PureVisionHD 1080 XMAS 2026 and LCARS 11.5 (tested as published, not forked)
 
-| Skin root | x64 | x86 | Result | Notes |
-|---|---|---|---|---|
-| Apollo | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| Ares | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| Avallanche | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| Avalon | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| Backdrop | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| DefaultWideHD | pass | pass | Basic Home renders | stock 1.39 skin |
-| mustayaluca | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| StreamedMP | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| Titan | pass | pass | Basic Home renders | stock 1.39 skin |
-| Xtreme | pass | pass | Basic Home renders | 1952x1148 screenshot |
-| aMPed | pass | pass | Basic Home renders | theme aMPed; 11/12 log errors incl. GUIListControl PreAllocResources NREs; raw #WorldWeather placeholders since WorldWeather is unconfigured |
-| TITANIUS | pass | pass | Basic Home renders | theme Skin default; 9/9 log errors; raw #WorldWeather/#WorldNews placeholders |
-| MayaHD | pass | pass | Basic Home renders | **1.8.0.1**: static Basic Home menu (My TV, Videos, Music, Pictures, Plugins, Settings, Radio) plus clock/date; classic Home menu also fixed; no raw placeholders; 9/10 log errors |
-| PureVisionHD 1080 | pass | pass | Basic Home renders | official 12.6; requires BasicHome layout `Horizontal (scroll)` in `SkinSettings.xml` (package default `Horizon` leaves Basic Home empty on MP 1.39). SkinSetting configured in both full clients; tiles render (Root Menu, Games, Settings, TV, Videos, Music, Pictures); 9/10 log errors; unresolved SleepControl/ClickfinderPG labels because those plugins are not configured |
-| PureVisionHD 1080 XMAS 2026 | pass | pass | Basic Home renders | official 12.6; same `Horizontal (scroll)` setting; Xmas gift-box tiles render (Games, Settings, TV, Videos, Music, Pictures, Weather); raw SleepControl line because plugin is not configured |
-| LCARS | pass | pass | Basic Home renders | official 11.5; LCARS frame/menu (TV Guide, Recorded TV, Scheduled, Search, Clickfinder); unresolved #SleepControl/#ClickfinderPG placeholders; no fork |
+## Matrix results (25 selectable skin roots, x64 + x86: 25 pass)
 
-All 16 selectable roots render a usable Basic Home on x64 and x86 in the full
-clients. Screenshots are in this directory (x64 and x86, 1952x1148; 32 matrix
-screenshots plus 2 MayaHD classic-Home screenshots). P3 and P4 package audit
-remains 98 pass, 0 blocked.
+| Skin root | x64 | x86 | Notes |
+|---|---|---|---|
+| aMPed | pass | pass | theme aMPed; fanart row visible after startup completes; log errors x64 36 / x86 37 |
+| Apollo | pass | pass | Basic Home tiles; log errors x64 8 / x86 10 |
+| Ares | pass | pass | icon tiles; log errors x64 8 / x86 9 |
+| Athena | pass | pass | tiles/posters; log errors x64 9 / x86 10 |
+| Avallanche | pass | pass | tabs and home content; log errors x64 34 / x86 9 |
+| Avalon | pass | pass | vertical menu + weather strip; log errors x64 34 / x86 35 |
+| Backdrop | pass | pass | bottom tile menu; log errors x64 31 / x86 27 |
+| Black Glass | pass | pass | collage Basic Home; log errors x64 8 / x86 64 |
+| CLR | pass | pass | tabs and Pictures panel; log errors x64 9 / x86 10 |
+| DefaultWideHD | pass | pass | stock 1.39 skin with bottom menu; log errors x64 40 / x86 41 |
+| Fidelity 1.4 | pass | pass | My TV icon menu; two residual duplicate-id control errors in MyMusicPlayingNow.xml; log errors x64 13 / x86 14 |
+| Frames | pass | pass | icon dock; My TV selected; log errors x64 35 / x86 36 |
+| LCARS | pass | pass | LCARS frame/menu; log errors x64 9 / x86 10 |
+| Maya | pass | pass | dynamic Legacy plugin menu; log errors x64 11 / x86 12 |
+| MayaHD | pass | pass | dynamic plugin menu overlay; log errors x64 9 / x86 10 |
+| mustayaluca | pass | pass | bottom text menu; log errors x64 9 / x86 9 |
+| PureVisionHD 1080 XMAS 2026 | pass | pass | BasicHome layout Horizontal (scroll); gift-box tiles; log errors x64 34 / x86 35 |
+| PureVisionHD 1080 | pass | pass | BasicHome layout Horizontal (scroll); tiles; log errors x64 34 / x86 35 |
+| Reflex | pass | pass | dynamic Legacy plugin menu; log errors x64 11 / x86 12 |
+| StreamedMP | pass | pass | StreamedMP 3.2.3 + StreamedMP MOD 3.1.3495.1000 overlay; log errors x64 34 / x86 35 |
+| Titan | pass | pass | stock 1.39 skin; log errors x64 34 / x86 35 |
+| TITANIUS | pass | pass | tile menu; log errors x64 8 / x86 9 |
+| Xface | pass | pass | My TV tabs and 3D icons; log errors x64 9 / x86 11 |
+| XFactor | pass | pass | bottom tile menu; dark fanart background without FanartHandler; log errors x64 10 / x86 11 |
+| Xtreme | pass | pass | Xtreme 1.9.2 + XtremeExtensionPack overlay; log errors x64 34 / x86 35 |
 
-Log error counts: x64 8-14 typical, aMPed 11, TITANIUS 9, MayaHD 9,
-PureVisionHD 9/9, LCARS 9; x86 9-15 typical, aMPed 12, TITANIUS 9, MayaHD 10,
-PureVisionHD 10/10, LCARS 10 (baseline/optional notices, HID repeats on Xtreme
-x86, plus aMPed GUIListControl warnings; no fatal startup errors).
+All 25 selectable roots render a usable Basic Home on x64 and x86. Screenshots and JSON records are in this directory (`x64-*.png`, `x86-*.png`, `x64-*.json`, `x86-*.json`); contact sheets `contact-x64.png` / `contact-x86.png`. Screenshot dimensions follow the native skin resolution: 1952x1148 for 1080p skins, 1398x835 for 1366x768 skins (Maya, Xface) and 1312x788 for 1280x720 skins (Black Glass, CLR, Fidelity 1.4, Frames, XFactor); all are full-window captures.
+
+Notes:
+- PureVisionHD 1080 / XMAS 2026 SkinSettings.xml set to BasicHome layout `Horizontal (scroll)` in both full clients (the package default `Horizon` leaves Basic Home empty).
+- Full clients now load 115 packages; screenshots were taken with a 50 s wait so startup plugins finish before capture.
+- Port defects found and fixed during this matrix pass: legacy `<type>togglebutton</type>` controls in Fidelity, Reflex, Maya, X-Factor and CLR mapped to `<type>button</type>` (new package releases); StreamedMP MOD rebuilt to install into `%Skin%\StreamedMP` instead of a separate `StreamedMP MOD` folder.
+- Residual log lines are baseline/optional-plugin notices (FritzBox localization folder, MPlayer_ExtPlayer.xml, decrypt config string, AtmoLight AtmoWinA.exe, WifiRemote/Bonjour, x86 FilterChecker/SQLiteClient and HID repeats; Fidelity has two duplicate-id control notices in MyMusicPlayingNow.xml; aMPed/TITANIUS/LCARS/PureVisionHD retain raw weather/plugin placeholders when their optional plugins are unconfigured). No fatal startup errors.

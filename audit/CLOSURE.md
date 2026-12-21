@@ -49,16 +49,22 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   removing plugin or skin features. SubCentral 1.2.10.999 fixes provider
   discovery by installing providers under `%Plugins%\Windows\SubtitleDownloaders`.
 - P4 full clients (`audit-full-x64`, `audit-full-x86`) contain all 98 P3-pass
-  packages (0 install errors each) plus six extra skins: aMPed 4.1.0, TITANIUS
-  1.8.0.0, MayaHD 1.8.0.1, and the official PureVisionHD 1080 12.6,
-  PureVisionHD 1080 Xmas 2026 and LCARS 11.5 packages. All 16 selectable skin
-  roots render usable Basic Home on x64 and x86: MayaHD 1.8.0.1 now uses a
-  static menu (also fixes classic Home); PureVisionHD 1080/Xmas render tiles
-  with BasicHome layout `Horizontal (scroll)` (package default `Horizon` is
-  empty on 1.39). 32 matrix screenshots plus 2 MayaHD classic-Home screenshots
-  (1952x1148) are in `audit/p4/`.
+  packages (0 install errors each) plus the ported and official extra skins
+  (115 installs per arch): aMPed 4.1.0, TITANIUS 1.8.0.2, MayaHD 1.8.0.3, Maya
+  1.0.1.1, Athena 1.1.0.999, Black Glass 2.8.1.999, Frames 1.4.2.999, Reflex
+  0.0.1.3, Fidelity 1.4.1.0, X-Factor 1.0.1.0, CLR 1.1.1.0, Xface 1.0.1.999,
+  StreamedMP MOD 3.1.3495.1000 (overlay over StreamedMP 3.2.3),
+  XtremeExtensionPack 1.3.0.999 (overlay over Xtreme 1.9.2), and the official
+  PureVisionHD 1080 12.6, PureVisionHD 1080 Xmas 2026 and LCARS 11.5 packages.
+  All 25 selectable skin roots render usable Basic Home on x64 and x86 (50
+  screenshots in `audit/p4/`, contact sheets `contact-x64.png` /
+  `contact-x86.png`). PureVisionHD 1080/Xmas use BasicHome layout
+  `Horizontal (scroll)`. Two port defects found in this pass were fixed and
+  released: legacy `togglebutton` controls mapped to `button` in Fidelity,
+  Reflex, Maya, X-Factor and CLR, and StreamedMP MOD now installs into
+  `%Skin%\StreamedMP`.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 176 (2026-12-20), matching the final counts.
+  1079115779, version 177 (2026-12-21), matching the final counts.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,

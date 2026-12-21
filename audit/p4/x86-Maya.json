@@ -1,0 +1,27 @@
+{
+ "arch": "x86",
+ "skin": "Maya",
+ "log_exists": true,
+ "skin_line": "[2026-12-21 00:52:07,990] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Maya using theme Skin default",
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Maya.png",
+ "screenshot_exists": true,
+ "screenshot_bytes": 473844,
+ "capture_rc": 0,
+ "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1398x835\nPrintWindow: 1\nGetDIBits Zeilen: 835\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Maya.png (1398, 835)\n",
+ "log_errors": [
+  "[2026-12-21 00:52:10,197] [Error  ] [MPMain   ] [ERROR] - FRITZ!Box Manager: LocalizeStrings: Localization file doesn't exist. Folder C:\\OpenCode\\audit-full-x86\\data\\language\\FritzBox Manager doesn't exist",
+  "[2026-12-21 00:52:11,920] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MPlayer.MPlayer_GUIPlugin Die Datei \"C:\\OpenCode\\audit-full-x86\\data\\MPlayer_ExtPlayer.xml\" konnte nicht gefunden werden. mscorlib    bei System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)",
+  "[2026-12-21 00:52:11,937] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!",
+  "[2026-12-21 00:52:12,166] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!",
+  "[2026-12-21 00:52:16,944] [Error  ] [AtmoLight Initialise] [ERROR] - AtmoLight: AtmoWinHandler - AtmoWinA.exe not found!",
+  "[2026-12-21 00:52:19,471] [Log    ] [MPMain   ] [INFO ] - Maya BasicHome plugin: exception in DateTime.Parse()",
+  "[2026-12-21 00:52:19,479] [Log    ] [MPMain   ] [INFO ] - Maya BasicHome plugin: exception in DateTime.Parse()",
+  "[2026-12-21 00:52:19,626] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:52:19,629] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:52:19,630] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Could not decrypt config string!",
+  "[2026-12-21 00:52:19,644] [Error  ] [MPMain   ] [ERROR] - [WIFI_REMOTE]  Bonjour enabled but not installed! Get it at http://support.apple.com/downloads/Bonjour_for_Windows",
+  "[2026-12-21 00:52:31,285] [Error  ] [10       ] [ERROR] - FRITZ!Box Manager: FritzBox: Connecting failed: Socket Exception"
+ ],
+ "log_error_count": 12,
+ "finished": "2026-12-21T00:52:39"
+}

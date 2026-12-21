@@ -77,6 +77,8 @@ the traceable current status lives in `AUDIT-REPORT.md`, `status.json` and
 P4 98 pass / 0 blocked, pending 0. P0 optional plugin/editor assembly
 references are recorded as warnings; own runtime dependencies must resolve.
 WifiRemote 0.8.5.2027 bundles zxing.dll 0.16.9.0.
+P4 skin matrix (2026-12-21): 25 selectable skin roots pass on x64 and x86 in the
+115-package full clients; see `audit/p4/README.md` and `contact-{x64,x86}.png`.
 
 - 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24
