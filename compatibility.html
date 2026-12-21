@@ -13,15 +13,15 @@
 </table>
 <p>Rows marked <strong>✅ 1.39</strong> ship a packaged port that passed preflight and load/smoke checks in x86 and x64; this is a release-and-load status, not a proof of full functionality. Evidence stages P0-P4 are tracked in the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md">audit report</a>. Everything else is marked as open or blocked.</p>
 <h2>Audit status (19 December 2026)</h2>
-<p>Functional audit of all 99 released packages on clean and full MediaPortal 1.39 clients: <strong>0 pending / unclassified items</strong>. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md">final closure</a> and the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md">audit report</a>.</p>
+<p>Functional audit of all 100 released packages on clean and full MediaPortal 1.39 clients: <strong>0 pending / unclassified items</strong>. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md">final closure</a> and the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md">audit report</a>.</p>
 <table>
 <thead><tr><th>Stage</th><th>pass</th><th>fail</th><th>blocked</th><th>n/a</th></tr></thead>
 <tbody>
-<tr><td>P0</td><td>99</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>P1</td><td>95</td><td>0</td><td>0</td><td>4</td></tr>
-<tr><td>P2</td><td>56</td><td>0</td><td>0</td><td>43</td></tr>
-<tr><td>P3</td><td>99</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>P4</td><td>99</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P0</td><td>100</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P1</td><td>96</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>P2</td><td>56</td><td>0</td><td>0</td><td>44</td></tr>
+<tr><td>P3</td><td>100</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P4</td><td>100</td><td>0</td><td>0</td><td>0</td></tr>
 </tbody>
 </table>
 <h2>Where the data comes from</h2>
@@ -232,7 +232,7 @@
 <thead><tr><th>Plugin</th><th>1.39</th><th>Version</th><th>Last change</th><th>Change before 1.39</th><th>Code</th><th>Download</th><th>Support</th><th>Note</th></tr></thead>
 <tbody>
 <tr><td>AirPlayer</td><td>✅ 1.39</td><td>0.5.0 → 0.5.0.999</td><td>2026-12-21</td><td>2014-10-11</td><td><a href="https://github.com/gheitmann/AirPlayer">yes</a></td><td><a href="https://github.com/gheitmann/AirPlayer/releases/latest">Release</a></td><td><a href="https://forum.team-mediaportal.com/threads/airplayer-airport-express-speaker-emulator.124789">thread</a></td><td>AnyCPU .NET 4.7.2 / 1.39 build, bundled dependencies, generated RSA key, Bonjour failures handled; x64+x86 plugin load/start with 0 MediaPortal log errors; Apple Bonjour required for discovery (not installed on test box; AirPlay streaming not tested)</td></tr>
-<tr><td>PureAudio Music Player</td><td>portable M</td><td>0.2.4.0</td><td>2011-10-29</td><td>-</td><td><a href="https://code.google.com/archive/p/pureaudio-mediaportal-plugin/">yes</a></td><td>-</td><td>-</td><td>source github.com/Symphy/pureaudio-mediaportal-plugin requires ASIO SDK + C++/CLI x86 interop (VS v141, Windows SDK 10.0.17763 missing); original 0.2.4.0 fails x64 with BadImageFormatException on ASIO.Interop/WMPEffects.Interop and x86 with Bass.Net 2.4.7.0 mismatch; not ported/released</td></tr>
+<tr><td>PureAudio Music Player</td><td>✅ 1.39</td><td>0.2.4.0 → 0.2.9.999</td><td>2026-12-21</td><td>2011-10-29</td><td><a href="https://github.com/gheitmann/PureAudio">yes</a></td><td><a href="https://github.com/gheitmann/PureAudio/releases/latest">Release</a></td><td>-</td><td>Source 0.2.9 port: ASIO.Interop + WMPEffects.Interop rebuilt with ASIO SDK 2.3.3 for x86 and x64, architecture resolver, DirectSound init and zero min/max rate fixes; x64+x86 fixture MP3 playback end-to-end (0 log errors); release gheitmann/PureAudio v0.2.9.999</td></tr>
 </tbody>
 </table>
 <h2>6c. Source found — port pending</h2>
@@ -351,11 +351,11 @@
 <tr><td>Skins ported by this project</td><td>27</td></tr>
 <tr><td>Skins shipped with MediaPortal 1.39</td><td>1</td></tr>
 <tr><td>Other skins in the repository</td><td>14</td></tr>
-<tr><td>Plugins running on 1.39</td><td>104</td></tr>
+<tr><td>Plugins running on 1.39</td><td>105</td></tr>
 <tr><td>Plugins building, test open</td><td>0</td></tr>
 <tr><td>Plugins needing no port</td><td>14</td></tr>
 <tr><td>Portable, S</td><td>0</td></tr>
-<tr><td>Portable, M</td><td>1</td></tr>
+<tr><td>Portable, M</td><td>0</td></tr>
 <tr><td>Source found, port pending</td><td>14</td></tr>
 <tr><td>Blocked (no source, dead service, native code)</td><td>55</td></tr>
 </tbody>

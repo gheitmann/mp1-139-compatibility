@@ -18,15 +18,15 @@ Rows marked **✅ 1.39** ship a packaged port that passed preflight and load/smo
 
 ## Audit status (19 December 2026)
 
-Functional audit of all 99 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md).
+Functional audit of all 100 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md).
 
 | Stage | pass | fail | blocked | n/a |
 |---|---:|---:|---:|---:|
-| P0 | 99 | 0 | 0 | 0 |
-| P1 | 95 | 0 | 0 | 4 |
-| P2 | 56 | 0 | 0 | 43 |
-| P3 | 99 | 0 | 0 | 0 |
-| P4 | 99 | 0 | 0 | 0 |
+| P0 | 100 | 0 | 0 | 0 |
+| P1 | 96 | 0 | 0 | 4 |
+| P2 | 56 | 0 | 0 | 44 |
+| P3 | 100 | 0 | 0 | 0 |
+| P4 | 100 | 0 | 0 | 0 |
 
 ## Where the data comes from
 
@@ -232,7 +232,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
 | AirPlayer | ✅ 1.39 | 0.5.0 → 0.5.0.999 | 2026-12-21 | 2014-10-11 | [yes](https://github.com/gheitmann/AirPlayer) | [Release](https://github.com/gheitmann/AirPlayer/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/airplayer-airport-express-speaker-emulator.124789) | AnyCPU .NET 4.7.2 / 1.39 build, bundled dependencies, generated RSA key, Bonjour failures handled; x64+x86 plugin load/start with 0 MediaPortal log errors; Apple Bonjour required for discovery (not installed on test box; AirPlay streaming not tested) |
-| PureAudio Music Player | portable M | 0.2.4.0 | 2011-10-29 | - | [yes](https://code.google.com/archive/p/pureaudio-mediaportal-plugin/) | - | - | source github.com/Symphy/pureaudio-mediaportal-plugin requires ASIO SDK + C++/CLI x86 interop (VS v141, Windows SDK 10.0.17763 missing); original 0.2.4.0 fails x64 with BadImageFormatException on ASIO.Interop/WMPEffects.Interop and x86 with Bass.Net 2.4.7.0 mismatch; not ported/released |
+| PureAudio Music Player | ✅ 1.39 | 0.2.4.0 → 0.2.9.999 | 2026-12-21 | 2011-10-29 | [yes](https://github.com/gheitmann/PureAudio) | [Release](https://github.com/gheitmann/PureAudio/releases/latest) | - | Source 0.2.9 port: ASIO.Interop + WMPEffects.Interop rebuilt with ASIO SDK 2.3.3 for x86 and x64, architecture resolver, DirectSound init and zero min/max rate fixes; x64+x86 fixture MP3 playback end-to-end (0 log errors); release gheitmann/PureAudio v0.2.9.999 |
 
 ## 6c. Source found — port pending
 
@@ -349,11 +349,11 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 27 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 14 |
-| Plugins running on 1.39 | 104 |
+| Plugins running on 1.39 | 105 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
 | Portable, S | 0 |
-| Portable, M | 1 |
+| Portable, M | 0 |
 | Source found, port pending | 14 |
 | Blocked (no source, dead service, native code) | 55 |
 
