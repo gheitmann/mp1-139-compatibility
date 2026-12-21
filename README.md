@@ -93,6 +93,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
+| My Emulators 2 | ✅ 1.39 | 0.3.3.0 → 0.3.3.999 | 2026-12-21 | 2021-04-09 | [yes](https://github.com/gheitmann/MyEmulators2) | [Release](https://github.com/gheitmann/MyEmulators2/releases/latest) | - | GitHub source retargeted to .NET 4.7.2/1.39; CompatibleVersion 1.39.0.0; DirectInput replaced with winmm joystick check; WSH COM shortcut reader late-bound; clean MPE1 1,864,473 B (48 files, original GUID, SharpCompress + skins + 4 languages); x64+x86 window 7942 renders and imports fixture PC game; release gheitmann/MyEmulators2 v0.3.3.999 |
 | Ares | ✅ 1.39 | 1.4.0.999 | 2026-12-15 | - | [yes](https://github.com/gheitmann/Ares) | [Release](https://github.com/gheitmann/Ares/releases/latest) | - | skin+AresPlugin (fonts/textures/paths fixed), x86 and x64 verified |
 | AtmoLight | ✅ 1.39 | 1.18.6.0 → 1.18.6.999 | 2026-12-15 | 2016-09-21 | [yes](https://github.com/gheitmann/AtmoLight) | [Release](https://github.com/gheitmann/AtmoLight/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/atmolight-1-15-1-0-2015-01-12.125633) | AnyCPU + Core 3.0.1.0: SharpDX.Direct3D9 frame capture replaces Managed DirectX/SlimDX and native AtmoDXUtil.dll; x64+x86 client loads and starts (AtmoLight 1.18.6.999, Core 3.0.1.0, API receiver started); capture path needs playback/LED target; MPE1 |
 | Clickfinder ProgramGuide | ✅ 1.39 | 1.0.6.0 → 1.6.4.999 | 2026-12-15 | 2012-10-18 | [yes](https://github.com/gheitmann/ClickfinderProgramGuide) | [Release](https://github.com/gheitmann/ClickfinderProgramGuide/releases/latest) | [thread](https://forum.team-mediaportal.com/threads/clickfinder-programguide-1-0-0-0-beta.108586/#post-872542) | AnyCPU VB port of 1.6.4.0; old Jet code was dead upstream, no native 32-bit dependency; x64/x86 client load verified; needs TV Movie EPG Import++ data (TvMovieProgram table) for guide entries; MPE1, optional legacy skins |
@@ -229,7 +230,6 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
-| My Emulators 2 | portable M | 0.3.3.0 | 2021-04-09 | - | [yes](https://github.com/brownard/MyEmulators2) | - | - | github.com/brownard/MyEmulators2 cloned; .NET 3.5 multi-project source incl. CommunityServerWindowsService; larger rework, not ported/released |
 | AirPlayer | portable M | 0.5.0.0 | 2014-10-11 | - | [yes](https://github.com/brownard/ShairportSharp) | - | [thread](https://forum.team-mediaportal.com/threads/airplayer-airport-express-speaker-emulator.124789) | source github.com/brownard/ShairportSharp exists (last push 2015; C# AirPlay server + MP plugin); not ported/released |
 | PureAudio Music Player | portable M | 0.2.4.0 | 2011-10-29 | - | [yes](https://code.google.com/archive/p/pureaudio-mediaportal-plugin/) | - | - | source github.com/Symphy/pureaudio-mediaportal-plugin (.NET 4.5 external WASAPI player, x86 + C++/CLI ASIO.Interop/WMPEffects.Interop v141); not ported/released |
 
@@ -344,11 +344,11 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 27 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 14 |
-| Plugins running on 1.39 | 100 |
+| Plugins running on 1.39 | 101 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
 | Portable, S | 2 |
-| Portable, M | 3 |
+| Portable, M | 2 |
 | Blocked (no source, dead service, native code) | 70 |
 
 ## 10. How this page is produced
