@@ -26,7 +26,7 @@ Functional audit of all 98 released packages on clean and full MediaPortal 1.39 
 | P1 | 94 | 0 | 0 | 4 |
 | P2 | 55 | 0 | 0 | 43 |
 | P3 | 98 | 0 | 0 | 0 |
-| P4 | 97 | 0 | 0 | 0 |
+| P4 | 98 | 0 | 0 | 0 |
 
 ## Where the data comes from
 
@@ -150,7 +150,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | mp-transmission | ✅ 1.39 | 0.2.2 → 1.0.0.0 | 2015-03-16 | 2013-06-20 | [yes](https://github.com/bushbrother/mp-transmission) | - | [thread](https://forum.team-mediaportal.com/threads/release-mp-transmission-a-transmission-torrent-plugin.103772) | AnyCPU build; clean MPE1 with Titan skin XMLs and Jayrock/Jayrock.Json dependencies (149,748 B); window 56345 opens and renders Current Torrents/Torrent Stats in x64 Titan client (no daemon configured); release gheitmann/mp-transmission v1.0.0.0 passes preflight and client smoke; old skin shows literal #header.label |
 | mpNZB | ✅ 1.39 | 1.5.5 → 1.5.5.999 | 2013-07-08 | - | [yes](https://github.com/Shukuyen/mpNZB) | - | - | AnyCPU build, destinations fixed, x86 and x64 verified; bundled sites are from 2013 |
 | Android Remote | ✅ 1.39 | 0.2.4 → 0.2.4.0 | - | 2011-02-04 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/AndroidRemote/) | - | - | SVN AndroidRemote; process plugin AndroidServer starts in x64 and x86; TCP listener verified on 127.0.0.1:8200; stale VLC manifest entries removed; release gheitmann/AndroidRemote v0.2.4.0 (MPE1 32,614 B + SHA256) passes preflight and client smoke |
-| Ares | ✅ 1.39 | 1.4.0.999 | - | - | [yes](https://github.com/Mediaportal-Plugin-Team/Ares) | - | - | skin+AresPlugin (fonts/textures/paths fixed), x86 and x64 verified |
+| Ares | ✅ 1.39 | 1.0.11.0 → 1.4.0.999 | 2026-12-15 | 2023-05-16 | [yes](https://github.com/gheitmann/Ares) | [Release](https://github.com/gheitmann/Ares/releases/latest) | wizard123 · [forum](https://forum.team-mediaportal.com/forums/ares-skin-feedback.716/) | - |
 | Audio Switcher | ✅ 1.39 | 1.1.3.5 | - | 2016-10-29 | no | - | [thread](https://forum.team-mediaportal.com/threads/audio-switcher-easily-change-audio-device-via-context-menu-using-remote-key.134209) | ships its two AudioApi assemblies |
 | Axis Cameras | ✅ 1.39 | 1.1.3.0 | - | 2015-02-08 | [yes](https://code.google.com/archive/p/axis-camera-mpplugin/) | - | - | Google Code archive; builds x64 after removing net40 polyfill, duplicate Common.Utils ref, x86 PlatformTarget and updating MP refs; guarded missing OK dialog lookup (window 2002) that threw NullReferenceException in OnPageLoad; clean MPE1 200,780 B with 7 plugin assemblies, Autofac, System.Windows.Interactivity and Titan skin; window 9548 opens and renders Titan layout with empty camera list (Cameras: 0) in x64 Titan client; release gheitmann/AxisCameras v1.1.3.0 passes preflight and client smoke |
 | CECRemote | ✅ 1.39 | 0.9.7 → 1.0.0.999 | - | 2016-02-28 | [yes](https://github.com/andrewjswan/CECRemote) | - | [thread](https://forum.team-mediaportal.com/threads/cecremote-control-mediaportal-using-your-tvs-remote.114029) | fork andrewjswan/CECRemote rebuilt AnyCPU against 1.39 (0 errors); CompatibleVersion 1.39.0.0; $WCREV$ set 999; clean MPE1 1,036,674 B with platform-conditioned x64/x86 LibCecSharp.dll and cec.dll in Plugins\process\LibCecSharp plus InputDeviceMappings XML; preflight PASS; x64 and x86 client smoke PASS; process loads and starts; release gheitmann/CECRemote v1.0.0.999; physical USB-CEC adapter/TV not tested |
