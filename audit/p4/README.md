@@ -68,9 +68,11 @@ environment-dependent plugins that produced startup log noise: AtmoLight (no Atm
 FRITZ!Box Manager (no router/localization), WifiRemote (no Bonjour/encrypted settings),
 mptransmission (saved encrypted test settings), the leftover NetworkDriveReconnector Y:
 fixture, HID input mappings, and the PowerScheduler `RebootConfig` value. Verified on
-skin Fidelity 1.4: x64 log errors 0; x86 log errors 1, only the unavoidable
-`FilterChecker: Unable to detect registered filter: TsReader.ax` warning because the x86
-client carries a 64-bit TsReader.ax (PE32+ x86-64, no 32-bit filter installed).
+skin Fidelity 1.4 after building the 32-bit TsReader.ax from the MediaPortal-1
+Release_1.39.0 source and installing it into audit-base-x86, audit-full-x86 and
+runtime-test-x86: x64 log errors 0 and x86 log errors 0 (`FilterChecker: Found
+TsReader.ax from 21.12.2026 located at C:\OpenCode\audit-base-x86\TsReader.ax`).
 Error counts in the archived matrix JSON files are from the pre-cleanup runs; skin
-screenshots and pass status are unchanged.
+screenshots and pass status are unchanged. Fidelity x64/x86 JSON/PNG were refreshed
+after the cleanup and both report 0 log errors.
 

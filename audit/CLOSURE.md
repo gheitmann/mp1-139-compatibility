@@ -65,10 +65,10 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   `%Skin%\StreamedMP`; Fidelity 1.4.1.2 removes progress1/duplicate-ID errors;
   Reflex 0.0.1.4 adds warning-icon.png.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 179 (2026-12-21), matching the final counts.
+  1079115779, version 180 (2026-12-21), matching the final counts.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
   `skin_coverage.md`, `audit/p4/README.md`, `WORKLOG.md`.
 
-P4 full-client baseline log cleanup: `audit_p4.clean_full()` disables optional/environment-only plugins (AtmoLight, FRITZ!Box Manager, WifiRemote/Bonjour, mptransmission, leftover NetworkDriveReconnector fixture, HID mappings, PowerScheduler RebootConfig) in the P4 clients only. Verified on Fidelity 1.4: x64 errors 0; x86 errors 1 (FilterChecker TsReader.ax warning; x86 client carries only a 64-bit PE32+ TsReader.ax and no 32-bit filter is installed).
+P4 full-client baseline log cleanup: `audit_p4.clean_full()` disables optional/environment-only plugins (AtmoLight, FRITZ!Box Manager, WifiRemote/Bonjour, mptransmission, leftover NetworkDriveReconnector fixture, HID mappings, PowerScheduler RebootConfig) in the P4 clients only. Verified on Fidelity 1.4: x64 errors 0 and x86 errors 0. A 32-bit TsReader.ax was built from the MediaPortal-1 Release_1.39.0 source (VS Build Tools, Win32 Release; 844,800 bytes, SHA-256 1ce04a2519153ac9e0384388dca9541154083f3005879bdfe0db49bc2cc84098), installed into audit-base-x86, audit-full-x86 and runtime-test-x86 and registered with SysWOW64 regsvr32 (CLSID {B9559486-E1BB-45D3-A2A2-9A7AFE49B23F}). FilterChecker now logs Found TsReader.ax from 21.12.2026 located at C:\OpenCode\audit-base-x86\TsReader.ax.

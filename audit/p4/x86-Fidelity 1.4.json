@@ -2,15 +2,13 @@
  "arch": "x86",
  "skin": "Fidelity 1.4",
  "log_exists": true,
- "skin_line": "[2026-12-21 06:49:27,661] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Fidelity 1.4 using theme Skin default",
+ "skin_line": "[2026-12-21 16:54:40,177] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Fidelity 1.4 using theme Skin default",
  "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Fidelity 1.4.png",
  "screenshot_exists": true,
- "screenshot_bytes": 384561,
+ "screenshot_bytes": 367610,
  "capture_rc": 0,
  "capture_out": "gefundene Fenster: ['MediaPortal - Basic home']\nFenster 'MediaPortal - Basic home': 1312x788\nPrintWindow: 1\nGetDIBits Zeilen: 788\ngespeichert: C:\\OpenCode\\mp-tools\\audit\\p4\\x86-Fidelity 1.4.png (1312, 788)\n",
- "log_errors": [
-  "[2026-12-21 06:49:31,881] [Error  ] [FilterChecker] [ERROR] - TVHome: *** WARNING *** Unable to detect registered filter: TsReader.ax!"
- ],
- "log_error_count": 1,
- "finished": "2026-12-21T06:50:04"
+ "log_errors": [],
+ "log_error_count": 0,
+ "finished": "2026-12-21T16:55:27"
 }
