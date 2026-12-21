@@ -18,15 +18,15 @@ Rows marked **✅ 1.39** ship a packaged port that passed preflight and load/smo
 
 ## Audit status (19 December 2026)
 
-Functional audit of all 98 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md).
+Functional audit of all 99 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md).
 
 | Stage | pass | fail | blocked | n/a |
 |---|---:|---:|---:|---:|
-| P0 | 98 | 0 | 0 | 0 |
-| P1 | 94 | 0 | 0 | 4 |
-| P2 | 55 | 0 | 0 | 43 |
-| P3 | 98 | 0 | 0 | 0 |
-| P4 | 98 | 0 | 0 | 0 |
+| P0 | 99 | 0 | 0 | 0 |
+| P1 | 95 | 0 | 0 | 4 |
+| P2 | 56 | 0 | 0 | 43 |
+| P3 | 99 | 0 | 0 | 0 |
+| P4 | 99 | 0 | 0 | 0 |
 
 ## Where the data comes from
 
@@ -225,7 +225,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted by **Last change** (newest first).
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
 | MyVolume | ✅ 1.39 | 1.0.6 → 1.0.6.999 | 2026-12-21 | 2011-09-08 | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/) | [Release](https://github.com/gheitmann/MyVolume/releases/latest) | - | Original 1.0.6 binary retained (no public source); config MyVolume.xml installed to %Config% where the plugin reads it; x64+x86 clean clients log Config loaded and Start; release gheitmann/MyVolume v1.0.6.999 (MPE1 244,190 B + SHA256) |
-| MySports | portable S | 1.0.0.0 | - | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | - | [thread](https://forum.team-mediaportal.com/threads/mysports-plugin.131737) | No source: github.com/edalex86/MySports contains only README (no commits with code). Original 1.0.0.0 binary tested on 1.39 x64: preflight/smoke PASS, plugin loads/starts and creates DB tables, but all_sports.php returns HTTP 400 (TheSportsDB v1 URL rejected) and the old DefaultWideHD skin leaves no content under Titan; not released |
+| MySports | ✅ 1.39 | 1.0.0.0 → 1.0.0.999 | 2026-12-21 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/) | [Release](https://github.com/gheitmann/MySports/releases/latest) | - | Original 1.0.0.0 binary retained (TheSportsDB endpoint patched to key 123 over HTTPS; Titan skin group added); x64+x86 window 87352 renders and lists Soccer/Motorsport from the live API; release gheitmann/MySports v1.0.0.999 (MPE1 812,465 B + SHA256) |
 
 ## 6. Portable with medium effort (M, 3 to 10 person-days)
 
@@ -344,10 +344,10 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Skins ported by this project | 27 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 14 |
-| Plugins running on 1.39 | 102 |
+| Plugins running on 1.39 | 103 |
 | Plugins building, test open | 0 |
 | Plugins needing no port | 14 |
-| Portable, S | 1 |
+| Portable, S | 0 |
 | Portable, M | 2 |
 | Blocked (no source, dead service, native code) | 69 |
 

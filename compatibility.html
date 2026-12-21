@@ -13,15 +13,15 @@
 </table>
 <p>Rows marked <strong>✅ 1.39</strong> ship a packaged port that passed preflight and load/smoke checks in x86 and x64; this is a release-and-load status, not a proof of full functionality. Evidence stages P0-P4 are tracked in the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md">audit report</a>. Everything else is marked as open or blocked.</p>
 <h2>Audit status (19 December 2026)</h2>
-<p>Functional audit of all 98 released packages on clean and full MediaPortal 1.39 clients: <strong>0 pending / unclassified items</strong>. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md">final closure</a> and the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md">audit report</a>.</p>
+<p>Functional audit of all 99 released packages on clean and full MediaPortal 1.39 clients: <strong>0 pending / unclassified items</strong>. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md">final closure</a> and the <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md">audit report</a>.</p>
 <table>
 <thead><tr><th>Stage</th><th>pass</th><th>fail</th><th>blocked</th><th>n/a</th></tr></thead>
 <tbody>
-<tr><td>P0</td><td>98</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>P1</td><td>94</td><td>0</td><td>0</td><td>4</td></tr>
-<tr><td>P2</td><td>55</td><td>0</td><td>0</td><td>43</td></tr>
-<tr><td>P3</td><td>98</td><td>0</td><td>0</td><td>0</td></tr>
-<tr><td>P4</td><td>98</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P0</td><td>99</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P1</td><td>95</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>P2</td><td>56</td><td>0</td><td>0</td><td>43</td></tr>
+<tr><td>P3</td><td>99</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>P4</td><td>99</td><td>0</td><td>0</td><td>0</td></tr>
 </tbody>
 </table>
 <h2>Where the data comes from</h2>
@@ -224,7 +224,7 @@
 <thead><tr><th>Plugin</th><th>1.39</th><th>Version</th><th>Last change</th><th>Change before 1.39</th><th>Code</th><th>Download</th><th>Support</th><th>Note</th></tr></thead>
 <tbody>
 <tr><td>MyVolume</td><td>✅ 1.39</td><td>1.0.6 → 1.0.6.999</td><td>2026-12-21</td><td>2011-09-08</td><td><a href="https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVolume/">yes</a></td><td><a href="https://github.com/gheitmann/MyVolume/releases/latest">Release</a></td><td>-</td><td>Original 1.0.6 binary retained (no public source); config MyVolume.xml installed to %Config% where the plugin reads it; x64+x86 clean clients log Config loaded and Start; release gheitmann/MyVolume v1.0.6.999 (MPE1 244,190 B + SHA256)</td></tr>
-<tr><td>MySports</td><td>portable S</td><td>1.0.0.0</td><td>-</td><td>-</td><td><a href="https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/">yes</a></td><td>-</td><td><a href="https://forum.team-mediaportal.com/threads/mysports-plugin.131737">thread</a></td><td>No source: github.com/edalex86/MySports contains only README (no commits with code). Original 1.0.0.0 binary tested on 1.39 x64: preflight/smoke PASS, plugin loads/starts and creates DB tables, but all_sports.php returns HTTP 400 (TheSportsDB v1 URL rejected) and the old DefaultWideHD skin leaves no content under Titan; not released</td></tr>
+<tr><td>MySports</td><td>✅ 1.39</td><td>1.0.0.0 → 1.0.0.999</td><td>2026-12-21</td><td>-</td><td><a href="https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/Sport/">yes</a></td><td><a href="https://github.com/gheitmann/MySports/releases/latest">Release</a></td><td>-</td><td>Original 1.0.0.0 binary retained (TheSportsDB endpoint patched to key 123 over HTTPS; Titan skin group added); x64+x86 window 87352 renders and lists Soccer/Motorsport from the live API; release gheitmann/MySports v1.0.0.999 (MPE1 812,465 B + SHA256)</td></tr>
 </tbody>
 </table>
 <h2>6. Portable with medium effort (M, 3 to 10 person-days)</h2>
@@ -345,10 +345,10 @@
 <tr><td>Skins ported by this project</td><td>27</td></tr>
 <tr><td>Skins shipped with MediaPortal 1.39</td><td>1</td></tr>
 <tr><td>Other skins in the repository</td><td>14</td></tr>
-<tr><td>Plugins running on 1.39</td><td>102</td></tr>
+<tr><td>Plugins running on 1.39</td><td>103</td></tr>
 <tr><td>Plugins building, test open</td><td>0</td></tr>
 <tr><td>Plugins needing no port</td><td>14</td></tr>
-<tr><td>Portable, S</td><td>1</td></tr>
+<tr><td>Portable, S</td><td>0</td></tr>
 <tr><td>Portable, M</td><td>2</td></tr>
 <tr><td>Blocked (no source, dead service, native code)</td><td>69</td></tr>
 </tbody>

@@ -9,10 +9,10 @@ Every package and every audit stage is classified. There are **0 pending,
 
 | Stage | Final counts |
 |---|---|
-| P0 install on clean x64/x86 | **98 pass / 0 fail** |
+| P0 install on clean x64/x86 | **99 pass / 0 fail** |
 | P1 client load | **94 pass / 0 fail / 4 n/a** |
 | P2 window evidence | **55 pass / 0 blocked / 43 n/a** |
-| P3 functional evidence | **98 pass / 0 blocked** |
+| P3 functional evidence | **99 pass / 0 blocked** |
 | P4 full-install + skin matrix | **98 pass / 0 blocked** |
 | Pending / open | **0** |
 
@@ -48,10 +48,10 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   package releases (MovingPictures 1.9.0.2, TitanExtended 5.0.1.7) without
   removing plugin or skin features. SubCentral 1.2.10.999 fixes provider
   discovery by installing providers under `%Plugins%\Windows\SubtitleDownloaders`.
-- P4 full clients (`audit-full-x64`, `audit-full-x86`) contain all 98 P3-pass
+- P4 full clients (`audit-full-x64`, `audit-full-x86`) contain all 99 P3-pass
   packages (0 install errors each) plus the ported and official extra skins
   (115 installs per arch): aMPed 4.1.0, TITANIUS 1.8.0.2, MayaHD 1.8.0.3, Maya
-  1.0.1.1, Athena 1.1.0.999, Black & White 1080 1.6.0.999, Black Glass 2.8.1.999, Frames 1.4.2.999, Reflex
+  1.0.1.1, Athena 1.1.0.999, Black & White 1080 1.6.0.999, MySports 1.0.0.999, Black Glass 2.8.1.999, Frames 1.4.2.999, Reflex
   0.0.1.4, Fidelity 1.4.1.2, X-Factor 1.0.1.0, CLR 1.1.1.0, Xface 1.0.1.999,
   StreamedMP MOD 3.1.3495.1000 (overlay over StreamedMP 3.2.3),
   XtremeExtensionPack 1.3.0.999 (overlay over Xtreme 1.9.2), and the official
@@ -65,7 +65,7 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   `%Skin%\StreamedMP`; Fidelity 1.4.1.2 removes progress1/duplicate-ID errors;
   Reflex 0.0.1.4 adds warning-icon.png.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 185 (2026-12-21), matching the final counts.
+  1079115779, version 186 (2026-12-21), matching the final counts.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
