@@ -1,6 +1,6 @@
 # MediaPortal 1.39 Port Audit - Final Closure
 
-Date: 2026-12-20
+Date: 2026-12-23
 
 ## Closed status: no open points
 
@@ -10,10 +10,10 @@ Every package and every audit stage is classified. There are **0 pending,
 | Stage | Final counts |
 |---|---|
 | P0 install on clean x64/x86 | **100 pass / 0 fail** |
-| P1 client load | **94 pass / 0 fail / 4 n/a** |
-| P2 window evidence | **55 pass / 0 blocked / 43 n/a** |
+| P1 client load | **96 pass / 0 fail / 4 n/a** |
+| P2 window evidence | **56 pass / 0 blocked / 44 n/a** |
 | P3 functional evidence | **100 pass / 0 blocked** |
-| P4 full-install + skin matrix | **98 pass / 0 blocked** |
+| P4 full-install + skin matrix | **100 pass / 0 blocked** |
 | Pending / open | **0** |
 
 ## P0 completion
@@ -65,7 +65,8 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   `%Skin%\StreamedMP`; Fidelity 1.4.1.2 removes progress1/duplicate-ID errors;
   Reflex 0.0.1.4 adds warning-icon.png.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 198 (2026-12-21), matching the final counts.
+  1079115779, version 201 (2026-12-23), matching the final counts and including the bundled
+  Titan overhaul preview r3 entry and TitanExtended 5.0.1.126.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,

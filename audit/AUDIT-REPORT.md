@@ -5,13 +5,13 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 ## Status counts
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
-| P0 | 99 | 0 | 0 | 0 | 0 |
-| P1 | 95 | 0 | 0 | 0 | 4 |
-| P2 | 56 | 0 | 0 | 0 | 43 |
-| P3 | 99 | 0 | 0 | 0 | 0 |
-| P4 | 99 | 0 | 0 | 0 | 0 |
+| P0 | 100 | 0 | 0 | 0 | 0 |
+| P1 | 96 | 0 | 0 | 0 | 4 |
+| P2 | 56 | 0 | 0 | 0 | 44 |
+| P3 | 100 | 0 | 0 | 0 | 0 |
+| P4 | 100 | 0 | 0 | 0 | 0 |
 
-Packages: **99**  
+Packages: **100**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
 
 ## Package matrix
@@ -85,6 +85,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | NotificationBar | mpe1 | 0 | 1 | pass | pass | n/a | pass | pass |
 | OneButtonMusic | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | PowerControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
+| PureAudio | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
 | RadioTime | mpe1 | 0 | 2 | pass | pass | pass | pass | pass |
 | ScreenControl | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | ShortCuter | mpe1 | 0 | 1 | pass | pass | n/a | pass | pass |
