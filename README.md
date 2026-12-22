@@ -46,7 +46,7 @@ Green rows below are released 1.39 ports (**✅ 1.39**): **27 skins** and **136 
 | **W** | W7 Caller ID · WatchedSynchronizer · Web Radio Importer · WiFiManager · WifiRemote · WOL-PowerManager · World Clock · World News · World Places · World Weather · World Weather Lite (SharpDX) |
 | **Y** | YAC Listener Caller-ID · Yahtzee |
 
-## Audit status (21 December 2026)
+## Audit status (23 December 2026)
 
 Functional audit of all 100 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md).
 
