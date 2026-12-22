@@ -1,6 +1,6 @@
 # MediaPortal 1.39 — plugin & skin compatibility overview
 
-Status: **21 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
+Status: **23 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
 
 **Wiki version (community-editable):** https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility
 (short link: https://www.team-mediaportal.com/wiki/x/AwBSQ)
@@ -18,9 +18,9 @@ Rows marked **✅ 1.39** ship a packaged port that passed preflight and load/smo
 
 ## ✅ Green at a glance — released 1.39 ports
 
-Green rows below are released 1.39 ports (**✅ 1.39**): **26 skins** and **136 plugins**. Alphabetical index:
+Green rows below are released 1.39 ports (**✅ 1.39**): **27 skins** and **136 plugins**. Alphabetical index:
 
-**Skins (26):** aMPed · Apollo · Ares · Athena · Avallanche · Avalon Skin · Black & White 1080 · Black Glass · Black Glass HD · Black Glass Nova · Black Glass Nova HD · CLR · Fidelity Skin · Frames · MayaHD · Maya Skin · Mustayaluca · Reflex Skin · StreamedMP · StreamedMP MOD · Titan Extended · TITANIUS · Xface Skin · X-Factor · Xtreme · Xtreme eXtension Pack
+**Skins (27):** aMPed · Apollo · Ares · Athena · Avallanche · Avalon Skin · Black & White 1080 · Black Glass · Black Glass HD · Black Glass Nova · Black Glass Nova HD · CLR · Fidelity Skin · Frames · MayaHD · Maya Skin · Mustayaluca · Reflex Skin · StreamedMP · StreamedMP MOD · Titan · Titan Extended · TITANIUS · Xface Skin · X-Factor · Xtreme · Xtreme eXtension Pack
 
 | Initial | Plugins with ✅ 1.39 (136) |
 |---|---|
@@ -73,7 +73,7 @@ Every row is based on the MediaPortal extension repository, re-read on 15 Decemb
 
 Dates are ISO `YYYY-MM-DD`; tables are sorted **alphabetically by name** (case-insensitive, punctuation and spaces ignored). **Last change** is the latest dated change: the 1.39 release for ✅ 1.39 rows, otherwise the repository entry or source repository (GitHub release/commit dates re-read 2026-12-15). **Version** uses `old → new` where the 1.39 port changed the version. **Change before 1.39** is the date of the repository entry before the 1.39 version; `-` if the row has no new version or the date is unknown/identical. **Code**: `yes` links to the verified source tree (hover shows the URL), `no` means no public source was found. Notes list missing pieces, blockers and open work.
 
-## 1. Skins — all 42 entries of the repository
+## 1. Skins — all 43 skins (42 repository entries plus bundled Titan)
 
 | Skin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Author / Support | Newest in forum |
 |---|---|---|---|---|---|---|---|---|
@@ -110,7 +110,8 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted **alphabetically by name** (case-i
 | StreamedMP | ✅ 1.39 | 3.2.1.0 → 3.2.3 | - | 2017-11-04 | [yes](https://github.com/gheitmann/StreamedMPMOD) | [Release](https://github.com/gheitmann/StreamedMPMOD/releases/latest) | ltfearme · [forum](https://forum.team-mediaportal.com/forums/streamedmp.301/) | 2025-10-23 StreamedMP MP x64 support |
 | StreamedMP HD Theme | superseded | - | 2013-03-24 | - | [yes](https://github.com/gheitmann/StreamedMP) | [Release](https://github.com/gheitmann/StreamedMP/releases/latest) | m3rcury · [thread](https://forum.team-mediaportal.com/threads/theme-streamedmp-hd.114964) | 2025-10-23 StreamedMP MP x64 support |
 | StreamedMP MOD | ✅ 1.39 | 3.1.0.3495 → 3.1.3495.1000 | - | 2016-02-29 | [yes](https://github.com/gheitmann/StreamedMPMOD) | [Release](https://github.com/gheitmann/StreamedMPMOD/releases/latest) | m3rcury · [thread](https://forum.team-mediaportal.com/threads/mod-movingpictures-tvseries-layouts.86305) | 2025-10-23 StreamedMP MP x64 support |
-| Titan Extended | ✅ 1.39 | 5.0.1.5 → 5.0.1.7 | 2026-12-14 | 2024-03-26 | [yes](https://github.com/gheitmann/TitanExtended) | [Release](https://github.com/gheitmann/TitanExtended/releases/latest) | ncoH · [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - |
+| Titan | ✅ 1.39 | 1.39 overhaul preview r3 (MPE1 1.0.1.0) | 2026-12-23 | - | [yes](https://github.com/gheitmann/MediaPortal-1) | [Release](https://github.com/gheitmann/MediaPortal-1/releases/tag/titan-overhaul-2026-12-23-r3) | MediaPortal team · overhaul gheitmann · [thread](https://forum.team-mediaportal.com/threads/mp-1-39-final-release-thread.141485/) | - |
+| Titan Extended | ✅ 1.39 | 5.0.1.5 → 5.0.1.126 | 2026-12-22 | 2024-03-26 | [yes](https://github.com/gheitmann/TitanExtended) | [Release](https://github.com/gheitmann/TitanExtended/releases/latest) | ncoH · [forum](https://forum.team-mediaportal.com/forums/titan-skin-feedback.644/) | - |
 | TITANIUS | ✅ 1.39 | 1.7.0.0 → 1.8.0.x | 2026-12-11 | 2015-07-18 | [yes](https://github.com/gheitmann/Titanius) | [Release](https://github.com/gheitmann/Titanius/releases/latest) | powermarcel10 · [forum](https://forum.team-mediaportal.com/forums/titanius.674/) | 2018-04-07 Homescreen tile labels ar... |
 | Weather Backdrops for BleazleWide V8.1 | blocked (L) | 1 | 2010-11-01 | - | no | - | Bleazle · [forum](https://forum.team-mediaportal.com/forums/bleazle.311/) | 2015-02-20 BleazleWide V8.1.1.0 for ... |
 | Xface Skin | ✅ 1.39 | 1.9 → 1.0.1.999 | - | 2010-10-30 | [yes](https://github.com/gheitmann/Xface) | [Release](https://github.com/gheitmann/Xface/releases/latest) | Harley · [forum](https://forum.team-mediaportal.com/forums/xface.251/) | 2012-07-24 Xface Version 1.9 ready f... |
@@ -119,6 +120,13 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted **alphabetically by name** (case-i
 | Xmas AddOn for Defaut (4x3) skin | blocked (L) | 2011 | 2011-12-13 | - | no | - | ysmp · [forum](https://forum.team-mediaportal.com/forums/default-skins-feedback.541/) | - |
 | Xtreme | ✅ 1.39 | 1.9.0.0 → 1.9.1 | - | 2025-07-07 | [yes](https://github.com/gheitmann/XtremeExtensionPack) | [Release](https://github.com/gheitmann/XtremeExtensionPack/releases/latest) | marduk65 · [thread](https://forum.team-mediaportal.com/threads/themes-mods-addons-for-skin-xtreme.112445) | 2025-07-07 Skin Xtreme (Widescreen 1... |
 | Xtreme eXtension Pack | ✅ 1.39 | 1.3.0.0 → 1.3.0.999 | - | 2018-04-10 | [yes](https://github.com/gheitmann/XtremeExtensionPack) | [Release](https://github.com/gheitmann/XtremeExtensionPack/releases/latest) | marduk65 · [forum](https://forum.team-mediaportal.com/forums/xtreme.687/) | 2025-07-07 Skin Xtreme (Widescreen 1... |
+
+### Bundled Titan overhaul preview
+
+Titan is the bundled default skin in MediaPortal 1.39. The overhaul is developed on [gheitmann/MediaPortal-1](https://github.com/gheitmann/MediaPortal-1/tree/titan-overhaul) branch `titan-overhaul` (based on upstream Titan `7815c17`); the upstream PR is not opened yet. Current preview **r3** (2026-12-23, MPE1 1.0.1.0) includes the Titan Pulse status strip, expanded themes, resource cleanup, managed BasicHome editor, the TitanExtended overlay check, and the Pulse/My Notifier fix. The BasicHome notifier control uses unique id 20950 and all Pulse controls are hidden while a notifier ticker is visible; Pulse returns when no notifier is active. Verified with a simulated active control and on the local x64 production client (8 captured frames, no overlap). Companion skin: [TitanExtended 5.0.1.126](https://github.com/gheitmann/TitanExtended/releases/tag/v5.0.1.126).
+
+Downloads: [Titan overhaul preview r3](https://github.com/gheitmann/MediaPortal-1/releases/tag/titan-overhaul-2026-12-23-r3) · [source branch](https://github.com/gheitmann/MediaPortal-1/tree/titan-overhaul). This is a preview package; final release follows after upstream review.
+
 
 ## 2. Plugins running on MediaPortal 1.39
 
@@ -378,7 +386,7 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 26 |
+| Skins ported by this project | 27 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 15 |
 | Plugins running on 1.39 | 136 |
