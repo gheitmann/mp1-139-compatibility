@@ -112,10 +112,10 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -123,6 +123,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -140,6 +141,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -157,10 +159,10 @@
   {
    "skin": "Apollo",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -168,6 +170,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -185,6 +188,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -202,10 +206,10 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -213,6 +217,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -230,6 +235,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -247,10 +253,10 @@
   {
    "skin": "Athena",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -258,6 +264,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -275,6 +282,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -292,10 +300,10 @@
   {
    "skin": "Avallanche",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -303,6 +311,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -320,6 +329,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -337,10 +347,10 @@
   {
    "skin": "Avalon",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "avalon",
@@ -349,6 +359,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -367,6 +378,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -384,10 +396,10 @@
   {
    "skin": "Backdrop",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -395,6 +407,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -412,6 +425,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -430,10 +444,10 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -441,6 +455,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -458,6 +473,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -475,10 +491,10 @@
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -486,6 +502,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -503,6 +520,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -520,10 +538,10 @@
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -531,6 +549,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -548,6 +567,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -565,10 +585,10 @@
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 18,
-   "plugins_with_window_xml": 18,
+   "plugins_with_skin_files": 19,
+   "plugins_with_window_xml": 19,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 38,
+   "plugins_uncovered": 37,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -576,6 +596,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -596,6 +617,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -616,10 +638,10 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -627,6 +649,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -644,6 +667,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -661,10 +685,10 @@
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -672,6 +696,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -689,6 +714,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -706,10 +732,10 @@
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -717,6 +743,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -734,6 +761,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -751,10 +779,10 @@
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -762,6 +790,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -779,6 +808,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -796,10 +826,10 @@
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -807,6 +837,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -824,6 +855,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -839,10 +871,10 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -851,6 +883,7 @@
     "mailtip",
     "mediatip",
     "mustayaluca",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -869,6 +902,7 @@
     "mailtip",
     "mediatip",
     "mustayaluca",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -886,10 +920,10 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -897,6 +931,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -914,6 +949,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -931,10 +967,10 @@
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -942,6 +978,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -959,6 +996,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -976,10 +1014,10 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -987,6 +1025,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1004,6 +1043,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1021,10 +1061,10 @@
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 18,
-   "plugins_with_window_xml": 18,
+   "plugins_with_skin_files": 19,
+   "plugins_with_window_xml": 19,
    "plugins_with_missing_controls": 3,
-   "plugins_uncovered": 38,
+   "plugins_uncovered": 37,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1035,6 +1075,7 @@
     "mediatip",
     "mp_tvseries",
     "mvcentral",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1055,6 +1096,7 @@
     "mediatip",
     "mp_tvseries",
     "mvcentral",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1074,10 +1116,10 @@
   {
    "skin": "Titan",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 43,
-   "plugins_with_window_xml": 43,
+   "plugins_with_skin_files": 44,
+   "plugins_with_window_xml": 44,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 13,
+   "plugins_uncovered": 12,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1100,6 +1142,7 @@
     "mpnzb",
     "musicinfohandler",
     "mvcentral",
+    "myalarm",
     "myemulators",
     "myhexxagon",
     "mymplayer",
@@ -1145,6 +1188,7 @@
     "mpnzb",
     "musicinfohandler",
     "mvcentral",
+    "myalarm",
     "myemulators",
     "myhexxagon",
     "mymplayer",
@@ -1173,10 +1217,10 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1184,6 +1228,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1201,6 +1246,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1218,10 +1264,10 @@
   {
    "skin": "Xface",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1229,6 +1275,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1246,6 +1293,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1263,10 +1311,10 @@
   {
    "skin": "XFactor",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 15,
-   "plugins_with_window_xml": 15,
+   "plugins_with_skin_files": 16,
+   "plugins_with_window_xml": 16,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 41,
+   "plugins_uncovered": 40,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1274,6 +1322,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1291,6 +1340,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1308,10 +1358,10 @@
   {
    "skin": "Xtreme",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1319,6 +1369,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -1337,6 +1388,7 @@
     "htpcinfo",
     "mailtip",
     "mediatip",
+    "myalarm",
     "powercontrol",
     "screencontrol",
     "showtimes",
@@ -3205,9 +3257,7 @@
      64
     ]
    },
-   "skins_with_window_xml": [],
-   "skins_with_files": [],
-   "skins_missing": [
+   "skins_with_window_xml": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -3235,9 +3285,64 @@
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
-    "[DEFAULT]"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -35121,8 +35226,8 @@
   "myalarm": {
    "id": "myalarm",
    "repo": "MyAlarm",
-   "asset": "MyAlarm.mpe1",
-   "path": "C:\\OpenCode\\SPlugins\\src\\MyAlarm\\MpeRelease\\MyAlarm.mpe1",
+   "asset": "MyAlarm-1.1.8.0.mpe1",
+   "path": "C:\\OpenCode\\SPlugins\\src\\MyAlarm\\MpeRelease\\MyAlarm-1.1.8.0.mpe1",
    "kind": "mpe1",
    "window_ids": [
     50900
@@ -35131,474 +35236,1436 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Titan/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Titan/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "50900": [
-       0,
-       2,
-       4,
-       50,
-       61,
-       62,
-       63,
-       64
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/myalarm.xml",
+       "window_id": 50900,
+       "controls": [
+        0,
+        2,
+        4,
+        50,
+        61,
+        62,
+        63,
+        64
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/myalarmdetails.xml",
+       "window_id": 50901,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        61,
+        62,
+        63,
+        64
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
-    "[DEFAULT]"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -35606,6 +36673,370 @@
      {
       "skin": "[DEFAULT]",
       "dest": "%Skin%/[DEFAULT]/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Titan",
+      "dest": "%Skin%/Titan/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/myalarm.xml",
+      "controls": [
+       0,
+       2,
+       4,
+       50,
+       61,
+       62,
+       63,
+       64
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/myalarm.xml",
       "controls": [
        0,
        2,

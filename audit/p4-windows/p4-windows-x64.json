@@ -449,11 +449,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:55,710] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
+    "[2026-12-23 17:28:20,408] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 2
   },
   {
    "skin": "aMPed",
@@ -8304,7 +8304,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:52:56,659] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
+    "[2026-12-23 17:28:42,769] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -14160,7 +14160,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:23,689] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
+    "[2026-12-23 17:29:03,234] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20944,7 +20944,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:24:48,722] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
+    "[2026-12-23 17:29:31,394] [Log    ] [MPMain   ] [DEBUG] - Window: MyAlarm.GUIAlarm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
