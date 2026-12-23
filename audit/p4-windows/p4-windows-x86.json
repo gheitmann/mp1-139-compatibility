@@ -51,11 +51,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:20:53,801] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+    "[2026-12-23 23:44:57,302] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -8864,11 +8864,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:32,599] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+    "[2026-12-23 23:45:14,438] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "CLR",

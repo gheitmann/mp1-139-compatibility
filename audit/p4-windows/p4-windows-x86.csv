@@ -1,7 +1,7 @@
 arch,skin,repo,window_ids,opened,token_matched,missing_controls,skin_errors,window_inits
 x86,aMPed,APODPlugin,3355,yes,yes,0,0,"[2026-12-23 15:09:21,401] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
 x86,aMPed,Avalon,16002,yes,yes,0,0,"[2026-12-23 13:20:31,113] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
-x86,aMPed,AxisCameras,9548,yes,yes,0,0,"[2026-12-23 13:20:53,801] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+x86,aMPed,AxisCameras,9548,yes,yes,0,0,"[2026-12-23 23:44:57,302] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
 x86,aMPed,BingImage,3356,yes,yes,0,0,"[2026-12-23 15:58:52,705] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
 x86,aMPed,ClickfinderProgramGuide,165654465,yes,yes,0,0,"[2026-12-23 23:00:43,108] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.StartGuiWindow init | [2026-12-23 23:00:43,359] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.HighlightsGuiWindow init"
 x86,aMPed,Connect4,22031969,yes,yes,0,0,"[2026-12-23 13:20:58,138] [Log    ] [MPMain   ] [DEBUG] - Window: Connect4.Connect4GUI init"
@@ -505,7 +505,7 @@ x86,Black Glass,Xtreme,7982,yes,yes,0,0,"[2026-12-23 13:37:55,750] [Log    ] [MP
 x86,Black Glass,Yahtzee,22031923,yes,yes,0,0,"[2026-12-23 13:37:57,403] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
 x86,CLR,APODPlugin,3355,yes,yes,0,0,"[2026-12-23 15:12:21,296] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
 x86,CLR,Avalon,16002,yes,yes,0,0,"[2026-12-23 13:38:16,687] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
-x86,CLR,AxisCameras,9548,yes,yes,0,0,"[2026-12-23 13:38:32,599] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+x86,CLR,AxisCameras,9548,yes,yes,0,0,"[2026-12-23 23:45:14,438] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
 x86,CLR,BingImage,3356,yes,yes,0,0,"[2026-12-23 13:38:33,117] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init | [2026-12-23 13:38:33,283] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
 x86,CLR,ClickfinderProgramGuide,165654465,yes,yes,0,0,"[2026-12-23 23:00:59,941] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.StartGuiWindow init | [2026-12-23 23:01:00,222] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.HighlightsGuiWindow init"
 x86,CLR,Connect4,22031969,yes,yes,0,0,"[2026-12-23 13:38:36,814] [Log    ] [MPMain   ] [DEBUG] - Window: Connect4.Connect4GUI init"

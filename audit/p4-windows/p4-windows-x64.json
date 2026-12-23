@@ -51,11 +51,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:21,395] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+    "[2026-12-23 23:43:32,978] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -120,8 +120,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:26,281] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:36:26,291] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:46:16,368] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1013,11 +1012,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:27,214] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+    "[2026-12-23 23:43:52,243] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 2
   },
   {
    "skin": "Apollo",
@@ -1082,8 +1081,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:29,429] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:38:29,443] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:46:35,714] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8852,11 +8850,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:21,029] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+    "[2026-12-23 23:44:11,480] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -8922,8 +8920,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:45,313] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:54:45,328] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:46:54,287] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19556,11 +19553,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:04,916] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
+    "[2026-12-23 23:44:29,437] [Log    ] [MPMain   ] [DEBUG] - Window: AxisCameras.SetupForm init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
@@ -19625,8 +19622,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:09,815] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 11:22:09,823] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:47:13,494] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],

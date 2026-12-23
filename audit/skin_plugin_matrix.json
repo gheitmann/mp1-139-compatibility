@@ -112,15 +112,17 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -154,9 +156,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -196,15 +200,17 @@
   {
    "skin": "Apollo",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -238,9 +244,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -280,15 +288,17 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -322,9 +332,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -364,15 +376,17 @@
   {
    "skin": "Athena",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -406,9 +420,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -448,15 +464,17 @@
   {
    "skin": "Avallanche",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -490,9 +508,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -532,16 +552,18 @@
   {
    "skin": "Avalon",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 35,
-   "plugins_with_window_xml": 35,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 21,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "avalon",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -576,9 +598,11 @@
    "xml_plugins": [
     "apodplugin",
     "avalon",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -618,15 +642,17 @@
   {
    "skin": "Backdrop",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 3,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -660,9 +686,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -703,15 +731,17 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -745,9 +775,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -787,15 +819,17 @@
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -829,9 +863,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -871,15 +907,17 @@
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -913,9 +951,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -955,15 +995,17 @@
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -997,9 +1039,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1039,15 +1083,17 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1081,9 +1127,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1123,15 +1171,17 @@
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1165,9 +1215,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1207,15 +1259,17 @@
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1249,9 +1303,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1291,15 +1347,17 @@
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1333,9 +1391,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1375,15 +1435,17 @@
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1417,9 +1479,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1458,15 +1522,17 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 35,
-   "plugins_with_window_xml": 35,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 21,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1501,9 +1567,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1544,15 +1612,17 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1586,9 +1656,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1628,15 +1700,17 @@
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1670,9 +1744,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1712,15 +1788,17 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1754,9 +1832,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1796,15 +1876,17 @@
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 38,
+   "plugins_with_window_xml": 38,
    "plugins_with_missing_controls": 4,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 18,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1840,9 +1922,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -1995,15 +2079,17 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2037,9 +2123,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2079,15 +2167,17 @@
   {
    "skin": "Xface",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2121,9 +2211,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2163,15 +2255,17 @@
   {
    "skin": "XFactor",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 36,
+   "plugins_with_window_xml": 36,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 20,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2205,9 +2299,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2247,15 +2343,17 @@
   {
    "skin": "Xtreme",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 35,
-   "plugins_with_window_xml": 35,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 21,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2290,9 +2388,11 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "axiscameras",
     "bingimage",
     "clickfinderprogramguide",
     "connect4",
+    "downloadcentral",
     "fileexplorer",
     "frustration",
     "guiwikipedia",
@@ -2508,12 +2608,6 @@
     ]
    },
    "skins_with_window_xml": [
-    "Titan"
-   ],
-   "skins_with_files": [
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -2535,14 +2629,69 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
-    "Titan"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -2918,12 +3067,6 @@
     ]
    },
    "skins_with_window_xml": [
-    "Titan"
-   ],
-   "skins_with_files": [
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -2945,14 +3088,69 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
-    "Titan"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -13752,8 +13950,8 @@
   "axiscameras": {
    "id": "axiscameras",
    "repo": "AxisCameras",
-   "asset": "AxisCameras.mpe1",
-   "path": "C:\\OpenCode\\SPlugins\\src\\gc-axis-camera-mpplugin\\axis-camera-mpplugin\\trunk\\Source\\Setup\\AxisCameras.mpe1",
+   "asset": "AxisCameras-1.4.0.999-MP139.mpe1",
+   "path": "C:\\OpenCode\\mp-tools\\fixed_releases\\AxisCameras\\dist\\AxisCameras-1.4.0.999-MP139.mpe1",
    "kind": "mpe1",
    "window_ids": [
     9548
@@ -13762,296 +13960,380 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -14074,62 +14356,103 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "9548": [
-       0,
-       1,
-       50,
-       60
-      ]
-     }
+     "file_count": 1,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/axiscameras.xml",
+       "window_id": 9548,
+       "controls": [
+        0,
+        1,
+        50,
+        60
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
-    "Titan"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -14137,6 +14460,256 @@
      {
       "skin": "Titan",
       "dest": "%Skin%/Titan/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/axiscameras.xml",
+      "controls": [
+       0,
+       1,
+       50,
+       60
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/axiscameras.xml",
       "controls": [
        0,
        1,
@@ -22025,8 +22598,8 @@
   "downloadcentral": {
    "id": "downloadcentral",
    "repo": "DownloadCentral",
-   "asset": "dlCentral-1.0.5.999.mpe1",
-   "path": "C:\\OpenCode\\SPlugins\\src\\dlcentral\\dlcentral\\trunk\\dlCentral\\Installer\\dlCentral-1.0.5.999.mpe1",
+   "asset": "dlCentral-1.0.6.0-MP139.mpe1",
+   "path": "C:\\OpenCode\\mp-tools\\fixed_releases\\DownloadCentral\\dlCentral-1.0.6.0-MP139.mpe1",
    "kind": "mpe1",
    "window_ids": [
     181966
@@ -22035,296 +22608,842 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 7,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -22369,62 +23488,191 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "181966": [
-       0,
-       101,
-       102,
-       103
-      ]
-     }
+     "file_count": 18,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/dlCentral.Status.xml",
+       "window_id": 28111966,
+       "controls": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        251,
+        252,
+        253,
+        254,
+        255,
+        301,
+        451,
+        452,
+        453,
+        454,
+        455
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/dlCentral.xml",
+       "window_id": 181966,
+       "controls": [
+        0,
+        101,
+        102,
+        103
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
-    "Titan"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -22432,6 +23680,256 @@
      {
       "skin": "Titan",
       "dest": "%Skin%/Titan/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/dlCentral.xml",
+      "controls": [
+       0,
+       101,
+       102,
+       103
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/dlCentral.xml",
       "controls": [
        0,
        101,
