@@ -6085,13 +6085,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:48:02,380] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
-    "[2026-12-23 10:48:02,431] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:48:02,436] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:02:37,712] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:02:37,736] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Backdrop",
@@ -7097,13 +7096,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:50:32,324] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
-    "[2026-12-23 10:50:32,355] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:50:32,358] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:02:54,970] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:02:54,994] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Black & White 1080",
@@ -9069,11 +9067,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:55,449] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init"
+    "[2026-12-23 22:03:14,084] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:03:14,108] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -11021,13 +11020,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:59:36,178] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
-    "[2026-12-23 10:59:36,210] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:59:36,212] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:03:31,313] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:03:31,338] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Fidelity 1.4",
@@ -13959,11 +13957,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:11,379] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init"
+    "[2026-12-23 22:03:49,202] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:03:49,226] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -22676,13 +22675,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:29:20,836] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
-    "[2026-12-23 11:29:20,871] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 11:29:20,875] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:04:07,350] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:04:07,378] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Xface",
@@ -23682,11 +23680,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:31:12,799] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init"
+    "[2026-12-23 22:04:27,878] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:04:27,902] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "XFactor",

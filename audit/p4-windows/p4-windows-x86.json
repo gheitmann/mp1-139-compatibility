@@ -9068,11 +9068,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:47,435] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init"
+    "[2026-12-23 22:05:00,448] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:05:00,466] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -22701,13 +22702,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 14:11:29,879] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
-    "[2026-12-23 14:11:29,913] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 14:11:29,917] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:05:18,931] [Log    ] [MPMain   ] [DEBUG] - Window: IMDb.IMDb init",
+    "[2026-12-23 22:05:18,947] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogYesNo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Xface",
