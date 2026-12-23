@@ -966,11 +966,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:22:18,509] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
+    "[2026-12-23 22:16:10,605] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -3900,11 +3900,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:27:17,923] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
+    "[2026-12-23 22:16:30,075] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Avallanche",

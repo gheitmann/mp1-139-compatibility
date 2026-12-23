@@ -967,11 +967,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:48,784] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
+    "[2026-12-23 22:14:48,911] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -1951,11 +1951,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:39:29,518] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
+    "[2026-12-23 22:15:09,661] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Ares",
@@ -7853,11 +7853,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:51:51,373] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
+    "[2026-12-23 22:15:28,532] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -20495,11 +20495,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:23:39,186] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
+    "[2026-12-23 22:15:48,452] [Log    ] [MPMain   ] [DEBUG] - Window: Yahtzee.Yahtzee init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Titan",
