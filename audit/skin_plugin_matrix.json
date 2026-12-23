@@ -112,10 +112,10 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -135,6 +135,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -168,6 +169,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -190,10 +192,10 @@
   {
    "skin": "Apollo",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -213,6 +215,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -246,6 +249,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -268,10 +272,10 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -291,6 +295,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -324,6 +329,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -346,10 +352,10 @@
   {
    "skin": "Athena",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -369,6 +375,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -402,6 +409,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -424,10 +432,10 @@
   {
    "skin": "Avallanche",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -447,6 +455,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -480,6 +489,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -502,10 +512,10 @@
   {
    "skin": "Avalon",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "avalon",
@@ -526,6 +536,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -560,6 +571,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -582,10 +594,10 @@
   {
    "skin": "Backdrop",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 3,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -605,6 +617,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -638,6 +651,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -661,10 +675,10 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -684,6 +698,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -717,6 +732,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -739,10 +755,10 @@
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -762,6 +778,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -795,6 +812,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -817,10 +835,10 @@
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -840,6 +858,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -873,6 +892,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -975,10 +995,10 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -998,6 +1018,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1031,6 +1052,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1053,10 +1075,10 @@
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1076,6 +1098,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1109,6 +1132,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1131,10 +1155,10 @@
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1154,6 +1178,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1187,6 +1212,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1209,10 +1235,10 @@
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1232,6 +1258,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1265,6 +1292,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1287,10 +1315,10 @@
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1310,6 +1338,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1343,6 +1372,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1364,10 +1394,10 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1388,6 +1418,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1422,6 +1453,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1444,10 +1476,10 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1467,6 +1499,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1500,6 +1533,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1522,10 +1556,10 @@
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1545,6 +1579,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1578,6 +1613,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1600,10 +1636,10 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1623,6 +1659,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1656,6 +1693,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1678,10 +1716,10 @@
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 34,
-   "plugins_with_window_xml": 34,
+   "plugins_with_skin_files": 35,
+   "plugins_with_window_xml": 35,
    "plugins_with_missing_controls": 4,
-   "plugins_uncovered": 22,
+   "plugins_uncovered": 21,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1704,6 +1742,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1740,6 +1779,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1873,240 +1913,6 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
-   "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "connect4",
-    "fileexplorer",
-    "frustration",
-    "guiwikipedia",
-    "htpcinfo",
-    "imdbplus",
-    "mailtip",
-    "mediatip",
-    "mp_transmission",
-    "mpnzb",
-    "myalarm",
-    "myfilms",
-    "myhexxagon",
-    "mylyrics",
-    "mypipes",
-    "myprograms",
-    "powercontrol",
-    "radiotime",
-    "screencontrol",
-    "showtimes",
-    "sleepcontrol",
-    "subcentral",
-    "voicememo",
-    "volumecontrol",
-    "worldclock",
-    "worldnews",
-    "worldplaces",
-    "worldweather",
-    "yahtzee"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "connect4",
-    "fileexplorer",
-    "frustration",
-    "guiwikipedia",
-    "htpcinfo",
-    "imdbplus",
-    "mailtip",
-    "mediatip",
-    "mp_transmission",
-    "mpnzb",
-    "myalarm",
-    "myfilms",
-    "myhexxagon",
-    "mylyrics",
-    "mypipes",
-    "myprograms",
-    "powercontrol",
-    "radiotime",
-    "screencontrol",
-    "showtimes",
-    "sleepcontrol",
-    "subcentral",
-    "voicememo",
-    "volumecontrol",
-    "worldclock",
-    "worldnews",
-    "worldplaces",
-    "worldweather",
-    "yahtzee"
-   ],
-   "missing_controls_plugins": [
-    "fileexplorer",
-    "guiwikipedia"
-   ]
-  },
-  {
-   "skin": "Xface",
-   "resolution": "1366x768",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
-   "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "connect4",
-    "fileexplorer",
-    "frustration",
-    "guiwikipedia",
-    "htpcinfo",
-    "imdbplus",
-    "mailtip",
-    "mediatip",
-    "mp_transmission",
-    "mpnzb",
-    "myalarm",
-    "myfilms",
-    "myhexxagon",
-    "mylyrics",
-    "mypipes",
-    "myprograms",
-    "powercontrol",
-    "radiotime",
-    "screencontrol",
-    "showtimes",
-    "sleepcontrol",
-    "subcentral",
-    "voicememo",
-    "volumecontrol",
-    "worldclock",
-    "worldnews",
-    "worldplaces",
-    "worldweather",
-    "yahtzee"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "connect4",
-    "fileexplorer",
-    "frustration",
-    "guiwikipedia",
-    "htpcinfo",
-    "imdbplus",
-    "mailtip",
-    "mediatip",
-    "mp_transmission",
-    "mpnzb",
-    "myalarm",
-    "myfilms",
-    "myhexxagon",
-    "mylyrics",
-    "mypipes",
-    "myprograms",
-    "powercontrol",
-    "radiotime",
-    "screencontrol",
-    "showtimes",
-    "sleepcontrol",
-    "subcentral",
-    "voicememo",
-    "volumecontrol",
-    "worldclock",
-    "worldnews",
-    "worldplaces",
-    "worldweather",
-    "yahtzee"
-   ],
-   "missing_controls_plugins": [
-    "fileexplorer",
-    "guiwikipedia"
-   ]
-  },
-  {
-   "skin": "XFactor",
-   "resolution": "1280x720",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
-   "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 25,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "connect4",
-    "fileexplorer",
-    "frustration",
-    "guiwikipedia",
-    "htpcinfo",
-    "imdbplus",
-    "mailtip",
-    "mediatip",
-    "mp_transmission",
-    "mpnzb",
-    "myalarm",
-    "myfilms",
-    "myhexxagon",
-    "mylyrics",
-    "mypipes",
-    "myprograms",
-    "powercontrol",
-    "radiotime",
-    "screencontrol",
-    "showtimes",
-    "sleepcontrol",
-    "subcentral",
-    "voicememo",
-    "volumecontrol",
-    "worldclock",
-    "worldnews",
-    "worldplaces",
-    "worldweather",
-    "yahtzee"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "connect4",
-    "fileexplorer",
-    "frustration",
-    "guiwikipedia",
-    "htpcinfo",
-    "imdbplus",
-    "mailtip",
-    "mediatip",
-    "mp_transmission",
-    "mpnzb",
-    "myalarm",
-    "myfilms",
-    "myhexxagon",
-    "mylyrics",
-    "mypipes",
-    "myprograms",
-    "powercontrol",
-    "radiotime",
-    "screencontrol",
-    "showtimes",
-    "sleepcontrol",
-    "subcentral",
-    "voicememo",
-    "volumecontrol",
-    "worldclock",
-    "worldnews",
-    "worldplaces",
-    "worldweather",
-    "yahtzee"
-   ],
-   "missing_controls_plugins": [
-    "fileexplorer",
-    "guiwikipedia"
-   ]
-  },
-  {
-   "skin": "Xtreme",
-   "resolution": "1920x1080",
    "plugins_with_skin_files": 32,
    "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 2,
@@ -2130,6 +1936,247 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
+    "powercontrol",
+    "radiotime",
+    "screencontrol",
+    "showtimes",
+    "sleepcontrol",
+    "subcentral",
+    "voicememo",
+    "volumecontrol",
+    "worldclock",
+    "worldnews",
+    "worldplaces",
+    "worldweather",
+    "yahtzee"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "connect4",
+    "fileexplorer",
+    "frustration",
+    "guiwikipedia",
+    "htpcinfo",
+    "imdbplus",
+    "mailtip",
+    "mediatip",
+    "mp_transmission",
+    "mpnzb",
+    "myalarm",
+    "myfilms",
+    "myhexxagon",
+    "mylyrics",
+    "mypipes",
+    "myprograms",
+    "mysports",
+    "powercontrol",
+    "radiotime",
+    "screencontrol",
+    "showtimes",
+    "sleepcontrol",
+    "subcentral",
+    "voicememo",
+    "volumecontrol",
+    "worldclock",
+    "worldnews",
+    "worldplaces",
+    "worldweather",
+    "yahtzee"
+   ],
+   "missing_controls_plugins": [
+    "fileexplorer",
+    "guiwikipedia"
+   ]
+  },
+  {
+   "skin": "Xface",
+   "resolution": "1366x768",
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
+   "plugins_with_missing_controls": 2,
+   "plugins_uncovered": 24,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "connect4",
+    "fileexplorer",
+    "frustration",
+    "guiwikipedia",
+    "htpcinfo",
+    "imdbplus",
+    "mailtip",
+    "mediatip",
+    "mp_transmission",
+    "mpnzb",
+    "myalarm",
+    "myfilms",
+    "myhexxagon",
+    "mylyrics",
+    "mypipes",
+    "myprograms",
+    "mysports",
+    "powercontrol",
+    "radiotime",
+    "screencontrol",
+    "showtimes",
+    "sleepcontrol",
+    "subcentral",
+    "voicememo",
+    "volumecontrol",
+    "worldclock",
+    "worldnews",
+    "worldplaces",
+    "worldweather",
+    "yahtzee"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "connect4",
+    "fileexplorer",
+    "frustration",
+    "guiwikipedia",
+    "htpcinfo",
+    "imdbplus",
+    "mailtip",
+    "mediatip",
+    "mp_transmission",
+    "mpnzb",
+    "myalarm",
+    "myfilms",
+    "myhexxagon",
+    "mylyrics",
+    "mypipes",
+    "myprograms",
+    "mysports",
+    "powercontrol",
+    "radiotime",
+    "screencontrol",
+    "showtimes",
+    "sleepcontrol",
+    "subcentral",
+    "voicememo",
+    "volumecontrol",
+    "worldclock",
+    "worldnews",
+    "worldplaces",
+    "worldweather",
+    "yahtzee"
+   ],
+   "missing_controls_plugins": [
+    "fileexplorer",
+    "guiwikipedia"
+   ]
+  },
+  {
+   "skin": "XFactor",
+   "resolution": "1280x720",
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
+   "plugins_with_missing_controls": 2,
+   "plugins_uncovered": 24,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "connect4",
+    "fileexplorer",
+    "frustration",
+    "guiwikipedia",
+    "htpcinfo",
+    "imdbplus",
+    "mailtip",
+    "mediatip",
+    "mp_transmission",
+    "mpnzb",
+    "myalarm",
+    "myfilms",
+    "myhexxagon",
+    "mylyrics",
+    "mypipes",
+    "myprograms",
+    "mysports",
+    "powercontrol",
+    "radiotime",
+    "screencontrol",
+    "showtimes",
+    "sleepcontrol",
+    "subcentral",
+    "voicememo",
+    "volumecontrol",
+    "worldclock",
+    "worldnews",
+    "worldplaces",
+    "worldweather",
+    "yahtzee"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "connect4",
+    "fileexplorer",
+    "frustration",
+    "guiwikipedia",
+    "htpcinfo",
+    "imdbplus",
+    "mailtip",
+    "mediatip",
+    "mp_transmission",
+    "mpnzb",
+    "myalarm",
+    "myfilms",
+    "myhexxagon",
+    "mylyrics",
+    "mypipes",
+    "myprograms",
+    "mysports",
+    "powercontrol",
+    "radiotime",
+    "screencontrol",
+    "showtimes",
+    "sleepcontrol",
+    "subcentral",
+    "voicememo",
+    "volumecontrol",
+    "worldclock",
+    "worldnews",
+    "worldplaces",
+    "worldweather",
+    "yahtzee"
+   ],
+   "missing_controls_plugins": [
+    "fileexplorer",
+    "guiwikipedia"
+   ]
+  },
+  {
+   "skin": "Xtreme",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
+   "plugins_with_missing_controls": 2,
+   "plugins_uncovered": 23,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "connect4",
+    "fileexplorer",
+    "frustration",
+    "guiwikipedia",
+    "htpcinfo",
+    "imdbplus",
+    "mailtip",
+    "mediatip",
+    "mp_transmission",
+    "mpnzb",
+    "myalarm",
+    "myfilms",
+    "myhexxagon",
+    "mylyrics",
+    "mypipes",
+    "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -2164,6 +2211,7 @@
     "mylyrics",
     "mypipes",
     "myprograms",
+    "mysports",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -5343,14 +5391,6 @@
     ]
    },
    "skins_with_window_xml": [
-    "DefaultWideHD",
-    "Titan"
-   ],
-   "skins_with_files": [
-    "DefaultWideHD",
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -5361,6 +5401,7 @@
     "Black & White 1080",
     "Black Glass",
     "CLR",
+    "DefaultWideHD",
     "Fidelity 1.4",
     "Frames",
     "LCARS",
@@ -5371,16 +5412,70 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
     "DefaultWide",
     "DefaultWideHD",
-    "Titan"
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -67997,8 +68092,8 @@
   "mysports": {
    "id": "mysports",
    "repo": "MySports",
-   "asset": "MySports-1.0.0.999-MP139.mpe1",
-   "path": "C:\\OpenCode\\MySports\\dist\\MySports-1.0.0.999-MP139.mpe1",
+   "asset": "MySports-1.0.1.0-MP139.mpe1",
+   "path": "C:\\OpenCode\\MySports\\dist\\MySports-1.0.1.0-MP139.mpe1",
    "kind": "mpe1",
    "window_ids": [
     87352
@@ -68007,182 +68102,1378 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 10,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
@@ -68326,182 +69617,1392 @@
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -68645,80 +71146,588 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "87352": [
-       0,
-       1,
-       18,
-       19,
-       20,
-       21,
-       22,
-       50
-      ]
-     }
+     "file_count": 32,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/MySports.Calendar.xml",
+       "window_id": 87357,
+       "controls": [
+        0,
+        1,
+        2,
+        15,
+        16,
+        17,
+        19,
+        30,
+        31,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.EventDetails.Multi.xml",
+       "window_id": 87360,
+       "controls": [
+        0,
+        1,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.EventDetails.Two.xml",
+       "window_id": 87356,
+       "controls": [
+        0,
+        1,
+        52,
+        53,
+        54,
+        55,
+        58
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.Importer.xml",
+       "window_id": 87359,
+       "controls": [
+        0,
+        1,
+        71,
+        72,
+        73,
+        74
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.LeagueDetails.xml",
+       "window_id": 87354,
+       "controls": [
+        0,
+        1,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.LiveScores.xml",
+       "window_id": 87350,
+       "controls": [
+        0,
+        1,
+        31
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.LocalEvents.xml",
+       "window_id": 87358,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        61
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.PlayerDetails.xml",
+       "window_id": 87353,
+       "controls": [
+        0,
+        1,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.TeamDetails.xml",
+       "window_id": 87355,
+       "controls": [
+        0,
+        1,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MySports.xml",
+       "window_id": 87352,
+       "controls": [
+        0,
+        1,
+        18,
+        19,
+        20,
+        21,
+        22,
+        50
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
     "DefaultWide",
     "DefaultWideHD",
-    "Titan"
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -68754,6 +71763,342 @@
      {
       "skin": "Titan",
       "dest": "%Skin%/Titan/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/MySports.xml",
+      "controls": [
+       0,
+       1,
+       18,
+       19,
+       20,
+       21,
+       22,
+       50
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/MySports.xml",
       "controls": [
        0,
        1,

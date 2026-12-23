@@ -600,7 +600,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:02,324] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
+    "[2026-12-23 22:55:36,330] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1580,7 +1580,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:52,182] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
+    "[2026-12-23 22:55:55,763] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9414,7 +9414,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:36,704] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
+    "[2026-12-23 22:56:14,243] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20109,7 +20109,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:41,055] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
+    "[2026-12-23 22:56:32,784] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],

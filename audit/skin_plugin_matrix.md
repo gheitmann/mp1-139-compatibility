@@ -7,32 +7,32 @@ Generated 2026-12-23 from the 100 audit manifests and `audit/p4/roots.txt`.
 ## Skin coverage
 | Skin | Resolution | Plugins with skin files | Plugins with window XML | Missing controls (covered) | Uncovered plugins |
 |---|---|---:|---:|---:|---:|
-| aMPed | 1920x1080 | 31 | 31 | 2 | 25 |
-| Apollo | 1920x1080 | 31 | 31 | 2 | 25 |
-| Ares | 1920x1080 | 31 | 31 | 2 | 25 |
-| Athena | 1920x1080 | 31 | 31 | 2 | 25 |
-| Avallanche | 1920x1080 | 31 | 31 | 2 | 25 |
-| Avalon | 1920x1080 | 32 | 32 | 2 | 24 |
-| Backdrop | 1920x1080 | 31 | 31 | 3 | 25 |
-| Black & White 1080 | 1920x1080 | 31 | 31 | 2 | 25 |
-| Black Glass | 1280x720 | 31 | 31 | 2 | 25 |
-| CLR | 1280x720 | 31 | 31 | 2 | 25 |
+| aMPed | 1920x1080 | 32 | 32 | 2 | 24 |
+| Apollo | 1920x1080 | 32 | 32 | 2 | 24 |
+| Ares | 1920x1080 | 32 | 32 | 2 | 24 |
+| Athena | 1920x1080 | 32 | 32 | 2 | 24 |
+| Avallanche | 1920x1080 | 32 | 32 | 2 | 24 |
+| Avalon | 1920x1080 | 33 | 33 | 2 | 23 |
+| Backdrop | 1920x1080 | 32 | 32 | 3 | 24 |
+| Black & White 1080 | 1920x1080 | 32 | 32 | 2 | 24 |
+| Black Glass | 1280x720 | 32 | 32 | 2 | 24 |
+| CLR | 1280x720 | 32 | 32 | 2 | 24 |
 | DefaultWideHD | 1920x1080 | 32 | 32 | 2 | 24 |
-| Fidelity 1.4 | 1280x720 | 31 | 31 | 2 | 25 |
-| Frames | 1280x720 | 31 | 31 | 2 | 25 |
-| LCARS | 1920x1080 | 31 | 31 | 2 | 25 |
-| Maya | 1366x768 | 31 | 31 | 2 | 25 |
-| MayaHD | 1920x1080 | 31 | 31 | 1 | 25 |
-| mustayaluca | 1920x1080 | 32 | 32 | 2 | 24 |
-| PureVisionHD 1080 XMAS 2026 | 1920x1080 | 31 | 31 | 2 | 25 |
-| PureVisionHD 1080 | 1920x1080 | 31 | 31 | 2 | 25 |
-| Reflex | 1920x1080 | 31 | 31 | 2 | 25 |
-| StreamedMP | 1920x1080 | 34 | 34 | 4 | 22 |
+| Fidelity 1.4 | 1280x720 | 32 | 32 | 2 | 24 |
+| Frames | 1280x720 | 32 | 32 | 2 | 24 |
+| LCARS | 1920x1080 | 32 | 32 | 2 | 24 |
+| Maya | 1366x768 | 32 | 32 | 2 | 24 |
+| MayaHD | 1920x1080 | 32 | 32 | 1 | 24 |
+| mustayaluca | 1920x1080 | 33 | 33 | 2 | 23 |
+| PureVisionHD 1080 XMAS 2026 | 1920x1080 | 32 | 32 | 2 | 24 |
+| PureVisionHD 1080 | 1920x1080 | 32 | 32 | 2 | 24 |
+| Reflex | 1920x1080 | 32 | 32 | 2 | 24 |
+| StreamedMP | 1920x1080 | 35 | 35 | 4 | 21 |
 | Titan | 1920x1080 | 48 | 48 | 0 | 8 |
-| TITANIUS | 1920x1080 | 31 | 31 | 2 | 25 |
-| Xface | 1366x768 | 31 | 31 | 2 | 25 |
-| XFactor | 1280x720 | 31 | 31 | 2 | 25 |
-| Xtreme | 1920x1080 | 32 | 32 | 2 | 24 |
+| TITANIUS | 1920x1080 | 32 | 32 | 2 | 24 |
+| Xface | 1366x768 | 32 | 32 | 2 | 24 |
+| XFactor | 1280x720 | 32 | 32 | 2 | 24 |
+| Xtreme | 1920x1080 | 33 | 33 | 2 | 23 |
 
 ## Window plugins
 | Plugin | Window IDs | Canonical control IDs | Skins with window XML | Skins missing |
@@ -71,7 +71,7 @@ Generated 2026-12-23 from the 100 audit manifests and `audit/p4/roots.txt`.
 | MyMPlayer | 9533 | 9533:[1,2,3,5,6,7,50,201] | 1/26 | 25 |
 | MyPipes | 426144 | 426144:[0,1,2,4,6,8,10,25,28,31,201,202,203,204,205,206,207,208] | 26/26 | 0 |
 | MyPrograms | 3 | 3:[0,1,2,4,5,6] | 26/26 | 0 |
-| MySports | 87352 | 87352:[0,1,18,19,20,21,22,50] | 2/26 | 24 |
+| MySports | 87352 | 87352:[0,1,18,19,20,21,22,50] | 26/26 | 0 |
 | MyTorrents | 15980 | - | 0/26 | 26 |
 | MyVideoImporter | 99555 | 99555:[0,1025] | 1/26 | 25 |
 | PowerControl | 3361 | 3361:[0,3,4,5] | 26/26 | 0 |

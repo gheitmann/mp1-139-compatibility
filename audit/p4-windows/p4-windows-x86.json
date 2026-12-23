@@ -599,7 +599,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:35,773] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
+    "[2026-12-23 22:57:09,378] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9428,7 +9428,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:39:26,663] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
+    "[2026-12-23 22:57:26,078] [Log    ] [MPMain   ] [DEBUG] - Window: MySportsPlugin.MySportsPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
