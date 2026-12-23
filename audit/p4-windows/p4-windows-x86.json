@@ -172,13 +172,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:06,439] [Log    ] [MPMain   ] [DEBUG] - Window: Frustration.MyFrustration init",
-    "[2026-12-23 13:21:06,477] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 13:21:06,481] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:44:06,802] [Log    ] [MPMain   ] [DEBUG] - Window: Frustration.MyFrustration init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -8992,11 +8990,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:44,440] [Log    ] [MPMain   ] [DEBUG] - Window: Frustration.MyFrustration init"
+    "[2026-12-23 22:44:23,824] [Log    ] [MPMain   ] [DEBUG] - Window: Frustration.MyFrustration init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 7
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
