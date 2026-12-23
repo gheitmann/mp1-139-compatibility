@@ -87,8 +87,13 @@ generates `skin_plugin_matrix.md/.json/.csv` for all 56 window plugins (process
 plugins filtered) with window ids, canonical control ids, skin resolution and
 missing-control contracts; 10 of 26 selectable skins currently receive plugin
 skin files from packages, 16 receive none. Runtime per-skin plugin-window checks
-use `audit_p4_windows.py` (resumable) and `summarize_p4_windows.py`; pilot results
-are in `audit/p4-windows/README.md`.
+use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
+client per skin with automatic restarts); full x64 results are in
+`audit/p4-windows/README.md` and `p4-windows-x64.json/.csv`: 1456 cases, 1404
+opened with the expected window token across 26 skins, 52 not opened
+(MyMenu/MyTorrents duplicate window id 5678 routed to CentralizedDatabase),
+179 cases with plugin-XML missing-control warnings and 2 skin-error cases
+(Avalon mvCentral, Titan PowerControl).
 
 - 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24

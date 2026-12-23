@@ -58,7 +58,7 @@ Functional audit of all 100 released packages on clean and full MediaPortal 1.39
 | P3 | 100 | 0 | 0 | 0 |
 | P4 | 100 | 0 | 0 | 0 |
 
-Skin coverage audit (23 December 2026): the [static window-plugin x skin matrix](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/skin_plugin_matrix.md) covers 56 window plugins x 26 selectable skins (process-only plugins excluded) with window ids, canonical control ids and resolutions; 10 skins receive current package-provided plugin skin files, 16 receive none. The resumable runtime runner is documented in the [P4 plugin-window matrix](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/p4-windows/README.md); the pilot opened APODPlugin and MovingPictures on Titan and aMPed and recorded missing control ids in MovingPictures skin XMLs.
+Skin coverage audit (23 December 2026): the [static window-plugin x skin matrix](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/skin_plugin_matrix.md) covers 56 window plugins x 26 selectable skins (process-only plugins excluded) with window ids, canonical control ids and resolutions; 10 skins receive current package-provided plugin skin files, 16 receive none. The resumable runtime runner is documented in the [P4 plugin-window matrix](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/p4-windows/README.md); the full x64 run completed 1456 cases: 1404 opened with the expected window token, 52 not opened because MyMenu/MyTorrents share duplicate window id 5678 with CentralizedDatabase, 179 cases report missing-control warnings in plugin XMLs and 2 skin-error cases remain (Avalon/mvCentral, Titan/PowerControl).
 
 ## Where the data comes from
 
