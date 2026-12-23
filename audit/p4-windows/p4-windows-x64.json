@@ -1567,13 +1567,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:51,759] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init",
-    "[2026-12-23 10:38:51,776] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 10:38:51,780] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:37:49,405] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 3
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -3517,13 +3515,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:42:18,365] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init",
-    "[2026-12-23 10:42:18,382] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 10:42:18,386] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:38:07,955] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 3
+   "log_error_count": 0
   },
   {
    "skin": "Athena",
@@ -7463,13 +7459,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:50:54,854] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init",
-    "[2026-12-23 10:50:54,898] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 10:50:54,902] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:38:25,471] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 3
+   "log_error_count": 0
   },
   {
    "skin": "Black & White 1080",
@@ -9407,11 +9401,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:35,831] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init"
+    "[2026-12-23 22:38:45,371] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.GUIPrograms.GUIPrograms init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 5
+   "log_error_count": 0
   },
   {
    "skin": "CLR",

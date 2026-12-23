@@ -112,10 +112,10 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -132,6 +132,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -162,6 +163,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -184,10 +186,10 @@
   {
    "skin": "Apollo",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -204,6 +206,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -234,6 +237,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -256,10 +260,10 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -276,6 +280,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -306,6 +311,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -328,10 +334,10 @@
   {
    "skin": "Athena",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -348,6 +354,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -378,6 +385,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -400,10 +408,10 @@
   {
    "skin": "Avallanche",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -420,6 +428,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -450,6 +459,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -472,10 +482,10 @@
   {
    "skin": "Avalon",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 29,
-   "plugins_with_window_xml": 29,
+   "plugins_with_skin_files": 30,
+   "plugins_with_window_xml": 30,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 27,
+   "plugins_uncovered": 26,
    "files_plugins": [
     "apodplugin",
     "avalon",
@@ -493,6 +503,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -524,6 +535,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -546,10 +558,10 @@
   {
    "skin": "Backdrop",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 3,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -566,6 +578,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -596,6 +609,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -619,10 +633,10 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -639,6 +653,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -669,6 +684,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -691,10 +707,10 @@
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -711,6 +727,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -741,6 +758,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -763,10 +781,10 @@
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -783,6 +801,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -813,6 +832,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -911,10 +931,10 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -931,6 +951,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -961,6 +982,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -983,10 +1005,10 @@
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1003,6 +1025,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1033,6 +1056,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1055,10 +1079,10 @@
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1075,6 +1099,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1105,6 +1130,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1127,10 +1153,10 @@
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1147,6 +1173,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1177,6 +1204,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1199,10 +1227,10 @@
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1219,6 +1247,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1249,6 +1278,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1270,10 +1300,10 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 29,
-   "plugins_with_window_xml": 29,
+   "plugins_with_skin_files": 30,
+   "plugins_with_window_xml": 30,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 27,
+   "plugins_uncovered": 26,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1291,6 +1321,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1322,6 +1353,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1344,10 +1376,10 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1364,6 +1396,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1394,6 +1427,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1416,10 +1450,10 @@
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1436,6 +1470,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1466,6 +1501,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1488,10 +1524,10 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1508,6 +1544,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1538,6 +1575,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1560,10 +1598,10 @@
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 31,
-   "plugins_with_window_xml": 31,
+   "plugins_with_skin_files": 32,
+   "plugins_with_window_xml": 32,
    "plugins_with_missing_controls": 4,
-   "plugins_uncovered": 25,
+   "plugins_uncovered": 24,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1583,6 +1621,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1616,6 +1655,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1749,10 +1789,10 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1769,6 +1809,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1799,6 +1840,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1821,10 +1863,10 @@
   {
    "skin": "Xface",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1841,6 +1883,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1871,6 +1914,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1893,10 +1937,10 @@
   {
    "skin": "XFactor",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 28,
-   "plugins_with_window_xml": 28,
+   "plugins_with_skin_files": 29,
+   "plugins_with_window_xml": 29,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 28,
+   "plugins_uncovered": 27,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1913,6 +1957,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1943,6 +1988,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -1965,10 +2011,10 @@
   {
    "skin": "Xtreme",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 29,
-   "plugins_with_window_xml": 29,
+   "plugins_with_skin_files": 30,
+   "plugins_with_window_xml": 30,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 27,
+   "plugins_uncovered": 26,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1985,6 +2031,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -2016,6 +2063,7 @@
     "myhexxagon",
     "mylyrics",
     "mypipes",
+    "myprograms",
     "powercontrol",
     "radiotime",
     "screencontrol",
@@ -4992,14 +5040,6 @@
     ]
    },
    "skins_with_window_xml": [
-    "DefaultWideHD",
-    "Titan"
-   ],
-   "skins_with_files": [
-    "DefaultWideHD",
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -5010,6 +5050,7 @@
     "Black & White 1080",
     "Black Glass",
     "CLR",
+    "DefaultWideHD",
     "Fidelity 1.4",
     "Frames",
     "LCARS",
@@ -5020,15 +5061,69 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
     "DefaultWideHD",
-    "Titan"
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -62694,8 +62789,8 @@
   "myprograms": {
    "id": "myprograms",
    "repo": "MyPrograms",
-   "asset": "MyPrograms-1.0.2.0-MP139.mpe1",
-   "path": "C:\\OpenCode\\MyPrograms\\dist\\MyPrograms-1.0.2.0-MP139.mpe1",
+   "asset": "MyPrograms-1.0.3.0-MP139.mpe1",
+   "path": "C:\\OpenCode\\MyPrograms\\dist\\MyPrograms-1.0.3.0-MP139.mpe1",
    "kind": "mpe1",
    "window_ids": [
     3
@@ -62704,162 +62799,462 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
@@ -62910,162 +63305,462 @@
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -63115,71 +63810,215 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3": [
-       0,
-       1,
-       2,
-       4,
-       5,
-       6
-      ]
-     }
+     "file_count": 2,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/myprograms.xml",
+       "window_id": 3,
+       "controls": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/DialogFileInfo.xml",
+       "window_id": 1206,
+       "controls": [
+        0,
+        1,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        20,
+        21,
+        22,
+        23,
+        24,
+        31,
+        32,
+        33,
+        34
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
     "DefaultWideHD",
-    "Titan"
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -63199,6 +64038,318 @@
      {
       "skin": "DefaultWideHD",
       "dest": "%Skin%/DefaultWideHD/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/myprograms.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       4,
+       5,
+       6,
+       50
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/myprograms.xml",
       "controls": [
        0,
        1,
