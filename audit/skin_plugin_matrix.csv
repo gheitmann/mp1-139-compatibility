@@ -259,32 +259,32 @@ frustration,Frustration,32647501,TITANIUS,1920x1080,0,no,,1 2 3 5 10 11 12 13 14
 frustration,Frustration,32647501,Xface,1366x768,0,no,,1 2 3 5 10 11 12 13 14 201 202 203 500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531 532 533 534 535 536 537 538 539 600 601 602 603 610 611 612 613 620 621 622 623 630 631 632 633 700 701 702 703 710 711 712 713 720 721 722 723 730 731 732 733 800,32647501:1 2 3 5 10 11 12 13 14 201 202 203 500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531 532 533 534 535 536 537 538 539 600 601 602 603 610 611 612 613 620 621 622 623 630 631 632 633 700 701 702 703 710 711 712 713 720 721 722 723 730 731 732 733 800
 frustration,Frustration,32647501,XFactor,1280x720,0,no,,1 2 3 5 10 11 12 13 14 201 202 203 500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531 532 533 534 535 536 537 538 539 600 601 602 603 610 611 612 613 620 621 622 623 630 631 632 633 700 701 702 703 710 711 712 713 720 721 722 723 730 731 732 733 800,32647501:1 2 3 5 10 11 12 13 14 201 202 203 500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531 532 533 534 535 536 537 538 539 600 601 602 603 610 611 612 613 620 621 622 623 630 631 632 633 700 701 702 703 710 711 712 713 720 721 722 723 730 731 732 733 800
 frustration,Frustration,32647501,Xtreme,1920x1080,0,no,,1 2 3 5 10 11 12 13 14 201 202 203 500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531 532 533 534 535 536 537 538 539 600 601 602 603 610 611 612 613 620 621 622 623 630 631 632 633 700 701 702 703 710 711 712 713 720 721 722 723 730 731 732 733 800,32647501:1 2 3 5 10 11 12 13 14 201 202 203 500 501 502 503 504 505 506 507 508 509 510 511 512 513 514 515 516 517 518 519 520 521 522 523 524 525 526 527 528 529 530 531 532 533 534 535 536 537 538 539 600 601 602 603 610 611 612 613 620 621 622 623 630 631 632 633 700 701 702 703 710 711 712 713 720 721 722 723 730 731 732 733 800
-guiwikipedia,GUIWikipedia,4711,aMPed,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
+guiwikipedia,GUIWikipedia,4711,aMPed,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
 guiwikipedia,GUIWikipedia,4711,Apollo,1920x1080,1,yes,0 1 4 5 10 11 12 13 14 16 20 25,0 1 4 5 10 11 12 13 14 20 25,
-guiwikipedia,GUIWikipedia,4711,Ares,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Athena,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Avallanche,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Avalon,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
+guiwikipedia,GUIWikipedia,4711,Ares,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Athena,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Avallanche,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Avalon,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
 guiwikipedia,GUIWikipedia,4711,Backdrop,1920x1080,1,yes,0 4 5 10 11 12 13 14 20 25 12398755,0 1 4 5 10 11 12 13 14 20 25,4711:1
-guiwikipedia,GUIWikipedia,4711,Black & White 1080,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Black Glass,1280x720,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,CLR,1280x720,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,DefaultWideHD,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Fidelity 1.4,1280x720,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Frames,1280x720,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,LCARS,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Maya,1366x768,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
+guiwikipedia,GUIWikipedia,4711,Black & White 1080,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Black Glass,1280x720,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,CLR,1280x720,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,DefaultWideHD,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Fidelity 1.4,1280x720,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Frames,1280x720,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,LCARS,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Maya,1366x768,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
 guiwikipedia,GUIWikipedia,4711,MayaHD,1920x1080,1,yes,0 1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,
-guiwikipedia,GUIWikipedia,4711,mustayaluca,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,PureVisionHD 1080,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Reflex,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,StreamedMP,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
+guiwikipedia,GUIWikipedia,4711,mustayaluca,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,PureVisionHD 1080 XMAS 2026,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,PureVisionHD 1080,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Reflex,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,StreamedMP,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
 guiwikipedia,GUIWikipedia,4711,Titan,1920x1080,1,yes,0 1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,
-guiwikipedia,GUIWikipedia,4711,TITANIUS,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Xface,1366x768,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,XFactor,1280x720,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
-guiwikipedia,GUIWikipedia,4711,Xtreme,1920x1080,0,no,,0 1 4 5 10 11 12 13 14 20 25,4711:0 1 4 5 10 11 12 13 14 20 25
+guiwikipedia,GUIWikipedia,4711,TITANIUS,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Xface,1366x768,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,XFactor,1280x720,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
+guiwikipedia,GUIWikipedia,4711,Xtreme,1920x1080,2,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0
 hebrewsubtitledownloader,HebrewSubtitleDownloader,34171,aMPed,1920x1080,0,no,,,
 hebrewsubtitledownloader,HebrewSubtitleDownloader,34171,Apollo,1920x1080,0,no,,,
 hebrewsubtitledownloader,HebrewSubtitleDownloader,34171,Ares,1920x1080,0,no,,,
@@ -311,32 +311,32 @@ hebrewsubtitledownloader,HebrewSubtitleDownloader,34171,TITANIUS,1920x1080,0,no,
 hebrewsubtitledownloader,HebrewSubtitleDownloader,34171,Xface,1366x768,0,no,,,
 hebrewsubtitledownloader,HebrewSubtitleDownloader,34171,XFactor,1280x720,0,no,,,
 hebrewsubtitledownloader,HebrewSubtitleDownloader,34171,Xtreme,1920x1080,0,no,,,
-htpcinfo,HTPCInfo,7972,aMPed,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
+htpcinfo,HTPCInfo,7972,aMPed,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
 htpcinfo,HTPCInfo,7972,Apollo,1920x1080,1,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
-htpcinfo,HTPCInfo,7972,Ares,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Athena,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Avallanche,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Avalon,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
+htpcinfo,HTPCInfo,7972,Ares,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Athena,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Avallanche,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Avalon,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
 htpcinfo,HTPCInfo,7972,Backdrop,1920x1080,1,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
-htpcinfo,HTPCInfo,7972,Black & White 1080,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Black Glass,1280x720,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,CLR,1280x720,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,DefaultWideHD,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Fidelity 1.4,1280x720,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Frames,1280x720,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,LCARS,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Maya,1366x768,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,MayaHD,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,mustayaluca,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,PureVisionHD 1080,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Reflex,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,StreamedMP,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
+htpcinfo,HTPCInfo,7972,Black & White 1080,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Black Glass,1280x720,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,CLR,1280x720,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,DefaultWideHD,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Fidelity 1.4,1280x720,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Frames,1280x720,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,LCARS,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Maya,1366x768,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,MayaHD,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,mustayaluca,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,PureVisionHD 1080,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Reflex,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,StreamedMP,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
 htpcinfo,HTPCInfo,7972,Titan,1920x1080,1,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
-htpcinfo,HTPCInfo,7972,TITANIUS,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Xface,1366x768,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,XFactor,1280x720,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
-htpcinfo,HTPCInfo,7972,Xtreme,1920x1080,0,no,,0 3 4 5 6 7 50,7972:0 3 4 5 6 7 50
+htpcinfo,HTPCInfo,7972,TITANIUS,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Xface,1366x768,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,XFactor,1280x720,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
+htpcinfo,HTPCInfo,7972,Xtreme,1920x1080,3,yes,0 3 4 5 6 7 50,0 3 4 5 6 7 50,
 imdbplus,IMDbPlus,31415,aMPed,1920x1080,0,no,,0 1 2 3 4 13 50 500 96742 99998 99999,31415:0 1 2 3 4 13 50 500 96742 99998 99999
 imdbplus,IMDbPlus,31415,Apollo,1920x1080,0,no,,0 1 2 3 4 13 50 500 96742 99998 99999,31415:0 1 2 3 4 13 50 500 96742 99998 99999
 imdbplus,IMDbPlus,31415,Ares,1920x1080,0,no,,0 1 2 3 4 13 50 500 96742 99998 99999,31415:0 1 2 3 4 13 50 500 96742 99998 99999
@@ -961,32 +961,32 @@ myvideoimporter,MyVideoImporter,99555,TITANIUS,1920x1080,0,no,,0 1025,99555:0 10
 myvideoimporter,MyVideoImporter,99555,Xface,1366x768,0,no,,0 1025,99555:0 1025
 myvideoimporter,MyVideoImporter,99555,XFactor,1280x720,0,no,,0 1025,99555:0 1025
 myvideoimporter,MyVideoImporter,99555,Xtreme,1920x1080,0,no,,0 1025,99555:0 1025
-powercontrol,PowerControl,3361,aMPed,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
+powercontrol,PowerControl,3361,aMPed,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 powercontrol,PowerControl,3361,Apollo,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-powercontrol,PowerControl,3361,Ares,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Athena,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Avallanche,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Avalon,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
+powercontrol,PowerControl,3361,Ares,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Athena,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Avallanche,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Avalon,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 powercontrol,PowerControl,3361,Backdrop,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-powercontrol,PowerControl,3361,Black & White 1080,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Black Glass,1280x720,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,CLR,1280x720,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,DefaultWideHD,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Fidelity 1.4,1280x720,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Frames,1280x720,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,LCARS,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Maya,1366x768,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,MayaHD,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,mustayaluca,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,PureVisionHD 1080,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Reflex,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,StreamedMP,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
+powercontrol,PowerControl,3361,Black & White 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Black Glass,1280x720,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,CLR,1280x720,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,DefaultWideHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Fidelity 1.4,1280x720,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Frames,1280x720,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,LCARS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Maya,1366x768,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,MayaHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,mustayaluca,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,PureVisionHD 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Reflex,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,StreamedMP,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 powercontrol,PowerControl,3361,Titan,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-powercontrol,PowerControl,3361,TITANIUS,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Xface,1366x768,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,XFactor,1280x720,0,no,,0 3 4 5,3361:0 3 4 5
-powercontrol,PowerControl,3361,Xtreme,1920x1080,0,no,,0 3 4 5,3361:0 3 4 5
+powercontrol,PowerControl,3361,TITANIUS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Xface,1366x768,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,XFactor,1280x720,3,yes,0 3 4 5,0 3 4 5,
+powercontrol,PowerControl,3361,Xtreme,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 radiotime,RadioTime,25650,aMPed,1920x1080,0,no,,,
 radiotime,RadioTime,25650,Apollo,1920x1080,0,no,,,
 radiotime,RadioTime,25650,Ares,1920x1080,0,no,,,
@@ -1013,84 +1013,84 @@ radiotime,RadioTime,25650,TITANIUS,1920x1080,0,no,,,
 radiotime,RadioTime,25650,Xface,1366x768,0,no,,,
 radiotime,RadioTime,25650,XFactor,1280x720,0,no,,,
 radiotime,RadioTime,25650,Xtreme,1920x1080,0,no,,,
-screencontrol,ScreenControl,3359,aMPed,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
+screencontrol,ScreenControl,3359,aMPed,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 screencontrol,ScreenControl,3359,Apollo,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-screencontrol,ScreenControl,3359,Ares,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Athena,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Avallanche,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Avalon,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
+screencontrol,ScreenControl,3359,Ares,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Athena,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Avallanche,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Avalon,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 screencontrol,ScreenControl,3359,Backdrop,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-screencontrol,ScreenControl,3359,Black & White 1080,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Black Glass,1280x720,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,CLR,1280x720,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,DefaultWideHD,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Fidelity 1.4,1280x720,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Frames,1280x720,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,LCARS,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Maya,1366x768,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,MayaHD,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,mustayaluca,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,PureVisionHD 1080,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Reflex,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,StreamedMP,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
+screencontrol,ScreenControl,3359,Black & White 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Black Glass,1280x720,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,CLR,1280x720,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,DefaultWideHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Fidelity 1.4,1280x720,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Frames,1280x720,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,LCARS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Maya,1366x768,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,MayaHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,mustayaluca,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,PureVisionHD 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Reflex,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,StreamedMP,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 screencontrol,ScreenControl,3359,Titan,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-screencontrol,ScreenControl,3359,TITANIUS,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Xface,1366x768,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,XFactor,1280x720,0,no,,0 3 4 5,3359:0 3 4 5
-screencontrol,ScreenControl,3359,Xtreme,1920x1080,0,no,,0 3 4 5,3359:0 3 4 5
-showtimes,ShowTimes,7111992,aMPed,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Apollo,1920x1080,4,yes,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59 0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59 0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59 0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,
-showtimes,ShowTimes,7111992,Ares,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Athena,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Avallanche,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Avalon,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Backdrop,1920x1080,1,yes,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,
-showtimes,ShowTimes,7111992,Black & White 1080,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Black Glass,1280x720,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,CLR,1280x720,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,DefaultWideHD,1920x1080,1,yes,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,
-showtimes,ShowTimes,7111992,Fidelity 1.4,1280x720,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Frames,1280x720,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,LCARS,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Maya,1366x768,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,MayaHD,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,mustayaluca,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,PureVisionHD 1080,1920x1080,1,yes,0 1 2 3 4 24 34 46 50 51 52 53 54 55 56 58 59 1234,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:57
-showtimes,ShowTimes,7111992,Reflex,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,StreamedMP,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Titan,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,TITANIUS,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Xface,1366x768,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,XFactor,1280x720,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-showtimes,ShowTimes,7111992,Xtreme,1920x1080,0,no,,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,7111992:0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59
-sleepcontrol,SleepControl,3360,aMPed,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
+screencontrol,ScreenControl,3359,TITANIUS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Xface,1366x768,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,XFactor,1280x720,3,yes,0 3 4 5,0 3 4 5,
+screencontrol,ScreenControl,3359,Xtreme,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+showtimes,ShowTimes,7111992,aMPed,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Apollo,1920x1080,4,yes,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59 0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59 0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59 0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,7111992:23 40 41 42 43
+showtimes,ShowTimes,7111992,Ares,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Athena,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Avallanche,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Avalon,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Backdrop,1920x1080,1,yes,0 2 3 4 24 34 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,7111992:23 40 41 42 43
+showtimes,ShowTimes,7111992,Black & White 1080,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Black Glass,1280x720,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,CLR,1280x720,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,DefaultWideHD,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Fidelity 1.4,1280x720,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Frames,1280x720,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,LCARS,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Maya,1366x768,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,MayaHD,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,mustayaluca,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,PureVisionHD 1080 XMAS 2026,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,PureVisionHD 1080,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Reflex,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,StreamedMP,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Titan,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,TITANIUS,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Xface,1366x768,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,XFactor,1280x720,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+showtimes,ShowTimes,7111992,Xtreme,1920x1080,2,yes,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,0 2 3 4 23 24 34 40 41 42 43 46 50 51 52 53 54 55 56 57 58 59,
+sleepcontrol,SleepControl,3360,aMPed,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 sleepcontrol,SleepControl,3360,Apollo,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-sleepcontrol,SleepControl,3360,Ares,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Athena,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Avallanche,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Avalon,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
+sleepcontrol,SleepControl,3360,Ares,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Athena,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Avallanche,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Avalon,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 sleepcontrol,SleepControl,3360,Backdrop,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-sleepcontrol,SleepControl,3360,Black & White 1080,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Black Glass,1280x720,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,CLR,1280x720,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,DefaultWideHD,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Fidelity 1.4,1280x720,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Frames,1280x720,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,LCARS,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Maya,1366x768,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,MayaHD,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,mustayaluca,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,PureVisionHD 1080,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Reflex,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,StreamedMP,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
+sleepcontrol,SleepControl,3360,Black & White 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Black Glass,1280x720,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,CLR,1280x720,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,DefaultWideHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Fidelity 1.4,1280x720,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Frames,1280x720,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,LCARS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Maya,1366x768,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,MayaHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,mustayaluca,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,PureVisionHD 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Reflex,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,StreamedMP,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 sleepcontrol,SleepControl,3360,Titan,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-sleepcontrol,SleepControl,3360,TITANIUS,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Xface,1366x768,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,XFactor,1280x720,0,no,,0 3 4 5,3360:0 3 4 5
-sleepcontrol,SleepControl,3360,Xtreme,1920x1080,0,no,,0 3 4 5,3360:0 3 4 5
+sleepcontrol,SleepControl,3360,TITANIUS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Xface,1366x768,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,XFactor,1280x720,3,yes,0 3 4 5,0 3 4 5,
+sleepcontrol,SleepControl,3360,Xtreme,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 subcentral,SubCentral,84623,aMPed,1920x1080,0,no,,0 101 102 103 202 203 204 205 206,84623:0 101 102 103 202 203 204 205 206
 subcentral,SubCentral,84623,Apollo,1920x1080,0,no,,0 101 102 103 202 203 204 205 206,84623:0 101 102 103 202 203 204 205 206
 subcentral,SubCentral,84623,Ares,1920x1080,0,no,,0 101 102 103 202 203 204 205 206,84623:0 101 102 103 202 203 204 205 206
@@ -1221,58 +1221,58 @@ veracontrol,VeraControl,1972,TITANIUS,1920x1080,0,no,,0 1 2 3 10 20 30 31 32 33 
 veracontrol,VeraControl,1972,Xface,1366x768,0,no,,0 1 2 3 10 20 30 31 32 33 40 41 50 500 501 502 503 504 505 506,1972:0 1 2 3 10 20 30 31 32 33 40 41 50 500 501 502 503 504 505 506
 veracontrol,VeraControl,1972,XFactor,1280x720,0,no,,0 1 2 3 10 20 30 31 32 33 40 41 50 500 501 502 503 504 505 506,1972:0 1 2 3 10 20 30 31 32 33 40 41 50 500 501 502 503 504 505 506
 veracontrol,VeraControl,1972,Xtreme,1920x1080,0,no,,0 1 2 3 10 20 30 31 32 33 40 41 50 500 501 502 503 504 505 506,1972:0 1 2 3 10 20 30 31 32 33 40 41 50 500 501 502 503 504 505 506
-voicememo,VoiceMemo,3363,aMPed,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
+voicememo,VoiceMemo,3363,aMPed,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 voicememo,VoiceMemo,3363,Apollo,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-voicememo,VoiceMemo,3363,Ares,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Athena,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Avallanche,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Avalon,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
+voicememo,VoiceMemo,3363,Ares,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Athena,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Avallanche,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Avalon,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 voicememo,VoiceMemo,3363,Backdrop,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-voicememo,VoiceMemo,3363,Black & White 1080,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Black Glass,1280x720,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,CLR,1280x720,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,DefaultWideHD,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Fidelity 1.4,1280x720,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Frames,1280x720,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,LCARS,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Maya,1366x768,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,MayaHD,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,mustayaluca,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,PureVisionHD 1080,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Reflex,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,StreamedMP,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
+voicememo,VoiceMemo,3363,Black & White 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Black Glass,1280x720,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,CLR,1280x720,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,DefaultWideHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Fidelity 1.4,1280x720,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Frames,1280x720,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,LCARS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Maya,1366x768,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,MayaHD,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,mustayaluca,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,PureVisionHD 1080,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Reflex,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,StreamedMP,1920x1080,3,yes,0 3 4 5,0 3 4 5,
 voicememo,VoiceMemo,3363,Titan,1920x1080,1,yes,0 3 4 5,0 3 4 5,
-voicememo,VoiceMemo,3363,TITANIUS,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Xface,1366x768,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,XFactor,1280x720,0,no,,0 3 4 5,3363:0 3 4 5
-voicememo,VoiceMemo,3363,Xtreme,1920x1080,0,no,,0 3 4 5,3363:0 3 4 5
-volumecontrol,VolumeControl,3362,aMPed,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
+voicememo,VoiceMemo,3363,TITANIUS,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Xface,1366x768,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,XFactor,1280x720,3,yes,0 3 4 5,0 3 4 5,
+voicememo,VoiceMemo,3363,Xtreme,1920x1080,3,yes,0 3 4 5,0 3 4 5,
+volumecontrol,VolumeControl,3362,aMPed,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
 volumecontrol,VolumeControl,3362,Apollo,1920x1080,1,yes,0 4 5 6 7,0 4 5 6 7,
-volumecontrol,VolumeControl,3362,Ares,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Athena,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Avallanche,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Avalon,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
+volumecontrol,VolumeControl,3362,Ares,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Athena,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Avallanche,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Avalon,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
 volumecontrol,VolumeControl,3362,Backdrop,1920x1080,1,yes,0 4 5 6 7,0 4 5 6 7,
-volumecontrol,VolumeControl,3362,Black & White 1080,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Black Glass,1280x720,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,CLR,1280x720,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,DefaultWideHD,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Fidelity 1.4,1280x720,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Frames,1280x720,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,LCARS,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Maya,1366x768,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,MayaHD,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,mustayaluca,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,PureVisionHD 1080,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Reflex,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,StreamedMP,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
+volumecontrol,VolumeControl,3362,Black & White 1080,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Black Glass,1280x720,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,CLR,1280x720,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,DefaultWideHD,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Fidelity 1.4,1280x720,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Frames,1280x720,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,LCARS,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Maya,1366x768,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,MayaHD,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,mustayaluca,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,PureVisionHD 1080,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Reflex,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,StreamedMP,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
 volumecontrol,VolumeControl,3362,Titan,1920x1080,1,yes,0 4 5 6 7,0 4 5 6 7,
-volumecontrol,VolumeControl,3362,TITANIUS,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Xface,1366x768,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,XFactor,1280x720,0,no,,0 4 5 6 7,3362:0 4 5 6 7
-volumecontrol,VolumeControl,3362,Xtreme,1920x1080,0,no,,0 4 5 6 7,3362:0 4 5 6 7
+volumecontrol,VolumeControl,3362,TITANIUS,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Xface,1366x768,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,XFactor,1280x720,3,yes,0 4 5 6 7,0 4 5 6 7,
+volumecontrol,VolumeControl,3362,Xtreme,1920x1080,3,yes,0 4 5 6 7,0 4 5 6 7,
 wifimanager,WiFiManager,4855,aMPed,1920x1080,0,no,,1 2 3 50 201,4855:1 2 3 50 201
 wifimanager,WiFiManager,4855,Apollo,1920x1080,0,no,,1 2 3 50 201,4855:1 2 3 50 201
 wifimanager,WiFiManager,4855,Ares,1920x1080,0,no,,1 2 3 50 201,4855:1 2 3 50 201
@@ -1299,84 +1299,84 @@ wifimanager,WiFiManager,4855,TITANIUS,1920x1080,0,no,,1 2 3 50 201,4855:1 2 3 50
 wifimanager,WiFiManager,4855,Xface,1366x768,0,no,,1 2 3 50 201,4855:1 2 3 50 201
 wifimanager,WiFiManager,4855,XFactor,1280x720,0,no,,1 2 3 50 201,4855:1 2 3 50 201
 wifimanager,WiFiManager,4855,Xtreme,1920x1080,0,no,,1 2 3 50 201,4855:1 2 3 50 201
-worldclock,WorldClock,7978,aMPed,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
+worldclock,WorldClock,7978,aMPed,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
 worldclock,WorldClock,7978,Apollo,1920x1080,1,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
-worldclock,WorldClock,7978,Ares,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Athena,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Avallanche,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Avalon,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
+worldclock,WorldClock,7978,Ares,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Athena,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Avallanche,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Avalon,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
 worldclock,WorldClock,7978,Backdrop,1920x1080,1,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
-worldclock,WorldClock,7978,Black & White 1080,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Black Glass,1280x720,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,CLR,1280x720,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,DefaultWideHD,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Fidelity 1.4,1280x720,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Frames,1280x720,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,LCARS,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Maya,1366x768,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,MayaHD,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,mustayaluca,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,PureVisionHD 1080,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Reflex,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,StreamedMP,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
+worldclock,WorldClock,7978,Black & White 1080,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Black Glass,1280x720,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,CLR,1280x720,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,DefaultWideHD,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Fidelity 1.4,1280x720,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Frames,1280x720,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,LCARS,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Maya,1366x768,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,MayaHD,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,mustayaluca,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,PureVisionHD 1080,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Reflex,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,StreamedMP,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
 worldclock,WorldClock,7978,Titan,1920x1080,1,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
-worldclock,WorldClock,7978,TITANIUS,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Xface,1366x768,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,XFactor,1280x720,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldclock,WorldClock,7978,Xtreme,1920x1080,0,no,,0 4 5 6 50 100 101 102 103 104 105 106,7978:0 4 5 6 50 100 101 102 103 104 105 106
-worldnews,WorldNews,7979,aMPed,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
+worldclock,WorldClock,7978,TITANIUS,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Xface,1366x768,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,XFactor,1280x720,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldclock,WorldClock,7978,Xtreme,1920x1080,3,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,
+worldnews,WorldNews,7979,aMPed,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
 worldnews,WorldNews,7979,Apollo,1920x1080,1,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
-worldnews,WorldNews,7979,Ares,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Athena,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Avallanche,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Avalon,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
+worldnews,WorldNews,7979,Ares,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Athena,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Avallanche,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Avalon,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
 worldnews,WorldNews,7979,Backdrop,1920x1080,1,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
-worldnews,WorldNews,7979,Black & White 1080,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Black Glass,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,CLR,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,DefaultWideHD,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Fidelity 1.4,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Frames,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,LCARS,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Maya,1366x768,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,MayaHD,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,mustayaluca,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,PureVisionHD 1080,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Reflex,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,StreamedMP,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
+worldnews,WorldNews,7979,Black & White 1080,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Black Glass,1280x720,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,CLR,1280x720,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,DefaultWideHD,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Fidelity 1.4,1280x720,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Frames,1280x720,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,LCARS,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Maya,1366x768,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,MayaHD,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,mustayaluca,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,PureVisionHD 1080,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Reflex,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,StreamedMP,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
 worldnews,WorldNews,7979,Titan,1920x1080,1,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
-worldnews,WorldNews,7979,TITANIUS,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Xface,1366x768,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,XFactor,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldnews,WorldNews,7979,Xtreme,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7979:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,aMPed,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
+worldnews,WorldNews,7979,TITANIUS,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Xface,1366x768,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,XFactor,1280x720,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldnews,WorldNews,7979,Xtreme,1920x1080,3,yes,0 2 3 4 5 6 7 9 50,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,aMPed,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
 worldplaces,WorldPlaces,7981,Apollo,1920x1080,2,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
-worldplaces,WorldPlaces,7981,Ares,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Athena,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Avallanche,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Avalon,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
+worldplaces,WorldPlaces,7981,Ares,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Athena,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Avallanche,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Avalon,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
 worldplaces,WorldPlaces,7981,Backdrop,1920x1080,2,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
-worldplaces,WorldPlaces,7981,Black & White 1080,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Black Glass,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,CLR,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,DefaultWideHD,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Fidelity 1.4,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Frames,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,LCARS,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Maya,1366x768,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,MayaHD,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,mustayaluca,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,PureVisionHD 1080,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Reflex,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,StreamedMP,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
+worldplaces,WorldPlaces,7981,Black & White 1080,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Black Glass,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,CLR,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,DefaultWideHD,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Fidelity 1.4,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Frames,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,LCARS,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Maya,1366x768,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,MayaHD,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,mustayaluca,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,PureVisionHD 1080 XMAS 2026,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,PureVisionHD 1080,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Reflex,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,StreamedMP,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
 worldplaces,WorldPlaces,7981,Titan,1920x1080,2,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
-worldplaces,WorldPlaces,7981,TITANIUS,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Xface,1366x768,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,XFactor,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
-worldplaces,WorldPlaces,7981,Xtreme,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7981:0 2 3 4 5 6 7 9 50
+worldplaces,WorldPlaces,7981,TITANIUS,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Xface,1366x768,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,XFactor,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
+worldplaces,WorldPlaces,7981,Xtreme,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10 11,0 2 3 4 5 6 7 9 50,
 worldweather,WorldWeather,7977,aMPed,1920x1080,0,no,,,
 worldweather,WorldWeather,7977,Apollo,1920x1080,0,no,,,
 worldweather,WorldWeather,7977,Ares,1920x1080,0,no,,,

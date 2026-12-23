@@ -86,10 +86,13 @@ Static window-plugin x selectable-skin matrix (2026-12-23): `audit_skin_matrix.p
 generates `skin_plugin_matrix.md/.json/.csv` for all 56 window plugins (process
 plugins filtered) with window ids, canonical control ids, skin resolution and
 missing-control contracts; 10 of 26 selectable skins currently receive plugin
-skin files from packages, 16 receive none before 23 December; after APODPlugin
-1.0.7.4, BingImage 1.0.7, MailTip 2.1.1 and MediaTip 2.1.1 (per-skin layouts,
-26/26 each) all 26 selectable skins have at least one package-provided plugin
-skin file (176 plugin/skin pairs). Runtime per-skin plugin-window checks
+skin files from packages, 16 receive none before 23 December; after per-skin
+layout packages for APODPlugin 1.0.7.4, BingImage 1.0.7, MailTip 2.1.1,
+MediaTip 2.1.1, PowerControl 1.0.2, ScreenControl 1.0.4, SleepControl 1.0.4,
+VoiceMemo 1.0.2, VolumeControl 1.0.3, WorldClock 2.0.3, WorldNews 2.1.5,
+WorldPlaces 2.1.9, GUIWikipedia 1.39.0.7, ShowTimes 1.5.19 and
+HTPCInfo 2.0.17.999 (26/26 each) all 26 selectable skins have at least one
+package-provided plugin skin file (427 plugin/skin pairs). Runtime per-skin plugin-window checks
 use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
 client per skin with automatic restarts; sweep configs set
 `general/minimizeonstartup=yes`, so the client minimizes to tray and does not

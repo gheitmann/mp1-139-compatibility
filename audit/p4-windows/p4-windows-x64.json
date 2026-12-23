@@ -192,11 +192,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:34,914] [Log    ] [MPMain   ] [DEBUG] - Window: Wikipedia.GUIWikipedia init"
+    "[2026-12-23 16:46:23,589] [Log    ] [MPMain   ] [DEBUG] - Window: Wikipedia.GUIWikipedia init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 2
   },
   {
    "skin": "aMPed",
@@ -226,7 +226,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:36,433] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
+    "[2026-12-23 16:54:36,544] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -653,11 +653,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:36:58,608] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
+    "[2026-12-23 16:30:54,160] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -687,11 +687,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:05,900] [Log    ] [MPMain   ] [DEBUG] - Window: ScreenControl.ScreenControlWindow init"
+    "[2026-12-23 16:34:38,483] [Log    ] [MPMain   ] [DEBUG] - Window: ScreenControl.ScreenControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -704,7 +704,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:06,591] [Log    ] [MPMain   ] [DEBUG] - Window: ShowTimes.ShowTimesWindow init"
+    "[2026-12-23 16:49:39,562] [Log    ] [MPMain   ] [DEBUG] - Window: ShowTimes.ShowTimesWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -721,11 +721,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:07,798] [Log    ] [MPMain   ] [DEBUG] - Window: SleepControl.SleepControlWindow init"
+    "[2026-12-23 16:35:36,126] [Log    ] [MPMain   ] [DEBUG] - Window: SleepControl.SleepControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -830,11 +830,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:41,108] [Log    ] [MPMain   ] [DEBUG] - Window: VoiceMemo.VoiceMemoWindow init"
+    "[2026-12-23 16:36:32,172] [Log    ] [MPMain   ] [DEBUG] - Window: VoiceMemo.VoiceMemoWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -847,11 +847,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:41,810] [Log    ] [MPMain   ] [DEBUG] - Window: VolumeControl.VolumeControlWindow init"
+    "[2026-12-23 16:37:27,576] [Log    ] [MPMain   ] [DEBUG] - Window: VolumeControl.VolumeControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 9
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -881,7 +881,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:44,175] [Log    ] [MPMain   ] [DEBUG] - Window: WorldClock.WorldClockWindow init"
+    "[2026-12-23 16:43:35,597] [Log    ] [MPMain   ] [DEBUG] - Window: WorldClock.WorldClockWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -898,7 +898,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:44,641] [Log    ] [MPMain   ] [DEBUG] - Window: WorldNews.WorldNewsWindow init"
+    "[2026-12-23 16:44:31,731] [Log    ] [MPMain   ] [DEBUG] - Window: WorldNews.WorldNewsWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -915,7 +915,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:45,767] [Log    ] [MPMain   ] [DEBUG] - Window: WorldPlaces.WorldPlacesWindow init"
+    "[2026-12-23 16:45:27,476] [Log    ] [MPMain   ] [DEBUG] - Window: WorldPlaces.WorldPlacesWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8047,7 +8047,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:52:39,177] [Log    ] [MPMain   ] [DEBUG] - Window: Wikipedia.GUIWikipedia init"
+    "[2026-12-23 16:46:40,620] [Log    ] [MPMain   ] [DEBUG] - Window: Wikipedia.GUIWikipedia init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8081,7 +8081,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:52:40,404] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
+    "[2026-12-23 16:54:54,070] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8508,11 +8508,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:03,836] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
+    "[2026-12-23 16:31:11,779] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 6
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -8542,11 +8542,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:05,688] [Log    ] [MPMain   ] [DEBUG] - Window: ScreenControl.ScreenControlWindow init"
+    "[2026-12-23 16:34:56,072] [Log    ] [MPMain   ] [DEBUG] - Window: ScreenControl.ScreenControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 3
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -8559,11 +8559,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:06,546] [Log    ] [MPMain   ] [DEBUG] - Window: ShowTimes.ShowTimesWindow init"
+    "[2026-12-23 16:49:58,458] [Log    ] [MPMain   ] [DEBUG] - Window: ShowTimes.ShowTimesWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -8576,11 +8576,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:07,548] [Log    ] [MPMain   ] [DEBUG] - Window: SleepControl.SleepControlWindow init"
+    "[2026-12-23 16:35:53,642] [Log    ] [MPMain   ] [DEBUG] - Window: SleepControl.SleepControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 7
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -8685,11 +8685,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:36,324] [Log    ] [MPMain   ] [DEBUG] - Window: VoiceMemo.VoiceMemoWindow init"
+    "[2026-12-23 16:36:49,482] [Log    ] [MPMain   ] [DEBUG] - Window: VoiceMemo.VoiceMemoWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -8702,11 +8702,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:36,856] [Log    ] [MPMain   ] [DEBUG] - Window: VolumeControl.VolumeControlWindow init"
+    "[2026-12-23 16:37:44,536] [Log    ] [MPMain   ] [DEBUG] - Window: VolumeControl.VolumeControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 5
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -8736,7 +8736,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:38,009] [Log    ] [MPMain   ] [DEBUG] - Window: WorldClock.WorldClockWindow init"
+    "[2026-12-23 16:43:53,096] [Log    ] [MPMain   ] [DEBUG] - Window: WorldClock.WorldClockWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8753,7 +8753,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:38,490] [Log    ] [MPMain   ] [DEBUG] - Window: WorldNews.WorldNewsWindow init"
+    "[2026-12-23 16:44:49,037] [Log    ] [MPMain   ] [DEBUG] - Window: WorldNews.WorldNewsWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8770,7 +8770,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:53:38,971] [Log    ] [MPMain   ] [DEBUG] - Window: WorldPlaces.WorldPlacesWindow init"
+    "[2026-12-23 16:45:45,488] [Log    ] [MPMain   ] [DEBUG] - Window: WorldPlaces.WorldPlacesWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -10451,11 +10451,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:57:47,357] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
+    "[2026-12-23 16:32:19,665] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 6
+   "log_error_count": 0
   },
   {
    "skin": "DefaultWideHD",
@@ -13399,11 +13399,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:04:57,088] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
+    "[2026-12-23 16:31:59,758] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 6
+   "log_error_count": 0
   },
   {
    "skin": "LCARS",
@@ -13904,11 +13904,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:09,718] [Log    ] [MPMain   ] [DEBUG] - Window: Wikipedia.GUIWikipedia init"
+    "[2026-12-23 16:46:57,671] [Log    ] [MPMain   ] [DEBUG] - Window: Wikipedia.GUIWikipedia init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -13938,7 +13938,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:10,887] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
+    "[2026-12-23 16:55:12,154] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -14383,11 +14383,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:37:50,398] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
+    "[2026-12-23 16:31:29,027] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 5
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -14419,13 +14419,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:33,791] [Log    ] [MPMain   ] [DEBUG] - Window: ScreenControl.ScreenControlWindow init",
-    "[2026-12-23 11:07:33,812] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 11:07:33,819] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 16:35:13,998] [Log    ] [MPMain   ] [DEBUG] - Window: ScreenControl.ScreenControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -14438,13 +14436,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:34,295] [Log    ] [MPMain   ] [DEBUG] - Window: ShowTimes.ShowTimesWindow init",
-    "[2026-12-23 11:07:34,498] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 11:07:34,501] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 16:50:16,608] [Log    ] [MPMain   ] [DEBUG] - Window: ShowTimes.ShowTimesWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -14457,13 +14453,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:34,994] [Log    ] [MPMain   ] [DEBUG] - Window: SleepControl.SleepControlWindow init",
-    "[2026-12-23 11:07:35,025] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 11:07:35,029] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 16:36:10,517] [Log    ] [MPMain   ] [DEBUG] - Window: SleepControl.SleepControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 7
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -14568,11 +14562,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:08:02,934] [Log    ] [MPMain   ] [DEBUG] - Window: VoiceMemo.VoiceMemoWindow init"
+    "[2026-12-23 16:37:06,648] [Log    ] [MPMain   ] [DEBUG] - Window: VoiceMemo.VoiceMemoWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -14585,11 +14579,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:08:03,421] [Log    ] [MPMain   ] [DEBUG] - Window: VolumeControl.VolumeControlWindow init"
+    "[2026-12-23 16:38:01,799] [Log    ] [MPMain   ] [DEBUG] - Window: VolumeControl.VolumeControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Maya",
@@ -14619,7 +14613,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:08:04,446] [Log    ] [MPMain   ] [DEBUG] - Window: WorldClock.WorldClockWindow init"
+    "[2026-12-23 16:44:10,451] [Log    ] [MPMain   ] [DEBUG] - Window: WorldClock.WorldClockWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -14636,7 +14630,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:08:04,907] [Log    ] [MPMain   ] [DEBUG] - Window: WorldNews.WorldNewsWindow init"
+    "[2026-12-23 16:45:06,260] [Log    ] [MPMain   ] [DEBUG] - Window: WorldNews.WorldNewsWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -14653,7 +14647,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:08:05,386] [Log    ] [MPMain   ] [DEBUG] - Window: WorldPlaces.WorldPlacesWindow init"
+    "[2026-12-23 16:46:02,467] [Log    ] [MPMain   ] [DEBUG] - Window: WorldPlaces.WorldPlacesWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -18250,11 +18244,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:38:28,298] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
+    "[2026-12-23 16:32:47,777] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 3
+   "log_error_count": 0
   },
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
@@ -20727,7 +20721,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:24:31,624] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
+    "[2026-12-23 16:55:34,158] [Log    ] [MPMain   ] [DEBUG] - Window: HTPCInfo.HTPCInfoWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -21154,11 +21148,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:25:16,459] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
+    "[2026-12-23 16:30:33,131] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 3
+   "log_error_count": 0
   },
   {
    "skin": "Titan",
