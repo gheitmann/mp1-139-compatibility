@@ -112,10 +112,10 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -125,6 +125,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -143,6 +144,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -159,10 +161,10 @@
   {
    "skin": "Apollo",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -172,6 +174,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -190,6 +193,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -206,10 +210,10 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -219,6 +223,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -237,6 +242,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -253,10 +259,10 @@
   {
    "skin": "Athena",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -266,6 +272,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -284,6 +291,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -300,10 +308,10 @@
   {
    "skin": "Avallanche",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -313,6 +321,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -331,6 +340,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -347,10 +357,10 @@
   {
    "skin": "Avalon",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 17,
-   "plugins_with_window_xml": 17,
+   "plugins_with_skin_files": 18,
+   "plugins_with_window_xml": 18,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 39,
+   "plugins_uncovered": 38,
    "files_plugins": [
     "apodplugin",
     "avalon",
@@ -361,6 +371,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -380,6 +391,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -396,10 +408,10 @@
   {
    "skin": "Backdrop",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -409,6 +421,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -427,6 +440,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -444,10 +458,10 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -457,6 +471,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -475,6 +490,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -491,10 +507,10 @@
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -504,6 +520,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -522,6 +539,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -538,10 +556,10 @@
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -551,6 +569,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -569,6 +588,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -585,10 +605,10 @@
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 19,
-   "plugins_with_window_xml": 19,
+   "plugins_with_skin_files": 20,
+   "plugins_with_window_xml": 20,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 37,
+   "plugins_uncovered": 36,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -601,6 +621,7 @@
     "myprograms",
     "mysports",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -622,6 +643,7 @@
     "myprograms",
     "mysports",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -638,10 +660,10 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -651,6 +673,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -669,6 +692,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -685,10 +709,10 @@
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -698,6 +722,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -716,6 +741,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -732,10 +758,10 @@
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -745,6 +771,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -763,6 +790,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -779,10 +807,10 @@
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -792,6 +820,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -810,6 +839,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -826,10 +856,10 @@
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -839,6 +869,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -857,6 +888,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -871,10 +903,10 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 17,
-   "plugins_with_window_xml": 17,
+   "plugins_with_skin_files": 18,
+   "plugins_with_window_xml": 18,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 39,
+   "plugins_uncovered": 38,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -885,6 +917,7 @@
     "mustayaluca",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -904,6 +937,7 @@
     "mustayaluca",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -920,10 +954,10 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -933,6 +967,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -951,6 +986,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -967,10 +1003,10 @@
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -980,6 +1016,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -998,6 +1035,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1014,10 +1052,10 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1027,6 +1065,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1045,6 +1084,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1061,10 +1101,10 @@
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 19,
-   "plugins_with_window_xml": 19,
+   "plugins_with_skin_files": 20,
+   "plugins_with_window_xml": 20,
    "plugins_with_missing_controls": 3,
-   "plugins_uncovered": 37,
+   "plugins_uncovered": 36,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1077,6 +1117,7 @@
     "mvcentral",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1098,6 +1139,7 @@
     "mvcentral",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1116,10 +1158,10 @@
   {
    "skin": "Titan",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 44,
-   "plugins_with_window_xml": 44,
+   "plugins_with_skin_files": 45,
+   "plugins_with_window_xml": 45,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 12,
+   "plugins_uncovered": 11,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1151,6 +1193,7 @@
     "mysports",
     "myvideoimporter",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1197,6 +1240,7 @@
     "mysports",
     "myvideoimporter",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1217,10 +1261,10 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1230,6 +1274,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1248,6 +1293,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1264,10 +1310,10 @@
   {
    "skin": "Xface",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1277,6 +1323,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1295,6 +1342,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1311,10 +1359,10 @@
   {
    "skin": "XFactor",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 16,
-   "plugins_with_window_xml": 16,
+   "plugins_with_skin_files": 17,
+   "plugins_with_window_xml": 17,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 40,
+   "plugins_uncovered": 39,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1324,6 +1372,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1342,6 +1391,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1358,10 +1408,10 @@
   {
    "skin": "Xtreme",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 17,
-   "plugins_with_window_xml": 17,
+   "plugins_with_skin_files": 18,
+   "plugins_with_window_xml": 18,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 39,
+   "plugins_uncovered": 38,
    "files_plugins": [
     "apodplugin",
     "bingimage",
@@ -1371,6 +1421,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -1390,6 +1441,7 @@
     "mediatip",
     "myalarm",
     "powercontrol",
+    "radiotime",
     "screencontrol",
     "showtimes",
     "sleepcontrol",
@@ -4094,10 +4146,25 @@
    "window_ids": [
     25650
    ],
-   "required_controls": {},
-   "skins_with_window_xml": [],
-   "skins_with_files": [],
-   "skins_missing": [
+   "required_controls": {
+    "25650": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     47,
+     51,
+     81
+    ]
+   },
+   "skins_with_window_xml": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -4125,8 +4192,64 @@
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
-   "declared_roots": []
+   "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
+   ]
   },
   {
    "id": "screencontrol",
@@ -45108,8 +45231,8 @@
   "radiotime": {
    "id": "radiotime",
    "repo": "RadioTime",
-   "asset": "RadioTime-0.7.0.999-MP139.mpe1",
-   "path": "C:\\OpenCode\\RadioTime\\dist\\RadioTime-0.7.0.999-MP139.mpe1",
+   "asset": "RadioTime-0.7.1.999-MP139.mpe1",
+   "path": "C:\\OpenCode\\RadioTime\\dist\\RadioTime-0.7.1.999-MP139.mpe1",
    "kind": "mpe1",
    "window_ids": [
     25650
@@ -45118,190 +45241,2473 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Titan/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Titan/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Titan/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Titan/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 6,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/RadioTime.xml",
+       "window_id": 25650,
+       "controls": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        47,
+        51,
+        81
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/RadioTimeMiniGuide.xml",
+       "window_id": 25651,
+       "controls": [
+        0,
+        1,
+        4,
+        34,
+        35,
+        36,
+        37
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/radiotimenowplaying.xml",
+       "window_id": 25652,
+       "controls": [
+        0,
+        1,
+        28,
+        29,
+        112,
+        155,
+        166
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/RadioTimePresets.xml",
+       "window_id": 25653,
+       "controls": [
+        1,
+        2,
+        3,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+       ]
+      }
+     ],
      "missing_controls": {}
     }
    },
-   "declared_roots": [],
+   "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
+   ],
    "package_error": null,
-   "xml_by_window": {},
-   "required_controls": {}
+   "xml_by_window": {
+    "25650": [
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Titan",
+      "dest": "%Skin%/Titan/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/RadioTime.xml",
+      "controls": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       47,
+       51,
+       81
+      ]
+     }
+    ]
+   },
+   "required_controls": {
+    "25650": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     47,
+     51,
+     81
+    ]
+   }
   },
   "screencontrol": {
    "id": "screencontrol",
