@@ -89,11 +89,14 @@ missing-control contracts; 10 of 26 selectable skins currently receive plugin
 skin files from packages, 16 receive none. Runtime per-skin plugin-window checks
 use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
 client per skin with automatic restarts); full x64 results are in
-`audit/p4-windows/README.md` and `p4-windows-x64.json/.csv`: 1456 cases, 1404
-opened with the expected window token across 26 skins, 52 not opened
-(MyMenu/MyTorrents duplicate window id 5678 routed to CentralizedDatabase),
-179 cases with plugin-XML missing-control warnings and 2 skin-error cases
-(Avalon mvCentral, Titan PowerControl).
+`audit/p4-windows/README.md` and `p4-windows-x64.json/.csv`: 1456 cases,
+1456 opened with the expected window token across 26 skins, 0 not opened,
+0 missing-control cases and 0 skin-error cases after the 23 December fixes:
+MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
+CentralizedDatabase 0.6.0.1000 uses 15981; the additive
+`MP1-139-SkinControlCompat-1.0.0.mpe1` package supplies hidden control stubs
+for 212 skin XML files, and Titan/Avalon gained the missing
+`common.overlays.xml` / `common.fanart.MvCentral.xml` includes.
 
 - 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24

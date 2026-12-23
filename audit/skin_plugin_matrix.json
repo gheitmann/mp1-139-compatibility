@@ -2739,7 +2739,7 @@
    "id": "mytorrents",
    "repo": "MyTorrents",
    "window_ids": [
-    5678
+    15980
    ],
    "required_controls": {},
    "skins_with_window_xml": [],
@@ -37706,10 +37706,10 @@
    "id": "mytorrents",
    "repo": "MyTorrents",
    "asset": "MyTorrents.1.3.81.mpe1",
-   "path": "C:\\OpenCode\\SPlugins\\src\\mp-mytorrents\\Installer\\MyTorrents.1.3.81.mpe1",
+   "path": "C:\\OpenCode\\SPlugins\\src\\mp-mytorrents\\Installer\\MyTorrents.1.3.82.mpe1",
    "kind": "mpe1",
    "window_ids": [
-    5678
+    15980
    ],
    "skins": {
     "aMPed": {
