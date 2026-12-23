@@ -7365,12 +7365,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:35:10,866] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 13:35:10,875] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 17:55:45,607] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
+    "[2026-12-23 17:55:45,631] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 3
   },
   {
    "skin": "Black & White 1080",
@@ -20995,11 +20995,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 14:07:35,101] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init"
+    "[2026-12-23 17:56:20,099] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
+    "[2026-12-23 17:56:20,118] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 5
+   "log_error_count": 3
   },
   {
    "skin": "Titan",
@@ -22964,12 +22965,12 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 14:11:43,007] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 14:11:43,016] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 17:56:00,976] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
+    "[2026-12-23 17:56:00,997] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 3
   },
   {
    "skin": "Xface",
