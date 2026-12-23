@@ -568,11 +568,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:34,702] [Log    ] [MPMain   ] [DEBUG] - Window: MyPipes.myPipes init"
+    "[2026-12-23 22:24:48,099] [Log    ] [MPMain   ] [DEBUG] - Window: MyPipes.myPipes init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -3502,13 +3502,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:26:41,805] [Log    ] [MPMain   ] [DEBUG] - Window: MyPipes.myPipes init",
-    "[2026-12-23 13:26:41,833] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 13:26:41,837] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:25:05,670] [Log    ] [MPMain   ] [DEBUG] - Window: MyPipes.myPipes init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Athena",
