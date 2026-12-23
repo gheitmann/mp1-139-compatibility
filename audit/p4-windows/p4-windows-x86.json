@@ -9570,8 +9570,9 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:39:32,566] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 13:39:32,580] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:29:27,841] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
+    "[2026-12-23 22:29:27,850] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init",
+    "[2026-12-23 22:29:28,132] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.home.GUIBasicHome init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -23241,8 +23242,9 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 14:11:55,694] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 14:11:55,702] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:29:10,643] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
+    "[2026-12-23 22:29:10,654] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init",
+    "[2026-12-23 22:29:10,723] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.home.GUIBasicHome init"
    ],
    "missing_controls": [],
    "skin_errors": [],

@@ -94,8 +94,9 @@ WorldPlaces 2.1.9, GUIWikipedia 1.39.0.7, ShowTimes 1.5.19 and
 HTPCInfo 2.0.17.999, MyAlarm 1.1.8.0, RadioTime 0.7.1.999, MyFilms 6.1.5.0,
 MyLyrics 2.2.2.312 (local fixed release), WorldWeather 1.3.2.999, IMDbPlus
 2.1.0.583, Connect4 0.4.2.0, MyHexxagon 0.4.3.0, Yahtzee 0.3.1.0, mpNZB
-1.5.6.999 and MyPipes 0.1.1.0 (26/26 each) all 26 selectable skins have at
-least one package-provided plugin skin file (706 plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
+1.5.6.999, MyPipes 0.1.1.0 and SubCentral 1.2.11.999 (26/26 each) all 26
+selectable skins have at least one package-provided plugin skin file (731
+plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
 TVWishList, MultiShortcut, HebrewSubtitleDownloader and MyTorrents deliberately
 ship no per-skin package files: their skins are maintained by the skin packages
 or bundled as universal/plugin-local skins (MovingPictures commit 1a166b4
