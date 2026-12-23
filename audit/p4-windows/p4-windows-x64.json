@@ -342,7 +342,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:45,662] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
+    "[2026-12-23 23:52:45,137] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -394,11 +394,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:53,287] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
+    "[2026-12-23 23:54:44,518] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -462,7 +462,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:56,785] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
+    "[2026-12-23 23:56:39,842] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -548,11 +548,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:00,694] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init"
+    "[2026-12-23 23:58:40,217] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -633,11 +633,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:03,523] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
+    "[2026-12-24 00:00:41,529] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 3
   },
   {
    "skin": "aMPed",
@@ -770,9 +770,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:13,751] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init",
-    "[2026-12-23 10:37:13,966] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 10:37:13,969] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-24 00:02:37,537] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -807,12 +805,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:40,687] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init",
-    "[2026-12-23 10:37:40,735] [Log    ] [110      ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogText init"
+    "[2026-12-24 00:04:50,058] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 1
   },
   {
    "skin": "aMPed",
@@ -859,11 +856,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:42,283] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
+    "[2026-12-24 00:07:49,249] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -1311,7 +1308,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:41,546] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
+    "[2026-12-23 23:53:04,757] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1363,11 +1360,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:43,409] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
+    "[2026-12-23 23:55:03,512] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -1431,11 +1428,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:45,681] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
+    "[2026-12-23 23:56:58,831] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 2
   },
   {
    "skin": "Apollo",
@@ -1521,13 +1518,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:50,781] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init",
-    "[2026-12-23 10:38:50,795] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 10:38:50,800] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:58:59,563] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -1608,11 +1603,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:53,155] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
+    "[2026-12-24 00:01:00,716] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 3
   },
   {
    "skin": "Apollo",
@@ -1745,7 +1740,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:39:00,098] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init"
+    "[2026-12-24 00:02:57,248] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1780,12 +1775,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:39:24,651] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init",
-    "[2026-12-23 10:39:24,677] [Log    ] [112      ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogText init"
+    "[2026-12-24 00:05:11,182] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 1
   },
   {
    "skin": "Apollo",
@@ -1832,11 +1826,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:39:26,087] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
+    "[2026-12-24 00:08:08,973] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -9140,7 +9134,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:00,276] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
+    "[2026-12-23 23:53:25,872] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9192,11 +9186,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:07,053] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
+    "[2026-12-23 23:55:21,734] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -9260,11 +9254,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:09,639] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
+    "[2026-12-23 23:57:17,140] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 2
   },
   {
    "skin": "CLR",
@@ -9352,13 +9346,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:16,132] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init",
-    "[2026-12-23 10:55:16,174] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 10:55:16,179] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:59:19,091] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -9439,11 +9431,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:37,678] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
+    "[2026-12-24 00:01:19,641] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 3
   },
   {
    "skin": "CLR",
@@ -9577,9 +9569,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:46,277] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init",
-    "[2026-12-23 10:55:46,307] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 10:55:46,309] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-24 00:03:16,798] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9614,12 +9604,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:56:11,098] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init",
-    "[2026-12-23 10:56:11,127] [Log    ] [111      ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogText init"
+    "[2026-12-24 00:05:32,709] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 1
   },
   {
    "skin": "CLR",
@@ -9666,11 +9655,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:56:12,493] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
+    "[2026-12-24 00:08:39,798] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -19841,7 +19830,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:27,426] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
+    "[2026-12-23 23:53:45,761] [Log    ] [MPMain   ] [DEBUG] - Window: MPEIPlugin.GUIMpeiPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19893,11 +19882,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:33,866] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
+    "[2026-12-23 23:55:39,895] [Log    ] [MPMain   ] [DEBUG] - Window: MusicInfoHandler.MusicInfoHandlerGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
@@ -19961,11 +19950,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:36,426] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
+    "[2026-12-23 23:57:35,316] [Log    ] [MPMain   ] [DEBUG] - Window: myEmulators.Class1 init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 2
   },
   {
    "skin": "StreamedMP",
@@ -20046,11 +20035,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:39,668] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init"
+    "[2026-12-23 23:59:38,251] [Log    ] [MPMain   ] [DEBUG] - Window: MPlayer.MPlayer_GUIPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
@@ -20131,11 +20120,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:42,025] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
+    "[2026-12-24 00:01:37,801] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 3
   },
   {
    "skin": "StreamedMP",
@@ -20268,9 +20257,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:51,142] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init",
-    "[2026-12-23 11:22:51,181] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 11:22:51,184] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-24 00:03:35,812] [Log    ] [MPMain   ] [DEBUG] - Window: Translator.GuiTranslator init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20305,12 +20292,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:23:14,929] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init",
-    "[2026-12-23 11:23:14,951] [Log    ] [108      ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogText init"
+    "[2026-12-24 00:05:52,845] [Log    ] [MPMain   ] [DEBUG] - Window: VeraControl.VeraControl init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 1
   },
   {
    "skin": "StreamedMP",
@@ -20357,11 +20343,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:23:16,360] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
+    "[2026-12-24 00:08:58,513] [Log    ] [MPMain   ] [DEBUG] - Window: WiFiManager.GuiWifiManager init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
