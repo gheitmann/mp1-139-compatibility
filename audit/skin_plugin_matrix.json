@@ -112,10 +112,10 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -124,6 +124,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -162,6 +163,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -200,10 +202,10 @@
   {
    "skin": "Apollo",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -212,6 +214,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -250,6 +253,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -288,10 +292,10 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -300,6 +304,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -338,6 +343,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -376,10 +382,10 @@
   {
    "skin": "Athena",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -388,6 +394,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -426,6 +433,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -464,10 +472,10 @@
   {
    "skin": "Avallanche",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -476,6 +484,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -514,6 +523,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -552,10 +562,10 @@
   {
    "skin": "Avalon",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 37,
-   "plugins_with_window_xml": 37,
+   "plugins_with_skin_files": 38,
+   "plugins_with_window_xml": 38,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 19,
+   "plugins_uncovered": 18,
    "files_plugins": [
     "apodplugin",
     "avalon",
@@ -565,6 +575,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -604,6 +615,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -642,10 +654,10 @@
   {
    "skin": "Backdrop",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 3,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -654,6 +666,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -692,6 +705,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -731,10 +745,10 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -743,6 +757,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -781,6 +796,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -819,10 +835,10 @@
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -831,6 +847,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -869,6 +886,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -907,10 +925,10 @@
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -919,6 +937,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -957,6 +976,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -995,10 +1015,10 @@
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1007,6 +1027,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1045,6 +1066,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1083,10 +1105,10 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1095,6 +1117,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1133,6 +1156,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1171,10 +1195,10 @@
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1183,6 +1207,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1221,6 +1246,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1259,10 +1285,10 @@
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1271,6 +1297,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1309,6 +1336,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1347,10 +1375,10 @@
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1359,6 +1387,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1397,6 +1426,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1435,10 +1465,10 @@
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1447,6 +1477,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1485,6 +1516,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1522,10 +1554,10 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 37,
-   "plugins_with_window_xml": 37,
+   "plugins_with_skin_files": 38,
+   "plugins_with_window_xml": 38,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 19,
+   "plugins_uncovered": 18,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1534,6 +1566,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1573,6 +1606,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1612,10 +1646,10 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1624,6 +1658,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1662,6 +1697,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1700,10 +1736,10 @@
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1712,6 +1748,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1750,6 +1787,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1788,10 +1826,10 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1800,6 +1838,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1838,6 +1877,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1876,10 +1916,10 @@
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 38,
-   "plugins_with_window_xml": 38,
+   "plugins_with_skin_files": 39,
+   "plugins_with_window_xml": 39,
    "plugins_with_missing_controls": 4,
-   "plugins_uncovered": 18,
+   "plugins_uncovered": 17,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -1888,6 +1928,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -1928,6 +1969,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2079,10 +2121,10 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -2091,6 +2133,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2129,6 +2172,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2167,10 +2211,10 @@
   {
    "skin": "Xface",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -2179,6 +2223,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2217,6 +2262,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2255,10 +2301,10 @@
   {
    "skin": "XFactor",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 36,
-   "plugins_with_window_xml": 36,
+   "plugins_with_skin_files": 37,
+   "plugins_with_window_xml": 37,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 20,
+   "plugins_uncovered": 19,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -2267,6 +2313,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2305,6 +2352,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2343,10 +2391,10 @@
   {
    "skin": "Xtreme",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 37,
-   "plugins_with_window_xml": 37,
+   "plugins_with_skin_files": 38,
+   "plugins_with_window_xml": 38,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 19,
+   "plugins_uncovered": 18,
    "files_plugins": [
     "apodplugin",
     "axiscameras",
@@ -2355,6 +2403,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -2394,6 +2443,7 @@
     "connect4",
     "downloadcentral",
     "fileexplorer",
+    "fritzbox",
     "frustration",
     "guiwikipedia",
     "htpcinfo",
@@ -3307,12 +3357,6 @@
     ]
    },
    "skins_with_window_xml": [
-    "Titan"
-   ],
-   "skins_with_files": [
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -3334,14 +3378,69 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
-    "Titan"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -25674,8 +25773,8 @@
   "fritzbox": {
    "id": "fritzbox",
    "repo": "FritzBox",
-   "asset": "FritzBox.mpe1",
-   "path": "C:\\OpenCode\\SPlugins\\src\\FritzBox\\MpeRelease\\FritzBox.mpe1",
+   "asset": "FritzBox-1.0.1.0-MP139.mpe1",
+   "path": "C:\\OpenCode\\mp-tools\\fixed_releases\\FritzBox\\FritzBox-1.0.1.0-MP139.mpe1",
    "kind": "mpe1",
    "window_ids": [
     464554871
@@ -25684,401 +25783,485 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -26106,82 +26289,123 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "464554871": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       9,
-       500,
-       4711,
-       66670
-      ]
-     }
+     "file_count": 12,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/FritzManager.xml",
+       "window_id": 464554871,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        9,
+        500,
+        4711,
+        66670
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
-    "Titan"
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -26189,6 +26413,381 @@
      {
       "skin": "Titan",
       "dest": "%Skin%/Titan/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/FritzManager.xml",
+      "controls": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       9,
+       500,
+       4711,
+       66670
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/FritzManager.xml",
       "controls": [
        0,
        1,

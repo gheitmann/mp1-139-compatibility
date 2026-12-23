@@ -155,11 +155,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:05,306] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
+    "[2026-12-23 23:50:30,935] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -8969,13 +8969,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:43,567] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init",
-    "[2026-12-23 13:38:43,627] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 13:38:43,630] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:50:48,322] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 5
+   "log_error_count": 0
   },
   {
    "skin": "CLR",

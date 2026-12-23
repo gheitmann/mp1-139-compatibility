@@ -154,11 +154,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:32,931] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
+    "[2026-12-23 23:49:04,322] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -1115,9 +1115,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:33,093] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init",
-    "[2026-12-23 10:38:33,142] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:38:33,145] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:49:23,450] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8954,13 +8952,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:51,558] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init",
-    "[2026-12-23 10:54:51,636] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 10:54:51,642] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:49:42,076] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 5
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -19657,11 +19653,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:16,350] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
+    "[2026-12-23 23:50:00,481] [Log    ] [MPMain   ] [DEBUG] - Window: FritzBox.FritzBox init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
