@@ -292,7 +292,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:15,406] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:25:13,599] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -326,7 +326,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:17,272] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
+    "[2026-12-24 00:27:19,265] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9103,7 +9103,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:49,643] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:25:30,601] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9137,7 +9137,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:51,169] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
+    "[2026-12-24 00:27:36,437] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9240,11 +9240,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:59,953] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
+    "[2026-12-24 00:31:36,400] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 2
   },
   {
    "skin": "CLR",
@@ -14128,11 +14128,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:50:14,786] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
+    "[2026-12-24 00:31:57,369] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Maya",

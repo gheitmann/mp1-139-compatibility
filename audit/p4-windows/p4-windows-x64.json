@@ -291,7 +291,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-24 00:22:02,655] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:23:54,874] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -325,7 +325,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:36:57,493] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
+    "[2026-12-24 00:26:01,188] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -428,7 +428,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:54,641] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
+    "[2026-12-24 00:28:03,780] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1257,7 +1257,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-24 00:22:22,027] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:24:14,071] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1291,7 +1291,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:40,965] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
+    "[2026-12-24 00:26:20,198] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1394,7 +1394,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:44,740] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
+    "[2026-12-24 00:28:23,822] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -6262,13 +6262,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:48:14,489] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init",
-    "[2026-12-23 10:48:14,535] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:48:14,540] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-24 00:30:16,979] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 2
   },
   {
    "skin": "Backdrop",
@@ -7275,13 +7273,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:50:45,508] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init",
-    "[2026-12-23 10:50:45,539] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:50:45,541] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-24 00:30:37,949] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 2
   },
   {
    "skin": "Black & White 1080",
@@ -9080,7 +9076,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-24 00:13:26,469] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:24:32,912] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9114,7 +9110,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:59,200] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
+    "[2026-12-24 00:26:39,374] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9217,11 +9213,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:08,031] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
+    "[2026-12-24 00:30:57,068] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 2
   },
   {
    "skin": "CLR",
@@ -11179,13 +11175,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:59:46,692] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init",
-    "[2026-12-23 10:59:46,724] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:59:46,728] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-24 00:31:18,900] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 2
   },
   {
    "skin": "Fidelity 1.4",
@@ -19776,7 +19770,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-24 00:13:44,671] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:24:51,718] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19810,7 +19804,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:26,574] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
+    "[2026-12-24 00:26:58,129] [Log    ] [MPMain   ] [DEBUG] - Window: WindowPlugins.GUITVSeries.TVSeriesPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19913,11 +19907,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:34,846] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
+    "[2026-12-24 00:29:01,851] [Log    ] [MPMain   ] [DEBUG] - Window: mvCentral.GUI.MvGuiMain init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 5
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
