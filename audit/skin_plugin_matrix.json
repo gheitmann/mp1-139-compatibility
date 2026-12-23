@@ -112,15 +112,17 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
@@ -170,50 +172,22 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Athena",
-   "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
-   "files_plugins": [
-    "apodplugin"
-   ],
-   "xml_plugins": [
-    "apodplugin"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Avallanche",
-   "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
-   "files_plugins": [
-    "apodplugin"
-   ],
-   "xml_plugins": [
-    "apodplugin"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Avalon",
    "resolution": "1920x1080",
    "plugins_with_skin_files": 2,
    "plugins_with_window_xml": 2,
@@ -221,11 +195,47 @@
    "plugins_uncovered": 54,
    "files_plugins": [
     "apodplugin",
-    "avalon"
+    "bingimage"
    ],
    "xml_plugins": [
     "apodplugin",
-    "avalon"
+    "bingimage"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Avallanche",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 54,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Avalon",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 53,
+   "files_plugins": [
+    "apodplugin",
+    "avalon",
+    "bingimage"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "avalon",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
@@ -277,57 +287,64 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 5,
-   "plugins_with_window_xml": 5,
+   "plugins_with_skin_files": 6,
+   "plugins_with_window_xml": 6,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 51,
+   "plugins_uncovered": 50,
    "files_plugins": [
     "apodplugin",
+    "bingimage",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -335,6 +352,7 @@
    ],
    "xml_plugins": [
     "apodplugin",
+    "bingimage",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -345,65 +363,39 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "LCARS",
-   "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
-   "files_plugins": [
-    "apodplugin"
-   ],
-   "xml_plugins": [
-    "apodplugin"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Maya",
-   "resolution": "1366x768",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
-   "files_plugins": [
-    "apodplugin"
-   ],
-   "xml_plugins": [
-    "apodplugin"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "MayaHD",
    "resolution": "1920x1080",
    "plugins_with_skin_files": 2,
    "plugins_with_window_xml": 2,
@@ -411,10 +403,46 @@
    "plugins_uncovered": 54,
    "files_plugins": [
     "apodplugin",
+    "bingimage"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Maya",
+   "resolution": "1366x768",
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 54,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "MayaHD",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 53,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
     "guiwikipedia"
    ],
    "xml_plugins": [
     "apodplugin",
+    "bingimage",
     "guiwikipedia"
    ],
    "missing_controls_plugins": []
@@ -422,16 +450,18 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
+    "bingimage",
     "mustayaluca"
    ],
    "xml_plugins": [
     "apodplugin",
+    "bingimage",
     "mustayaluca"
    ],
    "missing_controls_plugins": []
@@ -439,31 +469,35 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
+    "bingimage",
     "showtimes"
    ],
    "xml_plugins": [
     "apodplugin",
+    "bingimage",
     "showtimes"
    ],
    "missing_controls_plugins": [
@@ -473,33 +507,37 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
+   "plugins_uncovered": 54,
    "files_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "xml_plugins": [
-    "apodplugin"
+    "apodplugin",
+    "bingimage"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 4,
-   "plugins_with_window_xml": 4,
+   "plugins_with_skin_files": 5,
+   "plugins_with_window_xml": 5,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 52,
+   "plugins_uncovered": 51,
    "files_plugins": [
     "apodplugin",
+    "bingimage",
     "clickfinderprogramguide",
     "mp_tvseries",
     "mvcentral"
    ],
    "xml_plugins": [
     "apodplugin",
+    "bingimage",
     "clickfinderprogramguide",
     "mp_tvseries",
     "mvcentral"
@@ -609,61 +647,69 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
-   "files_plugins": [
-    "apodplugin"
-   ],
-   "xml_plugins": [
-    "apodplugin"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Xface",
-   "resolution": "1366x768",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
-   "files_plugins": [
-    "apodplugin"
-   ],
-   "xml_plugins": [
-    "apodplugin"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "XFactor",
-   "resolution": "1280x720",
-   "plugins_with_skin_files": 1,
-   "plugins_with_window_xml": 1,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 55,
-   "files_plugins": [
-    "apodplugin"
-   ],
-   "xml_plugins": [
-    "apodplugin"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Xtreme",
-   "resolution": "1920x1080",
    "plugins_with_skin_files": 2,
    "plugins_with_window_xml": 2,
    "plugins_with_missing_controls": 0,
    "plugins_uncovered": 54,
    "files_plugins": [
     "apodplugin",
+    "bingimage"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Xface",
+   "resolution": "1366x768",
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 54,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "XFactor",
+   "resolution": "1280x720",
+   "plugins_with_skin_files": 2,
+   "plugins_with_window_xml": 2,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 54,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Xtreme",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 53,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
     "xtreme"
    ],
    "xml_plugins": [
     "apodplugin",
+    "bingimage",
     "xtreme"
    ],
    "missing_controls_plugins": []
@@ -900,21 +946,13 @@
     ]
    },
    "skins_with_window_xml": [
-    "Apollo",
-    "Backdrop",
-    "Titan"
-   ],
-   "skins_with_files": [
-    "Apollo",
-    "Backdrop",
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
+    "Apollo",
     "Ares",
     "Athena",
     "Avallanche",
     "Avalon",
+    "Backdrop",
     "Black & White 1080",
     "Black Glass",
     "CLR",
@@ -929,17 +967,70 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
     "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
     "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
     "Titan",
-    "[DEFAULT]"
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -10701,8 +10792,8 @@
   "bingimage": {
    "id": "bingimage",
    "repo": "BingImage",
-   "asset": "BingImage-1.0.6.mpe1",
-   "path": "C:\\OpenCode\\BingImage\\dist\\BingImage-1.0.6.mpe1",
+   "asset": "BingImage-1.0.7.mpe1",
+   "path": "C:\\OpenCode\\BingImage\\dist\\BingImage-1.0.7.mpe1",
    "kind": "mpe1",
    "window_ids": [
     3356
@@ -10711,18 +10802,22 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
@@ -10747,66 +10842,82 @@
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
@@ -10831,226 +10942,282 @@
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -11075,73 +11242,112 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "3356": [
-       0,
-       3,
-       4,
-       5,
-       6,
-       7
-      ]
-     }
+     "file_count": 3,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/BingImage.xml",
+       "window_id": 3356,
+       "controls": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
     "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
     "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
     "Titan",
-    "[DEFAULT]"
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -11185,6 +11391,282 @@
      {
       "skin": "[DEFAULT]",
       "dest": "%Skin%/[DEFAULT]/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/BingImage.xml",
+      "controls": [
+       0,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/BingImage.xml",
       "controls": [
        0,
        3,

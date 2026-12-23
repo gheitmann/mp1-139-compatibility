@@ -68,12 +68,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:21,869] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 10:36:22,091] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:56:01,362] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 12
   },
   {
    "skin": "aMPed",
@@ -1035,11 +1034,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:27,715] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
+    "[2026-12-23 15:54:15,583] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 1
   },
   {
    "skin": "Apollo",
@@ -4938,12 +4937,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:45:37,430] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 10:45:37,591] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:53:55,279] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 1
   },
   {
    "skin": "Avalon",
@@ -7928,8 +7926,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:52:29,343] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 10:52:29,645] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:56:20,322] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9869,12 +9866,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:56:58,448] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 10:56:58,675] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:50:11,154] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 0
   },
   {
    "skin": "DefaultWideHD",
@@ -11852,8 +11848,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:01:25,568] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 11:01:25,784] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:56:58,498] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -12819,12 +12814,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:03:56,051] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 11:03:56,263] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:51:22,580] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 0
   },
   {
    "skin": "LCARS",
@@ -13786,12 +13780,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:06:57,752] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 11:06:57,981] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:56:39,737] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 9
   },
   {
    "skin": "Maya",
@@ -17672,12 +17665,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:14:00,754] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 11:14:00,972] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:51:52,218] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 0
   },
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
@@ -19614,8 +19606,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:05,435] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 11:22:05,682] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:52:41,323] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -21544,8 +21535,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:26:38,398] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 11:26:38,642] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:52:17,486] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -24515,12 +24505,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:33:03,492] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 11:33:03,722] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:53:12,449] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 2
   },
   {
    "skin": "Xtreme",
