@@ -1340,7 +1340,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:23:11,935] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
+    "[2026-12-23 22:21:28,252] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -22832,13 +22832,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 14:11:35,103] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init",
-    "[2026-12-23 14:11:35,150] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 14:11:35,153] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:21:46,796] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 3
   },
   {
    "skin": "Xface",

@@ -1341,7 +1341,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:42,373] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
+    "[2026-12-23 22:18:27,421] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -2326,7 +2326,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:40:28,661] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
+    "[2026-12-23 22:18:53,936] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -3289,7 +3289,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:37:26,944] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
+    "[2026-12-23 22:19:15,741] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -6213,13 +6213,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:48:08,540] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init",
-    "[2026-12-23 10:48:08,584] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:48:08,586] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:19:38,317] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 3
   },
   {
    "skin": "Backdrop",
@@ -11148,13 +11146,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:59:41,332] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init",
-    "[2026-12-23 10:59:41,362] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:59:41,367] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:19:58,800] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 4
+   "log_error_count": 3
   },
   {
    "skin": "Fidelity 1.4",
@@ -22797,7 +22793,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:39:18,404] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
+    "[2026-12-23 22:20:18,437] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -24789,7 +24785,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:33:28,353] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
+    "[2026-12-23 22:20:52,683] [Log    ] [MPMain   ] [DEBUG] - Window: mpNZB.mpNZB init"
    ],
    "missing_controls": [],
    "skin_errors": [],
