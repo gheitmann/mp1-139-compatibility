@@ -68,12 +68,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:20:54,306] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 13:20:54,526] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:58:52,705] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 1
   },
   {
    "skin": "aMPed",
@@ -7930,12 +7929,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:36:45,427] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init",
-    "[2026-12-23 13:36:45,601] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 15:59:10,996] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 8
   },
   {
    "skin": "Black Glass",
@@ -20585,7 +20583,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 14:07:06,760] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
+    "[2026-12-23 15:58:30,061] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
