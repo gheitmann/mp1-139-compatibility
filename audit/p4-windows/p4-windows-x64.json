@@ -518,7 +518,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:59,745] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init"
+    "[2026-12-23 19:30:03,442] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -7825,7 +7825,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:51:50,400] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
+    "[2026-12-23 19:32:42,338] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8373,7 +8373,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:52:59,669] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init"
+    "[2026-12-23 19:30:20,379] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9768,7 +9768,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:56:14,434] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
+    "[2026-12-23 19:32:59,849] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -11750,7 +11750,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:00:49,377] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
+    "[2026-12-23 19:33:18,543] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -14235,9 +14235,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:28,675] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init",
-    "[2026-12-23 11:07:28,706] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 11:07:28,710] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 19:30:37,473] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -14668,7 +14666,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:08:05,872] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
+    "[2026-12-23 19:33:35,173] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -21016,7 +21014,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:24:51,672] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init"
+    "[2026-12-23 19:30:57,435] [Log    ] [MPMain   ] [DEBUG] - Window: MyLyrics.GUIMyLyrics init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -23406,7 +23404,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:30:16,318] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
+    "[2026-12-23 19:33:51,831] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -24399,7 +24397,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:32:13,130] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
+    "[2026-12-23 19:34:09,583] [Log    ] [MPMain   ] [DEBUG] - Window: WorldWeather.WorldWeatherPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],

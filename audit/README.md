@@ -91,9 +91,10 @@ layout packages for APODPlugin 1.0.7.4, BingImage 1.0.7, MailTip 2.1.1,
 MediaTip 2.1.1, PowerControl 1.0.2, ScreenControl 1.0.4, SleepControl 1.0.4,
 VoiceMemo 1.0.2, VolumeControl 1.0.3, WorldClock 2.0.3, WorldNews 2.1.5,
 WorldPlaces 2.1.9, GUIWikipedia 1.39.0.7, ShowTimes 1.5.19 and
-HTPCInfo 2.0.17.999, MyAlarm 1.1.8.0, RadioTime 0.7.1.999 and MyFilms 6.1.5.0
-(26/26 each) all 26 selectable skins have at least one package-provided plugin
-skin file (505 plugin/skin pairs). Runtime per-skin plugin-window checks
+HTPCInfo 2.0.17.999, MyAlarm 1.1.8.0, RadioTime 0.7.1.999, MyFilms 6.1.5.0,
+MyLyrics 2.2.2.312 (local fixed release) and WorldWeather 1.3.2.999 (26/26
+each) all 26 selectable skins have at least one package-provided plugin skin
+file (557 plugin/skin pairs). Runtime per-skin plugin-window checks
 use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
 client per skin with automatic restarts; sweep configs set
 `general/minimizeonstartup=yes`, so the client minimizes to tray and does not
