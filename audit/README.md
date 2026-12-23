@@ -103,7 +103,19 @@ MyMPlayer 1.0.0.999, MyVideoImporter 1.2.1.0, Translator 1.0.1.0, VeraControl
 1.0.0.999, WiFiManager 1.0.0.999, MovingPictures 1.9.0.3, MP-TVSeries 4.6.0.0,
 mvCentral 1.1.0.0, TVWishList 1.4.7.0, MyTorrents 1.3.83.0, Avalon 1.5.4.0,
 Mustayaluca 0.6.4.0 and Xtreme 1.9.3.0) all 26 selectable skins have at least
-one package-provided plugin skin file (1378 plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
+one package-provided plugin skin file (1378 plugin/skin pairs).
+### Non-skin window plugins
+
+MyMenu (window id 5678), MultiShortcut (26001) and HebrewSubtitleDownloader
+(34171) expose MediaPortal setup/action/provider functionality without a skin
+contract: MyMenu has `ISetupForm` and no `LoadSkin` call (configuration is
+`%Config%\myMenu.xml`); MultiShortcut `Init()` returns false and `OnPageLoad()`
+launches processes instead of loading skin controls; HebrewSubtitleDownloader
+only registers SubtitleDownloader providers and a WinForms `SetupForm`, returns
+`GetHome(...)=false` and has no skin XML. Their runtime window-id checks pass
+26/26 on x64/x86, but no package-provided per-skin layout file exists to count;
+static coverage is n/a rather than 0/26.
+ MovingPictures, MP-TVSeries, mvCentral, MyMenu,
 TVWishList, MultiShortcut, HebrewSubtitleDownloader and MyTorrents deliberately
 ship no per-skin package files: their skins are maintained by the skin packages
 or bundled as universal/plugin-local skins (MovingPictures commit 1a166b4
