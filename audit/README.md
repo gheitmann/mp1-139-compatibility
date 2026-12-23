@@ -94,7 +94,12 @@ WorldPlaces 2.1.9, GUIWikipedia 1.39.0.7, ShowTimes 1.5.19 and
 HTPCInfo 2.0.17.999, MyAlarm 1.1.8.0, RadioTime 0.7.1.999, MyFilms 6.1.5.0,
 MyLyrics 2.2.2.312 (local fixed release) and WorldWeather 1.3.2.999 (26/26
 each) all 26 selectable skins have at least one package-provided plugin skin
-file (557 plugin/skin pairs). Runtime per-skin plugin-window checks
+file (557 plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
+TVWishList, MultiShortcut, HebrewSubtitleDownloader and MyTorrents deliberately
+ship no per-skin package files: their skins are maintained by the skin packages
+or bundled as universal/plugin-local skins (MovingPictures commit 1a166b4
+removed the bundled Titan base skins). Their runtime coverage is 26/26 in the
+P4 matrix. Runtime per-skin plugin-window checks
 use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
 client per skin with automatic restarts; sweep configs set
 `general/minimizeonstartup=yes`, so the client minimizes to tray and does not
