@@ -102,7 +102,7 @@ AxisCameras 1.4.0.999, DownloadCentral 1.0.6.0, FritzBox 1.0.1.0, MPEIPlugin
 MyMPlayer 1.0.0.999, MyVideoImporter 1.2.1.0, Translator 1.0.1.0, VeraControl
 1.0.0.999, WiFiManager 1.0.0.999, MovingPictures 1.9.0.3, MP-TVSeries 4.6.0.0
 and mvCentral 1.1.0.0) all 26 selectable skins have at least one
-package-provided plugin skin file (1252 plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
+package-provided plugin skin file (1251 plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
 TVWishList, MultiShortcut, HebrewSubtitleDownloader and MyTorrents deliberately
 ship no per-skin package files: their skins are maintained by the skin packages
 or bundled as universal/plugin-local skins (MovingPictures commit 1a166b4
