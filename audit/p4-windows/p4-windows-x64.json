@@ -501,11 +501,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:59,108] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init"
+    "[2026-12-23 22:10:56,765] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -1479,13 +1479,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:49,294] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init",
-    "[2026-12-23 10:38:49,331] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 10:38:49,336] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:11:16,177] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -7379,13 +7377,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:50:51,070] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init",
-    "[2026-12-23 10:50:51,125] [Log    ] [MPMain   ] [DEBUG] - Window: MyFilmsPlugin.MyFilmsGUI.MyFilms init",
-    "[2026-12-23 10:50:51,129] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:11:33,679] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Black & White 1080",
@@ -20033,11 +20029,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:38,174] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init"
+    "[2026-12-23 22:11:56,959] [Log    ] [MPMain   ] [DEBUG] - Window: Hexxagon.HexxagonGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
