@@ -261,7 +261,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:36:56,398] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:13:41,307] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -3188,7 +3188,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:37:24,918] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:09:38,641] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8116,7 +8116,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:52:44,607] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:15:29,371] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -10059,7 +10059,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:57:15,098] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:08:42,713] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -13007,7 +13007,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:04:12,861] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:14:41,101] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -13972,7 +13972,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:37:48,616] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:15:47,167] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -15933,7 +15933,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:10:54,559] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:09:56,909] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -17858,7 +17858,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:38:26,782] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:15:11,545] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20572,7 +20572,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:24:22,390] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
+    "[2026-12-23 16:04:45,784] [Log    ] [MPMain   ] [DEBUG] - Window: BingImage.BingImageWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20762,7 +20762,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:24:36,110] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:07:00,910] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -21726,7 +21726,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:38:52,777] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:10:16,825] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -24698,7 +24698,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:33:22,139] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:08:22,096] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],

@@ -261,7 +261,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:13,722] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:16:26,413] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8119,7 +8119,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:37:00,937] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:16:42,139] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20773,7 +20773,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 14:07:20,776] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
+    "[2026-12-23 16:16:06,201] [Log    ] [MPMain   ] [DEBUG] - Window: MailTip.MailTipWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],

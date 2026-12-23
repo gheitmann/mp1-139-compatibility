@@ -112,17 +112,19 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
@@ -172,56 +174,24 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Athena",
-   "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Avallanche",
-   "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Avalon",
    "resolution": "1920x1080",
    "plugins_with_skin_files": 3,
    "plugins_with_window_xml": 3,
@@ -229,13 +199,53 @@
    "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Avallanche",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 53,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Avalon",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 52,
+   "files_plugins": [
+    "apodplugin",
     "avalon",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
     "avalon",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
@@ -287,64 +297,71 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 6,
-   "plugins_with_window_xml": 6,
+   "plugins_with_skin_files": 7,
+   "plugins_with_window_xml": 7,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 50,
+   "plugins_uncovered": 49,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -353,6 +370,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -363,105 +381,117 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "guiwikipedia"
+    "guiwikipedia",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "guiwikipedia"
+    "guiwikipedia",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip",
     "mustayaluca"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip",
     "mustayaluca"
    ],
    "missing_controls_plugins": []
@@ -469,35 +499,39 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip",
     "showtimes"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip",
     "showtimes"
    ],
    "missing_controls_plugins": [
@@ -507,31 +541,34 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
+   "plugins_uncovered": 53,
    "files_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "xml_plugins": [
     "apodplugin",
-    "bingimage"
+    "bingimage",
+    "mailtip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 5,
-   "plugins_with_window_xml": 5,
+   "plugins_with_skin_files": 6,
+   "plugins_with_window_xml": 6,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 51,
+   "plugins_uncovered": 50,
    "files_plugins": [
     "apodplugin",
     "bingimage",
     "clickfinderprogramguide",
+    "mailtip",
     "mp_tvseries",
     "mvcentral"
    ],
@@ -539,6 +576,7 @@
     "apodplugin",
     "bingimage",
     "clickfinderprogramguide",
+    "mailtip",
     "mp_tvseries",
     "mvcentral"
    ],
@@ -647,57 +685,6 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Xface",
-   "resolution": "1366x768",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "XFactor",
-   "resolution": "1280x720",
-   "plugins_with_skin_files": 2,
-   "plugins_with_window_xml": 2,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 54,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Xtreme",
-   "resolution": "1920x1080",
    "plugins_with_skin_files": 3,
    "plugins_with_window_xml": 3,
    "plugins_with_missing_controls": 0,
@@ -705,11 +692,70 @@
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Xface",
+   "resolution": "1366x768",
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 53,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "XFactor",
+   "resolution": "1280x720",
+   "plugins_with_skin_files": 3,
+   "plugins_with_window_xml": 3,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 53,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Xtreme",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 52,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
     "xtreme"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "mailtip",
     "xtreme"
    ],
    "missing_controls_plugins": []
@@ -1741,21 +1787,13 @@
     ]
    },
    "skins_with_window_xml": [
-    "Apollo",
-    "Backdrop",
-    "Titan"
-   ],
-   "skins_with_files": [
-    "Apollo",
-    "Backdrop",
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
+    "Apollo",
     "Ares",
     "Athena",
     "Avallanche",
     "Avalon",
+    "Backdrop",
     "Black & White 1080",
     "Black Glass",
     "CLR",
@@ -1770,17 +1808,70 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
     "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
     "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
     "Titan",
-    "[DEFAULT]"
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -20400,8 +20491,8 @@
   "mailtip": {
    "id": "mailtip",
    "repo": "MailTip",
-   "asset": "MailTip-2.1.0.mpe1",
-   "path": "C:\\OpenCode\\MailTip\\dist\\MailTip-2.1.0.mpe1",
+   "asset": "MailTip-2.1.1.mpe1",
+   "path": "C:\\OpenCode\\MailTip\\dist\\MailTip-2.1.1.mpe1",
    "kind": "mpe1",
    "window_ids": [
     7970
@@ -20410,21 +20501,33 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
@@ -20460,78 +20563,126 @@
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
@@ -20567,268 +20718,436 @@
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -20864,85 +21183,156 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7970": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       9,
-       50
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/MailTip.xml",
+       "window_id": 7970,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        50
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MailTipOverlay.xml",
+       "window_id": 79700,
+       "controls": [
+        0,
+        10
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
     "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
     "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
     "Titan",
-    "[DEFAULT]"
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -20995,6 +21385,351 @@
      {
       "skin": "[DEFAULT]",
       "dest": "%Skin%/[DEFAULT]/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/MailTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       9,
+       50
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/MailTip.xml",
       "controls": [
        0,
        2,

@@ -87,11 +87,13 @@ generates `skin_plugin_matrix.md/.json/.csv` for all 56 window plugins (process
 plugins filtered) with window ids, canonical control ids, skin resolution and
 missing-control contracts; 10 of 26 selectable skins currently receive plugin
 skin files from packages, 16 receive none before 23 December; after APODPlugin
-1.0.7.4 and BingImage 1.0.7 (per-skin layouts, 26/26 each) all 26 selectable
-skins have at least one package-provided plugin skin file (130 plugin/skin
-pairs). Runtime per-skin plugin-window checks
+1.0.7.4, BingImage 1.0.7 and MailTip 2.1.1 (per-skin layouts, 26/26 each) all
+26 selectable skins have at least one package-provided plugin skin file (153
+plugin/skin pairs). Runtime per-skin plugin-window checks
 use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
-client per skin with automatic restarts); full x64 results are in
+client per skin with automatic restarts; sweep configs set
+`general/minimizeonstartup=yes`, so the client minimizes to tray and does not
+block the desktop); full x64 results are in
 `audit/p4-windows/README.md` / `README-x86.md` and
 `p4-windows-{x64,x86}.json/.csv`: full x64 and x86 runs each completed 1456
 cases, 1456 opened with the expected window token across 26 skins, 0 not

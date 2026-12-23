@@ -363,32 +363,32 @@ imdbplus,IMDbPlus,31415,TITANIUS,1920x1080,0,no,,0 1 2 3 4 13 50 500 96742 99998
 imdbplus,IMDbPlus,31415,Xface,1366x768,0,no,,0 1 2 3 4 13 50 500 96742 99998 99999,31415:0 1 2 3 4 13 50 500 96742 99998 99999
 imdbplus,IMDbPlus,31415,XFactor,1280x720,0,no,,0 1 2 3 4 13 50 500 96742 99998 99999,31415:0 1 2 3 4 13 50 500 96742 99998 99999
 imdbplus,IMDbPlus,31415,Xtreme,1920x1080,0,no,,0 1 2 3 4 13 50 500 96742 99998 99999,31415:0 1 2 3 4 13 50 500 96742 99998 99999
-mailtip,MailTip,7970,aMPed,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
+mailtip,MailTip,7970,aMPed,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
 mailtip,MailTip,7970,Apollo,1920x1080,2,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
-mailtip,MailTip,7970,Ares,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Athena,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Avallanche,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Avalon,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
+mailtip,MailTip,7970,Ares,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Athena,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Avallanche,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Avalon,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
 mailtip,MailTip,7970,Backdrop,1920x1080,2,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
-mailtip,MailTip,7970,Black & White 1080,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Black Glass,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,CLR,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,DefaultWideHD,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Fidelity 1.4,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Frames,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,LCARS,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Maya,1366x768,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,MayaHD,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,mustayaluca,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,PureVisionHD 1080,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Reflex,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,StreamedMP,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
+mailtip,MailTip,7970,Black & White 1080,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Black Glass,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,CLR,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,DefaultWideHD,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Fidelity 1.4,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Frames,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,LCARS,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Maya,1366x768,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,MayaHD,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,mustayaluca,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,PureVisionHD 1080 XMAS 2026,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,PureVisionHD 1080,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Reflex,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,StreamedMP,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
 mailtip,MailTip,7970,Titan,1920x1080,2,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
-mailtip,MailTip,7970,TITANIUS,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Xface,1366x768,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,XFactor,1280x720,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
-mailtip,MailTip,7970,Xtreme,1920x1080,0,no,,0 2 3 4 5 6 7 9 50,7970:0 2 3 4 5 6 7 9 50
+mailtip,MailTip,7970,TITANIUS,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Xface,1366x768,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,XFactor,1280x720,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
+mailtip,MailTip,7970,Xtreme,1920x1080,4,yes,0 2 3 4 5 6 7 9 50 0 10,0 2 3 4 5 6 7 9 50,
 mediatip,MediaTip,7980,aMPed,1920x1080,0,no,,0 2 3 4 5 7,7980:0 2 3 4 5 7
 mediatip,MediaTip,7980,Apollo,1920x1080,2,yes,0 2 3 4 5 7 0 10 11 20 21 22 23 24 25 26 27,0 2 3 4 5 7,
 mediatip,MediaTip,7980,Ares,1920x1080,0,no,,0 2 3 4 5 7,7980:0 2 3 4 5 7

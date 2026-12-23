@@ -7,32 +7,32 @@ Generated 2026-12-23 from the 100 audit manifests and `audit/p4/roots.txt`.
 ## Skin coverage
 | Skin | Resolution | Plugins with skin files | Plugins with window XML | Missing controls (covered) | Uncovered plugins |
 |---|---|---:|---:|---:|---:|
-| aMPed | 1920x1080 | 2 | 2 | 0 | 54 |
+| aMPed | 1920x1080 | 3 | 3 | 0 | 53 |
 | Apollo | 1920x1080 | 15 | 15 | 0 | 41 |
-| Ares | 1920x1080 | 2 | 2 | 0 | 54 |
-| Athena | 1920x1080 | 2 | 2 | 0 | 54 |
-| Avallanche | 1920x1080 | 2 | 2 | 0 | 54 |
-| Avalon | 1920x1080 | 3 | 3 | 0 | 53 |
+| Ares | 1920x1080 | 3 | 3 | 0 | 53 |
+| Athena | 1920x1080 | 3 | 3 | 0 | 53 |
+| Avallanche | 1920x1080 | 3 | 3 | 0 | 53 |
+| Avalon | 1920x1080 | 4 | 4 | 0 | 52 |
 | Backdrop | 1920x1080 | 15 | 15 | 1 | 41 |
-| Black & White 1080 | 1920x1080 | 2 | 2 | 0 | 54 |
-| Black Glass | 1280x720 | 2 | 2 | 0 | 54 |
-| CLR | 1280x720 | 2 | 2 | 0 | 54 |
-| DefaultWideHD | 1920x1080 | 6 | 6 | 0 | 50 |
-| Fidelity 1.4 | 1280x720 | 2 | 2 | 0 | 54 |
-| Frames | 1280x720 | 2 | 2 | 0 | 54 |
-| LCARS | 1920x1080 | 2 | 2 | 0 | 54 |
-| Maya | 1366x768 | 2 | 2 | 0 | 54 |
-| MayaHD | 1920x1080 | 3 | 3 | 0 | 53 |
-| mustayaluca | 1920x1080 | 3 | 3 | 0 | 53 |
-| PureVisionHD 1080 XMAS 2026 | 1920x1080 | 2 | 2 | 0 | 54 |
-| PureVisionHD 1080 | 1920x1080 | 3 | 3 | 1 | 53 |
-| Reflex | 1920x1080 | 2 | 2 | 0 | 54 |
-| StreamedMP | 1920x1080 | 5 | 5 | 2 | 51 |
+| Black & White 1080 | 1920x1080 | 3 | 3 | 0 | 53 |
+| Black Glass | 1280x720 | 3 | 3 | 0 | 53 |
+| CLR | 1280x720 | 3 | 3 | 0 | 53 |
+| DefaultWideHD | 1920x1080 | 7 | 7 | 0 | 49 |
+| Fidelity 1.4 | 1280x720 | 3 | 3 | 0 | 53 |
+| Frames | 1280x720 | 3 | 3 | 0 | 53 |
+| LCARS | 1920x1080 | 3 | 3 | 0 | 53 |
+| Maya | 1366x768 | 3 | 3 | 0 | 53 |
+| MayaHD | 1920x1080 | 4 | 4 | 0 | 52 |
+| mustayaluca | 1920x1080 | 4 | 4 | 0 | 52 |
+| PureVisionHD 1080 XMAS 2026 | 1920x1080 | 3 | 3 | 0 | 53 |
+| PureVisionHD 1080 | 1920x1080 | 4 | 4 | 1 | 52 |
+| Reflex | 1920x1080 | 3 | 3 | 0 | 53 |
+| StreamedMP | 1920x1080 | 6 | 6 | 2 | 50 |
 | Titan | 1920x1080 | 42 | 42 | 0 | 14 |
-| TITANIUS | 1920x1080 | 2 | 2 | 0 | 54 |
-| Xface | 1366x768 | 2 | 2 | 0 | 54 |
-| XFactor | 1280x720 | 2 | 2 | 0 | 54 |
-| Xtreme | 1920x1080 | 3 | 3 | 0 | 53 |
+| TITANIUS | 1920x1080 | 3 | 3 | 0 | 53 |
+| Xface | 1366x768 | 3 | 3 | 0 | 53 |
+| XFactor | 1280x720 | 3 | 3 | 0 | 53 |
+| Xtreme | 1920x1080 | 4 | 4 | 0 | 52 |
 
 ## Window plugins
 | Plugin | Window IDs | Canonical control IDs | Skins with window XML | Skins missing |
@@ -51,7 +51,7 @@ Generated 2026-12-23 from the 100 audit manifests and `audit/p4/roots.txt`.
 | HebrewSubtitleDownloader | 34171 | - | 0/26 | 26 |
 | HTPCInfo | 7972 | 7972:[0,3,4,5,6,7,50] | 3/26 | 23 |
 | IMDbPlus | 31415 | 31415:[0,1,2,3,4,13,50,500,96742,99998,99999] | 1/26 | 25 |
-| MailTip | 7970 | 7970:[0,2,3,4,5,6,7,9,50] | 3/26 | 23 |
+| MailTip | 7970 | 7970:[0,2,3,4,5,6,7,9,50] | 26/26 | 0 |
 | MediaTip | 7980 | 7980:[0,2,3,4,5,7] | 3/26 | 23 |
 | MovingPictures | 96742 | 96742:[0,1,11,18] | 1/26 | 25 |
 | mp-transmission | 56345 | 56345:[0,1,5] | 1/26 | 25 |
