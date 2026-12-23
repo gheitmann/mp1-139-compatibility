@@ -138,8 +138,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:29,710] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 10:36:29,722] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:31:35,815] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1105,13 +1104,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:32,562] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 10:38:32,593] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:38:32,596] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:31:55,387] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -8955,8 +8952,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:48,498] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 10:54:48,510] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:32:14,148] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -13843,8 +13839,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:07:04,308] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 11:07:04,319] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:32:32,301] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init"
    ],
    "missing_controls": [],
    "skin_errors": [],

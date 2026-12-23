@@ -138,8 +138,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:02,035] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 13:21:02,052] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:33:03,416] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8959,8 +8958,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:40,470] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init",
-    "[2026-12-23 13:38:40,480] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 22:33:20,303] [Log    ] [MPMain   ] [DEBUG] - Window: FileExplorer.FileExplorer init"
    ],
    "missing_controls": [],
    "skin_errors": [],
