@@ -1,0 +1,56 @@
+{
+ "arch": "x64",
+ "skin": "aMPed",
+ "plugin_id": "movingpictures",
+ "repo": "MovingPictures",
+ "window_ids": [
+  96742
+ ],
+ "window_log_token": "Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init",
+ "opened": true,
+ "target_seen": true,
+ "plugin_skin_files": [
+  "movingpictures.importer.xml",
+  "movingpictures.xml"
+ ],
+ "missing_controls": [
+  {
+   "file": "movingpictures.xml",
+   "id": 2,
+   "property": "cycleViewButton"
+  },
+  {
+   "file": "movingpictures.xml",
+   "id": 5,
+   "property": "settingsButton"
+  },
+  {
+   "file": "movingpictures.xml",
+   "id": 7,
+   "property": "textToggleButton"
+  },
+  {
+   "file": "movingpictures.xml",
+   "id": 12,
+   "property": "loadingImage"
+  }
+ ],
+ "missing_controls_global_count": 38,
+ "skin_errors": [],
+ "log_errors": [
+  "[2026-12-23 01:10:56,181] [Error  ] [MPMain   ] [ERROR] - MyStreamRadio: radio path is not existing",
+  "[2026-12-23 01:10:58,522] [Error  ] [MPMain   ] [ERROR] - GUIWindow: Error in PreAllocResources for MediaPortal.GUI.Library.GUIListControl - System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.",
+  "[2026-12-23 01:10:58,524] [Error  ] [MPMain   ] [ERROR] - GUIWindow: Error in PreAllocResources for MediaPortal.GUI.Library.GUIListControl - System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.",
+  "[2026-12-23 01:10:58,736] [Log    ] [MPMain   ] [INFO ] - PluginManager: Exception: System.IO.FileNotFoundException: Die Datei oder Assembly \"Shoko.Plugin.Abstractions, Version=1.0.6.0, Culture=neutral, PublicKeyToken=null\" oder eine Abhängigkeit davon wurde nicht gefunden. Das System kann die angeg",
+  "[2026-12-23 01:11:01,013] [Error  ] [MPMain   ] [ERROR] - [BasicHomeOverlay] [ClickfinderProgramGuideOverlayMovies]: exception err:Offset und Länge für das Array liegen außerhalb des gültigen Bereichs, oder die Anzahl ist größer als die Anzahl der Elemente vom Index bis zum Ende der Quellsammlung. s",
+  "[2026-12-23 01:11:08,168] [Error  ] [MPMain   ] [ERROR] - PluginManager: Unable to start plugin: MediaPortalPlugin.MpDisplayPlugin exception: System.ComponentModel.Win32Exception (0x80004005): Das System kann die angegebene Datei nicht finden"
+ ],
+ "log_error_count": 6,
+ "window_inits": [
+  "[2026-12-23 01:10:53,779] [Error  ] [MPMain   ] [ERROR] - Error initializing window:MediaPortal.GUI.RSS.GUIRSSFeed Die Sequenz enthält keine Elemente. System.Core    bei System.Linq.Enumerable.Min[TSource](IEnumerable`1 source)",
+  "[2026-12-23 01:11:01,381] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.GUI.Home.GUIHome init",
+  "[2026-12-23 01:11:09,139] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+ ],
+ "screenshot": "C:\\OpenCode\\mp-tools\\audit\\p4-windows\\x64-aMPed-movingpictures.png",
+ "finished": "2026-12-23T01:11:11"
+}

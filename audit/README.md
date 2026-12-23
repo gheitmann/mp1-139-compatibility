@@ -47,6 +47,9 @@ python C:\OpenCode\mp-tools\audit_runner.py --manifest audit/manifests/<id>.json
 python C:\OpenCode\mp-tools\audit_runner.py --manifest audit/manifests/<id>.json --arch x86
 python C:\OpenCode\mp-tools\audit_report.py
 python C:\OpenCode\mp-tools\audit_skins.py
+python C:\OpenCode\mp-tools\audit_skin_matrix.py
+python C:\OpenCode\mp-tools\audit_p4_windows.py --arch x64 --skins all --plugins all --wait 70
+python C:\OpenCode\mp-tools\summarize_p4_windows.py
 ```
 
 Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json`,
@@ -79,6 +82,13 @@ references are recorded as warnings; own runtime dependencies must resolve.
 WifiRemote 0.8.5.2027 bundles zxing.dll 0.16.9.0.
 P4 skin matrix (2026-12-21): 26 selectable skin roots pass on x64 and x86 in the
 115-package full clients; see `audit/p4/README.md` and `contact-{x64,x86}.png`.
+Static window-plugin x selectable-skin matrix (2026-12-23): `audit_skin_matrix.py`
+generates `skin_plugin_matrix.md/.json/.csv` for all 56 window plugins (process
+plugins filtered) with window ids, canonical control ids, skin resolution and
+missing-control contracts; 10 of 26 selectable skins currently receive plugin
+skin files from packages, 16 receive none. Runtime per-skin plugin-window checks
+use `audit_p4_windows.py` (resumable) and `summarize_p4_windows.py`; pilot results
+are in `audit/p4-windows/README.md`.
 
 - 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24
