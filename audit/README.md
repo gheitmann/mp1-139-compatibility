@@ -100,9 +100,10 @@ each, MySports 1.0.1.0, ClickfinderProgramGuide 1.6.4.1005, Trakt 6.0.9.0,
 AxisCameras 1.4.0.999, DownloadCentral 1.0.6.0, FritzBox 1.0.1.0, MPEIPlugin
 (Extensions 1.6.0.16), MusicInfoHandler 1.0.0.999, MyEmulators 1.0.0.999,
 MyMPlayer 1.0.0.999, MyVideoImporter 1.2.1.0, Translator 1.0.1.0, VeraControl
-1.0.0.999, WiFiManager 1.0.0.999, MovingPictures 1.9.0.3, MP-TVSeries 4.6.0.0
-and mvCentral 1.1.0.0) all 26 selectable skins have at least one
-package-provided plugin skin file (1251 plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
+1.0.0.999, WiFiManager 1.0.0.999, MovingPictures 1.9.0.3, MP-TVSeries 4.6.0.0,
+mvCentral 1.1.0.0, TVWishList 1.4.7.0, MyTorrents 1.3.83.0, Avalon 1.5.4.0,
+Mustayaluca 0.6.4.0 and Xtreme 1.9.3.0) all 26 selectable skins have at least
+one package-provided plugin skin file (1378 plugin/skin pairs). MovingPictures, MP-TVSeries, mvCentral, MyMenu,
 TVWishList, MultiShortcut, HebrewSubtitleDownloader and MyTorrents deliberately
 ship no per-skin package files: their skins are maintained by the skin packages
 or bundled as universal/plugin-local skins (MovingPictures commit 1a166b4

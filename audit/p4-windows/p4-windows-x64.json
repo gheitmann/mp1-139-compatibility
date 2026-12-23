@@ -34,11 +34,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:35:59,060] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:44:40,721] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "aMPed",
@@ -411,7 +411,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:37:03,832] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:46:03,392] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -616,7 +616,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:02,783] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
+    "[2026-12-24 00:37:16,164] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -787,8 +787,16 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:15,311] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
-    "[2026-12-23 10:37:15,359] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init"
+    "[2026-12-24 00:35:01,911] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:02,146] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:02,153] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:02,164] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:02,317] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:02,324] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:02,336] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:02,600] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:02,605] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:02,614] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -941,7 +949,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:47,136] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
+    "[2026-12-24 00:47:25,472] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -992,11 +1000,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:08,210] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:45:01,014] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Apollo",
@@ -1377,11 +1385,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:44,163] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:46:23,123] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 2
   },
   {
    "skin": "Apollo",
@@ -1586,7 +1594,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:52,661] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
+    "[2026-12-24 00:37:35,652] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1757,8 +1765,16 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:39:00,577] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
-    "[2026-12-23 10:39:00,632] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init"
+    "[2026-12-24 00:35:26,087] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:26,093] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:26,102] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:26,134] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:26,140] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:26,148] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:26,178] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:26,187] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:26,194] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:26,222] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1911,7 +1927,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:39:29,045] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
+    "[2026-12-24 00:47:46,164] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -5840,11 +5856,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:47:30,479] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:45:21,173] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Backdrop",
@@ -6243,9 +6259,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:48:13,546] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init",
-    "[2026-12-23 10:48:13,630] [Log    ] [MPMain   ] [DEBUG] - Window: dlCentral.GUI.dlCentralGUI init",
-    "[2026-12-23 10:48:13,632] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-24 00:46:43,284] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -6795,7 +6809,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:49:44,390] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
+    "[2026-12-24 00:48:06,113] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8818,11 +8832,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:20,475] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:45:40,968] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "CLR",
@@ -9196,7 +9210,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:07,516] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:47:01,631] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9407,7 +9421,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:37,184] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
+    "[2026-12-24 00:37:54,000] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9579,8 +9593,16 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:47,210] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
-    "[2026-12-23 10:55:47,260] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init"
+    "[2026-12-24 00:35:48,322] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:48,331] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:48,353] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:48,361] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:48,369] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:48,392] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:48,397] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:48,404] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:35:48,426] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:35:48,431] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9733,7 +9755,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:56:14,919] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
+    "[2026-12-24 00:48:25,142] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19512,11 +19534,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:21:46,166] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:41:22,329] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
@@ -19890,7 +19912,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:34,326] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
+    "[2026-12-24 00:42:40,733] [Log    ] [MPMain   ] [DEBUG] - Window: MPWebBrowser.GUIWebBrowser init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20094,7 +20116,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:41,528] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
+    "[2026-12-24 00:38:13,202] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20265,8 +20287,16 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:52,091] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
-    "[2026-12-23 11:22:52,132] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init"
+    "[2026-12-24 00:36:10,123] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:36:10,132] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:36:10,151] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:36:10,156] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:36:10,167] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:36:10,186] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:36:10,191] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:36:10,197] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init",
+    "[2026-12-24 00:36:10,221] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.TvWishList.Main_GUI init",
+    "[2026-12-24 00:36:10,226] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogMenu init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20419,7 +20449,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:23:18,998] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
+    "[2026-12-24 00:43:57,811] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.mySkinInfo.GUISkinInfo init"
    ],
    "missing_controls": [],
    "skin_errors": [],
