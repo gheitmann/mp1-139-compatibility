@@ -4,7 +4,7 @@
  "opened": 1456,
  "not_opened": 0,
  "missing_controls_cases": 0,
- "skin_error_cases": 1,
+ "skin_error_cases": 0,
  "results": [
   {
    "skin": "aMPed",
@@ -291,7 +291,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:37:02,640] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:22:02,655] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1257,7 +1257,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:39,667] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:22:22,027] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8492,14 +8492,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 17:40:18,302] [Log    ] [MPMain   ] [DEBUG] - Window: RadioTimePlugin.RadioTimePluginGUI init"
+    "[2026-12-24 00:19:01,190] [Log    ] [MPMain   ] [DEBUG] - Window: RadioTimePlugin.RadioTimePluginGUI init"
    ],
    "missing_controls": [],
-   "skin_errors": [
-    "[2026-12-23 17:40:18,179] [Error  ] [MPMain   ] [ERROR] - SKIN: Missing C:\\OpenCode\\audit-full-x64\\data\\skin\\Black Glass\\common.window.xml",
-    "[2026-12-23 17:40:18,265] [Error  ] [MPMain   ] [ERROR] - SKIN: Missing C:\\OpenCode\\audit-full-x64\\data\\skin\\Black Glass\\common.window.xml"
-   ],
-   "log_error_count": 2
+   "skin_errors": [],
+   "log_error_count": 0
   },
   {
    "skin": "Black Glass",
@@ -9083,7 +9080,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:57,617] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:13:26,469] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19779,7 +19776,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:25,169] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
+    "[2026-12-24 00:13:44,671] [Log    ] [MPMain   ] [DEBUG] - Window: MediaPortal.Plugins.MovingPictures.MainUI.MovingPicturesGUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],

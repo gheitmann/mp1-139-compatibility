@@ -7,7 +7,7 @@ Generated from `audit/p4-windows/%s-*.json` (26 selectable skins x 56 window plu
 
 | Case count | Opened with expected window | Not opened / wrong window | Cases with missing controls | Cases with skin errors |
 |---|---:|---:|---:|---:|
-| 1456 | 1456 | 0 | 1 | 0 |
+| 1456 | 1456 | 0 | 0 | 0 |
 
 ## Per skin
 
@@ -34,7 +34,7 @@ Generated from `audit/p4-windows/%s-*.json` (26 selectable skins x 56 window plu
 | PureVisionHD 1080 XMAS 2026 | 1920x1080 | 56/56 | 0 | 0 |
 | Reflex | 1920x1080 | 56/56 | 0 | 0 |
 | StreamedMP | 1920x1080 | 56/56 | 0 | 0 |
-| Titan | 1920x1080 | 56/56 | 1 | 0 |
+| Titan | 1920x1080 | 56/56 | 0 | 0 |
 | TITANIUS | 1920x1080 | 56/56 | 0 | 0 |
 | Xface | 1366x768 | 56/56 | 0 | 0 |
 | XFactor | 1280x720 | 56/56 | 0 | 0 |
@@ -82,7 +82,7 @@ Generated from `audit/p4-windows/%s-*.json` (26 selectable skins x 56 window plu
 | MyTorrents | 15980 | 26/26 | 0 | 0 |
 | MyVideoImporter | 99555 | 26/26 | 0 | 0 |
 | PowerControl | 3361 | 26/26 | 0 | 0 |
-| RadioTime | 25650 | 26/26 | 1 | 0 |
+| RadioTime | 25650 | 26/26 | 0 | 0 |
 | ScreenControl | 3359 | 26/26 | 0 | 0 |
 | ShowTimes | 7111992 | 26/26 | 0 | 0 |
 | SleepControl | 3360 | 26/26 | 0 | 0 |
@@ -108,9 +108,8 @@ None.
 
 ## Findings: missing controls in plugin skin XMLs
 
-| Plugin | File | Control ID | Property | Skins affected |
-|---|---|---:|---|---:|
-| RadioTime | radiotime.xml | 50 | listControl | 1 |
+None.
+
 
 ## Findings: skin errors
 

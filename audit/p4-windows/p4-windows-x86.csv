@@ -1213,7 +1213,7 @@ x86,Titan,MySports,87352,yes,yes,0,0,"[2026-12-23 14:07:39,868] [Log    ] [MPMai
 x86,Titan,MyTorrents,15980,yes,yes,0,0,"[2026-12-23 14:07:40,611] [Log    ] [MPMain   ] [DEBUG] - Window: Sohvaperuna.MyTorrents.MyTorrents init"
 x86,Titan,MyVideoImporter,99555,yes,yes,0,0,"[2026-12-23 14:07:41,233] [Log    ] [MPMain   ] [DEBUG] - Window: MyVideoImporter.MyVideoImporterGUI init"
 x86,Titan,PowerControl,3361,yes,yes,0,0,"[2026-12-23 14:07:42,081] [Log    ] [MPMain   ] [DEBUG] - Window: PowerControl.PowerControlWindow init"
-x86,Titan,RadioTime,25650,yes,yes,1,0,"[2026-12-23 17:42:14,221] [Log    ] [MPMain   ] [DEBUG] - Window: RadioTimePlugin.RadioTimePluginGUI init"
+x86,Titan,RadioTime,25650,yes,yes,0,0,"[2026-12-24 00:19:26,047] [Log    ] [MPMain   ] [DEBUG] - Window: RadioTimePlugin.RadioTimePluginGUI init"
 x86,Titan,ScreenControl,3359,yes,yes,0,0,"[2026-12-23 16:38:27,374] [Log    ] [MPMain   ] [DEBUG] - Window: ScreenControl.ScreenControlWindow init"
 x86,Titan,ShowTimes,7111992,yes,yes,0,0,"[2026-12-23 16:53:13,127] [Log    ] [MPMain   ] [DEBUG] - Window: ShowTimes.ShowTimesWindow init"
 x86,Titan,SleepControl,3360,yes,yes,0,0,"[2026-12-23 16:39:03,159] [Log    ] [MPMain   ] [DEBUG] - Window: SleepControl.SleepControlWindow init"

@@ -3,7 +3,7 @@
  "cases": 1456,
  "opened": 1456,
  "not_opened": 0,
- "missing_controls_cases": 1,
+ "missing_controls_cases": 0,
  "skin_error_cases": 0,
  "results": [
   {
@@ -21161,17 +21161,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 17:42:14,221] [Log    ] [MPMain   ] [DEBUG] - Window: RadioTimePlugin.RadioTimePluginGUI init"
+    "[2026-12-24 00:19:26,047] [Log    ] [MPMain   ] [DEBUG] - Window: RadioTimePlugin.RadioTimePluginGUI init"
    ],
-   "missing_controls": [
-    {
-     "file": "radiotime.xml",
-     "id": 50,
-     "property": "listControl"
-    }
-   ],
+   "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "Titan",

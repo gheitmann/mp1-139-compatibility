@@ -7,7 +7,7 @@ Generated from `audit/p4-windows/%s-*.json` (26 selectable skins x 56 window plu
 
 | Case count | Opened with expected window | Not opened / wrong window | Cases with missing controls | Cases with skin errors |
 |---|---:|---:|---:|---:|
-| 1456 | 1456 | 0 | 0 | 1 |
+| 1456 | 1456 | 0 | 0 | 0 |
 
 ## Per skin
 
@@ -21,7 +21,7 @@ Generated from `audit/p4-windows/%s-*.json` (26 selectable skins x 56 window plu
 | Avalon | 1920x1080 | 56/56 | 0 | 0 |
 | Backdrop | 1920x1080 | 56/56 | 0 | 0 |
 | Black & White 1080 | 1920x1080 | 56/56 | 0 | 0 |
-| Black Glass | 1280x720 | 56/56 | 0 | 1 |
+| Black Glass | 1280x720 | 56/56 | 0 | 0 |
 | CLR | 1280x720 | 56/56 | 0 | 0 |
 | DefaultWideHD | 1920x1080 | 56/56 | 0 | 0 |
 | Fidelity 1.4 | 1280x720 | 56/56 | 0 | 0 |
@@ -82,7 +82,7 @@ Generated from `audit/p4-windows/%s-*.json` (26 selectable skins x 56 window plu
 | MyTorrents | 15980 | 26/26 | 0 | 0 |
 | MyVideoImporter | 99555 | 26/26 | 0 | 0 |
 | PowerControl | 3361 | 26/26 | 0 | 0 |
-| RadioTime | 25650 | 26/26 | 0 | 1 |
+| RadioTime | 25650 | 26/26 | 0 | 0 |
 | ScreenControl | 3359 | 26/26 | 0 | 0 |
 | ShowTimes | 7111992 | 26/26 | 0 | 0 |
 | SleepControl | 3360 | 26/26 | 0 | 0 |
@@ -113,10 +113,8 @@ None.
 
 ## Findings: skin errors
 
-| Skin | Plugin | Error |
-|---|---|---|
-| Black Glass | RadioTime | [2026-12-23 17:40:18,179] [Error  ] [MPMain   ] [ERROR] - SKIN: Missing C:\OpenCode\audit-full-x64\data\skin\Black Glass\common.window.xml |
-| Black Glass | RadioTime | [2026-12-23 17:40:18,265] [Error  ] [MPMain   ] [ERROR] - SKIN: Missing C:\OpenCode\audit-full-x64\data\skin\Black Glass\common.window.xml |
+None.
+
 
 ## Notes
 

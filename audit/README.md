@@ -115,7 +115,9 @@ block the desktop); full x64 results are in
 `p4-windows-{x64,x86}.json/.csv`: full x64 and x86 runs each completed 1456
 cases, 1456 opened with the expected window token across 26 skins, 0 not
 opened, 0 missing-control cases and 0 skin-error cases after the 23 December
-fixes: MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
+fixes (MP1-139-SkinControlCompat 1.0.0 adds hidden stub controls id 19
+searchButton and id 20 scanNewMoviesButton to MovingPictures aMPed/Apollo
+layouts; regenerated package 561,363 B): MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
 CentralizedDatabase 0.6.0.1000 uses 15981; the additive
 `MP1-139-SkinControlCompat-1.0.0.mpe1` package supplies hidden control stubs
 for 212 skin XML files, and Titan/Avalon gained the missing
