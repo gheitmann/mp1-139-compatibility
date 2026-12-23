@@ -1,6 +1,6 @@
 # P4 plugin-window runtime matrix - full x64 run
 
-Generated from `audit/p4-windows/x64-*.json` (26 selectable skins x 56 window plugins). Each skin sweep opens the client once and activates every plugin's first window id through the `WindowSweep` process plugin; the client is restarted automatically after a plugin leaves it hung. A case counts as opened only when the expected window init token is present in the client log.
+Generated from `audit/p4-windows/%s-*.json` (26 selectable skins x 56 window plugins). Each skin sweep opens the client once and activates every plugin's first window id through the `WindowSweep` process plugin; the client is restarted automatically after a plugin leaves it hung. A case counts as opened only when the expected window init token is present in the client log.
 
 
 ## Summary

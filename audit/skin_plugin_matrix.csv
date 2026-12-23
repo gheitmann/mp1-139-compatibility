@@ -1,30 +1,30 @@
 plugin_id,repo,window_ids,skin,resolution,files,window_xml,controls,required_controls,missing_controls
-apodplugin,APODPlugin,3355,aMPed,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Apollo,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Ares,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Athena,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Avallanche,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Avalon,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
+apodplugin,APODPlugin,3355,aMPed,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Apollo,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Ares,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Athena,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Avallanche,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Avalon,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
 apodplugin,APODPlugin,3355,Backdrop,1920x1080,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,
-apodplugin,APODPlugin,3355,Black & White 1080,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Black Glass,1280x720,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,CLR,1280x720,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,DefaultWideHD,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Fidelity 1.4,1280x720,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Frames,1280x720,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,LCARS,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Maya,1366x768,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,MayaHD,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,mustayaluca,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,PureVisionHD 1080,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Reflex,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,StreamedMP,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
+apodplugin,APODPlugin,3355,Black & White 1080,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Black Glass,1280x720,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,CLR,1280x720,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,DefaultWideHD,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Fidelity 1.4,1280x720,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Frames,1280x720,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,LCARS,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Maya,1366x768,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,MayaHD,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,mustayaluca,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,PureVisionHD 1080 XMAS 2026,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,PureVisionHD 1080,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Reflex,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,StreamedMP,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
 apodplugin,APODPlugin,3355,Titan,1920x1080,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,
-apodplugin,APODPlugin,3355,TITANIUS,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Xface,1366x768,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,XFactor,1280x720,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
-apodplugin,APODPlugin,3355,Xtreme,1920x1080,0,no,,0 2 3 4 5 6,3355:0 2 3 4 5 6
+apodplugin,APODPlugin,3355,TITANIUS,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Xface,1366x768,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,XFactor,1280x720,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
+apodplugin,APODPlugin,3355,Xtreme,1920x1080,3,yes,0 2 3 4 5 6,0 2 3 4 5 6,
 avalon,Avalon,16002,aMPed,1920x1080,0,no,,1 2 3 4 5 6 8,16002:1 2 3 4 5 6 8
 avalon,Avalon,16002,Apollo,1920x1080,0,no,,1 2 3 4 5 6 8,16002:1 2 3 4 5 6 8
 avalon,Avalon,16002,Ares,1920x1080,0,no,,1 2 3 4 5 6 8,16002:1 2 3 4 5 6 8

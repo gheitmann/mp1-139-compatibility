@@ -17,7 +17,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:35:58,572] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 14:59:31,371] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -984,7 +984,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:07,763] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 14:59:53,556] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1970,7 +1970,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:39:49,760] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:00:15,758] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -2944,7 +2944,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:41:30,027] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:00:35,901] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -3920,7 +3920,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:43:15,613] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:00:58,472] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -4887,7 +4887,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:45:18,374] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:01:19,948] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -5851,7 +5851,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:47:30,045] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:01:42,720] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -6862,7 +6862,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:50:02,467] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:02:00,345] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -7877,7 +7877,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:52:10,295] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:02:17,586] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8841,7 +8841,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:19,997] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:02:37,520] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9818,7 +9818,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:56:36,792] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:02:57,408] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -10785,7 +10785,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:59:06,413] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:03:15,186] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -11801,7 +11801,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:01:07,922] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:03:31,779] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -12768,7 +12768,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:03:23,994] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:04:02,079] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -13735,7 +13735,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:06:37,849] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:04:19,590] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -14728,7 +14728,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:08:27,088] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:04:42,245] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -15695,7 +15695,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:10:20,076] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:05:02,486] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -16658,7 +16658,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:16:46,163] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:05:58,399] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -17621,7 +17621,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:13:30,771] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:05:31,703] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -18584,7 +18584,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:19:55,516] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:06:17,485] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19563,7 +19563,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:21:45,684] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:06:36,048] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -20530,7 +20530,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:23:59,870] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:06:57,397] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -21493,7 +21493,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:26:17,958] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:07:17,322] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -22454,7 +22454,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:28:51,751] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:07:35,966] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -23471,7 +23471,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:30:37,709] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:07:57,724] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -24464,7 +24464,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:32:38,838] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
+    "[2026-12-23 15:08:22,196] [Log    ] [MPMain   ] [DEBUG] - Window: APODPlugin.APODPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],

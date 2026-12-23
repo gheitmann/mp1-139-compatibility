@@ -86,7 +86,9 @@ Static window-plugin x selectable-skin matrix (2026-12-23): `audit_skin_matrix.p
 generates `skin_plugin_matrix.md/.json/.csv` for all 56 window plugins (process
 plugins filtered) with window ids, canonical control ids, skin resolution and
 missing-control contracts; 10 of 26 selectable skins currently receive plugin
-skin files from packages, 16 receive none. Runtime per-skin plugin-window checks
+skin files from packages, 16 receive none before 23 December; after APODPlugin
+1.0.7.4 (per-skin layouts, 26/26) all 26 selectable skins have at least one
+package-provided plugin skin file (107 plugin/skin pairs). Runtime per-skin plugin-window checks
 use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
 client per skin with automatic restarts); full x64 results are in
 `audit/p4-windows/README.md` / `README-x86.md` and
