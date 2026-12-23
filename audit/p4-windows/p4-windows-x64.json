@@ -754,13 +754,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:37:12,346] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init",
-    "[2026-12-23 10:37:12,608] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 10:37:12,611] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:04:26,952] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 6
   },
   {
    "skin": "aMPed",
@@ -1734,11 +1732,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:59,637] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init"
+    "[2026-12-23 23:05:22,687] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 126
   },
   {
    "skin": "Apollo",
@@ -9569,13 +9567,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:55:45,378] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init",
-    "[2026-12-23 10:55:45,410] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 10:55:45,413] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:06:06,661] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 61
   },
   {
    "skin": "CLR",
@@ -20263,13 +20259,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:50,104] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init",
-    "[2026-12-23 11:22:50,181] [Log    ] [MPMain   ] [DEBUG] - Window: SubCentral.GUI.SubCentralGUI init",
-    "[2026-12-23 11:22:50,184] [Log    ] [MPMain   ] [DEBUG] - DialogWindow: MediaPortal.Dialogs.GUIDialogOK init"
+    "[2026-12-23 23:06:43,587] [Log    ] [MPMain   ] [DEBUG] - Window: TraktPlugin.TraktPlugin init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 0
+   "log_error_count": 2
   },
   {
    "skin": "StreamedMP",
