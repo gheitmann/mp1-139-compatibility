@@ -112,19 +112,21 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
@@ -174,62 +176,26 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Athena",
-   "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Avallanche",
-   "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Avalon",
    "resolution": "1920x1080",
    "plugins_with_skin_files": 4,
    "plugins_with_window_xml": 4,
@@ -237,15 +203,59 @@
    "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Avallanche",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 52,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Avalon",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 5,
+   "plugins_with_window_xml": 5,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 51,
+   "files_plugins": [
+    "apodplugin",
     "avalon",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "avalon",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
@@ -297,71 +307,78 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 7,
-   "plugins_with_window_xml": 7,
+   "plugins_with_skin_files": 8,
+   "plugins_with_window_xml": 8,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 49,
+   "plugins_uncovered": 48,
    "files_plugins": [
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -371,6 +388,7 @@
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip",
     "myhexxagon",
     "myprograms",
     "mysports",
@@ -381,117 +399,129 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 4,
-   "plugins_with_window_xml": 4,
+   "plugins_with_skin_files": 5,
+   "plugins_with_window_xml": 5,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 52,
+   "plugins_uncovered": 51,
    "files_plugins": [
     "apodplugin",
     "bingimage",
     "guiwikipedia",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
     "guiwikipedia",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 4,
-   "plugins_with_window_xml": 4,
+   "plugins_with_skin_files": 5,
+   "plugins_with_window_xml": 5,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 52,
+   "plugins_uncovered": 51,
    "files_plugins": [
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip",
     "mustayaluca"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip",
     "mustayaluca"
    ],
    "missing_controls_plugins": []
@@ -499,39 +529,43 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 4,
-   "plugins_with_window_xml": 4,
+   "plugins_with_skin_files": 5,
+   "plugins_with_window_xml": 5,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 52,
+   "plugins_uncovered": 51,
    "files_plugins": [
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip",
     "showtimes"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip",
     "showtimes"
    ],
    "missing_controls_plugins": [
@@ -541,34 +575,37 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
+   "plugins_uncovered": 52,
    "files_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
-    "mailtip"
+    "mailtip",
+    "mediatip"
    ],
    "missing_controls_plugins": []
   },
   {
    "skin": "StreamedMP",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 6,
-   "plugins_with_window_xml": 6,
+   "plugins_with_skin_files": 7,
+   "plugins_with_window_xml": 7,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 50,
+   "plugins_uncovered": 49,
    "files_plugins": [
     "apodplugin",
     "bingimage",
     "clickfinderprogramguide",
     "mailtip",
+    "mediatip",
     "mp_tvseries",
     "mvcentral"
    ],
@@ -577,6 +614,7 @@
     "bingimage",
     "clickfinderprogramguide",
     "mailtip",
+    "mediatip",
     "mp_tvseries",
     "mvcentral"
    ],
@@ -685,63 +723,6 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Xface",
-   "resolution": "1366x768",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "XFactor",
-   "resolution": "1280x720",
-   "plugins_with_skin_files": 3,
-   "plugins_with_window_xml": 3,
-   "plugins_with_missing_controls": 0,
-   "plugins_uncovered": 53,
-   "files_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "xml_plugins": [
-    "apodplugin",
-    "bingimage",
-    "mailtip"
-   ],
-   "missing_controls_plugins": []
-  },
-  {
-   "skin": "Xtreme",
-   "resolution": "1920x1080",
    "plugins_with_skin_files": 4,
    "plugins_with_window_xml": 4,
    "plugins_with_missing_controls": 0,
@@ -750,12 +731,77 @@
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Xface",
+   "resolution": "1366x768",
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 52,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "XFactor",
+   "resolution": "1280x720",
+   "plugins_with_skin_files": 4,
+   "plugins_with_window_xml": 4,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 52,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "xml_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip"
+   ],
+   "missing_controls_plugins": []
+  },
+  {
+   "skin": "Xtreme",
+   "resolution": "1920x1080",
+   "plugins_with_skin_files": 5,
+   "plugins_with_window_xml": 5,
+   "plugins_with_missing_controls": 0,
+   "plugins_uncovered": 51,
+   "files_plugins": [
+    "apodplugin",
+    "bingimage",
+    "mailtip",
+    "mediatip",
     "xtreme"
    ],
    "xml_plugins": [
     "apodplugin",
     "bingimage",
     "mailtip",
+    "mediatip",
     "xtreme"
    ],
    "missing_controls_plugins": []
@@ -1891,21 +1937,13 @@
     ]
    },
    "skins_with_window_xml": [
-    "Apollo",
-    "Backdrop",
-    "Titan"
-   ],
-   "skins_with_files": [
-    "Apollo",
-    "Backdrop",
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
+    "Apollo",
     "Ares",
     "Athena",
     "Avallanche",
     "Avalon",
+    "Backdrop",
     "Black & White 1080",
     "Black Glass",
     "CLR",
@@ -1920,17 +1958,70 @@
     "PureVisionHD 1080",
     "Reflex",
     "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
     "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
     "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
     "Titan",
-    "[DEFAULT]"
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -21761,8 +21852,8 @@
   "mediatip": {
    "id": "mediatip",
    "repo": "MediaTip",
-   "asset": "MediaTip-2.1.0.mpe1",
-   "path": "C:\\OpenCode\\MediaTip\\dist\\MediaTip-2.1.0.mpe1",
+   "asset": "MediaTip-2.1.1.mpe1",
+   "path": "C:\\OpenCode\\MediaTip\\dist\\MediaTip-2.1.1.mpe1",
    "kind": "mpe1",
    "window_ids": [
     7980
@@ -21771,18 +21862,39 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
@@ -21824,66 +21936,150 @@
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
@@ -21925,226 +22121,520 @@
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/StreamedMP/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Titan": {
      "root": "Titan",
@@ -22186,73 +22676,180 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
-     "missing_controls": {
-      "7980": [
-       0,
-       2,
-       3,
-       4,
-       5,
-       7
-      ]
-     }
+     "file_count": 4,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/MediaTip.xml",
+       "window_id": 7980,
+       "controls": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/MediaTipOverlay.xml",
+       "window_id": 79800,
+       "controls": [
+        0,
+        10,
+        11,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+       ]
+      }
+     ],
+     "missing_controls": {}
     }
    },
    "declared_roots": [
     "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
     "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
+    "StreamedMP",
+    "TITANIUS",
     "Titan",
-    "[DEFAULT]"
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "[DEFAULT]",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -22296,6 +22893,282 @@
      {
       "skin": "[DEFAULT]",
       "dest": "%Skin%/[DEFAULT]/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "StreamedMP",
+      "dest": "%Skin%/StreamedMP/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/MediaTip.xml",
+      "controls": [
+       0,
+       2,
+       3,
+       4,
+       5,
+       7
+      ]
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/MediaTip.xml",
       "controls": [
        0,
        2,
