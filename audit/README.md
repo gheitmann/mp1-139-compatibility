@@ -89,10 +89,11 @@ missing-control contracts; 10 of 26 selectable skins currently receive plugin
 skin files from packages, 16 receive none. Runtime per-skin plugin-window checks
 use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
 client per skin with automatic restarts); full x64 results are in
-`audit/p4-windows/README.md` and `p4-windows-x64.json/.csv`: 1456 cases,
-1456 opened with the expected window token across 26 skins, 0 not opened,
-0 missing-control cases and 0 skin-error cases after the 23 December fixes:
-MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
+`audit/p4-windows/README.md` / `README-x86.md` and
+`p4-windows-{x64,x86}.json/.csv`: full x64 and x86 runs each completed 1456
+cases, 1456 opened with the expected window token across 26 skins, 0 not
+opened, 0 missing-control cases and 0 skin-error cases after the 23 December
+fixes: MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
 CentralizedDatabase 0.6.0.1000 uses 15981; the additive
 `MP1-139-SkinControlCompat-1.0.0.mpe1` package supplies hidden control stubs
 for 212 skin XML files, and Titan/Avalon gained the missing
