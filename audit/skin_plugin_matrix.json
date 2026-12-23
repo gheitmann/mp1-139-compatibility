@@ -112,13 +112,14 @@
   {
    "skin": "aMPed",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -153,6 +154,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -192,13 +194,14 @@
   {
    "skin": "Apollo",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -233,6 +236,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -272,13 +276,14 @@
   {
    "skin": "Ares",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -313,6 +318,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -352,13 +358,14 @@
   {
    "skin": "Athena",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -393,6 +400,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -432,13 +440,14 @@
   {
    "skin": "Avallanche",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -473,6 +482,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -512,14 +522,15 @@
   {
    "skin": "Avalon",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 33,
-   "plugins_with_window_xml": 33,
+   "plugins_with_skin_files": 34,
+   "plugins_with_window_xml": 34,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 23,
+   "plugins_uncovered": 22,
    "files_plugins": [
     "apodplugin",
     "avalon",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -555,6 +566,7 @@
     "apodplugin",
     "avalon",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -594,13 +606,14 @@
   {
    "skin": "Backdrop",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 3,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -635,6 +648,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -675,13 +689,14 @@
   {
    "skin": "Black & White 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -716,6 +731,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -755,13 +771,14 @@
   {
    "skin": "Black Glass",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -796,6 +813,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -835,13 +853,14 @@
   {
    "skin": "CLR",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -876,6 +895,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -915,13 +935,14 @@
   {
    "skin": "DefaultWideHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -956,6 +977,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -995,13 +1017,14 @@
   {
    "skin": "Fidelity 1.4",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1036,6 +1059,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1075,13 +1099,14 @@
   {
    "skin": "Frames",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1116,6 +1141,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1155,13 +1181,14 @@
   {
    "skin": "LCARS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1196,6 +1223,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1235,13 +1263,14 @@
   {
    "skin": "Maya",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1276,6 +1305,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1315,13 +1345,14 @@
   {
    "skin": "MayaHD",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 1,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1356,6 +1387,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1394,13 +1426,14 @@
   {
    "skin": "mustayaluca",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 33,
-   "plugins_with_window_xml": 33,
+   "plugins_with_skin_files": 34,
+   "plugins_with_window_xml": 34,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 23,
+   "plugins_uncovered": 22,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1436,6 +1469,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1476,13 +1510,14 @@
   {
    "skin": "PureVisionHD 1080 XMAS 2026",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1517,6 +1552,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1556,13 +1592,14 @@
   {
    "skin": "PureVisionHD 1080",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1597,6 +1634,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1636,13 +1674,14 @@
   {
    "skin": "Reflex",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1677,6 +1716,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1913,13 +1953,14 @@
   {
    "skin": "TITANIUS",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1954,6 +1995,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -1993,13 +2035,14 @@
   {
    "skin": "Xface",
    "resolution": "1366x768",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -2034,6 +2077,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -2073,13 +2117,14 @@
   {
    "skin": "XFactor",
    "resolution": "1280x720",
-   "plugins_with_skin_files": 32,
-   "plugins_with_window_xml": 32,
+   "plugins_with_skin_files": 33,
+   "plugins_with_window_xml": 33,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 24,
+   "plugins_uncovered": 23,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -2114,6 +2159,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -2153,13 +2199,14 @@
   {
    "skin": "Xtreme",
    "resolution": "1920x1080",
-   "plugins_with_skin_files": 33,
-   "plugins_with_window_xml": 33,
+   "plugins_with_skin_files": 34,
+   "plugins_with_window_xml": 34,
    "plugins_with_missing_controls": 2,
-   "plugins_uncovered": 23,
+   "plugins_uncovered": 22,
    "files_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -2195,6 +2242,7 @@
    "xml_plugins": [
     "apodplugin",
     "bingimage",
+    "clickfinderprogramguide",
     "connect4",
     "fileexplorer",
     "frustration",
@@ -2561,14 +2609,6 @@
     "165654465": []
    },
    "skins_with_window_xml": [
-    "StreamedMP",
-    "Titan"
-   ],
-   "skins_with_files": [
-    "StreamedMP",
-    "Titan"
-   ],
-   "skins_missing": [
     "aMPed",
     "Apollo",
     "Ares",
@@ -2589,16 +2629,71 @@
     "PureVisionHD 1080 XMAS 2026",
     "PureVisionHD 1080",
     "Reflex",
+    "StreamedMP",
+    "Titan",
     "TITANIUS",
     "Xface",
     "XFactor",
     "Xtreme"
    ],
+   "skins_with_files": [
+    "aMPed",
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "mustayaluca",
+    "PureVisionHD 1080 XMAS 2026",
+    "PureVisionHD 1080",
+    "Reflex",
+    "StreamedMP",
+    "Titan",
+    "TITANIUS",
+    "Xface",
+    "XFactor",
+    "Xtreme"
+   ],
+   "skins_missing": [],
    "skins_missing_controls": [],
    "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
     "DefaultWide",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
     "StreamedMP",
-    "Titan"
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ]
   },
   {
@@ -14864,8 +14959,8 @@
   "clickfinderprogramguide": {
    "id": "clickfinderprogramguide",
    "repo": "ClickfinderProgramGuide",
-   "asset": "ClickfinderProgramGuide-1.6.4.1004-MP139.mpe1",
-   "path": "C:\\OpenCode\\ClickFinderProgramGuide\\dist\\ClickfinderProgramGuide-1.6.4.1004-MP139.mpe1",
+   "asset": "ClickfinderProgramGuide-1.6.4.1005-MP139.mpe1",
+   "path": "C:\\OpenCode\\ClickFinderProgramGuide\\dist\\ClickfinderProgramGuide-1.6.4.1005-MP139.mpe1",
    "kind": "mpe1",
    "window_ids": [
     165654465
@@ -14874,147 +14969,2247 @@
     "aMPed": {
      "root": "aMPed",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/aMPed/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Apollo": {
      "root": "Apollo",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Apollo/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Ares": {
      "root": "Ares",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Ares/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Athena": {
      "root": "Athena",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Athena/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Avallanche": {
      "root": "Avallanche",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 11,
+     "xml": [
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Avallanche/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Avalon": {
      "root": "Avalon",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 11,
+     "xml": [
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Avalon/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Backdrop": {
      "root": "Backdrop",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Backdrop/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Black & White 1080": {
      "root": "Black & White 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Black Glass": {
      "root": "Black Glass",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Black Glass/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "CLR": {
      "root": "CLR",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/CLR/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "DefaultWideHD": {
      "root": "DefaultWideHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 11,
+     "xml": [
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Frames": {
      "root": "Frames",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Frames/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "LCARS": {
      "root": "LCARS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 11,
+     "xml": [
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/LCARS/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Maya": {
      "root": "Maya",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Maya/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "MayaHD": {
      "root": "MayaHD",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/MayaHD/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "mustayaluca": {
      "root": "mustayaluca",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/mustayaluca/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "PureVisionHD 1080 XMAS 2026": {
      "root": "PureVisionHD 1080 XMAS 2026",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 11,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "PureVisionHD 1080": {
      "root": "PureVisionHD 1080",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 11,
+     "xml": [
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Reflex": {
      "root": "Reflex",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Reflex/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "StreamedMP": {
      "root": "StreamedMP",
      "resolution": "1920x1080",
-     "file_count": 33,
+     "file_count": 35,
      "xml": [
       {
        "dest": "%Skin%/StreamedMP/ClickfinderProgramGuide.xml",
@@ -15105,6 +17300,20 @@
         132,
         133
        ]
+      },
+      {
+       "dest": "%Skin%/StreamedMP/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
       }
      ],
      "missing_controls": {}
@@ -15112,7 +17321,7 @@
     "Titan": {
      "root": "Titan",
      "resolution": "1920x1080",
-     "file_count": 30,
+     "file_count": 31,
      "xml": [
       {
        "dest": "%Skin%/Titan/ClickfinderProgramGuide.xml",
@@ -15214,36 +17423,480 @@
     "TITANIUS": {
      "root": "TITANIUS",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 11,
+     "xml": [
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/TITANIUS/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Xface": {
      "root": "Xface",
      "resolution": "1366x768",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Xface/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "XFactor": {
      "root": "XFactor",
      "resolution": "1280x720",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/XFactor/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     },
     "Xtreme": {
      "root": "Xtreme",
      "resolution": "1920x1080",
-     "file_count": 0,
-     "xml": [],
+     "file_count": 35,
+     "xml": [
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuide.xml",
+       "window_id": 165654465,
+       "controls": []
+      },
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuideCategories.xml",
+       "window_id": 1656544654,
+       "controls": [
+        0,
+        1,
+        9,
+        10,
+        30
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuideDetail.xml",
+       "window_id": 1656544652,
+       "controls": [
+        0,
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        33,
+        37,
+        42,
+        44,
+        120,
+        130,
+        150
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuideDialogSelect2.xml",
+       "window_id": 1656544655,
+       "controls": [
+        0,
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuideEpisodePreview.xml",
+       "window_id": 1656544657,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        30,
+        40,
+        548
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuideHighlights.xml",
+       "window_id": 1656544656,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuideItems.xml",
+       "window_id": 1656544653,
+       "controls": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        30,
+        132,
+        133
+       ]
+      },
+      {
+       "dest": "%Skin%/Xtreme/ClickfinderProgramGuideSetting.xml",
+       "window_id": 1656544651,
+       "controls": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        45
+       ]
+      }
+     ],
      "missing_controls": {}
     }
    },
    "declared_roots": [
+    "Apollo",
+    "Ares",
+    "Athena",
+    "Avallanche",
+    "Avalon",
+    "Backdrop",
+    "Black & White 1080",
+    "Black Glass",
+    "CLR",
     "DefaultWide",
+    "DefaultWideHD",
+    "Fidelity 1.4",
+    "Frames",
+    "LCARS",
+    "Maya",
+    "MayaHD",
+    "PureVisionHD 1080",
+    "PureVisionHD 1080 XMAS 2026",
+    "Reflex",
     "StreamedMP",
-    "Titan"
+    "TITANIUS",
+    "Titan",
+    "XFactor",
+    "Xface",
+    "Xtreme",
+    "aMPed",
+    "mustayaluca"
    ],
    "package_error": null,
    "xml_by_window": {
@@ -15261,6 +17914,126 @@
      {
       "skin": "DefaultWide",
       "dest": "%Skin%/DefaultWide/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "aMPed",
+      "dest": "%Skin%/aMPed/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Apollo",
+      "dest": "%Skin%/Apollo/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Ares",
+      "dest": "%Skin%/Ares/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Athena",
+      "dest": "%Skin%/Athena/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Avallanche",
+      "dest": "%Skin%/Avallanche/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Avalon",
+      "dest": "%Skin%/Avalon/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Backdrop",
+      "dest": "%Skin%/Backdrop/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Black & White 1080",
+      "dest": "%Skin%/Black & White 1080/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Black Glass",
+      "dest": "%Skin%/Black Glass/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "CLR",
+      "dest": "%Skin%/CLR/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "DefaultWideHD",
+      "dest": "%Skin%/DefaultWideHD/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Fidelity 1.4",
+      "dest": "%Skin%/Fidelity 1.4/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Frames",
+      "dest": "%Skin%/Frames/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "LCARS",
+      "dest": "%Skin%/LCARS/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Maya",
+      "dest": "%Skin%/Maya/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "MayaHD",
+      "dest": "%Skin%/MayaHD/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "mustayaluca",
+      "dest": "%Skin%/mustayaluca/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "PureVisionHD 1080 XMAS 2026",
+      "dest": "%Skin%/PureVisionHD 1080 XMAS 2026/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "PureVisionHD 1080",
+      "dest": "%Skin%/PureVisionHD 1080/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Reflex",
+      "dest": "%Skin%/Reflex/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "TITANIUS",
+      "dest": "%Skin%/TITANIUS/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Xface",
+      "dest": "%Skin%/Xface/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "XFactor",
+      "dest": "%Skin%/XFactor/ClickfinderProgramGuide.xml",
+      "controls": []
+     },
+     {
+      "skin": "Xtreme",
+      "dest": "%Skin%/Xtreme/ClickfinderProgramGuide.xml",
       "controls": []
      }
     ]

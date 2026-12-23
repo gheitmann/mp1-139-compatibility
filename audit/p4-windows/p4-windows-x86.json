@@ -85,8 +85,8 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:20:57,671] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.StartGuiWindow init",
-    "[2026-12-23 13:20:57,679] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.HighlightsGuiWindow init"
+    "[2026-12-23 23:00:43,108] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.StartGuiWindow init",
+    "[2026-12-23 23:00:43,359] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.HighlightsGuiWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -8901,8 +8901,8 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:36,304] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.StartGuiWindow init",
-    "[2026-12-23 13:38:36,314] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.HighlightsGuiWindow init"
+    "[2026-12-23 23:00:59,941] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.StartGuiWindow init",
+    "[2026-12-23 23:01:00,222] [Log    ] [MPMain   ] [DEBUG] - Window: ClickfinderProgramGuide.ClickfinderProgramGuide.HighlightsGuiWindow init"
    ],
    "missing_controls": [],
    "skin_errors": [],

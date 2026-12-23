@@ -7,32 +7,32 @@ Generated 2026-12-23 from the 100 audit manifests and `audit/p4/roots.txt`.
 ## Skin coverage
 | Skin | Resolution | Plugins with skin files | Plugins with window XML | Missing controls (covered) | Uncovered plugins |
 |---|---|---:|---:|---:|---:|
-| aMPed | 1920x1080 | 32 | 32 | 2 | 24 |
-| Apollo | 1920x1080 | 32 | 32 | 2 | 24 |
-| Ares | 1920x1080 | 32 | 32 | 2 | 24 |
-| Athena | 1920x1080 | 32 | 32 | 2 | 24 |
-| Avallanche | 1920x1080 | 32 | 32 | 2 | 24 |
-| Avalon | 1920x1080 | 33 | 33 | 2 | 23 |
-| Backdrop | 1920x1080 | 32 | 32 | 3 | 24 |
-| Black & White 1080 | 1920x1080 | 32 | 32 | 2 | 24 |
-| Black Glass | 1280x720 | 32 | 32 | 2 | 24 |
-| CLR | 1280x720 | 32 | 32 | 2 | 24 |
-| DefaultWideHD | 1920x1080 | 32 | 32 | 2 | 24 |
-| Fidelity 1.4 | 1280x720 | 32 | 32 | 2 | 24 |
-| Frames | 1280x720 | 32 | 32 | 2 | 24 |
-| LCARS | 1920x1080 | 32 | 32 | 2 | 24 |
-| Maya | 1366x768 | 32 | 32 | 2 | 24 |
-| MayaHD | 1920x1080 | 32 | 32 | 1 | 24 |
-| mustayaluca | 1920x1080 | 33 | 33 | 2 | 23 |
-| PureVisionHD 1080 XMAS 2026 | 1920x1080 | 32 | 32 | 2 | 24 |
-| PureVisionHD 1080 | 1920x1080 | 32 | 32 | 2 | 24 |
-| Reflex | 1920x1080 | 32 | 32 | 2 | 24 |
+| aMPed | 1920x1080 | 33 | 33 | 2 | 23 |
+| Apollo | 1920x1080 | 33 | 33 | 2 | 23 |
+| Ares | 1920x1080 | 33 | 33 | 2 | 23 |
+| Athena | 1920x1080 | 33 | 33 | 2 | 23 |
+| Avallanche | 1920x1080 | 33 | 33 | 2 | 23 |
+| Avalon | 1920x1080 | 34 | 34 | 2 | 22 |
+| Backdrop | 1920x1080 | 33 | 33 | 3 | 23 |
+| Black & White 1080 | 1920x1080 | 33 | 33 | 2 | 23 |
+| Black Glass | 1280x720 | 33 | 33 | 2 | 23 |
+| CLR | 1280x720 | 33 | 33 | 2 | 23 |
+| DefaultWideHD | 1920x1080 | 33 | 33 | 2 | 23 |
+| Fidelity 1.4 | 1280x720 | 33 | 33 | 2 | 23 |
+| Frames | 1280x720 | 33 | 33 | 2 | 23 |
+| LCARS | 1920x1080 | 33 | 33 | 2 | 23 |
+| Maya | 1366x768 | 33 | 33 | 2 | 23 |
+| MayaHD | 1920x1080 | 33 | 33 | 1 | 23 |
+| mustayaluca | 1920x1080 | 34 | 34 | 2 | 22 |
+| PureVisionHD 1080 XMAS 2026 | 1920x1080 | 33 | 33 | 2 | 23 |
+| PureVisionHD 1080 | 1920x1080 | 33 | 33 | 2 | 23 |
+| Reflex | 1920x1080 | 33 | 33 | 2 | 23 |
 | StreamedMP | 1920x1080 | 35 | 35 | 4 | 21 |
 | Titan | 1920x1080 | 48 | 48 | 0 | 8 |
-| TITANIUS | 1920x1080 | 32 | 32 | 2 | 24 |
-| Xface | 1366x768 | 32 | 32 | 2 | 24 |
-| XFactor | 1280x720 | 32 | 32 | 2 | 24 |
-| Xtreme | 1920x1080 | 33 | 33 | 2 | 23 |
+| TITANIUS | 1920x1080 | 33 | 33 | 2 | 23 |
+| Xface | 1366x768 | 33 | 33 | 2 | 23 |
+| XFactor | 1280x720 | 33 | 33 | 2 | 23 |
+| Xtreme | 1920x1080 | 34 | 34 | 2 | 22 |
 
 ## Window plugins
 | Plugin | Window IDs | Canonical control IDs | Skins with window XML | Skins missing |
@@ -41,7 +41,7 @@ Generated 2026-12-23 from the 100 audit manifests and `audit/p4/roots.txt`.
 | Avalon | 16002 | 16002:[1,2,3,4,5,6,8] | 1/26 | 25 |
 | AxisCameras | 9548 | 9548:[0,1,50,60] | 1/26 | 25 |
 | BingImage | 3356 | 3356:[0,3,4,5,6,7] | 26/26 | 0 |
-| ClickfinderProgramGuide | 165654465 | 165654465:[] | 2/26 | 24 |
+| ClickfinderProgramGuide | 165654465 | 165654465:[] | 26/26 | 0 |
 | Connect4 | 22031969 | 22031969:[1,2,3,4,5,6,15,18,101,102,103,104,105,106,107,111,112,113,114,115,116,117,121,122,123,124,125,126,127,131,132,133,134,135,136,137,141,142,143,144,145,146,147,151,152,153,154,155,156,157,201,202,203,301,302,303,304,305,306,307] | 26/26 | 0 |
 | DownloadCentral | 181966 | 181966:[0,101,102,103] | 1/26 | 25 |
 | FileExplorer | 557311 | 557311:[0,1,2,3,4,9,10,11,37483] | 26/26 | 0 |
