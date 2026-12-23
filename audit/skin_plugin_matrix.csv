@@ -441,32 +441,32 @@ movingpictures,MovingPictures,96742,TITANIUS,1920x1080,0,no,,0 1 11 18,96742:0 1
 movingpictures,MovingPictures,96742,Xface,1366x768,0,no,,0 1 11 18,96742:0 1 11 18
 movingpictures,MovingPictures,96742,XFactor,1280x720,0,no,,0 1 11 18,96742:0 1 11 18
 movingpictures,MovingPictures,96742,Xtreme,1920x1080,0,no,,0 1 11 18,96742:0 1 11 18
-mp_transmission,mp-transmission,56345,aMPed,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Apollo,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Ares,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Athena,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Avallanche,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Avalon,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Backdrop,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Black & White 1080,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Black Glass,1280x720,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,CLR,1280x720,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,DefaultWideHD,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Fidelity 1.4,1280x720,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Frames,1280x720,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,LCARS,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Maya,1366x768,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,MayaHD,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,mustayaluca,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,PureVisionHD 1080 XMAS 2026,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,PureVisionHD 1080,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Reflex,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,StreamedMP,1920x1080,0,no,,0 1 5,56345:0 1 5
+mp_transmission,mp-transmission,56345,aMPed,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Apollo,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Ares,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Athena,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Avallanche,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Avalon,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Backdrop,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Black & White 1080,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Black Glass,1280x720,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,CLR,1280x720,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,DefaultWideHD,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Fidelity 1.4,1280x720,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Frames,1280x720,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,LCARS,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Maya,1366x768,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,MayaHD,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,mustayaluca,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,PureVisionHD 1080 XMAS 2026,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,PureVisionHD 1080,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Reflex,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,StreamedMP,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
 mp_transmission,mp-transmission,56345,Titan,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
-mp_transmission,mp-transmission,56345,TITANIUS,1920x1080,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Xface,1366x768,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,XFactor,1280x720,0,no,,0 1 5,56345:0 1 5
-mp_transmission,mp-transmission,56345,Xtreme,1920x1080,0,no,,0 1 5,56345:0 1 5
+mp_transmission,mp-transmission,56345,TITANIUS,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Xface,1366x768,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,XFactor,1280x720,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
+mp_transmission,mp-transmission,56345,Xtreme,1920x1080,4,yes,0 1 5 0 1 0 2 7 0 1,0 1 5,
 mp_tvseries,MP-TVSeries,9811,aMPed,1920x1080,0,no,,0 1 51 524 525,9811:0 1 51 524 525
 mp_tvseries,MP-TVSeries,9811,Apollo,1920x1080,0,no,,0 1 51 524 525,9811:0 1 51 524 525
 mp_tvseries,MP-TVSeries,9811,Ares,1920x1080,0,no,,0 1 51 524 525,9811:0 1 51 524 525

@@ -309,7 +309,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:21:16,614] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
+    "[2026-12-23 22:53:39,134] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9127,7 +9127,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:38:50,561] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
+    "[2026-12-23 22:53:55,772] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
    ],
    "missing_controls": [],
    "skin_errors": [],

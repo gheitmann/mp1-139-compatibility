@@ -309,7 +309,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:36:43,779] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
+    "[2026-12-23 22:52:24,439] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -1283,7 +1283,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:38:40,468] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
+    "[2026-12-23 22:52:43,457] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -9115,7 +9115,7 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 10:54:58,577] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
+    "[2026-12-23 22:53:01,161] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
    ],
    "missing_controls": [],
    "skin_errors": [],
@@ -19819,11 +19819,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 11:22:25,995] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
+    "[2026-12-23 22:53:18,882] [Log    ] [MPMain   ] [DEBUG] - Window: mptransmission.mptransmission init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 1
+   "log_error_count": 0
   },
   {
    "skin": "StreamedMP",
