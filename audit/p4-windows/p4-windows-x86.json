@@ -3030,11 +3030,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:26:16,244] [Log    ] [MPMain   ] [DEBUG] - Window: Connect4.Connect4GUI init"
+    "[2026-12-23 22:08:54,605] [Log    ] [MPMain   ] [DEBUG] - Window: Connect4.Connect4GUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Athena",
@@ -6950,11 +6950,11 @@
    "opened": true,
    "token_matched": true,
    "window_inits": [
-    "[2026-12-23 13:34:46,227] [Log    ] [MPMain   ] [DEBUG] - Window: Connect4.Connect4GUI init"
+    "[2026-12-23 22:09:10,638] [Log    ] [MPMain   ] [DEBUG] - Window: Connect4.Connect4GUI init"
    ],
    "missing_controls": [],
    "skin_errors": [],
-   "log_error_count": 2
+   "log_error_count": 0
   },
   {
    "skin": "Black & White 1080",
