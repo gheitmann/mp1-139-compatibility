@@ -337,6 +337,8 @@ Downloads: [Titan overhaul preview r5](https://github.com/gheitmann/MediaPortal-
 
 ### 7.2 The external service is gone
 
+Replacement assessment: [EXTERNAL-SERVICE-REPLACEMENTS.md](https://github.com/gheitmann/mp1-139-compatibility/blob/main/EXTERNAL-SERVICE-REPLACEMENTS.md).
+
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
 | BBC Weather | blocked (L) | 0.4.1.47 | 2011-11-24 | - | no | - | - | No source found; public BBC weather feeds retired. Replacement already available: World Weather 1.3.2.999 (Open-Meteo default, optional OpenWeatherMap). |
