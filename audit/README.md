@@ -131,7 +131,7 @@ cases, 1456 opened with the expected window token across 26 skins, 0 not
 opened, 0 missing-control cases and 0 skin-error cases after the 23 December
 fixes (MP1-139-SkinControlCompat 1.0.0 adds hidden stub controls id 19
 searchButton and id 20 scanNewMoviesButton to MovingPictures aMPed/Apollo
-layouts; regenerated package 561,363 B): MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
+layouts; regenerated package 582,275 B, 222 files, including common.time.xml for Black & White 1080 and full-run hidden control stubs): MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
 CentralizedDatabase 0.6.0.1000 uses 15981; the additive
 `MP1-139-SkinControlCompat-1.0.0.mpe1` package supplies hidden control stubs
 for 212 skin XML files, and Titan/Avalon gained the missing
