@@ -1,6 +1,6 @@
-# Replacement assessment for retired external services (section 7.2)
+# Replacement assessment for retired external services (sections 7.2 and 7.3)
 
-Reviewed 2026-12-24 against the current MediaPortal 1.39 port set. Status values:
+Reviewed 2026-12-24 against the current MediaPortal 1.39 port set. Five plugins with a running replacement now sit in section 7.2; the remaining 16 stay in section 7.3. Status values:
 
 - **already available** - a maintained 1.39 port replaces the lost service; use that instead of a new port.
 - **candidate** - a current public service/protocol exists; the plugin needs a new client or a new implementation (source status noted).

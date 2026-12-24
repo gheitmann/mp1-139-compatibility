@@ -335,20 +335,27 @@ Downloads: [Titan overhaul preview r5](https://github.com/gheitmann/MediaPortal-
 | World Weather (original) | blocked (L) | 1.9.1 | 2016-02-20 | - | no | - | - | Binary only, no repository found; superseded by World Weather 1.3.x (running) and World Weather Lite (core). |
 | WTV Organizer | blocked (L) | 1.0.14.0 | 2022-12-28 | - | no | - | - | No public source found; depends on retired TheTVDB v1; needs new v4 client and WTV metadata rewrite (L). |
 
-### 7.2 The external service is gone
+### 7.2 Replaced by a running 1.39 plugin
+
+| Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
+|---|---|---|---|---|---|---|---|---|
+| BBC Weather | replaced | 0.4.1.47 | 2011-11-24 | - | no | - | - | No source found; public BBC weather feeds retired. Replacement already available: World Weather 1.3.2.999 (Open-Meteo default, optional OpenWeatherMap). |
+| museMote Server for iPad | replaced | 1.0.0.0 | - | - | no | - | - | No source; companion iPad app and vendor site gone. Replacement already available: WifiRemote 0.8.5.2026 (remote-control API and clients). |
+| My Anime 2 | replaced | 2.6.2.4 | 2012-08-07 | - | no | - | - | No source; old code superseded. Replacement already available: My Anime 3 3.7.2.999 (running; requires Shoko Server). |
+| Youtube.Fm | replaced | 0.8.3.305 | 2012-02-10 | - | [yes](https://github.com/andrewjswan/youtube-fm-for-mediaportal) | - | - | Source mirror andrewjswan/youtube-fm-for-mediaportal exists, but YouTube Data API v2 retired. Replacement already available: OnlineVideos 2.9.2 with YouTube site definition; Data API v3 rewrite only if its UI is required (L). |
+| yrWeather | replaced | 1.3.0.0 | 2012-07-23 | - | no | - | [thread](https://forum.team-mediaportal.com/threads/yrweather-plugin-1-0-2-0.85925) | No source; legacy yr.no feed retired. Replacement already available: MET Norway Locationforecast 2.0 or World Weather 1.3.2.999 (running, Open-Meteo/OpenWeatherMap). |
+
+### 7.3 The external service is gone
 
 Replacement assessment: [EXTERNAL-SERVICE-REPLACEMENTS.md](https://github.com/gheitmann/mp1-139-compatibility/blob/main/EXTERNAL-SERVICE-REPLACEMENTS.md).
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
-| BBC Weather | blocked (L) | 0.4.1.47 | 2011-11-24 | - | no | - | - | No source found; public BBC weather feeds retired. Replacement already available: World Weather 1.3.2.999 (Open-Meteo default, optional OpenWeatherMap). |
 | BrowseTheWeb | blocked (L) | 1.7.0.0 | 2020-11-13 | - | [yes](https://github.com/Mediaportal-Plugin-Team/BrowseTheWeb) | - | [thread](https://forum.team-mediaportal.com/threads/browse-the-web-webbrowser.107285) | Source exists, but GeckoFX 45 embedded browser is x86-only. Replacement candidate: WebView2/Chromium embedded control in doskabouter/BrowseTheWeb (M-L). |
 | Flash Games | blocked (L) | 1.0.0.8 | 2015-02-07 | - | [yes](https://code.google.com/archive/p/mp-flashgames/) | - | [thread](https://forum.team-mediaportal.com/threads/new-plugin-flash-games-1-0-0-3.125115) | Google Code source exists; Adobe Flash Player and Unity Web Player discontinued. Replacement candidate: Ruffle Flash emulator for SWF content; Unity games have no equivalent (L). |
 | Google Calendars | blocked (L) | 1.0.12.0 | 2014-01-03 | - | no | - | - | No source found; GData API retired. Replacement candidate: standard iCalendar (.ics) URL (Google Calendar still provides secret iCal addresses); read-only ICS plugin needed without OAuth (M). |
 | HeadWeb | blocked (L) | 0.0.1.155 | 2012-06-17 | - | [yes](https://github.com/pilehave/headweb-mp) | - | - | Source exists, but Nordic rental store HeadWeb is closed. No service replacement; OnlineVideos covers public streaming only (L). |
 | Mein Kinoprgramm | blocked (L) | 1.5.1 | - | - | no | - | - | Catalog marks it non-functional; cinema data source gone; no source. No direct maintained replacement found; new listings provider/scraper needed (L). |
-| museMote Server for iPad | blocked (L) | 1.0.0.0 | - | - | no | - | - | No source; companion iPad app and vendor site gone. Replacement already available: WifiRemote 0.8.5.2026 (remote-control API and clients). |
-| My Anime 2 | blocked (L) | 2.6.2.4 | 2012-08-07 | - | no | - | - | No source; old code superseded. Replacement already available: My Anime 3 3.7.2.999 (running; requires Shoko Server). |
 | My Netflix | blocked (L) | 1.4.1 | 2011-10-07 | - | no | - | - | No source; Netflix instant-view API and DRM retired. No plugin replacement; use external Edge/Netflix app (L). |
 | MyPlexMedia | blocked (L) | 1.5.0 | 2012-05-19 | - | no | - | - | No source; legacy Plex library XML retired. Replacement candidate: current Plex API or Jellyfin API in a new client plugin (L). |
 | MyVideoRedo | blocked (L) | 0.9.0.2 | 2013-08-17 | - | [yes](https://github.com/bpohvoodoo/MPVideoRedo5) | - | - | Source exists (bpohvoodoo/MPVideoRedo5), but VideoReDo was discontinued. Replacement candidate: FFmpeg or LosslessCut integration for cut/remux workflow (L). |
@@ -360,10 +367,8 @@ Replacement assessment: [EXTERNAL-SERVICE-REPLACEMENTS.md](https://github.com/gh
 | Stocks & Indices (deprecated) | blocked (L) | 1.9.1 | 2019-05-17 | - | no | - | - | No source; deprecated; finance feeds retired. Replacement candidate: Stooq CSV or Yahoo Finance quote/chart API in a new small plugin (M). |
 | TV Server Thumbnailer Script | blocked (L) | 2012.10.28 | - | - | no | - | [thread](https://forum.team-mediaportal.com/threads/tv-thumbnailer-custom-rec-tv-thumbs-better-h264-support.113415) | No source; old TheTVDB v1/fanart.tv script. Replacement candidate: TheTVDB v4 or TMDB API plus fanart.tv in a rewritten post-recording script (S-M). |
 | Videoload Plugin (German only) | blocked (L) | 0.2 | 2010-10-28 | - | [yes](https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVideoload/) | - | - | SVN source exists (MyVideoload); Videoload.de store closed. No service replacement; OnlineVideos for public streaming only (L). |
-| Youtube.Fm | blocked (L) | 0.8.3.305 | 2012-02-10 | - | [yes](https://github.com/andrewjswan/youtube-fm-for-mediaportal) | - | - | Source mirror andrewjswan/youtube-fm-for-mediaportal exists, but YouTube Data API v2 retired. Replacement already available: OnlineVideos 2.9.2 with YouTube site definition; Data API v3 rewrite only if its UI is required (L). |
-| yrWeather | blocked (L) | 1.3.0.0 | 2012-07-23 | - | no | - | [thread](https://forum.team-mediaportal.com/threads/yrweather-plugin-1-0-2-0.85925) | No source; legacy yr.no feed retired. Replacement already available: MET Norway Locationforecast 2.0 or World Weather 1.3.2.999 (running, Open-Meteo/OpenWeatherMap). |
 
-### 7.3 Blocked by 32-bit native code
+### 7.4 Blocked by 32-bit native code
 
 | Plugin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Support | Note |
 |---|---|---|---|---|---|---|---|---|
@@ -399,7 +404,8 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 | Portable, S | 0 |
 | Portable, M | 0 |
 | Source found, port pending | 0 |
-| Blocked (no source, dead service, native code) | 40 |
+| Replaced by a running 1.39 port | 5 |
+| Blocked (no source, dead service, native code) | 35 |
 
 ## 10. How this page is produced
 

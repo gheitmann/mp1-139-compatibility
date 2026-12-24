@@ -346,19 +346,27 @@ blockquote{border-left:4px solid #cbd5e0;margin:1rem 0;padding:.2rem 1rem;color:
 <tr><td>WTV Organizer</td><td>blocked (L)</td><td>1.0.14.0</td><td>2022-12-28</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No public source found; depends on retired TheTVDB v1; needs new v4 client and WTV metadata rewrite (L).</td></tr>
 </tbody>
 </table>
-<h3>7.2 The external service is gone</h3>
+<h3>7.2 Replaced by a running 1.39 plugin</h3>
+<table>
+<thead><tr><th>Plugin</th><th>1.39</th><th>Version</th><th>Last change</th><th>Change before 1.39</th><th>Code</th><th>Download</th><th>Support</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>BBC Weather</td><td>replaced</td><td>0.4.1.47</td><td>2011-11-24</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source found; public BBC weather feeds retired. Replacement already available: World Weather 1.3.2.999 (Open-Meteo default, optional OpenWeatherMap).</td></tr>
+<tr><td>museMote Server for iPad</td><td>replaced</td><td>1.0.0.0</td><td>-</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source; companion iPad app and vendor site gone. Replacement already available: WifiRemote 0.8.5.2026 (remote-control API and clients).</td></tr>
+<tr><td>My Anime 2</td><td>replaced</td><td>2.6.2.4</td><td>2012-08-07</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source; old code superseded. Replacement already available: My Anime 3 3.7.2.999 (running; requires Shoko Server).</td></tr>
+<tr><td>Youtube.Fm</td><td>replaced</td><td>0.8.3.305</td><td>2012-02-10</td><td>-</td><td><a href="https://github.com/andrewjswan/youtube-fm-for-mediaportal">yes</a></td><td>-</td><td>-</td><td>Source mirror andrewjswan/youtube-fm-for-mediaportal exists, but YouTube Data API v2 retired. Replacement already available: OnlineVideos 2.9.2 with YouTube site definition; Data API v3 rewrite only if its UI is required (L).</td></tr>
+<tr><td>yrWeather</td><td>replaced</td><td>1.3.0.0</td><td>2012-07-23</td><td>-</td><td>no</td><td>-</td><td><a href="https://forum.team-mediaportal.com/threads/yrweather-plugin-1-0-2-0.85925">thread</a></td><td>No source; legacy yr.no feed retired. Replacement already available: MET Norway Locationforecast 2.0 or World Weather 1.3.2.999 (running, Open-Meteo/OpenWeatherMap).</td></tr>
+</tbody>
+</table>
+<h3>7.3 The external service is gone</h3>
 <p>Replacement assessment: <a href="https://github.com/gheitmann/mp1-139-compatibility/blob/main/EXTERNAL-SERVICE-REPLACEMENTS.md">EXTERNAL-SERVICE-REPLACEMENTS.md</a>.</p>
 <table>
 <thead><tr><th>Plugin</th><th>1.39</th><th>Version</th><th>Last change</th><th>Change before 1.39</th><th>Code</th><th>Download</th><th>Support</th><th>Note</th></tr></thead>
 <tbody>
-<tr><td>BBC Weather</td><td>blocked (L)</td><td>0.4.1.47</td><td>2011-11-24</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source found; public BBC weather feeds retired. Replacement already available: World Weather 1.3.2.999 (Open-Meteo default, optional OpenWeatherMap).</td></tr>
 <tr><td>BrowseTheWeb</td><td>blocked (L)</td><td>1.7.0.0</td><td>2020-11-13</td><td>-</td><td><a href="https://github.com/Mediaportal-Plugin-Team/BrowseTheWeb">yes</a></td><td>-</td><td><a href="https://forum.team-mediaportal.com/threads/browse-the-web-webbrowser.107285">thread</a></td><td>Source exists, but GeckoFX 45 embedded browser is x86-only. Replacement candidate: WebView2/Chromium embedded control in doskabouter/BrowseTheWeb (M-L).</td></tr>
 <tr><td>Flash Games</td><td>blocked (L)</td><td>1.0.0.8</td><td>2015-02-07</td><td>-</td><td><a href="https://code.google.com/archive/p/mp-flashgames/">yes</a></td><td>-</td><td><a href="https://forum.team-mediaportal.com/threads/new-plugin-flash-games-1-0-0-3.125115">thread</a></td><td>Google Code source exists; Adobe Flash Player and Unity Web Player discontinued. Replacement candidate: Ruffle Flash emulator for SWF content; Unity games have no equivalent (L).</td></tr>
 <tr><td>Google Calendars</td><td>blocked (L)</td><td>1.0.12.0</td><td>2014-01-03</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source found; GData API retired. Replacement candidate: standard iCalendar (.ics) URL (Google Calendar still provides secret iCal addresses); read-only ICS plugin needed without OAuth (M).</td></tr>
 <tr><td>HeadWeb</td><td>blocked (L)</td><td>0.0.1.155</td><td>2012-06-17</td><td>-</td><td><a href="https://github.com/pilehave/headweb-mp">yes</a></td><td>-</td><td>-</td><td>Source exists, but Nordic rental store HeadWeb is closed. No service replacement; OnlineVideos covers public streaming only (L).</td></tr>
 <tr><td>Mein Kinoprgramm</td><td>blocked (L)</td><td>1.5.1</td><td>-</td><td>-</td><td>no</td><td>-</td><td>-</td><td>Catalog marks it non-functional; cinema data source gone; no source. No direct maintained replacement found; new listings provider/scraper needed (L).</td></tr>
-<tr><td>museMote Server for iPad</td><td>blocked (L)</td><td>1.0.0.0</td><td>-</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source; companion iPad app and vendor site gone. Replacement already available: WifiRemote 0.8.5.2026 (remote-control API and clients).</td></tr>
-<tr><td>My Anime 2</td><td>blocked (L)</td><td>2.6.2.4</td><td>2012-08-07</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source; old code superseded. Replacement already available: My Anime 3 3.7.2.999 (running; requires Shoko Server).</td></tr>
 <tr><td>My Netflix</td><td>blocked (L)</td><td>1.4.1</td><td>2011-10-07</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source; Netflix instant-view API and DRM retired. No plugin replacement; use external Edge/Netflix app (L).</td></tr>
 <tr><td>MyPlexMedia</td><td>blocked (L)</td><td>1.5.0</td><td>2012-05-19</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source; legacy Plex library XML retired. Replacement candidate: current Plex API or Jellyfin API in a new client plugin (L).</td></tr>
 <tr><td>MyVideoRedo</td><td>blocked (L)</td><td>0.9.0.2</td><td>2013-08-17</td><td>-</td><td><a href="https://github.com/bpohvoodoo/MPVideoRedo5">yes</a></td><td>-</td><td>-</td><td>Source exists (bpohvoodoo/MPVideoRedo5), but VideoReDo was discontinued. Replacement candidate: FFmpeg or LosslessCut integration for cut/remux workflow (L).</td></tr>
@@ -370,11 +378,9 @@ blockquote{border-left:4px solid #cbd5e0;margin:1rem 0;padding:.2rem 1rem;color:
 <tr><td>Stocks &amp; Indices (deprecated)</td><td>blocked (L)</td><td>1.9.1</td><td>2019-05-17</td><td>-</td><td>no</td><td>-</td><td>-</td><td>No source; deprecated; finance feeds retired. Replacement candidate: Stooq CSV or Yahoo Finance quote/chart API in a new small plugin (M).</td></tr>
 <tr><td>TV Server Thumbnailer Script</td><td>blocked (L)</td><td>2012.10.28</td><td>-</td><td>-</td><td>no</td><td>-</td><td><a href="https://forum.team-mediaportal.com/threads/tv-thumbnailer-custom-rec-tv-thumbs-better-h264-support.113415">thread</a></td><td>No source; old TheTVDB v1/fanart.tv script. Replacement candidate: TheTVDB v4 or TMDB API plus fanart.tv in a rewritten post-recording script (S-M).</td></tr>
 <tr><td>Videoload Plugin (German only)</td><td>blocked (L)</td><td>0.2</td><td>2010-10-28</td><td>-</td><td><a href="https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyVideoload/">yes</a></td><td>-</td><td>-</td><td>SVN source exists (MyVideoload); Videoload.de store closed. No service replacement; OnlineVideos for public streaming only (L).</td></tr>
-<tr><td>Youtube.Fm</td><td>blocked (L)</td><td>0.8.3.305</td><td>2012-02-10</td><td>-</td><td><a href="https://github.com/andrewjswan/youtube-fm-for-mediaportal">yes</a></td><td>-</td><td>-</td><td>Source mirror andrewjswan/youtube-fm-for-mediaportal exists, but YouTube Data API v2 retired. Replacement already available: OnlineVideos 2.9.2 with YouTube site definition; Data API v3 rewrite only if its UI is required (L).</td></tr>
-<tr><td>yrWeather</td><td>blocked (L)</td><td>1.3.0.0</td><td>2012-07-23</td><td>-</td><td>no</td><td>-</td><td><a href="https://forum.team-mediaportal.com/threads/yrweather-plugin-1-0-2-0.85925">thread</a></td><td>No source; legacy yr.no feed retired. Replacement already available: MET Norway Locationforecast 2.0 or World Weather 1.3.2.999 (running, Open-Meteo/OpenWeatherMap).</td></tr>
 </tbody>
 </table>
-<h3>7.3 Blocked by 32-bit native code</h3>
+<h3>7.4 Blocked by 32-bit native code</h3>
 <table>
 <thead><tr><th>Plugin</th><th>1.39</th><th>Version</th><th>Last change</th><th>Change before 1.39</th><th>Code</th><th>Download</th><th>Support</th><th>Note</th></tr></thead>
 <tbody>
@@ -409,7 +415,8 @@ blockquote{border-left:4px solid #cbd5e0;margin:1rem 0;padding:.2rem 1rem;color:
 <tr><td>Portable, S</td><td>0</td></tr>
 <tr><td>Portable, M</td><td>0</td></tr>
 <tr><td>Source found, port pending</td><td>0</td></tr>
-<tr><td>Blocked (no source, dead service, native code)</td><td>40</td></tr>
+<tr><td>Replaced by a running 1.39 port</td><td>5</td></tr>
+<tr><td>Blocked (no source, dead service, native code)</td><td>35</td></tr>
 </tbody>
 </table>
 <h2>10. How this page is produced</h2>
