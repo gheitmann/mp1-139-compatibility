@@ -1489,7 +1489,7 @@
    "plugins_with_skin_layouts": 50,
    "plugins_with_window_xml": 50,
    "plugins_with_all_window_ids": 50,
-   "plugins_with_missing_controls": 24,
+   "plugins_with_missing_controls": 20,
    "plugins_uncovered": 6,
    "files_plugins": [
     "apodplugin",
@@ -1596,13 +1596,10 @@
     "yahtzee"
    ],
    "missing_controls_plugins": [
-    "apodplugin",
-    "bingimage",
     "connect4",
     "fileexplorer",
     "fritzbox",
     "frustration",
-    "guiwikipedia",
     "mailtip",
     "mediatip",
     "mpnzb",
@@ -1612,7 +1609,6 @@
     "myhexxagon",
     "mylyrics",
     "mysports",
-    "powercontrol",
     "trakt",
     "worldclock",
     "worldnews",
@@ -3169,9 +3165,7 @@
     "Xtreme"
    ],
    "skins_missing": [],
-   "skins_missing_controls": [
-    "DefaultWideHD"
-   ],
+   "skins_missing_controls": [],
    "ignored_skins": [
     "LCARS",
     "PureVisionHD 1080",
@@ -3383,9 +3377,7 @@
     "Xtreme"
    ],
    "skins_missing": [],
-   "skins_missing_controls": [
-    "DefaultWideHD"
-   ],
+   "skins_missing_controls": [],
    "ignored_skins": [
     "LCARS",
     "PureVisionHD 1080",
@@ -4087,7 +4079,6 @@
     "Black & White 1080",
     "Black Glass",
     "CLR",
-    "DefaultWideHD",
     "Fidelity 1.4",
     "Frames",
     "mustayaluca",
@@ -6334,9 +6325,7 @@
     "Xtreme"
    ],
    "skins_missing": [],
-   "skins_missing_controls": [
-    "DefaultWideHD"
-   ],
+   "skins_missing_controls": [],
    "ignored_skins": [
     "LCARS",
     "PureVisionHD 1080",
@@ -8246,6 +8235,7 @@
        "controls": [
         0,
         2,
+        3,
         4,
         5,
         6
@@ -8255,6 +8245,7 @@
      "controls": [
       0,
       2,
+      3,
       4,
       5,
       6
@@ -8263,11 +8254,7 @@
       3355
      ],
      "window_ids_covered_all": true,
-     "missing_controls": {
-      "3355": [
-       3
-      ]
-     }
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
@@ -10261,34 +10248,30 @@
      "xml": [
       {
        "dest": "DefaultWideHD/BingImage.xml",
-       "window_id": 7974,
+       "window_id": 3356,
        "controls": [
         0,
-        2,
         3,
         4,
-        9
+        5,
+        6,
+        7
        ]
       }
      ],
      "controls": [
       0,
-      2,
       3,
       4,
-      9
+      5,
+      6,
+      7
      ],
      "window_ids_covered": [
       3356
      ],
      "window_ids_covered_all": true,
-     "missing_controls": {
-      "3356": [
-       5,
-       6,
-       7
-      ]
-     }
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
@@ -16508,7 +16491,8 @@
         3,
         4,
         9,
-        500
+        500,
+        4711
        ]
       }
      ],
@@ -16519,7 +16503,8 @@
       3,
       4,
       9,
-      500
+      500,
+      4711
      ],
      "window_ids_covered": [
       464554871
@@ -16527,7 +16512,6 @@
      "window_ids_covered_all": true,
      "missing_controls": {
       "464554871": [
-       4711,
        66670
       ]
      }
@@ -21887,6 +21871,8 @@
        "controls": [
         0,
         1,
+        4,
+        5,
         10,
         11,
         12,
@@ -21900,6 +21886,8 @@
      "controls": [
       0,
       1,
+      4,
+      5,
       10,
       11,
       12,
@@ -21912,12 +21900,7 @@
       4711
      ],
      "window_ids_covered_all": true,
-     "missing_controls": {
-      "4711": [
-       4,
-       5
-      ]
-     }
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
@@ -34772,6 +34755,7 @@
         9,
         10,
         11,
+        12,
         15,
         47,
         50,
@@ -34791,6 +34775,7 @@
       9,
       10,
       11,
+      12,
       15,
       47,
       50,
@@ -34802,7 +34787,6 @@
      "window_ids_covered_all": true,
      "missing_controls": {
       "112011": [
-       12,
        13,
        55555,
        258456951,
@@ -53937,82 +53921,26 @@
      "xml": [
       {
        "dest": "DefaultWideHD/PowerControl.xml",
-       "window_id": 7983,
+       "window_id": 3361,
        "controls": [
         0,
-        1,
-        2,
         3,
         4,
-        10,
-        11,
-        12,
-        13,
-        14,
-        20,
-        21,
-        22,
-        23,
-        24,
-        30,
-        31,
-        32,
-        33,
-        34,
-        40,
-        41,
-        42,
-        43,
-        44,
-        50,
-        51,
-        52,
-        53,
-        54
+        5
        ]
       }
      ],
      "controls": [
       0,
-      1,
-      2,
       3,
       4,
-      10,
-      11,
-      12,
-      13,
-      14,
-      20,
-      21,
-      22,
-      23,
-      24,
-      30,
-      31,
-      32,
-      33,
-      34,
-      40,
-      41,
-      42,
-      43,
-      44,
-      50,
-      51,
-      52,
-      53,
-      54
+      5
      ],
      "window_ids_covered": [
       3361
      ],
      "window_ids_covered_all": true,
-     "missing_controls": {
-      "3361": [
-       5
-      ]
-     }
+     "missing_controls": {}
     },
     "Fidelity 1.4": {
      "root": "Fidelity 1.4",
@@ -67339,6 +67267,9 @@
        "controls": [
         0,
         1,
+        4,
+        5,
+        6,
         50,
         51,
         52,
@@ -67399,6 +67330,9 @@
      "controls": [
       0,
       1,
+      4,
+      5,
+      6,
       50,
       51,
       52,
@@ -67460,9 +67394,6 @@
      "window_ids_covered_all": true,
      "missing_controls": {
       "7978": [
-       4,
-       5,
-       6,
        106
       ]
      }

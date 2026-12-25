@@ -9,7 +9,7 @@ apodplugin,APODPlugin,3355,Backdrop,1920x1080,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,,yes
 apodplugin,APODPlugin,3355,Black & White 1080,1920x1080,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,,yes
 apodplugin,APODPlugin,3355,Black Glass,1280x720,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,,yes
 apodplugin,APODPlugin,3355,CLR,1280x720,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,,yes
-apodplugin,APODPlugin,3355,DefaultWideHD,1920x1080,1,yes,0 2 4 5 6,0 2 3 4 5 6,3355:3,yes
+apodplugin,APODPlugin,3355,DefaultWideHD,1920x1080,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,,yes
 apodplugin,APODPlugin,3355,Fidelity 1.4,1280x720,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,,yes
 apodplugin,APODPlugin,3355,Frames,1280x720,1,yes,0 2 3 4 5 6,0 2 3 4 5 6,,yes
 apodplugin,APODPlugin,3355,LCARS,1920x1080,,ignored,,,,no (Catavolt)
@@ -87,7 +87,7 @@ bingimage,BingImage,3356,Backdrop,1920x1080,1,yes,0 3 4 5 6 7,0 3 4 5 6 7,,yes
 bingimage,BingImage,3356,Black & White 1080,1920x1080,1,yes,0 3 4 5 6 7,0 3 4 5 6 7,,yes
 bingimage,BingImage,3356,Black Glass,1280x720,1,yes,0 3 4 5 6 7,0 3 4 5 6 7,,yes
 bingimage,BingImage,3356,CLR,1280x720,1,yes,0 3 4 5 6 7,0 3 4 5 6 7,,yes
-bingimage,BingImage,3356,DefaultWideHD,1920x1080,1,yes,0 2 3 4 9,0 3 4 5 6 7,3356:5 6 7,yes
+bingimage,BingImage,3356,DefaultWideHD,1920x1080,1,yes,0 3 4 5 6 7,0 3 4 5 6 7,,yes
 bingimage,BingImage,3356,Fidelity 1.4,1280x720,1,yes,0 3 4 5 6 7,0 3 4 5 6 7,,yes
 bingimage,BingImage,3356,Frames,1280x720,1,yes,0 3 4 5 6 7,0 3 4 5 6 7,,yes
 bingimage,BingImage,3356,LCARS,1920x1080,,ignored,,,,no (Catavolt)
@@ -217,7 +217,7 @@ fritzbox,FritzBox,464554871,Backdrop,1920x1080,1,yes,0 1 2 3 4 9 500 4711 66670,
 fritzbox,FritzBox,464554871,Black & White 1080,1920x1080,1,yes,0 1 2 3 4 9 500 4711 66670,0 1 2 3 4 9 500 4711 66670,,yes
 fritzbox,FritzBox,464554871,Black Glass,1280x720,2,yes,0 1 2 3 4 9 500 4711,0 1 2 3 4 9 500 4711 66670,464554871:66670,yes
 fritzbox,FritzBox,464554871,CLR,1280x720,1,yes,0 1 2 3 4 9 500 4711 66670,0 1 2 3 4 9 500 4711 66670,,yes
-fritzbox,FritzBox,464554871,DefaultWideHD,1920x1080,1,yes,0 1 2 3 4 9 500,0 1 2 3 4 9 500 4711 66670,464554871:4711 66670,yes
+fritzbox,FritzBox,464554871,DefaultWideHD,1920x1080,1,yes,0 1 2 3 4 9 500 4711,0 1 2 3 4 9 500 4711 66670,464554871:66670,yes
 fritzbox,FritzBox,464554871,Fidelity 1.4,1280x720,1,yes,0 1 2 3 4 9 500 4711 66670,0 1 2 3 4 9 500 4711 66670,,yes
 fritzbox,FritzBox,464554871,Frames,1280x720,1,yes,0 1 2 3 4 9 50 500 4711,0 1 2 3 4 9 500 4711 66670,464554871:66670,yes
 fritzbox,FritzBox,464554871,LCARS,1920x1080,,ignored,,,,no (Catavolt)
@@ -269,7 +269,7 @@ guiwikipedia,GUIWikipedia,4711,Backdrop,1920x1080,1,yes,0 4 5 10 11 12 13 14 20 
 guiwikipedia,GUIWikipedia,4711,Black & White 1080,1920x1080,1,yes,0 4 5 10 11 12 13 14 20 25 901,0 1 4 5 10 11 12 13 14 20 25,4711:1,yes
 guiwikipedia,GUIWikipedia,4711,Black Glass,1280x720,2,yes,0 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:1,yes
 guiwikipedia,GUIWikipedia,4711,CLR,1280x720,1,yes,0 4 5 10 11 12 13 14 20 25 12398755,0 1 4 5 10 11 12 13 14 20 25,4711:1,yes
-guiwikipedia,GUIWikipedia,4711,DefaultWideHD,1920x1080,1,yes,0 1 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:4 5,yes
+guiwikipedia,GUIWikipedia,4711,DefaultWideHD,1920x1080,1,yes,0 1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,,yes
 guiwikipedia,GUIWikipedia,4711,Fidelity 1.4,1280x720,1,yes,4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0 1,yes
 guiwikipedia,GUIWikipedia,4711,Frames,1280x720,1,yes,1 4 5 10 11 12 13 14 20 25,0 1 4 5 10 11 12 13 14 20 25,4711:0,yes
 guiwikipedia,GUIWikipedia,4711,LCARS,1920x1080,,ignored,,,,no (Catavolt)
@@ -633,7 +633,7 @@ mvcentral,mvCentral,112011,Backdrop,1920x1080,1,yes,0 1 2 3 5 6 7 8 9 10 11 12 1
 mvcentral,mvCentral,112011,Black & White 1080,1920x1080,1,yes,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,,yes
 mvcentral,mvCentral,112011,Black Glass,1280x720,2,yes,0 2 3 5 6 7 8 9 10 11 12 50 745381 745382 745383 745384 745385 745386 745387,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,112011:1 13 55555 258456951 258456952,yes
 mvcentral,mvCentral,112011,CLR,1280x720,1,yes,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,,yes
-mvcentral,mvCentral,112011,DefaultWideHD,1920x1080,1,yes,0 1 2 3 5 6 7 8 9 10 11 15 47 50 988,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,112011:12 13 55555 258456951 258456952,yes
+mvcentral,mvCentral,112011,DefaultWideHD,1920x1080,1,yes,0 1 2 3 5 6 7 8 9 10 11 12 15 47 50 988,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,112011:13 55555 258456951 258456952,yes
 mvcentral,mvCentral,112011,Fidelity 1.4,1280x720,1,yes,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,,yes
 mvcentral,mvCentral,112011,Frames,1280x720,1,yes,0 1 2 3 5 6 7 8 9 10 11 12 50 500 99999,0 1 2 3 5 6 7 8 9 10 11 12 13 50 55555 258456951 258456952,112011:13 55555 258456951 258456952,yes
 mvcentral,mvCentral,112011,LCARS,1920x1080,,ignored,,,,no (Catavolt)
@@ -971,7 +971,7 @@ powercontrol,PowerControl,3361,Backdrop,1920x1080,1,yes,0 3 4 5,0 3 4 5,,yes
 powercontrol,PowerControl,3361,Black & White 1080,1920x1080,1,yes,0 3 4 5,0 3 4 5,,yes
 powercontrol,PowerControl,3361,Black Glass,1280x720,2,yes,0 3 4 5,0 3 4 5,,yes
 powercontrol,PowerControl,3361,CLR,1280x720,1,yes,0 3 4 5,0 3 4 5,,yes
-powercontrol,PowerControl,3361,DefaultWideHD,1920x1080,1,yes,0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31 32 33 34 40 41 42 43 44 50 51 52 53 54,0 3 4 5,3361:5,yes
+powercontrol,PowerControl,3361,DefaultWideHD,1920x1080,1,yes,0 3 4 5,0 3 4 5,,yes
 powercontrol,PowerControl,3361,Fidelity 1.4,1280x720,1,yes,0 3 4 5,0 3 4 5,,yes
 powercontrol,PowerControl,3361,Frames,1280x720,1,yes,0 3 4 5,0 3 4 5,,yes
 powercontrol,PowerControl,3361,LCARS,1920x1080,,ignored,,,,no (Catavolt)
@@ -1309,7 +1309,7 @@ worldclock,WorldClock,7978,Backdrop,1920x1080,1,yes,0 4 5 6 50 100 101 102 103 1
 worldclock,WorldClock,7978,Black & White 1080,1920x1080,1,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,,yes
 worldclock,WorldClock,7978,Black Glass,1280x720,2,yes,0 1 4 5 6 50 51 52 53 54 55 56 60 61 62 63 64 65 66 70 71 72 73 74 75 76 80 81 82 83 84 85 86 90 91 92 93 94 95 96,0 4 5 6 50 100 101 102 103 104 105 106,7978:100 101 102 103 104 105 106,yes
 worldclock,WorldClock,7978,CLR,1280x720,1,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,,yes
-worldclock,WorldClock,7978,DefaultWideHD,1920x1080,1,yes,0 1 50 51 52 53 54 55 60 61 62 63 64 65 100 101 102 103 104 105 110 111 112 113 114 115 120 121 122 123 124 125 130 131 132 133 134 135 140 141 142 143 144 145 150 151 152 153 154 155 160 161 162 163 164 165,0 4 5 6 50 100 101 102 103 104 105 106,7978:4 5 6 106,yes
+worldclock,WorldClock,7978,DefaultWideHD,1920x1080,1,yes,0 1 4 5 6 50 51 52 53 54 55 60 61 62 63 64 65 100 101 102 103 104 105 110 111 112 113 114 115 120 121 122 123 124 125 130 131 132 133 134 135 140 141 142 143 144 145 150 151 152 153 154 155 160 161 162 163 164 165,0 4 5 6 50 100 101 102 103 104 105 106,7978:106,yes
 worldclock,WorldClock,7978,Fidelity 1.4,1280x720,1,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,,yes
 worldclock,WorldClock,7978,Frames,1280x720,1,yes,0 4 5 6 50 100 101 102 103 104 105 106,0 4 5 6 50 100 101 102 103 104 105 106,,yes
 worldclock,WorldClock,7978,LCARS,1920x1080,,ignored,,,,no (Catavolt)
