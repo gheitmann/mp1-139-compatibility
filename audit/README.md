@@ -82,28 +82,21 @@ references are recorded as warnings; own runtime dependencies must resolve.
 WifiRemote 0.8.5.2027 bundles zxing.dll 0.16.9.0.
 P4 skin matrix (2026-12-21): 26 selectable skin roots pass on x64 and x86 in the
 115-package full clients; see `audit/p4/README.md` and `contact-{x64,x86}.png`.
-Static window-plugin x selectable-skin matrix (2026-12-23): `audit_skin_matrix.py`
+Static window-plugin x selectable-skin matrix (2026-12-25): `audit_skin_matrix.py`
 generates `skin_plugin_matrix.md/.json/.csv` for all 56 window plugins (process
 plugins filtered) with window ids, canonical control ids, skin resolution and
-missing-control contracts; 10 of 26 selectable skins currently receive plugin
-skin files from packages, 16 receive none before 23 December; after per-skin
-layout packages for APODPlugin 1.0.7.4, BingImage 1.0.7, MailTip 2.1.1,
-MediaTip 2.1.1, PowerControl 1.0.2, ScreenControl 1.0.4, SleepControl 1.0.4,
-VoiceMemo 1.0.2, VolumeControl 1.0.3, WorldClock 2.0.3, WorldNews 2.1.5,
-WorldPlaces 2.1.9, GUIWikipedia 1.39.0.7, ShowTimes 1.5.19 and
-HTPCInfo 2.0.17.999, MyAlarm 1.1.8.0, RadioTime 0.7.1.999, MyFilms 6.1.5.0,
-MyLyrics 2.2.2.312 (local fixed release), WorldWeather 1.3.2.999, IMDbPlus
-2.1.0.583, Connect4 0.4.2.0, MyHexxagon 0.4.3.0, Yahtzee 0.3.1.0, mpNZB
-1.5.6.999, MyPipes 0.1.1.0, SubCentral 1.2.11.999, FileExplorer 1.7.1.999
-MyPrograms 1.0.3.0, Frustration 0.3.1.0 and mp-transmission 0.5.0.0 (26/26
-each, MySports 1.0.1.0, ClickfinderProgramGuide 1.6.4.1005, Trakt 6.0.9.0,
-AxisCameras 1.4.0.999, DownloadCentral 1.0.6.0, FritzBox 1.0.1.0, MPEIPlugin
-(Extensions 1.6.0.16), MusicInfoHandler 1.0.0.999, MyEmulators 1.0.0.999,
-MyMPlayer 1.0.0.999, MyVideoImporter 1.2.1.0, Translator 1.0.1.0, VeraControl
-1.0.0.999, WiFiManager 1.0.0.999, MovingPictures 1.9.0.3, MP-TVSeries 4.6.0.0,
-mvCentral 1.1.0.0, TVWishList 1.4.7.0, MyTorrents 1.3.83.0, Avalon 1.5.4.0,
-Mustayaluca 0.6.4.0 and Xtreme 1.9.3.0) all 26 selectable skins have at least
-one package-provided plugin skin file (1378 plugin/skin pairs).
+missing-control contracts. After the skin-ownership migration all 56 plugin
+packages ship 0 `%Skin%` entries (WorldPlaces 2.1.22 clean) and the maintained
+skins own the plugin layouts and media, so the matrix measures coverage from
+the 22 maintained skin sources (20 packaged skins plus source-owned
+Titan/DefaultWideHD in `MediaPortal-1` branch `titan-overhaul`); Catavolt's 4
+skins (LCARS, PureVisionHD 1080, PureVisionHD 1080 XMAS 2026, TITANIUS) are
+listed as ignored and excluded from all claims. The canonical control contract
+and the skin layout file names each plugin loads are frozen in
+`audit/skin_plugin_contract.json` (from the plugin packages' own skin XMLs
+before the cleanup, matrix of 2026-12-23); migration log and per-batch P4
+sweeps (0 missing bound controls, 0 skin errors on the maintained skins) are in
+`C:\OpenCode\mp-tools\skin_migration\README.md`.
 ### Non-skin window plugins
 
 MyMenu (window id 5678), MultiShortcut (26001) and HebrewSubtitleDownloader
