@@ -6,7 +6,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "AndroidRemote.mpe1"
  },
  "apodplugin": {
   "status": {
@@ -15,7 +16,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "APODPlugin-1.0.7.5.mpe1"
  },
  "apollo": {
   "status": {
@@ -24,7 +26,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Apollo-1.2.20.1-MP139.mpe1"
  },
  "ares": {
   "status": {
@@ -33,7 +36,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Ares-1.4.12.1-MP139.mpe1"
  },
  "atmolight": {
   "status": {
@@ -42,7 +46,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "AtmoLight-1.18.6.999-MP139.mpe1"
  },
  "audioswitcher": {
   "status": {
@@ -51,7 +56,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "AudioSwitcher_1.1.3.5-MP139.mpe1"
  },
  "avallanche": {
   "status": {
@@ -60,7 +66,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Avallanche-1.6.12.1-MP139.mpe1"
  },
  "avalon": {
   "status": {
@@ -69,7 +76,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Avalon-1.5.7.0-MP139.mpe1"
  },
  "axiscameras": {
   "status": {
@@ -78,7 +86,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "AxisCameras-1.4.1.0.mpe1"
  },
  "backdrop": {
   "status": {
@@ -87,7 +96,9 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Backdrop-MP139-1.39.0.62.mpe1",
+  "last_audit": "2026-12-30T01:16:57"
  },
  "backupsettings": {
   "status": {
@@ -96,7 +107,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "BackupSettings.mpe1"
  },
  "bingimage": {
   "status": {
@@ -105,7 +117,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "BingImage-1.0.8.mpe1"
  },
  "callerid": {
   "status": {
@@ -114,7 +127,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "CallerID.mpe1"
  },
  "cecremote": {
   "status": {
@@ -123,7 +137,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "CECRemote-1.0.0.999.mpe1"
  },
  "centralizeddatabase": {
   "status": {
@@ -132,7 +147,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "CentralizedDatabase-0.6.0.1001.mpe1"
  },
  "clickfinderprogramguide": {
   "status": {
@@ -141,7 +157,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "ClickfinderProgramGuide-1.6.4.1007-MP139.mpe1"
  },
  "comskipmonitored": {
   "status": {
@@ -150,7 +167,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "ComSkipMonitored-1.0.2.999-MP139.mpe1"
  },
  "connect4": {
   "status": {
@@ -159,7 +177,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Connect4-0.4.3.0.mpe1"
  },
  "downloadcentral": {
   "status": {
@@ -168,7 +187,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "dlCentral-1.0.6.0-MP139.mpe1"
  },
  "dvdart_plugin": {
   "status": {
@@ -177,7 +197,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "DVDArt_Plugin-v1.0.6.0.mpe1"
  },
  "epgcleaner": {
   "status": {
@@ -186,7 +207,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "EpgCleaner-1.0.3.999-MP139.mpe1"
  },
  "fanarthandler": {
   "status": {
@@ -195,7 +217,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "FanartHandler-4.0.6.0.mpe1"
  },
  "fileexplorer": {
   "status": {
@@ -204,7 +227,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "FileExplorer-1.7.2.0.mpe1"
  },
  "fritzbox": {
   "status": {
@@ -213,7 +237,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "FritzBox-1.0.2.0-MP139.mpe1"
  },
  "frustration": {
   "status": {
@@ -222,7 +247,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Frustration-0.3.2.0.mpe1"
  },
  "guiwikipedia": {
   "status": {
@@ -231,7 +257,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "GUIWikipedia-1.39.0.8.mpe1"
  },
  "hebrewsubtitledownloader": {
   "status": {
@@ -240,7 +267,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "HebrewSubtitleDownloader_Titan.mpe1"
  },
  "htpcinfo": {
   "status": {
@@ -249,7 +277,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "HTPCInfo-2.0.18.0-MP139.mpe1"
  },
  "imdbplus": {
   "status": {
@@ -258,7 +287,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "IMDBPlus-v2.1.0.584.mpe1"
  },
  "intelligentframecorrection": {
   "status": {
@@ -267,7 +297,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "IntelligentFrameCorrection-2.0.5.0-MP139.mpe1"
  },
  "latestmediahandler": {
   "status": {
@@ -276,7 +307,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "LatestMediaHandler-2.5.0.2028.mpe1"
  },
  "listeningto": {
   "status": {
@@ -285,7 +317,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "ListeningTo.mpe1"
  },
  "mailtip": {
   "status": {
@@ -294,7 +327,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MailTip-2.1.2.mpe1"
  },
  "mediatip": {
   "status": {
@@ -303,7 +337,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MediaTip-2.1.2.mpe1"
  },
  "messageplugin": {
   "status": {
@@ -312,7 +347,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MessagePlugin_Titan.mpe1"
  },
  "movingpictures": {
   "status": {
@@ -321,7 +357,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MovingPictures-1.9.1.0-MP139.mpe1"
  },
  "movpicnfo": {
   "status": {
@@ -330,7 +367,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MovPicNFO-1.6.0.999-MP139.mpe1"
  },
  "mp_transmission": {
   "status": {
@@ -339,7 +377,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "mptransmission-0.5.0.1-MP139.mpe1"
  },
  "mp_tvseries": {
   "status": {
@@ -348,7 +387,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MP-TVSeries-4.6.0.0-MP139.mpe1"
  },
  "mpcleaner": {
   "status": {
@@ -357,7 +397,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MPCleaner-1.1.2.0-MP139.mpe1"
  },
  "mpeiplugin": {
   "status": {
@@ -366,7 +407,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Extensions-1.6.1.0.mpe1"
  },
  "mpnzb": {
   "status": {
@@ -375,7 +417,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "mpNZB-1.5.7.0-MP139.mpe1"
  },
  "mpsync": {
   "status": {
@@ -384,7 +427,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MPSync.mpe1"
  },
  "multishortcut": {
   "status": {
@@ -393,7 +437,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MultiShortcut-2.7.0.0-MP139.mpe1"
  },
  "musicbrainzrating": {
   "status": {
@@ -402,7 +447,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MusicBrainzRating.mpe1"
  },
  "musicinfohandler": {
   "status": {
@@ -411,7 +457,9 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "last_audit": "2026-12-29T23:05:00",
+  "asset": "MusicInfoHandler-2.1.0.2.mpe1"
  },
  "musicratingupdater": {
   "status": {
@@ -420,7 +468,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MusicRatingUpdater.mpe1"
  },
  "mustayaluca": {
   "status": {
@@ -429,7 +478,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Mustayaluca-0.6.3.9-MP139.mpe1"
  },
  "mvcentral": {
   "status": {
@@ -438,7 +488,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "mvCentral-1.1.0.0.mpe1"
  },
  "myalarm": {
   "status": {
@@ -447,7 +498,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyAlarm.mpe1"
  },
  "myemulators": {
   "status": {
@@ -456,7 +508,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyEmulators-0.2.1.0.mpe1"
  },
  "myfilms": {
   "status": {
@@ -465,7 +518,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyFilms-6.1.5.2-MP139.mpe1"
  },
  "myhexxagon": {
   "status": {
@@ -474,7 +528,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyHexxagon-0.4.4.0.mpe1"
  },
  "mylyrics": {
   "status": {
@@ -483,7 +538,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyLyrics-v2.2.2.312.mpe1"
  },
  "mymenu": {
   "status": {
@@ -492,7 +548,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyMenu.mpe1"
  },
  "mymplayer": {
   "status": {
@@ -501,7 +558,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyMPlayer-1.0.1.1.mpe1"
  },
  "mypipes": {
   "status": {
@@ -510,7 +568,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyPipes-0.1.2.0.mpe1"
  },
  "myprograms": {
   "status": {
@@ -519,7 +578,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyPrograms-1.0.4.0-MP139.mpe1"
  },
  "myshares": {
   "status": {
@@ -528,7 +588,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyShares.mpe1"
  },
  "mysleeptimer": {
   "status": {
@@ -537,7 +598,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MySleepTimer_2.0.4.0.mpe1"
  },
  "mysports": {
   "status": {
@@ -546,7 +608,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MySports-1.0.1.1-MP139.mpe1"
  },
  "mytorrents": {
   "status": {
@@ -555,7 +618,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyTorrents-1.3.83.0.mpe1"
  },
  "mytvniveauchecker": {
   "status": {
@@ -564,7 +628,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "myTvNiveauChecker.mpe1"
  },
  "myvideoimporter": {
   "status": {
@@ -573,7 +638,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "MyVideoImporter-1.2.1.0.mpe1"
  },
  "networkdrivereconnector": {
   "status": {
@@ -582,7 +648,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "NetworkDriveReconnector-0.5.999-MP139.mpe1"
  },
  "notificationbar": {
   "status": {
@@ -591,7 +658,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "NotificationBar_Titan.mpe1"
  },
  "onebuttonmusic": {
   "status": {
@@ -600,7 +668,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "OneButtonMusic.mpe1"
  },
  "powercontrol": {
   "status": {
@@ -609,7 +678,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "PowerControl-1.0.3.mpe1"
  },
  "pureaudio": {
   "status": {
@@ -618,7 +688,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "PureAudio-0.2.9.999-MP139.mpe1"
  },
  "radiotime": {
   "status": {
@@ -627,7 +698,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "RadioTime-0.7.2.0-MP139.mpe1"
  },
  "screencontrol": {
   "status": {
@@ -636,7 +708,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "ScreenControl-1.0.5.mpe1"
  },
  "shortcuter": {
   "status": {
@@ -645,7 +718,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "ShortCuter.mpe1"
  },
  "showtimes": {
   "status": {
@@ -654,7 +728,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "ShowTimes-1.5.20.mpe1"
  },
  "sleepcontrol": {
   "status": {
@@ -663,7 +738,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "SleepControl-1.0.5.mpe1"
  },
  "spectrumanalyzer": {
   "status": {
@@ -672,7 +748,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "SpectrumAnalyzer-2.0.0.1000.mpe1"
  },
  "streamedmp": {
   "status": {
@@ -681,7 +758,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "StreamedMP-3.2.19-MP139.mpe1"
  },
  "subcentral": {
   "status": {
@@ -690,7 +768,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "SubCentral-1.2.12.1-MP139.mpe1"
  },
  "subtitledownloader": {
   "status": {
@@ -699,7 +778,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "SubtitleDownloader-3.2.0.999-MP139.mpe1"
  },
  "titanextended": {
   "status": {
@@ -708,7 +788,9 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "last_audit": "2026-12-25T20:51:48",
+  "asset": "TitanExtended-5.0.1.127-MP139.mpe1"
  },
  "trailers": {
   "status": {
@@ -717,7 +799,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Trailers-v1.3.5.127.mpe1"
  },
  "trakt": {
   "status": {
@@ -726,7 +809,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Trakt-6.0.9.1-MP139.mpe1"
  },
  "translator": {
   "status": {
@@ -735,7 +819,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Translator-1.0.1.0.mpe1"
  },
  "tsbufferextractor": {
   "status": {
@@ -744,7 +829,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "TsBufferExtractor-0.6.2.999-MP139.mpe1"
  },
  "tv_movie_epg_import_pp": {
   "status": {
@@ -753,7 +839,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "TV.Movie.EPG.Import++-v1.7.0.90.mpe1"
  },
  "tvserverkodi": {
   "status": {
@@ -762,7 +849,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "TVServerKodi-v1.25.0.143.mpe1"
  },
  "tvwishlist": {
   "status": {
@@ -771,7 +859,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "TVWishList-1.4.7.0-MP139.mpe1"
  },
  "updatecontrol": {
   "status": {
@@ -780,7 +869,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "UpdateControl-1.9.1.999-MP139.mpe1"
  },
  "veracontrol": {
   "status": {
@@ -789,7 +879,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "VeraControl-1.1.1.0.mpe1"
  },
  "videobackgroundautoswitcher": {
   "status": {
@@ -798,7 +889,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "VideoBackgroundAutoSwitcher-1.0.5.1.mpe1"
  },
  "voicememo": {
   "status": {
@@ -807,7 +899,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "VoiceMemo-1.0.3.mpe1"
  },
  "volumecontrol": {
   "status": {
@@ -816,7 +909,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "VolumeControl-1.0.4.mpe1"
  },
  "watchedsynchronizer": {
   "status": {
@@ -825,7 +919,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "WatchedSynchronizer_0.5.4.5.mpe1"
  },
  "wifimanager": {
   "status": {
@@ -834,7 +929,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "WiFiManager-1.1.1.0.mpe1"
  },
  "wifiremote": {
   "status": {
@@ -843,7 +939,8 @@
    "P2": "n/a",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "WifiRemote-0.8.5.2027.mpe1"
  },
  "worldclock": {
   "status": {
@@ -852,7 +949,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "WorldClock-2.0.4.mpe1"
  },
  "worldnews": {
   "status": {
@@ -861,7 +959,9 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "last_audit": "2026-12-29T23:27:00",
+  "asset": "WorldNews-2.1.7.mpe1"
  },
  "worldplaces": {
   "status": {
@@ -870,7 +970,9 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "last_audit": "2026-12-29T23:27:00",
+  "asset": "WorldPlaces-2.1.45.mpe1"
  },
  "worldweather": {
   "status": {
@@ -879,7 +981,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "WorldWeather-1.3.3.0-MP139.mpe1"
  },
  "xtreme": {
   "status": {
@@ -888,7 +991,8 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Xtreme-1.9.4.0-MP139.mpe1"
  },
  "yahtzee": {
   "status": {
@@ -897,6 +1001,18 @@
    "P2": "pass",
    "P3": "pass",
    "P4": "pass"
-  }
+  },
+  "asset": "Yahtzee-0.3.2.0.mpe1"
+ },
+ "scorecenter": {
+  "status": {
+   "P0": "pass",
+   "P1": "pass",
+   "P2": "pass",
+   "P3": "pass",
+   "P4": "pass"
+  },
+  "last_audit": "2026-12-29T23:27:00",
+  "asset": "ScoreCenter-0.3.12.mpe1"
  }
 }

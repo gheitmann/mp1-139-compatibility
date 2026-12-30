@@ -1,19 +1,19 @@
 # MediaPortal 1.39 Port Audit - Final Closure
 
-Date: 2026-12-23
+Date: 2026-12-30
 
 ## Closed status: no open points
 
 Every package and every audit stage is classified. There are **0 pending,
-0 blocked, 0 fail and 0 unclassified items** across P0-P4.
+0 blocked, 0 fail and 0 unclassified items** across P0-P4 (101 packages).
 
 | Stage | Final counts |
 |---|---|
-| P0 install on clean x64/x86 | **100 pass / 0 fail** |
-| P1 client load | **96 pass / 0 fail / 4 n/a** |
-| P2 window evidence | **56 pass / 0 blocked / 44 n/a** |
-| P3 functional evidence | **100 pass / 0 blocked** |
-| P4 full-install + skin matrix | **100 pass / 0 blocked** |
+| P0 install on clean x64/x86 | **101 pass / 0 fail** |
+| P1 client load | **97 pass / 0 fail / 4 n/a** |
+| P2 window evidence | **57 pass / 0 blocked / 44 n/a** |
+| P3 functional evidence | **101 pass / 0 blocked** |
+| P4 full-install + skin matrix | **101 pass / 0 blocked** |
 | Pending / open | **0** |
 
 ## P0 completion
@@ -48,7 +48,7 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   package releases (MovingPictures 1.9.0.2, TitanExtended 5.0.1.7) without
   removing plugin or skin features. SubCentral 1.2.10.999 fixes provider
   discovery by installing providers under `%Plugins%\Windows\SubtitleDownloaders`.
-- P4 full clients (`audit-full-x64`, `audit-full-x86`) contain all 100 P3-pass
+- P4 full clients (`audit-full-x64`, `audit-full-x86`) contain all 101 P3-pass
   packages (0 install errors each) plus the ported and official extra skins
   (115 installs per arch): aMPed 4.1.0, TITANIUS 1.8.0.2, MayaHD 1.8.0.3, Maya
   1.0.1.1, Athena 1.1.0.999, Black & White 1080 1.6.0.999, MySports 1.0.0.999, Black Glass 2.8.1.999, Frames 1.4.2.999, Reflex
@@ -65,8 +65,12 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   `%Skin%\StreamedMP`; Fidelity 1.4.1.2 removes progress1/duplicate-ID errors;
   Reflex 0.0.1.4 adds warning-icon.png.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 201 (2026-12-23), matching the final counts and including the bundled
-  Titan overhaul preview r3 entry and TitanExtended 5.0.1.126.
+  1079115779, version 201 (2026-12-23), matching the 100-package snapshot and
+  including the bundled Titan overhaul preview r3 entry and TitanExtended
+  5.0.1.126. Packages added or refreshed after that snapshot (ScoreCenter
+  0.3.12, MusicInfoHandler 2.1.0.2, WorldNews 2.1.7, WorldPlaces 2.1.45,
+  Backdrop 1.39.0.62) are recorded in `AUDIT-REPORT.md`, `status.json` and
+  `WORKLOG.md`.
 - Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
