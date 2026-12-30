@@ -1,6 +1,6 @@
 # MediaPortal 1.39 — plugin & skin compatibility overview
 
-Status: **28 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
+Status: **30 December 2026**. Maintained by the MediaPortal 1.39 port work (GitHub: [gheitmann](https://github.com/gheitmann)).
 
 **Wiki version (community-editable):** https://www.team-mediaportal.com/wiki/display/MediaPortal1/MediaPortal+1.39+%E2%80%93+Plugin+and+Skin+Compatibility
 (short link: https://www.team-mediaportal.com/wiki/x/AwBSQ)
@@ -46,17 +46,19 @@ Green rows below are released 1.39 ports (**✅ 1.39**): **27 skins** and **136 
 | **W** | W7 Caller ID · WatchedSynchronizer · Web Radio Importer · WiFiManager · WifiRemote · WOL-PowerManager · World Clock · World News · World Places · World Weather · World Weather Lite (SharpDX) |
 | **Y** | YAC Listener Caller-ID · Yahtzee |
 
-## Audit status (28 December 2026)
+## Audit status (30 December 2026)
 
-Functional audit of all 100 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md). Final verification (28 December 2026): 2,464 cases PASS, 0 REVIEW, 0 FAIL; 39 defects fixed.
+Functional audit of all 102 released packages on clean and full MediaPortal 1.39 clients: **0 pending / unclassified items**. The remaining findings are documented optional-dependency, hardware or retired external-service limits; see the [final closure](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/CLOSURE.md) and the [audit report](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/AUDIT-REPORT.md). Final verification (28 December 2026): 2,464 cases PASS, 0 REVIEW, 0 FAIL; 39 defects fixed.
+
+Static review follow-up (30 December 2026): a second pass over the 1.39 plugin and skin ports fixed P0, Medium, Low and P2 findings across 31+ repositories (broken skin XML, font and texture references, duplicate/decorative control IDs, orphan `defaultcontrol` targets, dead includes, installer sections, recursive control discovery and config handling). All rebuilt packages were re-verified on the isolated x64 client and existing GitHub release assets were refreshed; see the [review corrections](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/REVIEW-CORRECTIONS-2026-12-30.md) for evidence. The remaining scan categories are intentional facade/layout ID pairs, dynamic `#`/`%` texture expressions, MP `-` sentinels and skin-ownership entries, not defects.
 
 | Stage | pass | fail | blocked | n/a |
 |---|---:|---:|---:|---:|
-| P0 | 100 | 0 | 0 | 0 |
-| P1 | 96 | 0 | 0 | 4 |
-| P2 | 56 | 0 | 0 | 44 |
-| P3 | 100 | 0 | 0 | 0 |
-| P4 | 100 | 0 | 0 | 0 |
+| P0 | 102 | 0 | 0 | 0 |
+| P1 | 97 | 0 | 0 | 5 |
+| P2 | 57 | 0 | 0 | 45 |
+| P3 | 101 | 0 | 0 | 1 |
+| P4 | 101 | 0 | 0 | 1 |
 
 Skin coverage (28 December 2026): the [static window-plugin x skin matrix](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/skin_plugin_matrix.md) covers 56 window plugins x 26 selectable skins (process-only plugins excluded) with window ids, canonical control ids and resolutions, now measured from skin-owned layouts: all 56 plugin packages ship 0 `%Skin%` entries after the MediaPortal 1.39 skin-ownership migration and the 22 maintained skins (20 packaged plus source-owned Titan/DefaultWideHD in [gheitmann/MediaPortal-1](https://github.com/gheitmann/MediaPortal-1/tree/titan-overhaul)) carry the plugin layouts and media; Catavolt's 4 skins (LCARS, PureVisionHD 1080, PureVisionHD 1080 XMAS 2026, TITANIUS) are listed as ignored and not claimed. The canonical control contract and the layout file names each plugin loads are frozen in [audit/skin_plugin_contract.json](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/skin_plugin_contract.json) from the plugin packages' own skin XMLs before the cleanup; the migration log and per-batch P4 sweeps (0 missing bound controls, 0 skin errors on the maintained skins x64 and x86) are in `C:\OpenCode\mp-tools\skin_migration\README.md`. The resumable runtime runner is documented in the [P4 plugin-window matrix](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/p4-windows/README.md) ([x86](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/p4-windows/README-x86.md)); full x64 and x86 runs each completed 1456 cases: 1456 opened with the expected window token, 0 missing-control and 0 skin-error cases after the 23 December fixes (MyTorrents 15980 / CentralizedDatabase 15981 resolve the 5678 collision; additive MP1-139-SkinControlCompat-1.0.0.mpe1 covers 212 skin XMLs; Titan/Avalon include fixes). [Fix notes](https://github.com/gheitmann/mp1-139-compatibility/blob/main/audit/FIXES-2026-12-23.md) · [fix release](https://github.com/gheitmann/mp1-139-compatibility/releases/tag/fixes-2026-12-23).
 
@@ -386,8 +388,8 @@ Before a skin is ported again, its forum category has to be checked - the reposi
 | LCARS | author asked that his skins are not forked (December 2026); his 11.5 from November 2023 is already 1920x1080 and loads on 1.39 — use catavolt's own release; the withdrawn port is not linked or distributed here |
 | MayaHD | thread activity November 2024 on 1.6.0.0 — check whether the 2024 posts contain patches newer than 1.7.0.0 before re-porting |
 | PureVisionHD | 12.6 released 28 November 2026, the most recently updated skin in the repository — if we support it, start from 12.6, never from the 2012 branch entries |
-| StreamedMP | active thread *StreamedMP MP x64 support* (October 2025): the standalone EXE installer refuses MP x64, manual copy works but the mediastream font must be copied to %Fonts%; source is github.com/damienhaynes/streamedmp (master 2026-05-17, release 3.2.2.0 2020), the repository entry is 3.2.1.0 from 2017 — **done in 3.2.3**: upstream master (2026-05-17) ported; four undefined fonts and missing core textures repaired, one oversized fanart scaled; old plugin DLLs dropped (skin runs without any plugin, verified with all third-party plugins disabled); worksheet: STREAMEDMP-WORKSHEET.md |
-| Xtreme | 1.9.0.0 from July 2025 in repository and thread — current, a candidate for the next port |
+| StreamedMP | ✅ 1.39 | 3.2.1.0 → 3.2.3 | - | 2017-11-04 | [yes](https://github.com/gheitmann/StreamedMPMOD) | [Release](https://github.com/gheitmann/StreamedMPMOD/releases/latest) | ltfearme · [forum](https://forum.team-mediaportal.com/forums/streamedmp.301/) | 2025-10-23 StreamedMP MP x64 support |
+| Xtreme | ✅ 1.39 | 1.9.0.0 → 1.9.1 | - | 2025-07-07 | [yes](https://github.com/gheitmann/XtremeExtensionPack) | [Release](https://github.com/gheitmann/XtremeExtensionPack/releases/latest) | marduk65 · [thread](https://forum.team-mediaportal.com/threads/themes-mods-addons-for-skin-xtreme.112445) | 2025-07-07 Skin Xtreme (Widescreen 1... |
 
 General rule: the *newest in forum* column is the earlier warning system. A skin with an old repository entry can still be alive - LCARS (2023), Ares (2023), Titan Extended (2024) and Xtreme (2025) were all wrongly filed as dead in the first version of this list.
 
