@@ -5,13 +5,13 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 ## Status counts
 | Stage | pass | fail | pending | blocked | n/a |
 |---|---:|---:|---:|---:|---:|
-| P0 | 101 | 0 | 0 | 0 | 0 |
-| P1 | 97 | 0 | 0 | 0 | 4 |
-| P2 | 57 | 0 | 0 | 0 | 44 |
-| P3 | 101 | 0 | 0 | 0 | 0 |
-| P4 | 101 | 0 | 0 | 0 | 0 |
+| P0 | 102 | 0 | 0 | 0 | 0 |
+| P1 | 97 | 0 | 0 | 0 | 5 |
+| P2 | 57 | 0 | 0 | 0 | 45 |
+| P3 | 101 | 0 | 0 | 0 | 1 |
+| P4 | 101 | 0 | 0 | 0 | 1 |
 
-Packages: **101**  
+Packages: **102**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
 
 ## Package matrix
@@ -102,6 +102,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
+| TV-Movie-EPG-Import-PP | tv-server-plugin | 0 | 0 | pass | n/a | n/a | n/a | n/a |
 | TVServerKodi | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | TVWishList | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | UpdateControl | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |

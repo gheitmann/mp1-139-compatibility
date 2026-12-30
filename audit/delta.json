@@ -1,0 +1,221 @@
+{
+ "generated": "2026-12-30T02:15:00",
+ "source": "Portfolio/STATUS.md (release cell) + audit/manifests + local dist",
+ "groups": {
+  "A": "audit current (keep evidence, spot-check only)",
+  "B": "release delta since audit",
+  "C": "own plugin never in P0-P4 matrix",
+  "D": "skins - separate track"
+ },
+ "plugins": {
+  "amped": {
+   "group": "D",
+   "repo": "aMPed",
+   "release": "4.1.13.3",
+   "tag": "v4.1.13.3",
+   "release_date": "2026-12-27 (2 Dateien)",
+   "audited_asset": null,
+   "audited_at": null,
+   "current_asset": "aMPed-4.1.13.3-MP139-1080.mpe1",
+   "sha256": "70dedef588e227d8dfd7553fe21b8629d2f73fc3f1dcaeaccf239bc3be86262e"
+  },
+  "apodplugin": {
+   "group": "A",
+   "repo": "APODPlugin",
+   "release": "1.0.7.5",
+   "tag": "v1.0.7.5",
+   "release_date": "2026-12-24 (4 Dateien)",
+   "audited_asset": "APODPlugin-1.0.7.5.mpe1",
+   "audited_at": "2026-12-25T00:55:00",
+   "current_asset": "APODPlugin-1.0.7.5.mpe1",
+   "sha256": "03501779078b882ea57ff364ec17eb8d31fcab3ab8e549f29bf8ece1c0af907d"
+  },
+  "apollorepo": {
+   "group": "D",
+   "repo": "Apollo",
+   "release": "1.2.20.1",
+   "tag": "v1.2.20.1",
+   "release_date": "2026-12-27 (2 Dateien)",
+   "audited_asset": null,
+   "audited_at": null,
+   "current_asset": null,
+   "sha256": null
+  },
+  "avalon": {
+   "group": "A",
+   "repo": "Avalon",
+   "release": "1.5.7.1",
+   "tag": "v1.5.7.1",
+   "release_date": "2026-12-27 (2 Dateien)",
+   "audited_asset": "Avalon-1.5.7.1-MP139.mpe1",
+   "audited_at": "2026-12-30T02:08:00",
+   "current_asset": "Avalon-1.5.7.1-MP139.mpe1",
+   "sha256": "172623ed9630b054beee1403e51a3201bb53deacdbfd9d2ae78bb5359b793ccf"
+  },
+  "bingimage": {
+   "group": "A",
+   "repo": "BingImage",
+   "release": "1.0.8",
+   "tag": "v1.0.8",
+   "release_date": "2026-12-24 (4 Dateien)",
+   "audited_asset": "BingImage-1.0.8.mpe1",
+   "audited_at": "2026-12-25T00:55:00",
+   "current_asset": "BingImage-1.0.8.mpe1",
+   "sha256": "48fee62acdf6451270c9bc92e2e308e4fd3ccf681dcada610aa791a7482ca962"
+  },
+  "clickfinderprogramguide": {
+   "group": "A",
+   "repo": "ClickfinderProgramGuide",
+   "release": "1.6.4.1007",
+   "tag": "v1.6.4.1007",
+   "release_date": "2026-12-27 (2 Dateien)",
+   "audited_asset": "ClickfinderProgramGuide-1.6.4.1007-MP139.mpe1",
+   "audited_at": "2026-12-30T02:05:00",
+   "current_asset": "ClickfinderProgramGuide-1.6.4.1007-MP139.mpe1",
+   "sha256": "da6e4aec8327707080866948422e02e3e00a1681afe35232b25ce81def05bcd4"
+  },
+  "htpcinfo": {
+   "group": "A",
+   "repo": "HTPCInfo",
+   "release": "2.0.18.0",
+   "tag": "v2.0.18.0",
+   "release_date": "2026-12-25 (4 Dateien)",
+   "audited_asset": "HTPCInfo-2.0.18.0-MP139.mpe1",
+   "audited_at": "2026-12-30T02:05:00",
+   "current_asset": "HTPCInfo-2.0.18.0-MP139.mpe1",
+   "sha256": "c039880c1802b61df9b6c6d5a2e82370955c6bafb78f5af0e5702f927470c898"
+  },
+  "mayahd": {
+   "group": "D",
+   "repo": "MayaHD",
+   "release": "1.8.2.2",
+   "tag": "v1.8.2.2",
+   "release_date": "2026-12-27 (2 Dateien)",
+   "audited_asset": null,
+   "audited_at": null,
+   "current_asset": "MayaHD-1.8.2.2-MP139.mpe1",
+   "sha256": "f096e2dc33372a94913897725e8b2de29e19a1e1b40397ff8db1e2d107449170"
+  },
+  "mediaportal": {
+   "group": "D",
+   "repo": "Backdrop",
+   "release": "1.39.0.61",
+   "tag": "v1.39.0.61",
+   "release_date": "2026-12-27 (2 Dateien)",
+   "audited_asset": null,
+   "audited_at": null,
+   "current_asset": null,
+   "sha256": null
+  },
+  "musicinfohandler": {
+   "group": "A",
+   "repo": "MusicInfoHandler",
+   "release": "2.1.0.2",
+   "tag": "v2.1.0.2",
+   "release_date": "2026-12-29 (2 Dateien)",
+   "audited_asset": "MusicInfoHandler-2.1.0.2.mpe1",
+   "audited_at": "2026-12-29T23:05:00",
+   "current_asset": "MusicInfoHandler-2.1.0.2.mpe1",
+   "sha256": "48897ab204f3673a4ef45f2ad4db5e0e2c8b61fce93e7a072df172cf5c20a954"
+  },
+  "scorecenter": {
+   "group": "A",
+   "repo": "ScoreCenter",
+   "release": "0.3.12",
+   "tag": "v0.3.12",
+   "release_date": "2026-12-29 (4 Dateien)",
+   "audited_asset": "ScoreCenter-0.3.12.mpe1",
+   "audited_at": "2026-12-29T23:27:00",
+   "current_asset": "ScoreCenter-0.3.12.mpe1",
+   "sha256": "45700990c18c425ec14dca4ae656bf1dcc2bd517d7122f9ba1851177ee607e43"
+  },
+  "showtimes": {
+   "group": "A",
+   "repo": "ShowTimes",
+   "release": "1.5.20",
+   "tag": "v1.5.20",
+   "release_date": "2026-12-25 (2 Dateien)",
+   "audited_asset": "ShowTimes-1.5.20.mpe1",
+   "audited_at": "2026-12-25T16:57:30",
+   "current_asset": "ShowTimes-1.5.20.mpe1",
+   "sha256": "b84b9faf68fc8385419529ff58ef79a5201a9d30423d5dfe4501faff9cf99fc3"
+  },
+  "titanius": {
+   "group": "D",
+   "repo": "Titanius",
+   "release": "1.7.0.0-upstream",
+   "tag": "v1.7.0.0-upstream",
+   "release_date": "2026-12-13 (2 Dateien)",
+   "audited_asset": null,
+   "audited_at": null,
+   "current_asset": null,
+   "sha256": null
+  },
+  "tvmovieepgimport": {
+   "group": "A",
+   "repo": "TV-Movie-EPG-Import-PP",
+   "release": "1.7.0.90",
+   "tag": "v1.7.0.90",
+   "release_date": "2026-12-16 (2 Dateien)",
+   "audited_asset": "TV.Movie.EPG.Import++-v1.7.0.90.mpe1",
+   "audited_at": "2026-12-30T02:05:00",
+   "current_asset": "TV.Movie.EPG.Import++-v1.7.0.90.mpe1",
+   "sha256": "fbb48c9eb987eeb2e4969e82846c4da0774760d7fc860d4c8e76bc1c9d3638a2"
+  },
+  "worldclock": {
+   "group": "A",
+   "repo": "WorldClock",
+   "release": "2.0.4",
+   "tag": "v2.0.4",
+   "release_date": "2026-12-24 (4 Dateien)",
+   "audited_asset": "WorldClock-2.0.4.mpe1",
+   "audited_at": "2026-12-25T00:55:00",
+   "current_asset": "WorldClock-2.0.4.mpe1",
+   "sha256": "b981e87373a73ca35976ed8bf22cdc050c492d443ea49023898ef2b650072946"
+  },
+  "worldnews": {
+   "group": "A",
+   "repo": "WorldNews",
+   "release": "2.1.7",
+   "tag": "v2.1.7",
+   "release_date": "2026-12-26 (4 Dateien)",
+   "audited_asset": "WorldNews-2.1.7.mpe1",
+   "audited_at": "2026-12-29T23:27:00",
+   "current_asset": "WorldNews-2.1.7.mpe1",
+   "sha256": "19d591577a96c6afccef927fa30e0c85b47f174c4ac36b2a9f9b43db3cb2412b"
+  },
+  "worldplaces": {
+   "group": "A",
+   "repo": "WorldPlaces",
+   "release": "2.1.45",
+   "tag": "v2.1.45",
+   "release_date": "2026-12-29 (4 Dateien)",
+   "audited_asset": "WorldPlaces-2.1.45.mpe1",
+   "audited_at": "2026-12-29T23:27:00",
+   "current_asset": "WorldPlaces-2.1.45.mpe1",
+   "sha256": "a9a75237516f346e3aa7d1dba5e8f7c0afc017a62fa72060bbf420a76d3d8b0d"
+  },
+  "worldweather": {
+   "group": "A",
+   "repo": "WorldWeather",
+   "release": "1.3.3.0",
+   "tag": "v1.3.3.0",
+   "release_date": "2026-12-25 (4 Dateien)",
+   "audited_asset": "WorldWeather-1.3.3.0-MP139.mpe1",
+   "audited_at": "2026-12-25T02:50:00",
+   "current_asset": "WorldWeather-1.3.3.0-MP139.mpe1",
+   "sha256": "72107d020244097fe41afd01dd218fca0d6675384284ed685052d65fab36a4d7"
+  },
+  "mpeiplugin": {
+   "group": "A",
+   "repo": "MPEIPlugin",
+   "release": "1.6.1.0",
+   "tag": "v1.6.1.0",
+   "release_date": "2026-12-25 (2 Dateien)",
+   "audited_asset": "Extensions-1.6.1.0.mpe1",
+   "audited_at": "2026-12-25T15:55:11",
+   "current_asset": null,
+   "sha256": null
+  }
+ }
+}

@@ -47,9 +47,6 @@ python C:\OpenCode\mp-tools\audit_runner.py --manifest audit/manifests/<id>.json
 python C:\OpenCode\mp-tools\audit_runner.py --manifest audit/manifests/<id>.json --arch x86
 python C:\OpenCode\mp-tools\audit_report.py
 python C:\OpenCode\mp-tools\audit_skins.py
-python C:\OpenCode\mp-tools\audit_skin_matrix.py
-python C:\OpenCode\mp-tools\audit_p4_windows.py --arch x64 --skins all --plugins all --wait 70
-python C:\OpenCode\mp-tools\summarize_p4_windows.py
 ```
 
 Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json`,
@@ -75,60 +72,13 @@ Results are written to `audit/runs/<id>-<arch>.json`, `audit/manifests/<id>.json
 
 The bullet list below is the initial survey snapshot and historical detail;
 the traceable current status lives in `AUDIT-REPORT.md`, `status.json` and
-`CLOSURE.md`. Final status as of 2026-12-30 (101 packages): P0 101 pass / 0 fail,
-P1 97 pass / 0 fail / 4 n/a, P2 57 pass / 0 blocked / 44 n/a, P3 101 pass /
-0 blocked, P4 101 pass / 0 blocked, pending 0. P0 optional plugin/editor assembly
+`CLOSURE.md`. Final status as of 2026-12-30 (102 packages): P0 102 pass / 0 fail, P1 97 pass / 0 fail / 5 n/a, P2 57 pass / 0 blocked / 45 n/a,
+P3 101 pass / 0 blocked / 1 n/a, P4 101 pass / 0 blocked / 1 n/a,
+pending 0. P0 optional plugin/editor assembly
 references are recorded as warnings; own runtime dependencies must resolve.
 WifiRemote 0.8.5.2027 bundles zxing.dll 0.16.9.0.
-P4 skin matrix (2026-12-21): 26 selectable skin roots pass on x64 and x86 in the
+P4 skin matrix (2026-12-21): 25 selectable skin roots pass on x64 and x86 in the
 115-package full clients; see `audit/p4/README.md` and `contact-{x64,x86}.png`.
-Static window-plugin x selectable-skin matrix (2026-12-25): `audit_skin_matrix.py`
-generates `skin_plugin_matrix.md/.json/.csv` for all 56 window plugins (process
-plugins filtered) with window ids, canonical control ids, skin resolution and
-missing-control contracts. After the skin-ownership migration all 56 plugin
-packages ship 0 `%Skin%` entries (WorldPlaces 2.1.22 clean) and the maintained
-skins own the plugin layouts and media, so the matrix measures coverage from
-the 22 maintained skin sources (20 packaged skins plus source-owned
-Titan/DefaultWideHD in `MediaPortal-1` branch `titan-overhaul`); Catavolt's 4
-skins (LCARS, PureVisionHD 1080, PureVisionHD 1080 XMAS 2026, TITANIUS) are
-listed as ignored and excluded from all claims. The canonical control contract
-and the skin layout file names each plugin loads are frozen in
-`audit/skin_plugin_contract.json` (from the plugin packages' own skin XMLs
-before the cleanup, matrix of 2026-12-23); migration log and per-batch P4
-sweeps (0 missing bound controls, 0 skin errors on the maintained skins) are in
-`C:\OpenCode\mp-tools\skin_migration\README.md`.
-### Non-skin window plugins
-
-MyMenu (window id 5678), MultiShortcut (26001) and HebrewSubtitleDownloader
-(34171) expose MediaPortal setup/action/provider functionality without a skin
-contract: MyMenu has `ISetupForm` and no `LoadSkin` call (configuration is
-`%Config%\myMenu.xml`); MultiShortcut `Init()` returns false and `OnPageLoad()`
-launches processes instead of loading skin controls; HebrewSubtitleDownloader
-only registers SubtitleDownloader providers and a WinForms `SetupForm`, returns
-`GetHome(...)=false` and has no skin XML. Their runtime window-id checks pass
-26/26 on x64/x86, but no package-provided per-skin layout file exists to count;
-static coverage is n/a rather than 0/26.
- MovingPictures, MP-TVSeries, mvCentral, MyMenu,
-TVWishList, MultiShortcut, HebrewSubtitleDownloader and MyTorrents deliberately
-ship no per-skin package files: their skins are maintained by the skin packages
-or bundled as universal/plugin-local skins (MovingPictures commit 1a166b4
-removed the bundled Titan base skins). Their runtime coverage is 26/26 in the
-P4 matrix. Runtime per-skin plugin-window checks
-use `audit_p4_windows.py` (individual cases) or `audit_p4_sweep.py` (one
-client per skin with automatic restarts; sweep configs set
-`general/minimizeonstartup=yes`, so the client minimizes to tray and does not
-block the desktop); full x64 results are in
-`audit/p4-windows/README.md` / `README-x86.md` and
-`p4-windows-{x64,x86}.json/.csv`: full x64 and x86 runs each completed 1456
-cases, 1456 opened with the expected window token across 26 skins, 0 not
-opened, 0 missing-control cases and 0 skin-error cases after the 23 December
-fixes (MP1-139-SkinControlCompat 1.0.0 adds hidden stub controls id 19
-searchButton and id 20 scanNewMoviesButton to MovingPictures aMPed/Apollo
-layouts; regenerated package 582,275 B, 222 files, including common.time.xml for Black & White 1080 and full-run hidden control stubs): MyTorrents 1.3.82 uses window id 15980 (MyMenu keeps 5678) and
-CentralizedDatabase 0.6.0.1000 uses 15981; the additive
-`MP1-139-SkinControlCompat-1.0.0.mpe1` package supplies hidden control stubs
-for 212 skin XML files, and Titan/Avalon gained the missing
-`common.overlays.xml` / `common.fanart.MvCentral.xml` includes.
 
 - 98 packages in the audit inventory (96 installed releases plus DVDArt 1.0.5.999 and the official TVServerKodi 1.25.0.143 package).
 - Collision scan: 76 destinations written by more than one package, **24

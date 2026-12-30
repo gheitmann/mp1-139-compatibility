@@ -5,15 +5,15 @@ Date: 2026-12-30
 ## Closed status: no open points
 
 Every package and every audit stage is classified. There are **0 pending,
-0 blocked, 0 fail and 0 unclassified items** across P0-P4 (101 packages).
+0 blocked, 0 fail and 0 unclassified items** across P0-P4 (102 packages).
 
 | Stage | Final counts |
 |---|---|
-| P0 install on clean x64/x86 | **101 pass / 0 fail** |
-| P1 client load | **97 pass / 0 fail / 4 n/a** |
-| P2 window evidence | **57 pass / 0 blocked / 44 n/a** |
-| P3 functional evidence | **101 pass / 0 blocked** |
-| P4 full-install + skin matrix | **101 pass / 0 blocked** |
+| P0 install on clean x64/x86 | **102 pass / 0 fail** |
+| P1 client load | **97 pass / 0 fail / 5 n/a** |
+| P2 window evidence | **57 pass / 0 blocked / 45 n/a** |
+| P3 functional evidence | **101 pass / 0 blocked / 1 n/a** |
+| P4 full-install + skin matrix | **101 pass / 0 blocked / 1 n/a** |
 | Pending / open | **0** |
 
 ## P0 completion
@@ -65,7 +65,7 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   `%Skin%\StreamedMP`; Fidelity 1.4.1.2 removes progress1/duplicate-ID errors;
   Reflex 0.0.1.4 adds warning-icon.png.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 201 (2026-12-23), matching the 100-package snapshot and
+  1079115779, version 247 (2026-12-29, generated from entries.csv/skindata.csv, not the audit matrix); the 102-package audit state is documented in
   including the bundled Titan overhaul preview r3 entry and TitanExtended
   5.0.1.126. Packages added or refreshed after that snapshot (ScoreCenter
   0.3.12, MusicInfoHandler 2.1.0.2, WorldNews 2.1.7, WorldPlaces 2.1.45,
