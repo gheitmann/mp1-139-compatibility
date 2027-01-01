@@ -82,6 +82,6 @@ Backdrop 1.39.0.63 re-check (2027-01-01): the package was installed over 1.39.0.
 both full clients; x64 and x86 start on the Backdrop skin and render Basic Home.
 Captures `x64-Backdrop-1.39.0.63.png` (1024x626 windowed) and `x86-Backdrop-1.39.0.63.png`
 (1745x1031 windowed) with JSON beside them. Log errors x64 8 / x86 4 are environment
-noise (IMDBfetcher script missing, x86-only editor DLLs BadImageFormat in the x64 client,
+noise (IMDBFetcher script missing, x86-only editor DLLs BadImageFormat in the x64 client,
 LatestMediaHandler GetAsDateTime); no skin errors. The 2026-12-21 matrix screenshots
 (`x64-Backdrop.png`, `x86-Backdrop.png`, 1952x1148) stay in place.
