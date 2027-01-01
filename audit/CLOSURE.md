@@ -1,6 +1,6 @@
 # MediaPortal 1.39 Port Audit - Final Closure
 
-Date: 2026-12-30
+Date: 2026-12-30 (updated 2027-01-01)
 
 ## Closed status: no open points
 
@@ -65,13 +65,12 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
   `%Skin%\StreamedMP`; Fidelity 1.4.1.2 removes progress1/duplicate-ID errors;
   Reflex 0.0.1.4 adds warning-icon.png.
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
-  1079115779, version 247 (2026-12-29, generated from entries.csv/skindata.csv, not the audit matrix); the 102-package audit state is documented in
-  including the bundled Titan overhaul preview r3 entry and TitanExtended
+  1079115779, version 247 (2026-12-29, generated from entries.csv/skindata.csv, not the audit matrix); the 102-package audit state is documented in `AUDIT-REPORT.md`, `status.json`, `WORKQUEUE.md` and `WORKLOG.md`, including the bundled Titan overhaul preview r3 entry and TitanExtended
   5.0.1.126. Packages added or refreshed after that snapshot (ScoreCenter
   0.3.12, MusicInfoHandler 2.1.0.2, WorldNews 2.1.7, WorldPlaces 2.1.45,
   Backdrop 1.39.0.62) are recorded in `AUDIT-REPORT.md`, `status.json` and
   `WORKLOG.md`.
-- Autonomous audit cron job is paused; WORKQUEUE is marked CLOSED.
+- Autonomous audit jobs are active (MP1 Audit Workqueue every 2 minutes, MP1 GUI-Test every 5 minutes); WORKQUEUE is marked CLOSED. P4 runtime window matrix refreshed 2027-01-01: x64 and x86 each 1456/1456 cases pass, 0 missing controls, 0 skin errors.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,
   `skin_coverage.md`, `audit/p4/README.md`, `WORKLOG.md`.
