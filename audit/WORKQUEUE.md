@@ -1,8 +1,14 @@
-# Audit work queue - CLOSED (2026-12-30)
+# Audit work queue - updated 2027-01-01 03:50
 
-Status: CLOSED - no open, pending, blocked or failed audit items.
+Status: OPEN - 2 pending P4 items (MovingPictures, Trakt) from concurrent client reruns at 03:33/03:34; all other 100 packages closed.
 
-Final status: P0 102 pass / 0 fail; P1 97 pass / 0 fail / 5 n/a; P2 57 pass / 0 blocked / 45 n/a; P3 101 pass / 0 blocked / 1 n/a; P4 101 pass / 0 blocked / 1 n/a; pending 0 (102 packages).
+Current status: P0 102 pass / 0 fail; P1 97 pass / 0 fail / 5 n/a; P2 57 pass / 0 blocked / 45 n/a; P3 101 pass / 0 blocked / 1 n/a; P4 99 pass / 2 pending / 1 n/a; pending 2 (102 packages).
+
+Open items:
+- MovingPictures 1.9.1.0 - P4 pending (client rerun 03:33:43 reset P0-P3 to pass and P4 to pending; rerun by the parallel session).
+- Trakt 6.0.9.1 - P4 pending (client rerun 03:34:54, same pattern).
+Resolved this cycle:
+- MP-TVSeries 4.6.0.1 - P0-P4 pass x64+x86; manifest now uses stock skin DefaultWideHD (clean-client Titan has no TVSeries.xml since the package stopped shipping %Skin% files in 4.6.0.0), full-client P4 sweep on Titan/DefaultWideHD/TITANIUS/aMPed with 0 missing controls / 0 skin errors. Details: WORKLOG.md 2027-01-01 03:48.
 
 The former 17 P0 failures pass P1-P4 on the clean clients; P0 now records
 optional plugin/editor assembly references as warnings instead of errors (no
