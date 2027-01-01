@@ -67,7 +67,7 @@ https://github.com/gheitmann/WifiRemote/releases/tag/v0.8.5.2027 (package
 - Wiki compatibility page: `https://www.team-mediaportal.com/wiki`, page
   1079115779, version 251 (2027-01-01 16:04, generated from entries.csv/skindata.csv/gen_page2.py, not the audit matrix); the 102-package audit state is documented in `AUDIT-REPORT.md`, `status.json`, `WORKQUEUE.md` and `WORKLOG.md`, including the bundled Titan overhaul preview r3 entry and TitanExtended
   5.0.1.127. The generated package table was resynced on 2027-01-01 to the latest released package per row (audit manifests plus GitHub release dates): 66 version cells updated, including ScoreCenter 0.3.12, MusicInfoHandler 2.1.0.3, WorldNews 2.1.7, WorldPlaces 2.1.46.0,
-  Trakt 6.0.9.2, MovingPictures 1.9.7.250 and MP-TVSeries 4.6.0.1. Backdrop was added as its own skin row in the 44-skin table (row 1.39.0.63 from the 2026-12-30 release; audit manifest matrix covers 1.39.0.62).
+  Trakt 6.0.9.2, MovingPictures 1.9.7.250 and MP-TVSeries 4.6.0.1. Backdrop was added as its own skin row in the 44-skin table (row 1.39.0.63 from the 2026-12-30 release; audit manifest and P4 re-check cover 1.39.0.63, 2027-01-01).
 - Autonomous audit jobs are active (MP1 Audit Workqueue every 2 minutes, MP1 GUI-Test every 5 minutes); WORKQUEUE is marked CLOSED. P4 runtime window matrix refreshed 2027-01-01: x64 and x86 each 1456/1456 cases pass, 0 missing controls, 0 skin errors.
 - Detailed history/evidence: `AUDIT-DETAILS.md`, `AUDIT-REPORT.md`,
   `status.json`, `p0_repair_plan.md`, `p0_dependencies.md`, `collisions.md`,

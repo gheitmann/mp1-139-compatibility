@@ -23,7 +23,7 @@ generated package table was resynced on 2027-01-01 to the latest released
 package per row (66 version cells, 44 last-change dates, 24 notes; e.g.
 Trakt 6.0.9.2, MovingPictures 1.9.7.250, MP-TVSeries 4.6.0.1, WorldPlaces
 2.1.46.0). Backdrop is included as its own skin row (1.39.0.63; 44 skins,
-28 green; audit matrix covered 1.39.0.62).
+28 green; audit manifest and P4 re-check cover 1.39.0.63, 2027-01-01).
 
 Evidence and full history: CLOSURE.md, AUDIT-DETAILS.md, AUDIT-REPORT.md,
 status.json, audit/p4/README.md, p0_repair_plan.md, WORKLOG.md.
