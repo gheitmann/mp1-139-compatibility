@@ -360,7 +360,7 @@
    "P4": "pass"
   },
   "asset": "MovingPictures-1.9.1.0-MP139.mpe1",
-  "last_audit": "2027-01-01T04:48:07"
+  "last_audit": "2027-01-01T13:22:00"
  },
  "movpicnfo": {
   "status": {
@@ -391,7 +391,7 @@
    "P4": "pass"
   },
   "asset": "MP-TVSeries-4.6.0.1-MP139.mpe1",
-  "last_audit": "2027-01-01T04:48:07"
+  "last_audit": "2027-01-01T13:22:00"
  },
  "mpcleaner": {
   "status": {
@@ -441,7 +441,8 @@
    "P3": "pass",
    "P4": "pass"
   },
-  "asset": "MultiShortcut-2.7.0.0-MP139.mpe1"
+  "asset": "MultiShortcut-2.7.0.0-MP139.mpe1",
+  "last_audit": "2027-01-01T13:22:00"
  },
  "musicbrainzrating": {
   "status": {
@@ -552,7 +553,8 @@
    "P3": "pass",
    "P4": "pass"
   },
-  "asset": "MyMenu.mpe1"
+  "asset": "MyMenu.mpe1",
+  "last_audit": "2027-01-01T13:22:00"
  },
  "mymplayer": {
   "status": {
@@ -572,7 +574,8 @@
    "P3": "pass",
    "P4": "pass"
   },
-  "asset": "MyPipes-0.1.2.0.mpe1"
+  "asset": "MyPipes-0.1.2.0.mpe1",
+  "last_audit": "2027-01-01T13:22:00"
  },
  "myprograms": {
   "status": {
@@ -814,7 +817,7 @@
    "P4": "pass"
   },
   "asset": "Trakt-6.0.9.1-MP139.mpe1",
-  "last_audit": "2027-01-01T04:48:07"
+  "last_audit": "2027-01-01T13:22:00"
  },
  "translator": {
   "status": {
@@ -864,7 +867,8 @@
    "P3": "pass",
    "P4": "pass"
   },
-  "asset": "TVWishList-1.4.7.0-MP139.mpe1"
+  "asset": "TVWishList-1.4.7.0-MP139.mpe1",
+  "last_audit": "2027-01-01T13:22:00"
  },
  "updatecontrol": {
   "status": {
@@ -996,7 +1000,8 @@
    "P3": "pass",
    "P4": "pass"
   },
-  "asset": "Xtreme-1.9.4.0-MP139.mpe1"
+  "asset": "Xtreme-1.9.4.0-MP139.mpe1",
+  "last_audit": "2027-01-01T13:22:00"
  },
  "yahtzee": {
   "status": {

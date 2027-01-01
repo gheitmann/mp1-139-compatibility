@@ -1,4 +1,4 @@
-# Audit work queue - updated 2027-01-01 04:48
+# Audit work queue - updated 2027-01-01 13:22
 
 Status: CLOSED - 0 pending items; the last two P4 items (MovingPictures, Trakt) are closed; all 102 packages have no open audit item.
 
@@ -7,6 +7,7 @@ Current status: P0 102 pass / 0 fail; P1 97 pass / 0 fail / 5 n/a; P2 57 pass / 
 Open items:
 - none
 Resolved this cycle:
+- P4 residual matrix refresh 2027-01-01: x64+x86 each 1456/1456 opened, 0 missing controls, 0 skin errors; P4 101 pass / 0 pending / 1 n/a unchanged.
 - MovingPictures 1.9.1.0 - P4 pass x64+x86 (x64 26-skin sweep 26/26 open, 0 missing controls, 0 skin errors; x86 4-skin 4/4; compat stub searchButton id 19 added for Titan).
 - Trakt 6.0.9.1 - P4 pass x64+x86 (x64 26-skin 26/26, x86 4-skin 4/4; 0 missing controls, 0 skin errors).
 - MP-TVSeries 4.6.0.1 - P4 pass x64+x86 (x64 26-skin 26/26, x86 4-skin 4/4; 0 missing controls, 0 skin errors). Details: WORKLOG.md 2027-01-01 04:48.
