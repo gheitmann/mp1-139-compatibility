@@ -18,9 +18,9 @@ Rows marked **✅ 1.39** ship a packaged port that passed preflight and load/smo
 
 ## ✅ Green at a glance — released 1.39 ports
 
-Green rows below are released 1.39 ports (**✅ 1.39**): **27 skins** and **136 plugins**. Alphabetical index:
+Green rows below are released 1.39 ports (**✅ 1.39**): **28 skins** and **136 plugins**. Alphabetical index:
 
-**Skins (27):** aMPed · Apollo · Ares · Athena · Avallanche · Avalon Skin · Black & White 1080 · Black Glass · Black Glass HD · Black Glass Nova · Black Glass Nova HD · CLR · Fidelity Skin · Frames · MayaHD · Maya Skin · Mustayaluca · Reflex Skin · StreamedMP · StreamedMP MOD · Titan · Titan Extended · TITANIUS · Xface Skin · X-Factor · Xtreme · Xtreme eXtension Pack
+**Skins (28):** aMPed · Apollo · Ares · Athena · Avallanche · Avalon Skin · Backdrop · Black & White 1080 · Black Glass · Black Glass HD · Black Glass Nova · Black Glass Nova HD · CLR · Fidelity Skin · Frames · MayaHD · Maya Skin · Mustayaluca · Reflex Skin · StreamedMP · StreamedMP MOD · Titan · Titan Extended · TITANIUS · Xface Skin · X-Factor · Xtreme · Xtreme eXtension Pack
 
 | Initial | Plugins with ✅ 1.39 (136) |
 |---|---|
@@ -77,7 +77,7 @@ Every row is based on the MediaPortal extension repository, re-read on 15 Decemb
 
 Dates are ISO `YYYY-MM-DD`; tables are sorted **alphabetically by name** (case-insensitive, punctuation and spaces ignored). **Last change** is the latest dated change: the 1.39 release for ✅ 1.39 rows, otherwise the repository entry or source repository (GitHub release/commit dates re-read 2027-01-01). **Version** uses `old → new` where the 1.39 port changed the version. **Change before 1.39** is the date of the repository entry before the 1.39 version; `-` if the row has no new version or the date is unknown/identical. **Code**: `yes` links to the verified source tree (hover shows the URL), `no` means no public source was found. Notes list missing pieces, blockers and open work.
 
-## 1. Skins — all 43 skins (42 repository entries plus bundled Titan)
+## 1. Skins — all 44 skins (42 repository entries plus bundled Titan and the Backdrop 1.39 port)
 
 | Skin | 1.39 | Version | Last change | Change before 1.39 | Code | Download | Author / Support | Newest in forum |
 |---|---|---|---|---|---|---|---|---|
@@ -87,6 +87,7 @@ Dates are ISO `YYYY-MM-DD`; tables are sorted **alphabetically by name** (case-i
 | Athena | ✅ 1.39 | 1.1.0.0 → 1.1.0.999 | - | 2014-06-03 | [yes](https://github.com/gheitmann/Athena) | [Release](https://github.com/gheitmann/Athena/releases/latest) | wizard123 · [forum](https://forum.team-mediaportal.com/forums/athena.672/) | 2015-05-13 General Talk |
 | Avallanche | ✅ 1.39 | 1.6.0.9 → 1.6.12.1 | 2026-12-27 | 2014-11-02 | [yes](https://github.com/gheitmann/Avallanche) | [Release](https://github.com/gheitmann/Avallanche/releases/latest) | sweborn · [thread](https://forum.team-mediaportal.com/threads/avallanche-a-skin-based-on-avalon.119852) | 2023-01-01 AvallancheAddict (an Aval... |
 | Avalon Skin | ✅ 1.39 | 1.5.2.0 → 1.5.7.1 | 2026-12-27 | 2015-01-01 | [yes](https://github.com/gheitmann/Avalon) | [Release](https://github.com/gheitmann/Avalon/releases/latest) | dlarge500 · [forum](https://forum.team-mediaportal.com/forums/avalon.553/) | 2019-01-28 Avalon 1.5.2.0 ***01-01-1... |
+| Backdrop | ✅ 1.39 | 1.39.0.63 | 2026-12-30 | - | [yes](https://github.com/gheitmann/Backdrop) | [Release](https://github.com/gheitmann/Backdrop/releases/latest) | High_Five · 1.39 port gheitmann | - |
 | Black & White 1080 | ✅ 1.39 | 1.6 → 1.6.0.999 | - | 2010-10-30 | [yes](https://github.com/gheitmann/BlackWhite1080) | [Release](https://github.com/gheitmann/BlackWhite1080/releases/latest) | aj1405 · [forum](https://forum.team-mediaportal.com/forums/black-white-1080p.286/) | 2013-08-13 Black &amp; White 1080 v1.6 |
 | Black Glass | ✅ 1.39 | 2.8.1 → 2.8.14.2 | 2026-12-28 | 2012-01-01 | [yes](https://github.com/gheitmann/BlackGlass) | [Release](https://github.com/gheitmann/BlackGlass/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
 | Black Glass HD | ✅ 1.39 | 2.8.1 → 2.8.2.0 | 2026-12-28 | 2012-01-01 | [yes](https://github.com/gheitmann/BlackGlassHD) | [Release](https://github.com/gheitmann/BlackGlassHD/releases/latest) | Tgx · [forum](https://forum.team-mediaportal.com/forums/black-glass.456/) | 2016-01-30 TV Series new/unwatched o... |
@@ -397,7 +398,7 @@ General rule: the *newest in forum* column is the earlier warning system. A skin
 
 | Category | Count |
 |---|---|
-| Skins ported by this project | 27 |
+| Skins ported by this project | 28 |
 | Skins shipped with MediaPortal 1.39 | 1 |
 | Other skins in the repository | 15 |
 | Plugins running on 1.39 | 136 |
