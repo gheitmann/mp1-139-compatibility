@@ -78,3 +78,11 @@ Error counts in the archived matrix JSON files are from the pre-cleanup runs; sk
 screenshots and pass status are unchanged. Fidelity x64/x86 JSON/PNG were refreshed
 after the cleanup and both report 0 log errors.
 
+
+Backdrop 1.39.0.63 re-check (2027-01-01): the package was installed over 1.39.0.62 in
+both full clients; x64 and x86 start on the Backdrop skin and render Basic Home.
+Captures  (1024x626 windowed) and 
+(1745x1031 windowed) with JSON beside them. Log errors x64 8 / x86 4 are environment
+noise (IMDBFetcher script missing, x86-only editor DLLs BadImageFormat in the x64 client,
+LatestMediaHandler GetAsDateTime); no skin errors. The 2026-12-21 matrix screenshots
+(, , 1952x1148) stay in place.
