@@ -357,10 +357,10 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
   "asset": "MovingPictures-1.9.1.0-MP139.mpe1",
-  "last_audit": "2027-01-01T03:33:43"
+  "last_audit": "2027-01-01T04:48:07"
  },
  "movpicnfo": {
   "status": {
@@ -391,7 +391,7 @@
    "P4": "pass"
   },
   "asset": "MP-TVSeries-4.6.0.1-MP139.mpe1",
-  "last_audit": "2027-01-01T03:36:30"
+  "last_audit": "2027-01-01T04:48:07"
  },
  "mpcleaner": {
   "status": {
@@ -811,10 +811,10 @@
    "P1": "pass",
    "P2": "pass",
    "P3": "pass",
-   "P4": "pending"
+   "P4": "pass"
   },
   "asset": "Trakt-6.0.9.1-MP139.mpe1",
-  "last_audit": "2027-01-01T03:34:54"
+  "last_audit": "2027-01-01T04:48:07"
  },
  "translator": {
   "status": {

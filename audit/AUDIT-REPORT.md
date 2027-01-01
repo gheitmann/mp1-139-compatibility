@@ -9,7 +9,7 @@ Generated from `audit/manifests/*.json`, `audit/runs/*.json`, `audit/collisions.
 | P1 | 97 | 0 | 0 | 0 | 5 |
 | P2 | 57 | 0 | 0 | 0 | 45 |
 | P3 | 101 | 0 | 0 | 0 | 1 |
-| P4 | 99 | 0 | 2 | 0 | 1 |
+| P4 | 101 | 0 | 0 | 0 | 1 |
 
 Packages: **102**  
 Collision report: 76 shared destinations, 24 cross-package content conflicts, 46 identical duplicates (`audit/collisions.md`).
@@ -52,7 +52,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | MailTip | mpe1 | 0 | 9 | pass | pass | pass | pass | pass |
 | MediaTip | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | MessagePlugin | mpe1 | 1 | 0 | pass | pass | n/a | pass | pass |
-| MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pass | pending |
+| MovingPictures | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | MovPicNFO | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | mp-transmission | mpe1 | 0 | 3 | pass | pass | pass | pass | pass |
 | MP-TVSeries | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
@@ -98,7 +98,7 @@ Collision report: 76 shared destinations, 24 cross-package content conflicts, 46
 | SubtitleDownloader | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | TitanExtended | mpe1 | 0 | 0 | pass | n/a | n/a | pass | pass |
 | Trailers | mpe1 | 0 | 1 | pass | pass | n/a | pass | pass |
-| Trakt | mpe1 | 0 | 1 | pass | pass | pass | pass | pending |
+| Trakt | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | Translator | mpe1 | 0 | 1 | pass | pass | pass | pass | pass |
 | TsBufferExtractor | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
 | TV-Movie-EPG-Import-PP | mpe1 | 0 | 0 | pass | pass | n/a | pass | pass |
